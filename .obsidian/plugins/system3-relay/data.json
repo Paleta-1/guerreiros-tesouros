@@ -2,20 +2,7 @@
   "release": {
     "channel": "stable"
   },
-  "sharedFolders": [
-    {
-      "path": "RPG G&T Sistema/G&T mecânicas",
-      "guid": "86cc4cdd-de5b-4df0-861e-4f61fc9221ad",
-      "relay": "a5ead83b-9592-4be9-bd23-96127d218d82",
-      "sync": {
-        "images": true,
-        "audio": true,
-        "videos": true,
-        "pdfs": true,
-        "otherTypes": false
-      }
-    }
-  ],
+  "sharedFolders": [],
   "endpoints": {},
   "enableDocumentStatus": false,
   "enableNewLinkFormat": false,

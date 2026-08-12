@@ -11,14 +11,10 @@
             "id": "63dae34947784e07",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RPG S&S Sistema/S&S mecânicas/Raças/Abyssal.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Abyssal"
+              "title": "Nova aba"
             }
           }
         ]
@@ -185,6 +181,7 @@
   },
   "active": "63dae34947784e07",
   "lastOpenFiles": [
+    "RPG S&S Sistema/S&S mecânicas/Raças/Abyssal.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
@@ -214,7 +211,6 @@
     "/RPG G&T Sistema/G&T mecânicas/Sorte.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
-    "/RPG G&T Sistema/G&T mecânicas/Raças/Licantropo.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças",
     "/RPG G&T Sistema/G&T mecânicas/Classes",
     "/RPG G&T Sistema/G&T mecânicas",
