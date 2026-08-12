@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mago"
+              "title": "Limite de Carga"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,9 +190,12 @@
       "system3-relay:Relay": false
     }
   },
-  "active": "2f7f2bf075fa63ee",
+  "active": "ed05407066e00700",
   "lastOpenFiles": [
     "RPG G&T Sistema/G&T mecânicas/Atributos.md",
+    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
+    "RPG G&T Sistema/G&T mecânicas/Planilha.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "Sem título.base",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
