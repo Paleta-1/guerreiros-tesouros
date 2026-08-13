@@ -1,1 +1,1 @@
-Um bruto 
+Um bruto que só pensa em bater, um combatente equilibrado que busca se adaptar à batalha, ou um shinobi ardiloso que usa truques para 
