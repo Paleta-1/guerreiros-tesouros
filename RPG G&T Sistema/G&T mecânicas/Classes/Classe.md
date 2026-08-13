@@ -14,3 +14,10 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 	- Feiticeiro
 	- Guerreiro arcano
 	- Invocador
+- [[Cavaleiro]]
+	- Cavalariano
+	- Paladino
+	- Escudeiro
+- [[Lutador]]
+	- Porradeiro
+	- Monge
