@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Astuto.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Astuto"
+              "title": "Classe"
             }
           }
         ]
@@ -184,11 +184,13 @@
   },
   "active": "4820289738606b6b",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "Astuto.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
     "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Status.md",
@@ -208,9 +210,7 @@
     "/RPG G&T Sistema/G&T mecânicas/Atributos.md",
     "/RPG G&T Sistema/G&T mecânicas/Perícias.md",
     "/RPG G&T Sistema/G&T mecânicas/Raça.md",
-    "/RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças",
-    "/RPG G&T Sistema/G&T mecânicas/Níveis.md",
     "/RPG G&T Sistema/G&T mecânicas",
     "/RPG G&T Sistema",
     "/RPG G&T Sistema/G&T mecânicas/Mecânicas base",
