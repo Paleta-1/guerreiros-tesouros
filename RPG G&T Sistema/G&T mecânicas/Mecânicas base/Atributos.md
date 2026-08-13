@@ -28,7 +28,7 @@ Além disso, os seus atributos influenciam diretamente na [[Sorte]] de seu perso
 
 ## Compra de atributos:
 - Cada personagem começa com 0 em todos os atributos;
-- Aplique os bônus da sua raça;
+- Mude os atributos base de acordo com sua raça;
 - No nível 1, você recebe 6 pontos de atributo (PA) para distribuir entre seus atributos, você gasta 1 PA para aumentar um atributo em 1;
 - Você pode comprar 1 PA reduzindo um atributo para -1;
 - No nível 1, você pode aumentar um atributo até no máximo +3 (+4 se for o atributo forte da sua raça), e diminuir para no mínimo -1 (-2 se for o atributo fraco da sua raça);
