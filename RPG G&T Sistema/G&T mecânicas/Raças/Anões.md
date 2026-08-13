@@ -9,4 +9,4 @@ Os anões são criaturas de verás interessantes. Ele geralmente vivem em grande
 - Pode equipar até 4 poderes simultaneamente;
 - Habilidade exclusivas (entram como passivas e não contam na contagem de poderes):
 	- Vigor Anão: Eles são praticamente incansáveis, acostumados a trabalhar o dia inteiro, por isso eles gastam metade da stamina para atacar e recuperam o dobro em um descanso.
-	- Impactante: Devido a sua habilidade em combate atrelada a sua força, eles possuem mais um passo de dano para armas que causam dano de impacto.
+	- Impactante: Devido a sua habilidade em combate atrelada a sua força, eles possuem mais um passo de dano para armas que causam dano de impacto e para machados anões.
