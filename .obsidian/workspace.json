@@ -196,12 +196,24 @@
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
-      "obsidian-git:Open Git source control": false,
-      "system3-relay:Relay": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "2f7f2bf075fa63ee",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Sorte.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
@@ -220,7 +232,6 @@
     "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
     "RPG G&T Sistema/G&T mecânicas/Raças",
-    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
-    "RPG G&T Sistema/G&T mecânicas/Planilha.md"
+    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md"
   ]
 }
