@@ -2,7 +2,7 @@ Tags: #base #atributos
 
 A sorte é um atributo auxiliar influenciado pelos seus outros atributos, que permite você usar um dado extra ao rolar qualquer perícia.
 Seu cálculo é:
-- ((9 - Desvio padrão dos atributos × 5) × Média dos atributos/3) arredondado para baixo
+- ((9 - Desvio padrão dos atributos × 5) × Média dos atributos) arredondado para baixo
 - Para não ter que fazer este cálculo satânico, utilize a [[Planilha]]
 Para aqueles que preferem não usar um cálculo tão complexo, pode utilizar o cálculo simplificado:
 - (2 - (Maior atributo - Menor atributo)) × Patamar
@@ -21,7 +21,7 @@ Sorte 9 = D10
 
 Matematicamente, o máximo de sorte é 9
 
-Por padrão, você rola 1D20 para os resultados de [[Perícias]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado é:
+Por padrão, você rola 1D20 para os resultados de [[Perícias]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado se você for é:
 - Valor do D20 + (Valor do dado auxiliar - 1) 
 - Se o valor de sorte for negativo, subtraia ao invés de somar
 
@@ -31,5 +31,5 @@ Se o resultado do D20 for 1, isso é considerado uma falha crítica, independent
 Exemplos:
 - Sorte positiva; Resultado do D20 = 18, Resultado do Dado Auxiliar (D4) = 3, Resultado total = 21; não crítico
 - Sorte positiva; Resultado do D20 = 18, Resultado do Dado Auxiliar (D4) = 4; Resultado total = 22; acerto crítico
-- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 2; Resultado total = 0; não crítico
-- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 3; Resultado total = -1; falha crítica
+- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 2; Resultado total = 1; não crítico
+- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 3; Resultado total = 0; falha crítica
