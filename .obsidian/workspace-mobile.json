@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Humanos"
+              "title": "Fada"
             }
           }
         ],
@@ -187,17 +187,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "94683632aa034473",
+  "active": "32ff66378bfccc61",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
+    "RPG G&T Sistema/G&T mecânicas/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
     "RPG G&T Sistema/G&T mecânicas/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "conflict-files-obsidian-git.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
     "Sem título.base",
     "Sem título 2.base",
@@ -215,9 +218,6 @@
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Licantropo.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
     "RPG G&T Sistema/G&T mecânicas/Classes",
     "RPG G&T Sistema/G&T mecânicas/Raças",
