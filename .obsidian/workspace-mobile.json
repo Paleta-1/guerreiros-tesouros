@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Classe"
+              "title": "Orcs"
             }
           }
         ]
@@ -184,6 +184,7 @@
   },
   "active": "124736393380df88",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
@@ -202,7 +203,6 @@
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
     "conflict-files-obsidian-git.md",
