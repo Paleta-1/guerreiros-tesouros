@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lutador"
+              "title": "Astuto"
             }
           }
         ]
@@ -182,21 +182,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8027a66198ca9e18",
+  "active": "4820289738606b6b",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
+    "2026-08-12.md",
     "Sem título 1.base",
     "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
-    "2026-08-12.md",
     "Sem título 2.base",
-    "Astuto.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
