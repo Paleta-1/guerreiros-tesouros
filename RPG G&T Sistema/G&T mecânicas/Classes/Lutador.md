@@ -1,0 +1,15 @@
+Um bruto que só pensa em bater, um combatente equilibrado que busca se adaptar à batalha, ou um shinobi ardiloso que usa truques para confundir seus inimigos. O combate desarmado (ou quase) é mais versátil do que parece.
+Características:
+- Bônus de dano desarmado e com armas não letais (pode causar dano letal com esses)
+
+## Brigão
+Bate primeiro e pergunta depois
+Características:
+- Fúria: Pode atacar múltiplas vezes em troca de uma penalidade em teste de ataque
+### Monge
+Compreende a batalha antes de atacar
+Características:
+- Bloqueio: Pode defender ataques
+- Aparar: Pode rebater um ataque e contra-atacar
+- Conhecimento Marcial: Pode gastar 2 PM para estudar o estilo de luta do oponente, ganhando bônus em testes de luta, esquiva, e em bloqueio e aparar contra aquele oponente específico
+- 

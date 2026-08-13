@@ -14,3 +14,20 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 	- Feiticeiro
 	- Guerreiro arcano
 	- Invocador
+- [[Cavaleiro]]
+	- Tradicional
+	- Paladino
+	- Escudeiro
+- [[Lutador]]
+	- Brigão
+	- Monge
+	- Ninja
+- [[Astuto]]
+	- Bardo
+	- Ladino
+	- Aristocrata
+- [[Inventor]]
+	- Mecânico
+	- Alquimista
+	- Arquiteto
+- [[Miserável]] (Classe Especial)
