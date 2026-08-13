@@ -1,1 +1,7 @@
 Tags: #raça 
+
+## Detalhes
+Os submersos, como o próprio nome sugere, são criaturas aquáticas com aparência meio humana e meio peixe. Para fins comparativos, são bem dizer sereias e tritões. Suas características são iguais a dos humanos exceto pela calda e as guelras, além de escamas espalhadas pelo seus corpos de forma esparsa.
+
+## Status
+- Todo submerso começa com +2 Sabedoria, +1 Destreza, -1 Constituição;
