@@ -21,7 +21,7 @@ Sorte 9 = D10
 
 Matematicamente, o máximo de sorte é 9
 
-Por padrão, você rola 1D20 para os resultados de [[Perícias]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado se você for é:
+Por padrão, você rola 1D20 para os resultados de [[Perícias]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado é:
 - Valor do D20 + (Valor do dado auxiliar - 1) 
 - Se o valor de sorte for negativo, subtraia ao invés de somar
 
