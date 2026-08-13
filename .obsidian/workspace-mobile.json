@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Raça.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fada"
+              "title": "Raça"
             }
           }
         ],
@@ -189,14 +189,14 @@
   },
   "active": "32ff66378bfccc61",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Status.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Sorte.md",
-    "RPG G&T Sistema/G&T mecânicas/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
     "RPG G&T Sistema/G&T mecânicas/Perícias.md",
     "conflict-files-obsidian-git.md",
