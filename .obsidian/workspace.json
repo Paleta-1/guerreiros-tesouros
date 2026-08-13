@@ -11,14 +11,13 @@
             "id": "2f7f2bf075fa63ee",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-                "mode": "source",
-                "source": false
+                "file": "Sem título.base",
+                "viewName": "Tabela"
               },
-              "icon": "lucide-file",
-              "title": "Classe"
+              "icon": "lucide-table",
+              "title": "Sem título"
             }
           }
         ]
@@ -201,6 +200,16 @@
   },
   "active": "2f7f2bf075fa63ee",
   "lastOpenFiles": [
+    "Sem título 1.base",
+    "Sem título 2.base",
+    "Sem título.base",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Abyssal.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Sorte.md",
@@ -217,21 +226,10 @@
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "Sem título 2.base",
-    "Sem título 1.base",
-    "Sem título.base",
     "RPG G&T Sistema/G&T mecânicas/Atributos.md",
     "2026-08-12.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Anexos",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Licantropo.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças",
-    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md"
+    "RPG G&T Sistema/G&T mecânicas/Raças"
   ]
 }
