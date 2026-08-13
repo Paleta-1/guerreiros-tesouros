@@ -1,0 +1,1 @@
+Seja bem vindo a "Guerreiros & Tesouros" (Abreviado para G&T). Este é um RPG criado por iniciantes (e um combeiro safado que meio que inspirou isso)
