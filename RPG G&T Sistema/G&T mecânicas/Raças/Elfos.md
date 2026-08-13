@@ -12,4 +12,4 @@ Historicamente, eles tem uma certa rivalidade com os [[Anões]], mas quando é n
 - Ele pode equipar até 4 poderes simultaneamente
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):
 	- Instintos Naturais: Possuí +2 em Percepção, Intuição e Sobrevivência
-	- Passos Élficos: Não possuem penalidades de terreno difícil, +3m de deslocamento padrão 
+	- Passos Élficos: Não possuem penalidades de terreno difícil, +3m de deslocamento padrão e consomem metade da stamina padrão para correr
