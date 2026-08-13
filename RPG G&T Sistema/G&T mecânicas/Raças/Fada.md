@@ -10,4 +10,4 @@ A raça das fadas é uma das mais intrigantes de todas. Elas são pequenas criat
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):
 	- Voo: As fadas podem voar livremente da mesma forma que as outras raças andam, não existe um limite de altura, contudo, se cair esteja ciente de que a gravidade existe para causar dano.
 	- Telepatia: É uma habilidade natural das fadas, ela pode estabelecer conexões telepáticas individuais ou coletivas sem muito esforço, porém a sua distância limite é 50 metros de sua posição atual.
-	- Essência Mágica: Devido a sua linhagem mágica atrelada ao seu domínio, as fadas gastam -1 PM para realizar magias de um elemento natural escolhido previamente (fogo, água, vento, terra, planta, metal... apenas um).
+	- Essência Mágica: Devido a sua linhagem mágica atrelada ao seu domínio, as fadas gastam -x PE (pontos de energia) para realizar magias de um elemento natural escolhido previamente (fogo, água, vento, terra, planta, metal... apenas um).
