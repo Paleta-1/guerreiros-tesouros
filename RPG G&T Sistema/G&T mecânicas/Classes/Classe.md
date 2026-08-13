@@ -26,3 +26,8 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 	- Bardo
 	- Ladino
 	- Aristocrata
+- [[Inventor]]
+	- Mecânico
+	- Alquimista
+	- Skibidi
+- [[Miserável]] (Classe Especial)

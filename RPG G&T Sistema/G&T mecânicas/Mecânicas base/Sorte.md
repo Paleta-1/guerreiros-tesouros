@@ -31,5 +31,5 @@ Se o resultado do D20 for 1, isso é considerado uma falha crítica, independent
 Exemplos:
 - Sorte positiva; Resultado do D20 = 18, Resultado do Dado Auxiliar (D4) = 3, Resultado total = 21; não crítico
 - Sorte positiva; Resultado do D20 = 18, Resultado do Dado Auxiliar (D4) = 4; Resultado total = 22; acerto crítico
-- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 2; Resultado total = 1; não crítico
-- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 3; Resultado total = 0; falha crítica
+- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 2; Resultado total = 0; não crítico
+- Sorte negativa; Resultado do D20 = 2, Resultado do Dado Auxiliar (D3) = 3; Resultado total = -1; falha crítica

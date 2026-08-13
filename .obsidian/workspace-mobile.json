@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Sorte.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sorte"
+              "title": "Classe"
             }
           }
         ]
@@ -184,6 +184,16 @@
   },
   "active": "124736393380df88",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Licantropo.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
@@ -193,23 +203,13 @@
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
-    "Lutador.md",
     "conflict-files-obsidian-git.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
     "Malandro.md",
-    "/RPG G&T Sistema/G&T mecânicas/Planilha.md",
-    "RPG G&T Sistema/G&T mecânicas/Atributos.md",
-    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
-    "RPG G&T Sistema/G&T mecânicas/Pontos de Vida.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Raça.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Sorte.md",
     "/RPG G&T Sistema/G&T mecânicas/Raças",
     "/RPG G&T Sistema/G&T mecânicas/Mecânicas base",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
