@@ -2,7 +2,7 @@ Tags: #base #atributos
 
 A sorte é um atributo auxiliar influenciado pelos seus outros atributos, que permite você usar um dado extra ao rolar qualquer perícia.
 Seu cálculo é:
-- ((9 - Desvio padrão dos atributos × 5) × Média dos atributos) arredondado para baixo
+- ((9 - Desvio padrão dos atributos × 5) × Média dos atributos/3) arredondado para baixo
 - Para não ter que fazer este cálculo satânico, utilize a [[Planilha]]
 Para aqueles que preferem não usar um cálculo tão complexo, pode utilizar o cálculo simplificado:
 - (2 - (Maior atributo - Menor atributo)) × Patamar
