@@ -1,20 +1,24 @@
 {
   "main": {
-    "id": "413392c7a213525a",
+    "id": "f4d97b46c98ce135",
     "type": "split",
     "children": [
       {
-        "id": "b4f6ccb44cfac944",
+        "id": "4ddc82ba8ee2b88d",
         "type": "tabs",
         "children": [
           {
-            "id": "63dae34947784e07",
+            "id": "a90443c3e2ccb279",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Humanos"
             }
           }
         ]
@@ -23,11 +27,11 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "5dfc69026d961d84",
+    "id": "6f96c952a9cf8c3b",
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "8027a66198ca9e18",
+        "id": "94683632aa034473",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -42,7 +46,7 @@
         }
       },
       {
-        "id": "a58cb0f2a86f9dbf",
+        "id": "73f1350df62211f9",
         "type": "leaf",
         "state": {
           "type": "search",
@@ -59,7 +63,7 @@
         }
       },
       {
-        "id": "749dfe06f4695320",
+        "id": "113fbb9067ab46a9",
         "type": "leaf",
         "state": {
           "type": "tag",
@@ -74,7 +78,7 @@
         }
       },
       {
-        "id": "1efdf262f943aab8",
+        "id": "5f45748024a5ee33",
         "type": "leaf",
         "state": {
           "type": "all-properties",
@@ -88,7 +92,7 @@
         }
       },
       {
-        "id": "b13e0bd47b5bdacf",
+        "id": "d224b27183523725",
         "type": "leaf",
         "state": {
           "type": "bookmarks",
@@ -104,16 +108,15 @@
     "currentTab": 0
   },
   "right": {
-    "id": "8a1f203bcf2d3454",
+    "id": "0f480da53b43312a",
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "b9ac8b7e97ef7f46",
+        "id": "3e29bf576ac10990",
         "type": "leaf",
         "state": {
           "type": "backlink",
           "state": {
-            "file": "S&S mecânicas/Classes/Classe.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -127,7 +130,7 @@
         }
       },
       {
-        "id": "18b1be18302230ff",
+        "id": "3a5abda30613729a",
         "type": "leaf",
         "state": {
           "type": "outgoing-link",
@@ -140,7 +143,7 @@
         }
       },
       {
-        "id": "69961b22325349fd",
+        "id": "159b3ea48c0430b3",
         "type": "leaf",
         "state": {
           "type": "outline",
@@ -152,22 +155,13 @@
           "icon": "lucide-list",
           "title": "Sumário"
         }
-      },
-      {
-        "id": "71b46b100765605c",
-        "type": "leaf",
-        "state": {
-          "type": "git-view",
-          "state": {},
-          "icon": "git-pull-request",
-          "title": "Source Control"
-        }
       }
     ],
-    "currentTab": 3
+    "currentTab": 0
   },
   "left-ribbon": {
     "hiddenItems": {
+      "system3-relay:Relay": false,
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
       "canvas:Criar novo canvas": false,
@@ -175,47 +169,46 @@
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
-      "system3-relay:Relay": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "63dae34947784e07",
+  "active": "94683632aa034473",
   "lastOpenFiles": [
-    "RPG S&S Sistema/S&S mecânicas/Raças/Abyssal.md",
+    "Sem título 2.base",
+    "Sem título 1.base",
+    "Sem título.base",
+    "/Sem título.base",
+    "/Sem título 2.base",
+    "/Sem título 1.base",
+    "/RPG G&T Sistema/G&T mecânicas/Planilha.md",
+    "/RPG G&T Sistema/G&T mecânicas/Perícias.md",
+    "/RPG G&T Sistema/G&T mecânicas",
+    "/RPG G&T Sistema",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Licantropo.md",
+    "RPG G&T Sistema/G&T mecânicas/Sorte.md",
+    "RPG G&T Sistema/G&T mecânicas/Atributos.md",
+    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
+    "RPG G&T Sistema/G&T mecânicas/Status.md",
+    "2026-08-12.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Licantropo.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
-    "RPG G&T Sistema/G&T mecânicas/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Pontos de Vida.md",
-    "RPG G&T Sistema/G&T mecânicas/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas Base.md",
     "RPG G&T Sistema/G&T mecânicas/Classes",
     "RPG G&T Sistema/G&T mecânicas/Níveis.md",
     "RPG G&T Sistema/G&T mecânicas/Raças",
     "RPG G&T Sistema/G&T mecânicas/Raça.md",
-    "RPG G&T Sistema/G&T mecânicas/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas",
-    "RPG G&T Sistema",
-    "/RPG G&T Sistema/G&T mecânicas/Status.md",
-    "/RPG G&T Sistema/G&T mecânicas/Sorte.md",
-    "/RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
-    "/RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
-    "/RPG G&T Sistema/G&T mecânicas/Raças",
-    "/RPG G&T Sistema/G&T mecânicas/Classes",
-    "/RPG G&T Sistema/G&T mecânicas",
-    "/RPG G&T Sistema",
-    "Sem título.base",
-    "RPG S&S Sistema/S&S mecânicas/Classes"
+    "clone.md"
   ]
 }
