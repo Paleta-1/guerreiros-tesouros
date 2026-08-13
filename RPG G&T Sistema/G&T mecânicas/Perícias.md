@@ -40,4 +40,4 @@ Cada perícia é baseada em um dos [[Atributos]], se atrelando a sua principal c
 ## Perícias - Misto 🔀
 Essa é uma nova mecânica relativamente simples. São perícias que se encaixam em mais de um atributo, ou seja, você pode atrelar ela a qualquer um dos atributos indicados antes dela, mas essa escolha só pode ser feita uma vez.
 As perícias mistas são as seguintes:
-- Atletismo (FOR/DES): Serve para escalar superfícies difíceis, saltar distâncias longas, nadar em águas turbulentas e empurrar ou agarrar oponentes, correr por mais tempo. Em resumo é a sua resiliência física.
+- Atletismo (FOR/DES): Serve para escalar superfícies difíceis, saltar distâncias longas, nadar em águas turbulentas e empurrar ou agarrar oponentes, correr por mais tempo. Em resumo é a sua resiliência física...
