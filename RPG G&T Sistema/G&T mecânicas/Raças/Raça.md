@@ -13,4 +13,4 @@ As raças disponíveis são as seguintes:
 - [[Abyssal]]
 - [[Submersos]]
 - [[Fada]]
-- [[Licantropo]]
+- [[Bestiais]]
