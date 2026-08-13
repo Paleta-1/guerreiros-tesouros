@@ -15,9 +15,14 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 	- Guerreiro arcano
 	- Invocador
 - [[Cavaleiro]]
-	- Cavalariano
+	- Tradicional
 	- Paladino
 	- Escudeiro
 - [[Lutador]]
-	- Porradeiro
+	- Brigão
 	- Monge
+	- Ninja
+- [[Astuto]]
+	- Bardo
+	- Ladino
+	- Aristocrata
