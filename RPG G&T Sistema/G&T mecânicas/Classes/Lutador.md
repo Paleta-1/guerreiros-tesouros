@@ -11,9 +11,9 @@ Compreende a batalha antes de atacar
 Habilidades:
 - Bloqueio: Pode defender ataques
 - Aparar: Pode rebater um ataque e contra-atacar
-- Conhecimento Marcial: Pode gastar 2 PM para estudar o estilo de luta do oponente, ganhando bônus em testes de luta, esquiva, e em bloqueio e aparar contra aquele oponente específico
+- Conhecimento Marcial: Pode gastar 2 PM para estudar o estilo de luta do oponente, ganhando bônus em testes de luta, esquiva, bloqueio e aparar contra aquele oponente específico
 
 ### Ninja
 Utiliza de técnicas secretas para confundir os oponentes
 Habilidades:
-- Golpe Fantasma: ataca apenas uma vez, porém se o inimigo falhar num teste de vontade, ele acredita que recebeu mais um golpe
+- Golpe Fantasma: ataca apenas uma vez, se acertar, e se o inimigo falhar num teste de vontade, ele acredita que recebeu dois golpes
