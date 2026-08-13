@@ -28,9 +28,11 @@ Além disso, os seus atributos influenciam diretamente na [[Sorte]] de seu perso
 
 ## Compra de atributos:
 - Cada personagem começa com 0 em todos os atributos;
-- No nível 1, você recebe 6 pontos de atributo (PA) para distribuir entre seus atributos.
-- Você pode comprar 1 PA reduzindo um atributo para -1. 
-- No nível 1, você pode aumentar atributo até no máximo +3 e diminuir até no mínimo -1, porém, se a sua classe tiver atributo forte, você pode aumentá-lo a 1 ponto acima do limite padrão (+4 no nível 1), e se a sua classe tiver atributo fraco, você pode diminuí-lo a 1 ponto abaixo do limite (mínimo -2).
-- A cada nível o seu limite máximo aumenta em 1.
-- Você não é obrigado a gastar seus PA, pode deixar eles acumulado para gastar quando seu limite aumentar
+- Aplique os bônus da sua raça;
+- No nível 1, você recebe 6 pontos de atributo (PA) para distribuir entre seus atributos, você gasta 1 PA para aumentar um atributo em 1;
+- Você pode comprar 1 PA reduzindo um atributo para -1;
+- No nível 1, você pode aumentar um atributo até no máximo +3 (+4 se for o atributo forte da sua raça), e diminuir para no mínimo -1 (-2 se for o atributo fraco da sua raça);
+- A cada nível o seu limite máximo aumenta em 1;
+- O limite mínimo é fixo para o jogo inteiro;
+- Você não é obrigado a gastar seus PA, pode deixar eles acumulado para gastar quando seu limite aumentar;
 - A cada nível ímpar (exceto nível 1) você recebe +1 PA
