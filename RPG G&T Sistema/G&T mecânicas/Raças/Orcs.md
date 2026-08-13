@@ -5,7 +5,7 @@ Tags: #raça
 Raça guerreira, estatura maior que a dos humanos, tons de pele verdes, pouco comunicativos e brutos no geral. Não possuem barba e seu cabelo e variavel, quase sempre se mantendo em um estilo tradicional de sua raça.
 
 ## Status
-- Todo orc começa com +2 Força, +1 Constituição, -1 Carisma;
+- Todo orc começa com +2 Força, +1 Constituição, -1 Inteligência;
 - O modificador de PV da raça orc é de +5;
 - Eles podem equipar até 4 poderes simultâneos
 - Habilidades exclusivas (não são consideradas na contagem de poderes por serem passivas):
