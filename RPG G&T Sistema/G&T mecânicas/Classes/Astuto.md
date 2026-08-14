@@ -12,6 +12,6 @@ A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situaç�
 - +2 em testes de sedução
 ### Aristocrata
 Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a habilidade de comandar os outros e fechar acordos.
-- +2 em nobreza
+- +2 em diplomacia
 
 
