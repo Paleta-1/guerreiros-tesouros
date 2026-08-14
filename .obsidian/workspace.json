@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "78a13ff7a1f0b98f",
+        "id": "a19d8620eea92d40",
         "type": "tabs",
         "children": [
           {
-            "id": "2f7f2bf075fa63ee",
+            "id": "50783a62d04a9e40",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Sem título.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Sem título"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
             }
           }
         ]
@@ -202,7 +195,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2f7f2bf075fa63ee",
+  "active": "ed05407066e00700",
   "lastOpenFiles": [
     "Sem título 1.base",
     "Sem título.canvas",
