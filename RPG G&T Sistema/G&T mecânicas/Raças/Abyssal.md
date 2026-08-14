@@ -10,4 +10,4 @@ Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito
 - Eles podem equipar até 4 poderes simultaneamente;
 - O modificador de PV da raça abyssal-perfeito é +1
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):
-	- Espreita Sombria: Naturalmente eles são furtivos e gostam de aproveit
+	- Espreita Sombria: Naturalmente eles são furtivos e gostam de aproveitar as sombras para se esconder. Dessa forma, eles podem entrar dentro da sombras, ocultando quase completamente a sua presença (teste de )
