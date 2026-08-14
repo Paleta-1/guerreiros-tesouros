@@ -18,4 +18,4 @@ Apesar desse divisão, todos funcionam com uma mesma base
 Agora para a diferenciação entre os modelos de contrato
 
 ### Instantâneo
-Esse modelo é como o próprio nome sugere. Ele concede um benefício ou uma troca que será aplicada naquele exato momento e tem duração máxima de uma cena
+Esse modelo é como o próprio nome sugere. Ele concede um benefício ou uma troca que será aplicada naquele exato momento e tem duração máxima de uma cena.
