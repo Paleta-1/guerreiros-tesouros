@@ -9,4 +9,4 @@ Apesar desse divisão, todos funcionam com uma mesma base
 - Os contratos só podem ser feitos entre uma raça qualquer e um [[Abyssal]]-Perfeito ou um [[Celestial]]-Puro;
 - Essas duas raças não podem fazer contratos entre si ou internamente;
 - Para realizar um contrato é obrigatória a especificação de todos os termos de forma que seja possível de se escutar (mesmo sem compreender);
-- 
+- Da mesma forma, ambos os lados devem concordar com os ter
