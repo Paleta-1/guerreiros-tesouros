@@ -8,5 +8,5 @@ Os submersos, como o próprio nome sugere, são criaturas aquáticas com aparên
 - O modificador de PV da raça submersa é +2;
 - Pode equipar até 4 poderes simultâneamente;
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):
-	- Afinidade Aquática: Devido a suas capacidades físicas, você podera respirar embaixo de líquidos no geral e sua velocidade de nado é incrivelmente maior que a das outras raças (2,5x o normal). Além disso, seu gasto de energia ao nadar é igual o de andar e o de nadar rápido igual ao de correr.
+	- Afinidade Aquática: Devido a suas capacidades físicas, você podera respirar embaixo de líquidos no geral e sua velocidade de nado é incrivelmente maior que a das outras raças (2,5x o normal). Além disso, seu gasto de energia ao nadar é igual o de andar e o de nadar rápido igual ao de correr, ou seja, você não tem essa penalidade.
 	- 
