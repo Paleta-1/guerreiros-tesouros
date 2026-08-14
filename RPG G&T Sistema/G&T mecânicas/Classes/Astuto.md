@@ -10,5 +10,7 @@ Habilidades:
 ## Bardo:
 A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situação apenas com suas habilidades musicais, podendo animar aliados e causar angústia em inimigos. Além de claro ter um charme especial
 - +2 em testes de sedução
+### Aristocrata
+Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a capacidade de comandar os outros
 
 
