@@ -16,3 +16,6 @@ Apesar desse divisão, todos funcionam com uma mesma base
 - Se um dos lados romper um contrato antes de seu termino, esse sofrera uma penalidade a critério do mestre se não houver sido estabelecido previamente no contrato.
 
 Agora para a diferenciação entre os modelos de contrato
+
+### Instantâneo
+Esse modelo é como o próprio nome sugere. Ele concede um benefício ou uma troca que será aplicada naquele exato momento
