@@ -1,3 +1,5 @@
+Tags #base #expansão 
+
 Expansões são mecânicas extras ou alternativas, que acreditamos serem sistemas interessantes de se aplicar, porém que adicionam uma complexidade extra, não exatamente necessária.
 
 ## Mecânicas Extras

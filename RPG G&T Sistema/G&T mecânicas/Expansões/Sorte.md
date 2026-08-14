@@ -1,4 +1,4 @@
-Tags: #base #atributos 
+Tags: #expansão #atributos 
 
 A sorte é um atributo auxiliar influenciado pelos seus outros atributos, que permite você usar um dado extra ao rolar qualquer perícia.
 Seu cálculo é:
