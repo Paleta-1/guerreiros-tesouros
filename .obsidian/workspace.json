@@ -4,24 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "78a13ff7a1f0b98f",
+        "id": "a19d8620eea92d40",
         "type": "tabs",
         "children": [
           {
-            "id": "2f7f2bf075fa63ee",
+            "id": "50783a62d04a9e40",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Sem título.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
+                "file": "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Sem título"
+              "icon": "lucide-file",
+              "title": "Expansões"
             }
           }
         ]
@@ -202,7 +199,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2f7f2bf075fa63ee",
+  "active": "50783a62d04a9e40",
   "lastOpenFiles": [
     "Sem título 1.base",
     "Sem título.canvas",
