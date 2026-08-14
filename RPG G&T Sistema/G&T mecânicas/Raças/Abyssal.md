@@ -5,4 +5,4 @@ A raça abyssal é uma raça ardilosa e voltada para o mal. Ela é dividida em d
 Se você, jogador, for eventualmente escolher essa raça, pelo fato dela ser especial, terá que escolher uma das sub-raças abaixo que se enquadre melhor.
 ## Sub-raças
 ### Perfeitos
-Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito parecida com a dos [[Humanos]], exeto pelo tom avermelhado da pele, chifes negros e sua calda que geralmente é fina e preta. 
+Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito parecida com a dos [[Humanos]], exeto pelo tom avermelhado da pele, chifes negros e sua calda que geralmente é fina e preta. Eles se destacam por sua inteligência acima da média e de sua mali
