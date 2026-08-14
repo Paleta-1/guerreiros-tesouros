@@ -6,4 +6,4 @@ Se você, jogador, for eventualmente escolher essa raça, pelo fato dela ser esp
 ## Sub-raças
 ### Perfeitos
 Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito parecida com a dos [[Humanos]], exeto pelo tom avermelhado da pele, chifes negros e sua calda que geralmente é fina e preta. Eles se destacam por sua inteligência acima da média e de sua malícia incontestável, além de suas habilidades mágicas.
-- Todo Abyssal-Perfeito começa com +2 Inteligência, +2 C
+- Todo Abyssal-Perfeito começa com +2 Inteligência, +2 Carisma, -1 Força, -1 Sabedoria
