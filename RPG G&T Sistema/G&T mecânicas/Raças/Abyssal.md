@@ -2,5 +2,7 @@ Tags: #raça
 
 ## Detalhes
 A raça abyssal é uma raça ardilosa e voltada para o mal. Ela é dividida em duas vertentes internas: Perfeitos e Imperfeitos.
-Se você, jogador, for eventualmente escolher essa raça, pelo fato dela ser especial, terá que escolher uma das sub-raças abaixo que se enquadre melhor
+Se você, jogador, for eventualmente escolher essa raça, pelo fato dela ser especial, terá que escolher uma das sub-raças abaixo que se enquadre melhor.
 ## Sub-raças
+### Perfeitos
+Esses são os abyssais mais intelectuais e manipuladores, 
