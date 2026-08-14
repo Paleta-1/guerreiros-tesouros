@@ -19,7 +19,7 @@ Todo escudo possui:
 	- Escudos pequenos: 25% de chance; valor necessário no D4 = 4
 	- Escudos médios: 50% de chance; valor necessário no D4 = 3 ou mais
 	- Escudos grandes: 75% de chance; valor necessário no D4 = 2 ou mais
-	- Escudos gigantes: 100% de chance; defesa garantida
+	- Escudos gigantes: 100% de chance; bloqueio garantido
 ### Ataque e Defesa:
 - Para atacar um inimigo, sua distância até ele deve ser menor ou igual ao alcance da sua arma.
 - Você gasta uma ação padrão para atacar.
