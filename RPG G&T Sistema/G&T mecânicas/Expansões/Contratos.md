@@ -11,3 +11,4 @@ Apesar desse divisão, todos funcionam com uma mesma base
 - Para realizar um contrato é obrigatória a especificação de todos os termos de forma que seja possível de se escutar (mesmo sem compreender);
 - Da mesma forma, ambos os lados devem concordar com os termos;
 - Existe um limite de execução de até 3 contratos simultâneos e não é possivel estrapolar isso de nenhum modo;
+- O Mestre detêm a palavra final 
