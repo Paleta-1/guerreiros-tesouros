@@ -8,4 +8,4 @@ Os submersos, como o próprio nome sugere, são criaturas aquáticas com aparên
 - O modificador de PV da raça submersa é +2;
 - Pode equipar até 4 poderes simultâneamente;
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):
-	- Respiração Aquáticas: Devido a suas capacidades físicas, você podera respirar embaixo de líquidos 
+	- Afinidade Aquática: Devido a suas capacidades físicas, você podera respirar embaixo de líquidos no geral
