@@ -5,4 +5,5 @@ Os submersos, como o próprio nome sugere, são criaturas aquáticas com aparên
 
 ## Status
 - Todo submerso começa com +2 Sabedoria, +1 Destreza, -1 Constituição;
-- O modificador da raça submersa é +2
+- O modificador de PV da raça submersa é +2;
+- 
