@@ -5,3 +5,4 @@ Os submersos, como o próprio nome sugere, são criaturas aquáticas com aparên
 
 ## Status
 - Todo submerso começa com +2 Sabedoria, +1 Destreza, -1 Constituição;
+- O modificador d
