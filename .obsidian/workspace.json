@@ -11,14 +11,17 @@
             "id": "2f7f2bf075fa63ee",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
-                "mode": "source",
-                "source": false
+                "file": "Sem título.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-file",
-              "title": "Astuto"
+              "icon": "lucide-layout-dashboard",
+              "title": "Sem título"
             }
           }
         ]
@@ -201,6 +204,12 @@
   },
   "active": "2f7f2bf075fa63ee",
   "lastOpenFiles": [
+    "Sem título 1.base",
+    "Sem título.canvas",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
+    "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
@@ -209,7 +218,6 @@
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões",
@@ -223,15 +231,11 @@
     "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
     "Sem título.base",
-    "Sem título 1.base",
     "Sem título 2.base",
     "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
-    "RPG G&T Sistema/G&T mecânicas/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Anexos",
     "RPG G&T Sistema/G&T mecânicas/Raças"
   ]
