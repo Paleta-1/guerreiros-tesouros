@@ -10,7 +10,7 @@ As raças disponíveis são as seguintes:
 - [[Elfos]]
 - [[Anões]]
 - [[Orcs]]
-- [[Abissal]]
+- [[Abyssal]]
 - [[Submersos]]
 - [[Fada]]
 - [[Bestiais]]
