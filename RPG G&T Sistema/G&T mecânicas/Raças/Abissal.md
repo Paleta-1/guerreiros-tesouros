@@ -15,4 +15,4 @@ Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito
 	- Contratos Obscuros ([[Expansões]]): Apenas os abyssais perfeitos podem fazer isso - se for utilizar substitua por uma das habilidades acima. Eles podem propor um contrato para alguem (teste de diplomacia/enganação a depender da situação), você pode oferecer o que ele quizer, mas ele terá que pagar com algo a mesma altura, lembrando que isso é uma negociação, logo obrigatoriamente os dois lados devem chegar a um acordo. Cabe também ao mestre decidir se o contrato pode ser valido ou não, então use com moderação. Seu limite é de até 3 contratos ativos simultaneamente. Para mais informações vá para a sessão [[Contratos]].
 
 ## Imperfeitos
-Diferente dos outros, esses abyssais
+Diferente dos outros, esses abyssais são literalmente desprovidos de inteligência na maioria das vezes seguem as ordens dos Perfeitos. Eles são criaturas brutas que se aproximam do que são os [[Orcs]], só que voltados para as trevas.
