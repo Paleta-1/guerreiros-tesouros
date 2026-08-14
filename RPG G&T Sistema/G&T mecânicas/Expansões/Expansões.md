@@ -10,3 +10,4 @@ Expansões são mecânicas extras ou alternativas, que acreditamos serem sistema
 - Economia Alternativas de Atributos
 - Divisão da Energia em Estamina e Mana
 - Sistema de Classes únicas
+- ![[IMG_9678.jpeg]]
