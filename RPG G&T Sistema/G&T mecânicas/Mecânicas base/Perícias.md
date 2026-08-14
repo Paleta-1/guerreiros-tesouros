@@ -42,3 +42,7 @@ Essa é uma nova mecânica relativamente simples. São perícias que se encaixam
 As perícias mistas são as seguintes:
 - Atletismo (FOR/DES): Serve para escalar superfícies difíceis, saltar distâncias longas, nadar em águas turbulentas e empurrar ou agarrar oponentes, correr por mais tempo. Em resumo é a sua resiliência física.
 - Intimidação (FOR/CAR): Auto descritivo, é literalmente sua capacidade de se impor perante alguem para fazer ele sentir que você é mais forte/poderoso do que ele.
+
+## Descrição das Perícias:
+### Relacionamento:
+A capacidade de ter relações amorosas. Diferente da sedução que um corpinho bonito ou uma lábia boa resolve, aqui é necessário ser experiente no assunto. Ações que se enquadram em relacionamento: beijar, acaraciar e você sabe bem (em termos mais grosseiros, essa pode ser chamada de "perícia sexo")

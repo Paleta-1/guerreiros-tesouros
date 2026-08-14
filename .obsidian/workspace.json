@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Astuto"
+              "title": "Perícias"
             }
           }
         ]
@@ -201,8 +201,8 @@
   },
   "active": "2f7f2bf075fa63ee",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",

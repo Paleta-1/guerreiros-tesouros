@@ -5,6 +5,10 @@ Características:
 ## Subclasses:
 ### Ladino:
 Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade
+Habilidades:
+- +2 em testes de furtividade
 ## Bardo:
-A música conecta as pessoas. Um bardo é capaz de mudar o humor de uma sala apenas com sua música
+A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situação apenas com suas habilidades musicais, podendo animar aliados e causar angústia em inimigos. Além de claro ter um charme especial
+- +2 em testes de sedução
+
 
