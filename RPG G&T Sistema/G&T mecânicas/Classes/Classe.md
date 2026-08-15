@@ -29,5 +29,5 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 - [[Inventor]]
 	- Mecânico
 	- Alquimista
-	- Arquiteto
+	- Construtor
 - [[Miserável]] (Classe Especial)
