@@ -1,0 +1,240 @@
+{
+  "main": {
+    "id": "db34bd64fb9aeaf7",
+    "type": "split",
+    "children": [
+      {
+        "id": "a19d8620eea92d40",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "50783a62d04a9e40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Abissal"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0dbf5dc9a02689a0",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a776dc1de1e88f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed05407066e00700",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "0c56ce7e6e8c3f43",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "23a69cb74f979078",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "bd19d05c97cebf1c",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe540a93d82e551c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e1a4d640333362f3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "69cbf1bceeb22506",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "3ebf6a8a172dfadc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "1c92a23b2a5d1bf0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "3675b9bc40baf183",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          },
+          {
+            "id": "2b341b5a8c151f16",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "50783a62d04a9e40",
+  "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
+    "Pasted image 20260814192043.png",
+    "Sem título 1.base",
+    "Sem título.canvas",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
+    "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
+    "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
+    "RPG G&T Sistema/G&T mecânicas/Expansões",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Sem título",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
+    "Sem título.base",
+    "Sem título 2.base",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
+    "RPG G&T Sistema/G&T mecânicas/Anexos",
+    "RPG G&T Sistema/G&T mecânicas/Raças"
+  ]
+}
