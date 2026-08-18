@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Classe"
+              "title": "Inventor"
             }
           }
         ]
@@ -201,6 +201,7 @@
   },
   "active": "50783a62d04a9e40",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
@@ -231,7 +232,6 @@
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
     "Sem título.base",
     "Sem título 2.base",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
     "RPG G&T Sistema/G&T mecânicas/Anexos",
