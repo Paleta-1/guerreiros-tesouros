@@ -1,4 +1,4 @@
-O combate é um dos pilares mais importantes do RPG
+O combate é um dos pilares mais importantes do RPG. Nós miramos em algo bem gameficado, é basicamente um RPG tático no papel. Primeiramente porque o autor aqui adora um RPG tático, e segundo porque essa é a parte onde os jogadores mais gostam de roubar, então fazê-la o mais 
 
 ## Armas:
 Toda arma possui:
@@ -20,6 +20,7 @@ Todo escudo possui:
 	- Escudos médios: 50% de chance; valor necessário no D4 = 3 ou mais
 	- Escudos grandes: 75% de chance; valor necessário no D4 = 2 ou mais
 	- Escudos gigantes: 100% de chance; bloqueio garantido
+- Quanto maior o escudo, maior a penalidade de ataque, normalmente um personagem carregando um escudo gigante não pode nem mesmo usar outras armas
 ### Ataque e Defesa:
 - Para atacar um inimigo, sua distância até ele deve ser menor ou igual ao alcance da sua arma.
 - Você gasta uma ação padrão para atacar.
