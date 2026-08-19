@@ -11,4 +11,3 @@ Expansões são mecânicas extras ou alternativas, que acreditamos serem sistema
 - Divisão da Energia em Estamina e Mana
 - Sistema de Classes únicas
 
-![[Pasted image 20260814192043.png]]
