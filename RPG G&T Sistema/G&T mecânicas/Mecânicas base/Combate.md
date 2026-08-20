@@ -16,7 +16,7 @@ Uma grade com 2 jogadores e 1 inimigo:
 
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
-- Ataques àquele quadrado acertam ambos os personagens (sempre verdadeiro para ataques em área, para ataques de alvo único fica a critério do mestre)
+- Ataques àquele quadrado acertam ambos os personagens (sempre verdadeiro para ataques em área, esta opção é para ataques de alvo único)
 + -5 em testes de ataque para os personagens naquele quadrado
 + Chance de acertar o outro personagem ao invés do alvo escolhido ao atacar (o outro personagem no quadrado deve fazer um teste de esquiva >= o teste de ataque daquele que ataca)
 + Chance de 25%, 50% ou 75% (você decide) de acertar o outro personagem ao invés do alvo escolhido ao atacar
