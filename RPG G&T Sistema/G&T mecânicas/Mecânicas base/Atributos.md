@@ -7,7 +7,7 @@ Atributos são as características básicas do seu personagem, os 6 são:
 - Força
 - Inteligência
 - Sabedoria
-- Carisma
+- Perspicácia
 
 Eles te dão bônus em [[Perícias]] e afetam outros [[Status]], como PV ([[Pontos de Vida]]), PM, PE, deslocamento, carga máxima.
 Por padrão:

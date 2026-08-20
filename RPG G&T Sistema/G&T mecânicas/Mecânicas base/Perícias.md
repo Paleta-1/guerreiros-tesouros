@@ -22,7 +22,7 @@ Cada perícia é baseada em um dos [[Atributos]], se atrelando a sua principal c
 - Iniciativa: A sua agilidade para tomar a frente ao perceber um combate eminente.
 - Prestidigitação(%): Usado para pequenos truques, roubos rápidos e esconder pequenos objetos.
 ## Perícias - Inteligência 🧠
-- Arcano: Seria o seu conhecimento acerca de magia, mas não necessariamente sua capacidade de utilizá-la.
+- Arcanismo: Seria o seu conhecimento acerca de magia, mas não necessariamente sua capacidade de utilizá-la.
 - História: Resumindo é o seu conhecimento acerca de algum artefato, situação ou sobre o próprio passado.
 - Investigação: Facilidade em encontrar pistas, atrelar alguma informação a algo ou alguem. Dependendo da situação acaba se misturando com História.
 - Nobreza: Seu conhecimento em situações que envolvem contato direto com nobres, tanto na sua forma de agir como se portar nesses momentos.
@@ -33,7 +33,8 @@ Cada perícia é baseada em um dos [[Atributos]], se atrelando a sua principal c
 - Sobrevivência: Capacidade prática de viver e se orientar na natureza, de montar um acampamento improvisado até saber se um cogumelo exótico é comestivel ou não.
 - Vontade: Em poucas palavras é literalmente a sua constituição mental, o quão bem você lida com efeitos invisíveis atrelados a sua mente. Ou também o próprio animo do seu personagem para fazer alguma coisa.
 - Cura: Sua habilidade de realizar ações de primeiros socorros, geralmente improvisadas e sem necessariamente os equipamentos adequados.
-## Perícias - Carisma 🎭
+## Perícias - Perspicácia 🎭
+Perspicácia é a sua destreza mental, é a capacidade de pensar rápido. Pode ser usada tanto para se relacionar com as outras pessoas por meio da lábia, ou para resistir a magias.
 - Relacionamento: Capacidade intuitiva de ler dinâmicas sociais, criar vínculos de confiança e influenciar o humor coletivo.
 - Sedução: Facilidade para atrair as pessoas ao redor por meio de fascínio, charme, linguagem corporal e apelos para manipular a vontade de alguem.
 - Enganação: Capacidade de distorcer a verdade, utilizando mentiras, disfarces, blefes para fazer os outros acreditarem em você.
