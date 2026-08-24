@@ -21,3 +21,4 @@ As armas no geral são divididas em categorias que as definem, sendo corpo-a-cor
 
 ### Corpo-a-corpo
 As armas de corpo-a-corpo são usadas na maioria das vezes para um [[Combate|combate]] de curto a médio alcance, nos quais o usuário atinge o alvo diretamente com sua arma.
+Armas dessa categoria são separadas por 
