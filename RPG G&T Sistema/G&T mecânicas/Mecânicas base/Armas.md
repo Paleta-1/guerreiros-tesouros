@@ -15,3 +15,6 @@ Toda arma possui algumas características, sendo elas:
 	- Lanças, espadas longas: 3m (2 quadrados de alcance)
 	- Chicotes, objetos arremessáveis (frascos, facas, explosivos): 4,5m (3 quadrados de alcance)
 	- Arcos, armas de fogo: 12m (8 quadrados de alcance)
+
+## Categorias
+As armas no geral são divididas em categorias
