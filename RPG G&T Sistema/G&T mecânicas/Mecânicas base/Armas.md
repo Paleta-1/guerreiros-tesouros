@@ -34,4 +34,4 @@ Os alcances para esse tipo de arma são
 - Enorme: 36 metros ou 24 quadrados
 
 ## Tipos de dano
-Cada arma em específico, 
+Cada arma em específico possuí 
