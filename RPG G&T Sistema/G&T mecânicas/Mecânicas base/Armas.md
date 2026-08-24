@@ -27,4 +27,4 @@ Os alcances desse tipo de arma são divididos da seguinte forma:
 - Curto: 1,5 metro ou 1 quadrado
 - Médio: 3 metros ou 2 quadrados
 - Longo: 4,5 metros ou 3 quadrados
-- Enorme: 6 metros
+- Enorme: 6 metros ou 4 quadrados
