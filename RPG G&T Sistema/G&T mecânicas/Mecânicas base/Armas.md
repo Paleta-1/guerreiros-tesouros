@@ -20,4 +20,4 @@ Toda arma possui algumas características, sendo elas:
 As armas no geral são divididas em categorias que as definem, sendo corpo-a-corpo e projétil.
 
 ### Corpo-a-corpo
-As armas de corpo-a-corpo são usadas na maioria das vezes para um [[Combate|combate]] de curto a médio alcance, nos quais o usuário atinge o alvo diretamente com sua arma
+As armas de corpo-a-corpo são usadas na maioria das vezes para um [[Combate|combate]] de curto a médio alcance, nos quais o usuário atinge o alvo diretamente com sua arma.
