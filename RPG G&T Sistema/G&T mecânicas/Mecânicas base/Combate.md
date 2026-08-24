@@ -73,7 +73,7 @@ Toda arma possui:
 	- Lanças: 3m (2 quadrados de alcance)
 	- Chicotes, objetos arremessáveis (frascos, facas, explosivos): 4,5m (3 quadrados de alcance)
 	- Arcos, armas de fogo: 9m (6 quadrados de alcance)
-## Armaduras:
+## [[Armaduras]]:
 Toda armadura possui:
 - Defesa: quantidade de dano reduzida quando acertado (dano mínimo = 1)
 - Penalidade de armadura: penalidade de testes de manobra e deslocamento (a cada 5 pontos de penalidade de armadura = -1 quadrado de deslocamento)
