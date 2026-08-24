@@ -30,3 +30,4 @@ Os alcances desse tipo de arma são divididos da seguinte forma:
 - Enorme: 6 metros ou 4 quadrados
 
 ### Projétil
+As armas que atacam utilizando projéteis 
