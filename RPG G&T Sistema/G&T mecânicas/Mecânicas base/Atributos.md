@@ -9,7 +9,7 @@ Atributos são as características básicas do seu personagem, os 6 são:
 - Sabedoria
 - Perspicácia
 
-Eles te dão bônus em [[Perícias]] e afetam outros [[Status]], como PV ([[Pontos de Vida]]), PM, PE, deslocamento, carga máxima.
+Eles te dão bônus em [[Perícias|perícias]] e afetam outros [[Status|status]], como PV ([[Pontos de Vida]]), PM, PE, deslocamento, carga máxima.
 Por padrão:
 - Constituição + 1 PV por nível, + 5 PE por nível
 - Destreza + 1,5m de deslocamento por ponto de destreza
