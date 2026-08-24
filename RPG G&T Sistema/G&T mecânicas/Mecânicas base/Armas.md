@@ -17,4 +17,4 @@ Toda arma possui algumas características, sendo elas:
 	- Arcos, armas de fogo: 12m (8 quadrados de alcance)
 
 ## Categorias
-As armas no geral são divididas em categorias
+As armas no geral são divididas em categorias que as definem 
