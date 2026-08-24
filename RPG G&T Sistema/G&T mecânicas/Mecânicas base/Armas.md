@@ -34,4 +34,5 @@ Os alcances para esse tipo de arma são
 - Enorme: 36 metros ou 24 quadrados
 
 ## Tipos de dano
-Cada arma em específico possuí um tipo de dano atrelado a ela dependendo de suas características 
+Cada arma em específico possuí um tipo de dano atrelado a ela dependendo de suas características.
+Os tipos de dano que existem são: perfurante, cortante, impacto
