@@ -33,4 +33,7 @@ Os alcances desse tipo de arma são divididos da seguinte forma:
 As armas que atacam utilizando projéteis são majoritariamente usadas para ataques indiretos, nos quais o usuário pode atacar um alvo estando mais distante e atirando algo em específico (flecha, bala ou coisas do gênero). 
 
 Os alcances para esse tipo de arma são
-- Curto
+- Curto: 9 metros ou 6 quadrados
+- Médio: 15 metros ou 10 quadrados
+- Longo: 24 metros ou 14 quadrados
+- Enorme
