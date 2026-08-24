@@ -5,6 +5,7 @@ Tags: #armas #combate
 
 # Detalhes:
 As armas são os principais utensílios de combate para qualquer um que for utilizar, seja o usuário experiente ou iniciante.
+
 Toda arma possui algumas características, sendo elas:
 - Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
 - Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
@@ -13,4 +14,4 @@ Toda arma possui algumas características, sendo elas:
 	- Desarmado, espadas curtas, adagas: 1,5m (1 quadrado de alcance)
 	- Lanças, espadas longas: 3m (2 quadrados de alcance)
 	- Chicotes, objetos arremessáveis (frascos, facas, explosivos): 4,5m (3 quadrados de alcance)
-	- Arcos, armas de fogo: 9m (6 quadrados de alcance)
+	- Arcos, armas de fogo: 12m (8 quadrados de alcance)
