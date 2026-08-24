@@ -32,3 +32,6 @@ Os alcances para esse tipo de arma são
 - Médio: 15 metros ou 10 quadrados
 - Longo: 24 metros ou 16 quadrados
 - Enorme: 36 metros ou 24 quadrados
+
+## Tipos de dano
+Cada arma em específico, 
