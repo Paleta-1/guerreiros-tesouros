@@ -10,28 +10,29 @@ Toda arma possui algumas características, sendo elas:
 - Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
 - Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
 - Alcance: distância máxima que a arma consegue alcançar um inimigo (medida em quadrados; 1 quadrado = área de 1,5m por 1,5m)
+- Requisitos: atributos mínimos para a arma ser utilizada sem penalidades
 
 ## Categorias
-As armas no geral são divididas em categorias que as definem, sendo corpo-a-corpo e projétil.
+As armas no geral são divididas em duas categorias que as definem, sendo corpo-a-corpo e projétil.
 
 ### Corpo-a-corpo
 As armas de corpo-a-corpo são usadas na maioria das vezes para um [[Combate|combate]] de curto a médio alcance, nos quais o usuário atinge o alvo diretamente com sua arma.
 Armas dessa categoria são separadas pelo seu alcance e tem um requisito para ser utilizada sem desvantagens, a depender da facilidade de utilizá-la e do tipo de dano referente.
 
-Os alcances desse tipo de arma são divididos da seguinte forma:
+Os alcances máximos desse tipo de arma são divididos da seguinte forma:
 - Curto: 1,5 metro ou 1 quadrado
 - Médio: 3 metros ou 2 quadrados
 - Longo: 4,5 metros ou 3 quadrados
-- Enorme: 6 metros ou 4 quadrados
+- Enorme: 6+ metros ou 4+ quadrados
 
 ### Projétil
 As armas que atacam utilizando projéteis são majoritariamente usadas para ataques indiretos, nos quais o usuário pode atacar um alvo estando mais distante e atirando algo em específico (flecha, bala ou coisas do gênero). 
 
-Os alcances para esse tipo de arma são
-- Curto: 9 metros ou 6 quadrados
-- Médio: 15 metros ou 10 quadrados
-- Longo: 24 metros ou 16 quadrados
-- Enorme: 36 metros ou 24 quadrados
+Os alcances máximos para esse tipo de arma são
+- Curto: 1,5-9 metros ou 1-6 quadrados
+- Médio: 10,5-15 metros ou 7-10 quadrados
+- Longo: 16,5-24 metros ou 11-16 quadrados
+- Enorme: 25,5-36 metros ou 17-24 quadrados
 
 ## Tipos de dano
 Cada arma em específico possuí um tipo de dano atrelado a ela dependendo de suas características.
