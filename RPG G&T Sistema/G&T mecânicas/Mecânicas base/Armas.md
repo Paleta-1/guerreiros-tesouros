@@ -25,4 +25,4 @@ Armas dessa categoria são separadas pelo seu alcance e tem um requisito para se
 
 Os alcances são divididos da seguinte forma:
 - Curto: 1,5 metro ou 1 quadrado
-- Médio:
+- Médio: 
