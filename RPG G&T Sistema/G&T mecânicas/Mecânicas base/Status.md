@@ -1,9 +1,9 @@
 ---
-Tags: #base #atributos 
+Tags:
+  - base
+  - status
 ---
-
-ibutos 
-Status são características menores do seu personagem, eles são:
+Os status são aquelas características que definem o seu personagem nos sentidos físicos e resistencia
 - [[Pontos de Vida]] (PV)
 - [[Pontos de Mana]] (PM)
 - [[Pontos de Estamina]] (PE)
