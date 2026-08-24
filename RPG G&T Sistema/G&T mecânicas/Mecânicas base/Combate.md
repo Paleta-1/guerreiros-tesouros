@@ -63,7 +63,7 @@ Para o combate fluir, é necessário se atentar às áreas de efeito de cada aç
 ### Alcance x Área de Efeito:
 - 
 
-## Armas:
+## [[Armas]]:
 Toda arma possui:
 - Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
 - Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
