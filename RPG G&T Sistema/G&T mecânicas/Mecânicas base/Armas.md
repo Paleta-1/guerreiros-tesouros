@@ -4,7 +4,7 @@
 Tags: #armas #combate 
 
 # Detalhes:
-As armas são as principais 
+As armas são os principais utensílios de combate para qualquer um que for utilizar, seja o usuário experiente
 Toda arma possui:
 - Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
 - Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
