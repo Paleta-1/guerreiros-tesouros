@@ -24,4 +24,5 @@ As armas de corpo-a-corpo são usadas na maioria das vezes para um [[Combate|com
 Armas dessa categoria são separadas pelo seu alcance e tem um requisito para ser utilizada sem desvantagens, a depender da facilidade de utilizá-la e do tipo de dano referente
 
 Os alcances são divididos da seguinte forma:
-- Curto: 1,5 metro 
+- Curto: 1,5 metro ou 1 quadrado
+- Médio:
