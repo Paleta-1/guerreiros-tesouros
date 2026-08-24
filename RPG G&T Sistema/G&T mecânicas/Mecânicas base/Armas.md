@@ -35,5 +35,5 @@ As armas que atacam utilizando projéteis são majoritariamente usadas para ataq
 Os alcances para esse tipo de arma são
 - Curto: 9 metros ou 6 quadrados
 - Médio: 15 metros ou 10 quadrados
-- Longo: 24 metros ou 14 quadrados
-- Enorme: 36 metros ou 22 quadrados
+- Longo: 24 metros ou 16 quadrados
+- Enorme: 36 metros ou 24 quadrados
