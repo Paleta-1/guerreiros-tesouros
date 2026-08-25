@@ -40,4 +40,5 @@ Cada arma em específico possuí um tipo de dano atrelado a ela dependendo de su
 Existem outros tipos de dano também, mas eles não são naturalmente aplicados a uma arma e dependem de meios externos.
 
 ## Requisitos
-Esse é um ponto extremamente importante de cada arma individualmente. Eles se baseiam em um [[Atributos|atributo]] base que pode ser força ou destreza, adequando-se 
+Esse é um ponto extremamente importante de cada arma individualmente. Eles se baseiam em um [[Atributos|atributo]] base que pode ser força ou destreza, adequando-se ao tipo de arma que está sendo usada.
+- Ex: um martelo que causa dano de impacto - atributo força
