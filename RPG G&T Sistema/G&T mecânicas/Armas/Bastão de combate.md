@@ -6,4 +6,3 @@ Tags: #armas #combate
 Requisitos: 0 For, 1 Des
 
 ## Representação
-![[513VKblvdTL.jpg]]
