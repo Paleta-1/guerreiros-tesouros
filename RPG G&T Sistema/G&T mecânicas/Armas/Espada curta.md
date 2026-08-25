@@ -3,7 +3,7 @@ Tags: #armas #combate #espada
 # Descrição
 A espada curta é uma espada tradicional medieval, pouco maior que uma adaga e razoavelmente simples de se utilizar. Geralmente ela é uma escolha certa para aventureiros iniciantes e uma escolha minimamente confiavel para experientes.
 
-Requisitos: 0 For, 0 
+Requisitos: 0 For, 1 Des
 
 ## Representação:
 ![[1787657133665 1.png]]
