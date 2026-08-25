@@ -53,7 +53,7 @@ Corpo-a-corpo:
 - [[Martelo de guerra]]
 - [[Bastão de combate]]
 - [[Manopla]]
-- Lança
+- [[Lança]]
 - Cimitara
 - Chicote
 - Florete
