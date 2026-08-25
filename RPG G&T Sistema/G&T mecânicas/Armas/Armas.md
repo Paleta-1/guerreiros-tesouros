@@ -52,7 +52,7 @@ Corpo-a-corpo:
 - [[Machado de guerra]]
 - [[Martelo de guerra]]
 - [[Bastão de combate]]
-- Manopla
+- [[Manopla]]
 - Lança
 - Cimitara
 - Chicote
