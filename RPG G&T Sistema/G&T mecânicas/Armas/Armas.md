@@ -48,7 +48,7 @@ Os requisitos no geral servem como "uma habilidade mínima" o personagem precisa
 Corpo-a-corpo:
 - [[Espada curta]]
 - [[Adaga]]
-- Katana
+- [[Katana]]
 - Machado de guerra
 - Martelo de guerra
 - Bastão de combate
