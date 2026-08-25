@@ -6,3 +6,4 @@ As manoplas são armas para ser usadas nas mãos, concedendo uma certa resistên
 Requisitos: 1 For, 0 Des
 
 ## Representação
+![[Representação - manopla.png]]
