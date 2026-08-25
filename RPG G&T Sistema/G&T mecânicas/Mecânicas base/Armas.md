@@ -42,3 +42,4 @@ Existem outros tipos de dano também, mas eles não são naturalmente aplicados 
 ## Requisitos
 Esse é um ponto extremamente importante de cada arma individualmente. Eles se baseiam em um [[Atributos|atributo]] base que pode ser força ou destreza, adequando-se ao tipo de arma que está sendo usada.
 - Ex: um martelo que causa dano de impacto - atributo força
+Os requisitos no geral servem como "uma habilidade mínima" o personagem precisa ter para conseguir usar a arma sem sofrer nenhuma penalidade. Essa penalidade é literalmente uma
