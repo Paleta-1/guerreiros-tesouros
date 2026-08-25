@@ -52,4 +52,4 @@ Corpo-a-corpo:
 - Machado de guerra
 - Martelo de guerra
 - Bastão de combate
-- Soco inglês
+- Manopla
