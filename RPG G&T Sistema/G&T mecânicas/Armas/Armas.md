@@ -51,4 +51,5 @@ Corpo-a-corpo:
 - Katana
 - Machado de guerra
 - Martelo de guerra
+- Bastão de combate
 - 
