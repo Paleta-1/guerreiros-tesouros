@@ -47,4 +47,6 @@ Os requisitos no geral servem como "uma habilidade mínima" o personagem precisa
 # Listagem de armas
 Corpo-a-corpo:
 - Espada curta
+- Adaga
+- Katana
 - 
