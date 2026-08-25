@@ -55,7 +55,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- PV: 30
 	- Dano: não causa
 	- Deslocamento: 15m (10 Quadrados)
-	- Carga máxima = 30 (a cada 2 pontos de carga acima, reduz a )
+	- Carga máxima = 30 (a cada 2 pontos (arredondado para cima, 1 = 2, 2 = 2, 3 = 4, 4 = 4) de carga acima, reduz o deslocamento em 1,5m (1 Quadrado))
 	- Descrição: Uma montaria terrestre, permite o invocador usá-la para levar carga ou agilizar o seu movimento
 - Invocação de Montaria Voadora
 	- Custo de PE: 10
@@ -64,6 +64,15 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Dano: não causa
 	- Deslocamento: 15m (10 Quadrados); Voa até 9m (6 Quadrados) acima do solo, quando carrega algo
 	- Carga máxima = 20
+	- Descrição: Uma montaria voadora, permite o invocador usá-la para levar carga, agilizar seu movimento ou permiti-lo subir em lugares mais altos
+- Invocação de Ataque a Distância:
+	- Custo de PE: 7
+	- Quantidade: 1
+	- PV: 10
+	- Dano: 1d8
+	- Alcance: 6m (4 Quadrados)
+	- Deslocamento: 6m (4 Quadrados)
+	- Descrição: Uma Invocação que dispara projéteis no alvo
 - Invocação Gigante
 	- Custo de PE: 15
 	- Quantidade: 1
@@ -79,9 +88,8 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Deslocamento: 15m (10 Quadrados)
 	- Descrição: Uma invocação enorme que ocupa 7,5x7,5m (5x5 Quadrados), um gigante que ataca numa área de 4,5x4,5m (3x3 Quadrados), podendo acidentalmente acertar aliados
 #### Poderes de Subclasse:
-- Comportamento Perseguir: 
-- Perseguir aprimorado (Requisito: 10o nível de invocar): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
-- 
+- Perseguir aprimorado (Requisito: 10o nível de invocador): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
+- Defender aprimorado: (Requisito 6o nível de invocador): Permite uma invocação com o comportamento defender de atacar os oponentes em seu alcance
 
 ### Guerreiro Arcano
 - Arsenal mágico: Capazes de utilizarem armas mágicas
