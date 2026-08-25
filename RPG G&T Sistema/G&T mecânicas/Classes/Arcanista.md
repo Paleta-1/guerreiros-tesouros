@@ -1,4 +1,4 @@
-Magos são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
+Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
 
 ## Subclasses:
 ### Feiticeiro:
