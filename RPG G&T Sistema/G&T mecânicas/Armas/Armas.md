@@ -54,3 +54,9 @@ Corpo-a-corpo:
 - Bastão de combate
 - Manopla
 - Lança
+- Cimitara
+- Chicote
+- Florete
+- Maça
+- Montante
+- Alabarda
