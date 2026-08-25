@@ -44,4 +44,6 @@ Esse é um ponto extremamente importante de cada arma individualmente. Eles se b
 - Ex: um martelo que causa dano de impacto - atributo força
 Os requisitos no geral servem como "uma habilidade mínima" o personagem precisa ter para conseguir usar a arma sem sofrer nenhuma penalidade. Essa penalidade é literalmente uma dificuldade de utilizar a arma que se baseia na maestria do usuário e sua aptidão para o formato de arma escolhido.
 
-##
+# Listagem de armas
+Corpo-a-corpo:
+- Espada c
