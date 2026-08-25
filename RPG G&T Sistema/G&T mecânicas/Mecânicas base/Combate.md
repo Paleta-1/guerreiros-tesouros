@@ -42,7 +42,7 @@ Para o combate fluir, é necessário se atentar às áreas de efeito de cada aç
 		
 		Um jogador com um diamante 1 (provavelmente está empunhando uma espada ou adaga, ou até mesmo desarmado)
 		
-		![[Pasted image 20260818235543.png|294]]
+		![[Diamante - range.png|294]]
 		
 		Um jogador com um diamante 3 (provavelmente portando uma arma de média distância, como um chicote ou algo arremessável)
 		
@@ -63,7 +63,7 @@ Para o combate fluir, é necessário se atentar às áreas de efeito de cada aç
 ### Alcance x Área de Efeito:
 - O alcance e área de efeito são conceitos distintos que podem ser confundidos. O Alcance são os quadrados válidos que seu ataque *pode* afetar, a área de efeito são os quadrados que *de fato* são afetados pelo seu ataque. Basicamente, o alcance é onde você escolhe onde vai estar a área de efeito.
 - Exemplos:
-	 
+	 ![[Diamante - range.png]]
 
 ## [[Armas]]:
 Toda arma possui:
