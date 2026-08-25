@@ -49,4 +49,6 @@ Corpo-a-corpo:
 - Espada curta
 - Adaga
 - Katana
+- Machado de guerra
+- Martelo de guerra
 - 
