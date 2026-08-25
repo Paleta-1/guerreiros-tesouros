@@ -50,7 +50,7 @@ Corpo-a-corpo:
 - [[Adaga]]
 - [[Katana]]
 - [[Machado de guerra]]
-- Martelo de guerra
+- [[Martelo de guerra]]
 - Bastão de combate
 - Manopla
 - Lança
