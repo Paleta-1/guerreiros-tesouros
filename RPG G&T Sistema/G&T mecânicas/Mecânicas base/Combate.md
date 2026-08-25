@@ -96,5 +96,6 @@ Todo escudo possui:
 - Para rolar o dano:
 	- Role o dano da sua arma
 	- Some os bônus que tiver
+	- Multiplique pelos multiplicadores
 	- Subtraia do dano a defesa do alvo (se a defesa for igual ou superior ao dano, o dano causado não será 0 ou negativo, será 1; um ataque que acerta sempre causa no mínimo 1 de dano no alvo)
 - Se puder fazer múltiplos ataques em um turno role o teste de briga e dano individualmente para cada ataque
