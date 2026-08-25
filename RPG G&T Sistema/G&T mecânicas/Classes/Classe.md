@@ -10,7 +10,7 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 	- Esgrimista
 	- Berseker
 	- Guarda
-- [[Mago]]
+- [[Arcanista]]
 	- Feiticeiro
 	- Guerreiro arcano
 	- Invocador
