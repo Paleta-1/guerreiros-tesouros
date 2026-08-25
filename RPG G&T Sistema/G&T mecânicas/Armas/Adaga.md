@@ -6,3 +6,4 @@ A adaga é muito similar a uma [[Espada curta|espada curta]], porém ela se port
 Requisitos: 0 For, 0 Des
 
 ## Representação
+![[Representação - adaga.png]]
