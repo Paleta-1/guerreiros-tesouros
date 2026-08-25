@@ -60,3 +60,5 @@ Corpo-a-corpo:
 - Maça
 - Montante
 - Alabarda
+- Glaive
+- Sabre
