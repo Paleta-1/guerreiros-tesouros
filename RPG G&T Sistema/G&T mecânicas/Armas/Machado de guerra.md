@@ -6,3 +6,4 @@ Essa arma é uma variação do machado comum, só que essa é especifificamente 
 Requisitos: For 1, Des 0
 
 ## Representação
+![[Representação - machado de guerra.png]]
