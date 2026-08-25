@@ -6,4 +6,4 @@ A espada curta é uma espada tradicional medieval, pouco maior que uma [[Adaga|a
 Requisitos: 0 For, 1 Des
 
 ## Representação:
-![[1787657133665 1.png]]
+![[Representação - espada curta.png]]
