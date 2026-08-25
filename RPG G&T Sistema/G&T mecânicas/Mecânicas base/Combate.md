@@ -61,7 +61,9 @@ Para o combate fluir, é necessário se atentar às áreas de efeito de cada aç
 
 
 ### Alcance x Área de Efeito:
-- 
+- O alcance e área de efeito são conceitos distintos que podem ser confundidos. O Alcance são os quadrados válidos que seu ataque *pode* afetar, a área de efeito são os quadrados que *de fato* são afetados pelo seu ataque. Basicamente, o alcance é onde você escolhe onde vai estar a área de efeito.
+- Exemplos:
+	 
 
 ## [[Armas]]:
 Toda arma possui:

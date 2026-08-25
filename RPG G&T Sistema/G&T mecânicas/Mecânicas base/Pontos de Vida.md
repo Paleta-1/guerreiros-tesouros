@@ -4,7 +4,4 @@ Os pontos de vida (PV) definem a sua resistência física, seu desgaste ao desvi
 
 ## Calculo
 O calculo de seu PV se dá da seguinte forma (pode mudar se quiser Paulo):
-10 + Constituição (atual) + Modificador de [[Raça]]
-
-Conforme o seu personagem sobe de nível, o seu PV sobe seguindo um padrão semelhante:
-PV (antes de subir de nível) + Constituição (atual) + Modificador de [[Classe]]
+PV inicial (Definido por sua [[Raça]]) + Modificador de PV de [[Classe]] × Nível + Sua constituição (Ver [[Atributos]]) × Nível + Outros bônus
