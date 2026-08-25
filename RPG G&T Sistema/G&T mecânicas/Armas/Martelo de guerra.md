@@ -6,4 +6,4 @@ Essa é uma arma brutal, usada com pura força para quebrar ossos e gerar ferime
 Requisitos: For 3, Des 0
 
 ## Representação
-![[Representação  - martelo de guerra.png]]
+![[Representação - martelo de guerra.png]]
