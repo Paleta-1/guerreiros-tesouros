@@ -7,7 +7,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 - Capazes de controlar familiares arcanos para fazer tarefas e enfrentar inimigos
 - Invocadores possuem 2 ações exclusivas: invocar, controlar invocação; ambas consideradas ações padrão.
 - Invocar: Chama uma Invocação para te auxiliar (ela desaparece após a cena)
-- Controlar Invocação: Comanda as ações de uma evocação. Uma evocação que não é controlada não faz nada. Um invocador de nível 1 consegue controlar apenas uma invocação com uma ação padrão. É possível definir um comportamento para uma invocação, gastando uma ação padrão:
+- Controlar Invocação: Comanda as ações de uma invocação. Uma evocação que não é controlada não faz nada. Um invocador de nível 1 consegue controlar apenas uma invocação com uma ação padrão. É possível definir um comportamento para uma invocação, gastando uma ação padrão:
 	Ações de controle:
 	- Controle complexo: Comanda especificamente o movimento e ataque da invocação, este é o controle padrão.
 	- Definir comportamento (Perseguir): A invocação vai até um quadrado adjacente o alvo selecionado (ou tenta ir, se o quadrado planejado não estiver ao alcance do deslocamento). A invocação não ataca
@@ -88,8 +88,14 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Deslocamento: 15m (10 Quadrados)
 	- Descrição: Uma invocação enorme que ocupa 7,5x7,5m (5x5 Quadrados), um gigante que ataca numa área de 4,5x4,5m (3x3 Quadrados), podendo acidentalmente acertar aliados
 #### Poderes de Subclasse:
-- Perseguir aprimorado (Requisito: 10o nível de invocador): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
-- Defender aprimorado: (Requisito 6o nível de invocador): Permite uma invocação com o comportamento defender de atacar os oponentes em seu alcance
+- Perseguir aprimorado (pré-requisito: 10o nível de invocador): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
+- Defender aprimorado: (pré-requisito 6o nível de invocador): Permite uma invocação com o comportamento defender de atacar os oponentes em seu alcance
+- Familiar Físico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
+- Aprimoramento: Segundo Familiar Físico (pré-requisito: 6o nível de invocador, Familiar Físico), permite o invocador invocar um segundo familiar físico
+- Aprimoramento: Terceiro Familiar Físico (pré-requisito: 15o nível de invocador, Segundo Familiar Físico), permite o invocador invocar um terceiro familiar físico
+- Incorporar invocação: Permite o invocador se tornar uma invocação
+- Necromancia: Ao matar uma criatura, o invocador recebe os PE equivalentes a uma invocação de seu mesmo nível, a critério do mestre (por padrão: um humano comum = 5 PE)
+- Aura da morte (pré-requisito: 10o nível de invocador, Necromancia): Não apenas as criaturas mortas pelo invocar são consumidas, quaisquer criaturas mortas num raio de 15m (um alcance de 10 quadrados, quando em batalha) tem os PE absorvidos.
 
 ### Guerreiro Arcano
 - Arsenal mágico: Capazes de utilizarem armas mágicas

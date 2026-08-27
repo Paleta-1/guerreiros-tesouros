@@ -5,7 +5,7 @@ Guerreiros são especialistas em armas e em batalha
 Características de classe:
 - possuem proficiência em um tipo de arma (dependente da subclasse)
 - possuem proficiência em armaduras médias 
-- possuem proficiência em escudos médios
+- possuem proficiência em escudos pequenos
 - podem atacar duas vezes por turno
 
 ## Poderes de Classe:
@@ -24,13 +24,16 @@ Perícias Treinadas: Briga e Pontaria
 - **Poderes de Subclasse:**
 	- Mirar no ponto fraco: gastando 2 PE, você pode forçar um crítico, sacrificando -5 em teste de ataque
 	- Grande corte (Requisito: utilizar arma de corte)
+	- Esquiva aprimorada: Ganha +2 em esquiva e em reflexos
 ### Berserker:
-- Proficiência em armas de impacto: machados, maças, porretes
+- Proficiência em armas de impacto: maças, porretes
 - Somam força em seus bônus de ataque
 
 - **Poderes de Subclasse:**
-	- Fúria: 
+	- Fúria: Gastando 2 PE, você ganha +2 em briga, +2 de dano em ataques corpo. O efeito se mantém ativado até você ser derrubado, ou acalmado de outra forma, ou a cena terminar.
 	- Fura-coco: Gastando 2 PE, o próximo ataque recebe +5 de perfuração
+	- Vitalidade de guerra: Mesmo que seu PV esteja abaixo ou igual a 0, 
+	- Marcha: Gastando 1 PE, aumenta seu deslocamento em +6m (4 quadrados)
 ### Guarda
 - Proficiência em armas de longa distância (municiadas): arcos, armas de fogo
 
