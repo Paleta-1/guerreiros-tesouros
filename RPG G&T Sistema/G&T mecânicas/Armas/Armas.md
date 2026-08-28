@@ -54,7 +54,7 @@ Corpo-a-corpo:
 - [[Bastão de combate]]
 - [[Manopla]]
 - [[Lança]]
-- Cimitara
+- [[Cimitara]]
 - Chicote
 - Florete
 - Maça
