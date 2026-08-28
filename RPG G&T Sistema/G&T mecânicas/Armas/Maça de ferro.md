@@ -6,3 +6,4 @@ Uma maça de ferro é uma arma de metal bruto e relativamente grande. Ela é ext
 Requisitos: 4 For, 1 Des (Uma mão),  3 For, 0 Des (Duas mãos)
 
 ## Representação
+![[Representação - maça de ferro.jpg]]
