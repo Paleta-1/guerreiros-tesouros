@@ -1,4 +1,4 @@
 Tags: #armas #combate 
 
 # Descrição
-Essa arma é mais 
+O florete é uma arma 
