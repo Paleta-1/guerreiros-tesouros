@@ -56,7 +56,7 @@ Corpo-a-corpo:
 - [[Lança]]
 - [[Cimitara]]
 - [[Chicote]]
-- Florete
+- [[Florete]]
 - Maça
 - Montante
 - Alabarda
