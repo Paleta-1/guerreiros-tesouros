@@ -57,7 +57,7 @@ Corpo-a-corpo:
 - [[Cimitara]]
 - [[Chicote]]
 - [[Florete]]
-- Maça
+- [[Maça de ferro]]
 - Montante
 - Alabarda
 - Glaive
