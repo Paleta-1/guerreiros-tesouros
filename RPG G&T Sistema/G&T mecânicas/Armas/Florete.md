@@ -6,3 +6,4 @@ O florete é uma arma com uma lâmina longa, extremamente fina e flexível. Ela 
 Requisitos: 0 For, 2 Des
 
 ## Representação
+![[WhatsApp Image 2026-05-27 at 16.11.15 (2).jpeg]]
