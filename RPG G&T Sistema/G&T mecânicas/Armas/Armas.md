@@ -55,7 +55,7 @@ Corpo-a-corpo:
 - [[Manopla]]
 - [[Lança]]
 - [[Cimitara]]
-- Chicote
+- [[Chicote]]
 - Florete
 - Maça
 - Montante

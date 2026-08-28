@@ -6,4 +6,4 @@ A cimitarra é uma arma tradicional de lâmina curva e muito comum em várias pa
 Requisitos: 0 For, 0 Des
 
 ## Representação
-![[1787916571824.png]]
+![[Representação - cimitarra.png]]
