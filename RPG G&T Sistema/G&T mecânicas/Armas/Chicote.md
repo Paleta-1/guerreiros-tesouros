@@ -6,3 +6,4 @@ Esse é uma arma auto-descritiva. Em poucas palavras é literalmente uma corda r
 Requisitos: 0 For, 2 Des
 
 ## Representação
+![[S5ef37dee110846beab29a7f91131f6ea1.jpg]]
