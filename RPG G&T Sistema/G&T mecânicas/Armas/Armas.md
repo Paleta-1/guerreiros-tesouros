@@ -58,7 +58,7 @@ Corpo-a-corpo:
 - [[Chicote]]
 - [[Florete]]
 - [[Maça de ferro]]
-- Montante
+- [[Montante]]
 - Alabarda
 - Glaive
 - Sabre
