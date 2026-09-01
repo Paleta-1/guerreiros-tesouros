@@ -59,6 +59,6 @@ Corpo-a-corpo:
 - [[Florete]]
 - [[Maça de ferro]]
 - [[Montante]]
-- Alabarda
+- [[Alabarda]]
 - Glaive
 - Sabre
