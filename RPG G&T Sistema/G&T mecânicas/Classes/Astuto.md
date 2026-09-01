@@ -41,6 +41,7 @@ Habilidades:
 - Bardo de Batalha: (Requisito: 1 de Inteligência) pode aprender magias da escola Evocação
 - Bardo Fisicista: (Requisito: 1 de Inteligência) pode aprender magias da escola Transmutação
 - Bardo Convocador: (Requisito: 1 de Inteligência) pode aprender magias da escola Convocação
+- Humor Contagiante: Se estiver num quadrado adjacente a um aliado, ele recebe os efeitos de Inspiração sem gasto de PM
 ### Aristocrata
 Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a capacidade de liderar os outros e de fechar acordos
 
