@@ -27,6 +27,7 @@ Cada perícia é baseada em um dos [[Atributos]], se atrelando a sua principal c
 - Investigação: Facilidade em encontrar pistas, atrelar alguma informação a algo ou alguem. Dependendo da situação acaba se misturando com História.
 - Nobreza: Seu conhecimento em situações que envolvem contato direto com nobres, tanto na sua forma de agir como se portar nesses momentos.
 - Ofício: Isso é bem dizer uma habilidade manual ou intelectual específica que seu personagem faria com certa naturalidade.
+- Ladinagem:
 ## Perícias - Sabedoria 🧩
 - Intuição: A capacidade do seu corpo de prever situações pelo simples fato de pressentir que algo vai ou não ocorrer.
 - Percepção: Facilidade em analisar seus arredores e detectar inconsistências ou pontos de atenção.
