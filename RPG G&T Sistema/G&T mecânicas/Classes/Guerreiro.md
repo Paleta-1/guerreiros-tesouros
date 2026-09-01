@@ -32,7 +32,7 @@ Perícias Treinadas: Briga e Pontaria
 - **Poderes de Subclasse:**
 	- Fúria: Gastando 2 PE, você ganha +2 em briga, +2 de dano em ataques corpo. O efeito se mantém ativado até você ser derrubado, ou acalmado de outra forma, ou a cena terminar.
 	- Fura-coco: Gastando 2 PE, o próximo ataque recebe +5 de perfuração
-	- Vitalidade de guerra: Mesmo que seu PV esteja abaixo ou igual a 0, 
+	- Vitalidade de guerra: Mesmo que seu PV esteja abaixo ou igual a 0, você não fica inconciente 
 	- Marcha: Gastando 1 PE, aumenta seu deslocamento em +6m (4 quadrados)
 ### Guarda
 - Proficiência em armas de longa distância (municiadas): arcos, armas de fogo

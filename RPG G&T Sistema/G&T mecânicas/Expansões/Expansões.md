@@ -5,6 +5,7 @@ Expansões são mecânicas extras ou alternativas, que acreditamos serem sistema
 ## Mecânicas Extras
 - [[Sorte]]
 - Classe [[Miserável]]
+- Origem
 
 ## Sistemas Alternativos
 - Economia Alternativas de Atributos
