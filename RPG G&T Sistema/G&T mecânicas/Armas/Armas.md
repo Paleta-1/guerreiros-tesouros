@@ -54,10 +54,10 @@ Corpo-a-corpo:
 - [[Bastão de combate]]
 - [[Manopla]]
 - [[Lança]]
-- Cimitara
-- Chicote
-- Florete
-- Maça
+- [[Cimitara]]
+- [[Chicote]]
+- [[Florete]]
+- [[Maça de ferro]]
 - Montante
 - Alabarda
 - Glaive
