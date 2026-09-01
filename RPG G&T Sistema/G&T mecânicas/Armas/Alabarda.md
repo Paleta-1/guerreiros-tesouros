@@ -3,6 +3,6 @@ Tags: #armas #combate
 # Descrição
 A alabarda é uma arma de longo alcance, composta de uma longa haste com uma ponta de lanca e uma lâmina de machado, além de um gancho traseiro para derrubar os inimigos. É uma arma bem completa deve ser usada com as duas mão e pode causar dano de impacto, cortante ou perfurante.
 
-Requisitos: 
+Requisitos: 4 For, 3 Des
 
 ## Representação
