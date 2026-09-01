@@ -61,4 +61,4 @@ Corpo-a-corpo:
 - [[Montante]]
 - [[Alabarda]]
 - [[Glaive]]
-- Sabre
+- [[Sabre]]
