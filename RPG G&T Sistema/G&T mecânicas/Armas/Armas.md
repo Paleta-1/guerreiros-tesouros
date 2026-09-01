@@ -60,5 +60,5 @@ Corpo-a-corpo:
 - [[Maça de ferro]]
 - [[Montante]]
 - [[Alabarda]]
-- Glaive
+- [[Glaive]]
 - Sabre
