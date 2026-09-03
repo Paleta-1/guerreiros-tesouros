@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sorte"
+              "title": "Bestiais"
             }
           }
         ]
@@ -202,6 +202,9 @@
   },
   "active": "50783a62d04a9e40",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
+    "Sem título.base",
+    "Sem título 2.base",
     "RPG G&T Sistema/G&T mecânicas/Planilha.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
@@ -213,9 +216,10 @@
     "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
+    "Sem título 1.base",
+    "Sem título.canvas",
     "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
@@ -227,7 +231,6 @@
     "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
     "G&T cópia/Anexos/fa26b367d6949b92c0373c8eff59b7c0.jpg",
     "G&T cópia/Anexos/Representação - maça de ferro.jpg",
     "G&T cópia/Anexos/Representação - martelo de guerra.png",
@@ -244,10 +247,6 @@
     "G&T cópia/Armas/Sabre.html",
     "G&T cópia/Armas/Montante.html",
     "G&T cópia/Armas/Martelo de guerra.html",
-    "G&T cópia/Armas/Manopla.html",
-    "G&T cópia/Armas/Machado de guerra.html",
-    "G&T cópia/Armas/Maça de ferro.html",
-    "G&T cópia/Armas/Lança.html",
-    "Sem título.canvas"
+    "G&T cópia/Armas/Manopla.html"
   ]
 }
