@@ -1,5 +1,11 @@
 Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
 
+### Poderes Gerais de Classe:
+- Magia do Coração:
+	- Básico: a fonte de poder do arcanista deixa de ser seu conhecimento arcano e se torna sua própria convicção e perseveraça. O atributo chave para magias muda de Inteligência para Carisma, além disso, se tiver um aliado em um diamante de 4,5m (3 quadrados) de você, você um bônus de +1 CD em suas magias
+- Magia Milenar
+	- Básico: o estudo de tradições, costumes e práticas antigas também é eficaz na conjuração de magias. O atributo chave para magias muda de Inteligência para Sabedoria, além disso, estiver utilizando um foco
+
 ## Subclasses:
 ### Feiticeiro:
 - Capazes de fazer magias por dom natural ou utilizando um foco mágico
@@ -15,8 +21,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Definir comportamento (Defender): A invocação vai até um quadrado adjacente ao seu, ou o mais próximo possível. A invocação não ataca
 - Veja [[Invocações e Familiares]] para checar quais invocações um invocador pode fazer.
 #### Poderes de Subclasse:
-- Perseguir aprimorado (pré-requisito: 10o nível de invocador): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
-- Defender aprimorado: (pré-requisito 6o nível de invocador): Permite uma invocação com o comportamento defender de atacar os oponentes em seu alcance
+
 - Familiar Físico:
 	- Básico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
 	- Intermediário: permite  invocar um segundo familiar físico
@@ -30,7 +35,9 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Intermediário: Os PE recebidos são o valor total da criatura, além disso, criaturas mortas por suas invocações também contam.
 	- Mestre: Qualquer criatura morta num raio de 15m (10 quadrados) conta para o ganho de PE (criaturas mortas a um alcance maior, desde que sejam mortas pelo invocador ou suas invocações, também contam).
 - Controle aprimorado:
-	- Básico
+	- Básico: Permite definir o controle como "Defender Aprimorado", permite uma invocação com o comportamento "Defender" de atacar os oponentes em seu alcance.
+	- Intermediário: Permite definir o controle como" "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
+	- Mestre: Permite definir o controle como "Controle Complexo", permitindo controlar a invocação livremente nos próximos turnos, semelhante a um familiar.
 ### Guerreiro Arcano
 Habilidades de Subclasse
 - Arsenal mágico: Capazes de utilizarem armas mágicas

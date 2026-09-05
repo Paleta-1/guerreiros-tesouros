@@ -36,21 +36,21 @@ Para o combate fluir, é necessário se atentar às áreas de efeito de cada aç
 	- Um diamante é feito a partir de um quadrado (considerado um diamante 0), e a cada número a mais no diamante é adicionado um quadrado em cada lado do quadrado central e eles são conectados diagonalmente (nota, se alguém entende melhor de matemática, explica essa lei de formação de um jeito melhor). O diamante é muito comumente usado pois é a forma que surge ao medir o alcance de um personagem (note que alcance em blocos = número do diamante)
 	- Exemplos:
 		
-		Um jogador com um diamante 0 (um único quadrado é considerado um diamante 0 pois é apenas o quadrado que o próprio personagem está):
+		Um jogador com alcance de um diamante de 0m (um único quadrado é considerado um diamante de 0m pois é apenas o quadrado que o próprio personagem está):
 		
 		![[Pasted image 20260818235152.png|293]]
 		
-		Um jogador com um diamante 1 (provavelmente está empunhando uma espada ou adaga, ou até mesmo desarmado)
+		Um jogador com um alcance diamante de 1,5m (1 quadrado) (provavelmente está empunhando uma espada ou adaga, ou até mesmo desarmado)
 		
 		![[Diamante - range.png|294]]
 		
-		Um jogador com um diamante 3 (provavelmente portando uma arma de média distância, como um chicote ou algo arremessável)
+		Um jogador com um alcance de um diamante 4,5m (3 quadrados) (provavelmente portando uma arma de média distância, como um chicote ou algo arremessável)
 		
 		![[Pasted image 20260818235804.png|303]]
 		
 	- Não necessariamente um diamante precisa ser um alcance, ele pode ser uma área de efeito
 	- Exemplos:
-		Um jogador conjurando uma magia de área de efeito diamante 1 (área amarela) e acertando 2 inimigos:
+		Um jogador conjurando uma magia de área de efeito de um diamante de 1,5m (1 quadrado) (área amarela) e acertando 2 inimigos:
 		
 		![[Pasted image 20260819002458.png|343]]
 		
