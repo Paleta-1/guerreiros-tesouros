@@ -98,4 +98,5 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 - Aura da morte (pré-requisito: 10o nível de invocador, Necromancia): Não apenas as criaturas mortas pelo invocar são consumidas, quaisquer criaturas mortas num raio de 15m (um alcance de 10 quadrados, quando em batalha) tem os PE absorvidos.
 
 ### Guerreiro Arcano
+Habilidades de Subclasse
 - Arsenal mágico: Capazes de utilizarem armas mágicas
