@@ -1,10 +1,13 @@
 Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
 
+### Habilidades de Classe:
+- Somam inteligência no dano de magias
+
 ### Poderes Gerais de Classe:
 - Magia do Coração:
 	- Básico: a fonte de poder do arcanista deixa de ser seu conhecimento arcano e se torna sua própria convicção e perseveraça. O atributo chave para magias muda de Inteligência para Carisma, além disso, se tiver um aliado em um diamante de 4,5m (3 quadrados) de você, você um bônus de +1 CD em suas magias
 - Magia Milenar
-	- Básico: o estudo de tradições, costumes e práticas antigas também é eficaz na conjuração de magias. O atributo chave para magias muda de Inteligência para Sabedoria, além disso, estiver utilizando um foco
+	- Básico: o estudo de tradições, costumes e práticas antigas também é eficaz na conjuração de magias. O atributo chave para magias muda de Inteligência para Sabedoria, além disso, estiver utilizando um foco recebe um bônus de +1 CD em suas magias
 
 ## Subclasses:
 ### Feiticeiro:
