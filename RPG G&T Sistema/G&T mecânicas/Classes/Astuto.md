@@ -5,7 +5,7 @@ Características:
 - Contatos: para receber informações, recebe +2 no teste de carisma
 ## Subclasses:
 ### Ladino:
-Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade
+Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade.
 Perícias Treinadas:
 - Ladinagem
 Proficiências: 
@@ -22,7 +22,7 @@ Habilidades:
 - Evasão: recebe +2 em esquiva (este poder pode ser escolhido mais de uma vez)
 - Reflexos Aguçados: (Requisito: 10o nível de Ladino) Num teste de resistência em que reflexos é parcial, reflexos torna-se resistência total
 - Desarmador: Recebe um bônus de +2 em investigação para encontrar armadilhas, e rola 1d8 de vantagem para testes de ladinagem para desarmar armadilhas
-- Truque Mágico: Escolha uma magia das escolas de Encantamento ou Ilusão para aprender
+- Truque Mágico (Poder Inato): Escolha duas magia das escolas de Encantamento ou Ilusão para aprender
 - Desarmar Aprimorado: (Requisito: 6o nível de Ladino) Requer um teste de ladinagem contra um teste de força ou reflexos do oponente, se tiver sucesso, você toma a arma ou item que o alvo tiver nas mãos, se tiver dois itens em mãos, você escolhe qual roubar, se não tiver nada em mãos, você pode escolher um item que o alvo estiver vestindo ou em seu inventário.
 - Sentidos Aguçados: Você não pode ser pego desprevinido
 - Ohos nas Costas: (Requisito: Sentidos Aguçados, 8o nível de Ladino) Inimigos não ganham bônus de flanqueamento contra você
