@@ -11,7 +11,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 
 ## Subclasses:
 ### Feiticeiro:
-- Capazes de fazer magias por dom natural ou utilizando um foco mágico
+- Os mais proficientes em uso de magia, podem conjurar sem nenhum foco mágico e tem a capacidade de usar aprimoramentos em sua magias
 ### Invocador
 - Capazes de controlar familiares arcanos para fazer tarefas e enfrentar inimigos
 - Invocadores possuem 2 ações exclusivas: invocar, controlar invocação; ambas consideradas ações padrão.
@@ -19,7 +19,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 - Controlar Invocação: Comanda as ações de uma invocação. Uma evocação que não é controlada não faz nada. Um invocador de nível 1 consegue controlar apenas uma invocação com uma ação padrão. É possível definir um comportamento para uma invocação, gastando uma ação padrão:
 	Ações de controle:
 	- Controle complexo: Comanda especificamente o movimento e ataque da invocação, este é o controle padrão.
-	- Definir comportamento (Perseguir): A invocação vai até um quadrado adjacente o alvo selecionado (ou tenta ir, se o quadrado planejado não estiver ao alcance do deslocamento). A invocação não ataca
+	- Definir comportamento (Perseguir): A invocação vai até um quadrado adjacente ao alvo selecionado (ou tenta ir, se o quadrado planejado não estiver ao alcance do deslocamento). A invocação não ataca
 	- Definir comportamento (Atacar): A invocação ataca os alvos que estiverem em seu alcance, se não houverem alvos, ela não faz nada.
 	- Definir comportamento (Defender): A invocação vai até um quadrado adjacente ao seu, ou o mais próximo possível. A invocação não ataca
 - Veja [[Invocações e Familiares]] para checar quais invocações um invocador pode fazer.
