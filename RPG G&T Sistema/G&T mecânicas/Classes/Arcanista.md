@@ -28,19 +28,19 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 - Familiar Físico:
 	- Básico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
 	- Intermediário: permite  invocar um segundo familiar físico
-	- Mestre: permite invocar um terceiro familiar físico.
+	- Perito: permite invocar um terceiro familiar físico.
 - Incorporar invocação:
 	- Básico: Escolha uma invocação ou familiar para ser seu receptáculo, é possível ativar um pequeno bônus com uma ação padrão com duração cena baseado na invocação escolhida, com custo de 2 PE + custo em PE da invocação. Ao ser acertado o bônus é perdido, mas pode ser reativado apenas com o custo de 2 PE. A invocação escolhida só pode ser trocada ao aprimorar este poder
 	- Intermediário: O bônus recebido se torna maior, o invocador recebe metade dos PV da invocação como PV temporários, o bônus só é removido ao perder todos esses PV. O custo para ativação aumenta para 5 PE + custo em PE da invocação.
-	- Mestre: O invocador se torna a invocação, ganhando todos os seus PV como PV temporários, o invocador ganha uma habilidade da invocação, além de um bônus ainda maior.
-- Necromancia: 
+	- Perito: O invocador se torna a invocação, ganhando todos os seus PV como PV temporários, o invocador ganha uma habilidade da invocação, além de um bônus ainda maior.
+- Roubo de Energia Vital: 
 	- Básico: Ao matar uma criatura, o invocador recebe metade dos PE equivalentes a uma invocação de seu mesmo nível, a critério do mestre (por padrão: um humano comum = 5 PE, com esse poder básico, o invocador recebe 2 PE (5/2 arredondado para baixo))
 	- Intermediário: Os PE recebidos são o valor total da criatura, além disso, criaturas mortas por suas invocações também contam.
-	- Mestre: Qualquer criatura morta num raio de 15m (10 quadrados) conta para o ganho de PE (criaturas mortas a um alcance maior, desde que sejam mortas pelo invocador ou suas invocações, também contam).
+	- Perito: Qualquer criatura morta num raio de 15m (10 quadrados) conta para o ganho de PE (criaturas mortas a um alcance maior, desde que sejam mortas pelo invocador ou suas invocações, também contam).
 - Controle aprimorado:
 	- Básico: Permite definir o controle como "Defender Aprimorado", permite uma invocação com o comportamento "Defender" de atacar os oponentes em seu alcance.
 	- Intermediário: Permite definir o controle como" "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
-	- Mestre: Permite definir o controle como "Controle Complexo", permitindo controlar a invocação livremente nos próximos turnos, semelhante a um familiar.
+	- Perito: Permite definir o controle como "Controle Complexo", permitindo controlar a invocação livremente nos próximos turnos, semelhante a um familiar.
 ### Guerreiro Arcano
 Habilidades de Subclasse
 - Arsenal mágico: Capazes de utilizarem armas mágicas
