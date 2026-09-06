@@ -33,7 +33,9 @@ Habilidades:
 - Sentidos aguçados:
 	- Básico: Você não pode ser pego desprevinido
 	- Intermediário: Inimigos não ganham bônus de flanqueamento contra você
-- Desarmador: Recebe um bônus de +2 em investigação para encontrar armadilhas, e rola 1d8 de vantagem para testes de ladinagem para desarmar armadilhas
+	- Mestre:
+- Desarmador:
+	- Básico: recebe um bônus de +5 em testes de investigação para encontrar armadilhas e +5 para testes de ladinagem para desarmar armadilhas.
 - Truque Mágico (Poder Inato): Escolha duas magia das escolas de Encantamento ou Ilusão para aprender
 ## Bardo:
 A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situação apenas com suas habilidades musicais, podendo animar aliados e causar angústia em inimigos. Além de claro ter um charme especial
