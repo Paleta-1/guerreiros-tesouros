@@ -32,7 +32,7 @@ Habilidades:
 - Proficiente em Flanquamento:
 	- Básico: Consegue o bônus de flanqueamento quando estiver nas laterais do oponente, o bônus de flanqueamento por estar nas costas aumenta para +5.
 	- Intermediário: Se estiver diretamente nas costas, causa 1 dado de dano extra. Se estiver em qualquer posição de flanqueamento, o inimigo não tiver te visto antes e esse for seu primeiro ataque contra ele, gastando 2 PE, causa 2 dados de dano extras (não soma com o dado extra por estar nas costas).
-	- Perito: Causa os 2 dados extra de dano e ganha o bônus de +5 em qualquer posição de flanqueamento.
+	- Perito: Gastando 3 PE, Causa os 2 dados extra de dano e ganha o bônus de +5 em qualquer posição de flanqueamento.
 - Sentidos aguçados:
 	- Básico: Você não pode ser pego desprevinido
 	- Intermediário: Inimigos não ganham bônus de flanqueamento contra você
@@ -41,10 +41,10 @@ Habilidades:
 	- Básico: recebe um bônus de +5 em testes de investigação para encontrar armadilhas e +5 para testes de ladinagem para desarmar armadilhas.
 	- Intermediário: Rola com vantagem o teste de resistência se a ação de desarmar falhar.
 	- Perito: Rola com vantagem o teste de ladinagem para desarmar, além disso, rola com vantagem o teste de resistência independente do que ativou a armadilha.
-- Uso de Venenos (poder de subclasse ou geral Astuto):
+- Uso de Venenos:
 	- Básico: Pode aplicar veneno a armas. O veneno causa dano extra (1d4 por rodada) durante 3 rodadas. Custo: 1 PE + o veneno em si (item que precisa ser comprado/preparado).
 	- Intermediário: Pode gastar 2 PE para rolar com vantagem os testes de pontaria para arremessar frascos de veneno. Aliados nunca podem ser acertados por venenos arremessados pelo ladino, mesmo com um teste falho.
-	- Perito: O veneno pode ter efeitos adicionais: paralisia (alvo teste Vontade ou não age por 1 rodada), sonífero (alvo testa Constituição ou adormece), ou alucinógeno (alvo testa Vontade ou ataca aliados por 2 rodadas). Custo: 3 PE.
+	- Perito: O veneno pode ter efeitos adicionais: paralisia (alvo teste Vontade ou não age por 1 rodada), sonífero (alvo testa Constituição ou adormece), ou alucinógeno (alvo testa Vontade ou ataca aliados por 2 rodadas). Custo adicional: 3 PE.
 - Truque Mágico (Poder Inato): Escolha duas magia das escolas de Encantamento ou Ilusão, de qualquer círculo que seu personagem tenha acesso, para aprender.
 - Mãos Rápidas (Poder Inato): Pode consumir itens em batalha como uma ação livre ao invés de uma ação padrão.
 - Olhar Atento (Poder Inato): Pode fazer um teste de percepção como uma ação livre durante batalhas.
