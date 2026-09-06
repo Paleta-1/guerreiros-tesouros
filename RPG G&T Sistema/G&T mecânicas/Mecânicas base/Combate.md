@@ -106,7 +106,7 @@ Todo escudo possui:
 ### Ataque e Defesa:
 - Para atacar um inimigo, sua distância até ele deve ser menor ou igual ao alcance da sua arma.
 - Você gasta uma ação padrão para atacar.
-- Para saber se o ataque acertou: Role um teste de briga (ver [[Perícias|perícias]]), se o valor for igual ou superior à [[Esquiva|esquiva]] do alvo, o ataque acerta e você rola o dano
+- Para saber se o ataque acertou: Role um teste de briga (ver [[Perícias]]), se o valor for igual ou superior à esquiva do alvo, o ataque acerta e você rola o dano
 - Para rolar o dano:
 	- Role o dano da sua arma
 	- Some os bônus que tiver

@@ -6,11 +6,12 @@ Características de classe:
 - possuem proficiência em um tipo de arma (dependente da subclasse)
 - possuem proficiência em armaduras médias 
 - possuem proficiência em escudos pequenos
+- podem atacar duas vezes por turno
 
 ## Poderes de Classe:
 - Contra-ataque: Ao ser acertado por um ataque de curta distância, pode gastar 3 PE para contra-atacar como reação
-- Aparar: Pode gastar 2PE para anular um ataque corpo a corpo direcionado a você, fazendo um teste de reflexo com bônus +5 contra a briga de quem está atacando
-- Surto de Ação: Gastando 3PE pode fazer uma ação padrão ou de movimento adicional
+- Aparar: Pode gastar 2PM para anular um ataque corpo a corpo direcionado a você, fazendo um teste de reflexo com bônus +5 contra a briga de quem está atacando
+- Surto de Ação: Gastando 5PM pode fazer uma ação padrão ou de movimento adicional
 - Mestre da Arte: Soma sua inteligência no dano das armas de sua proficiência
 
 Perícias Treinadas: Briga e Pontaria

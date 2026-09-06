@@ -42,6 +42,8 @@ Habilidades:
 - Bardo Fisicista: (Requisito: 1 de Inteligência) pode aprender magias da escola Transmutação
 - Bardo Convocador: (Requisito: 1 de Inteligência) pode aprender magias da escola Convocação
 - Humor Contagiante: Se estiver num quadrado adjacente a um aliado, ele recebe os efeitos de Inspiração sem gasto de PM
+- Batalha de dança: Soma seu carisma na esquiva
+- Arrasa corações: Apunhalar alguém no coração é algo tão… teatral. Você soma seu carisma no dano de armas de perfuração se não estiver flanqueando o inimigo
 ### Aristocrata
 Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a capacidade de liderar os outros e de fechar acordos
 
