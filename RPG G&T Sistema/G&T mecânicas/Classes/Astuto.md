@@ -43,7 +43,7 @@ Habilidades:
 	- Perito: Rola com vantagem o teste de ladinagem para desarmar, além disso, rola com vantagem o teste de resistência independente do que ativou a armadilha.
 - Uso de Venenos (poder de subclasse ou geral Astuto):
 	- Básico: Pode aplicar veneno a armas. O veneno causa dano extra (1d4 por rodada) durante 3 rodadas. Custo: 1 PE + o veneno em si (item que precisa ser comprado/preparado).
-	- Intermediário: Pode gastar 2 PE para rolar com vantagem os testes de pontaria para arremessar frascos de veneno. Aliados nunca podem ser acertados por venenos arremessados, mesmo com um teste falho.
+	- Intermediário: Pode gastar 2 PE para rolar com vantagem os testes de pontaria para arremessar frascos de veneno. Aliados nunca podem ser acertados por venenos arremessados pelo ladino, mesmo com um teste falho.
 	- Perito: O veneno pode ter efeitos adicionais: paralisia (alvo teste Vontade ou não age por 1 rodada), sonífero (alvo testa Constituição ou adormece), ou alucinógeno (alvo testa Vontade ou ataca aliados por 2 rodadas). Custo: 3 PE.
 - Truque Mágico (Poder Inato): Escolha duas magia das escolas de Encantamento ou Ilusão, de qualquer círculo que seu personagem tenha acesso, para aprender.
 - Mãos Rápidas (Poder Inato): Pode consumir itens em batalha como uma ação livre ao invés de uma ação padrão.
