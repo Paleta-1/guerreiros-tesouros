@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Astuto"
+              "title": "Guerreiro"
             }
           }
         ],
@@ -230,6 +230,8 @@
   },
   "active": "93fd2a6a4ac72dea",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Arcanista.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
@@ -240,13 +242,11 @@
     "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Invocações e Familiares.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Estamina.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Poderes.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
