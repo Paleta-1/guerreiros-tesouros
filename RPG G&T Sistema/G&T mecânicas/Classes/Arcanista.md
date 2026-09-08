@@ -11,7 +11,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 
 ## Subclasses:
 ### Feiticeiro:
-- Capazes de fazer magias por dom natural ou utilizando um foco mágico
+- Os mais proficientes em uso de magia, podem conjurar sem nenhum foco mágico e tem a capacidade de usar aprimoramentos em sua magias
 ### Invocador
 - Capazes de controlar familiares arcanos para fazer tarefas e enfrentar inimigos
 - Invocadores possuem 2 ações exclusivas: invocar, controlar invocação; ambas consideradas ações padrão.
@@ -19,7 +19,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 - Controlar Invocação: Comanda as ações de uma invocação. Uma evocação que não é controlada não faz nada. Um invocador de nível 1 consegue controlar apenas uma invocação com uma ação padrão. É possível definir um comportamento para uma invocação, gastando uma ação padrão:
 	Ações de controle:
 	- Controle complexo: Comanda especificamente o movimento e ataque da invocação, este é o controle padrão.
-	- Definir comportamento (Perseguir): A invocação vai até um quadrado adjacente o alvo selecionado (ou tenta ir, se o quadrado planejado não estiver ao alcance do deslocamento). A invocação não ataca
+	- Definir comportamento (Perseguir): A invocação vai até um quadrado adjacente ao alvo selecionado (ou tenta ir, se o quadrado planejado não estiver ao alcance do deslocamento). A invocação não ataca
 	- Definir comportamento (Atacar): A invocação ataca os alvos que estiverem em seu alcance, se não houverem alvos, ela não faz nada.
 	- Definir comportamento (Defender): A invocação vai até um quadrado adjacente ao seu, ou o mais próximo possível. A invocação não ataca
 #### Invocações:
@@ -98,6 +98,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Descrição: Uma invocação enorme que ocupa 7,5x7,5m (5x5 Quadrados), um gigante que ataca numa área de 4,5x4,5m (3x3 Quadrados), podendo acidentalmente acertar aliados
 #### Poderes de Subclasse:
 <<<<<<< main
+<<<<<<< main
 - Perseguir aprimorado (pré-requisito: 10o nível de invocador): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
 - Defender aprimorado: (pré-requisito 6o nível de invocador): Permite uma invocação com o comportamento defender de atacar os oponentes em seu alcance
 - Familiar Físico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
@@ -109,25 +110,41 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 
 =======
 
+=======
+
+>>>>>>> origin/main
 - Familiar Físico:
 	- Básico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
 	- Intermediário: permite  invocar um segundo familiar físico
-	- Mestre: permite invocar um terceiro familiar físico.
+	- Perito: permite invocar um terceiro familiar físico.
 - Incorporar invocação:
 	- Básico: Escolha uma invocação ou familiar para ser seu receptáculo, é possível ativar um pequeno bônus com uma ação padrão com duração cena baseado na invocação escolhida, com custo de 2 PE + custo em PE da invocação. Ao ser acertado o bônus é perdido, mas pode ser reativado apenas com o custo de 2 PE. A invocação escolhida só pode ser trocada ao aprimorar este poder
 	- Intermediário: O bônus recebido se torna maior, o invocador recebe metade dos PV da invocação como PV temporários, o bônus só é removido ao perder todos esses PV. O custo para ativação aumenta para 5 PE + custo em PE da invocação.
-	- Mestre: O invocador se torna a invocação, ganhando todos os seus PV como PV temporários, o invocador ganha uma habilidade da invocação, além de um bônus ainda maior.
-- Necromancia: 
+	- Perito: O invocador se torna a invocação, ganhando todos os seus PV como PV temporários, o invocador ganha uma habilidade da invocação, além de um bônus ainda maior.
+- Roubo de Energia Vital: 
 	- Básico: Ao matar uma criatura, o invocador recebe metade dos PE equivalentes a uma invocação de seu mesmo nível, a critério do mestre (por padrão: um humano comum = 5 PE, com esse poder básico, o invocador recebe 2 PE (5/2 arredondado para baixo))
 	- Intermediário: Os PE recebidos são o valor total da criatura, além disso, criaturas mortas por suas invocações também contam.
-	- Mestre: Qualquer criatura morta num raio de 15m (10 quadrados) conta para o ganho de PE (criaturas mortas a um alcance maior, desde que sejam mortas pelo invocador ou suas invocações, também contam).
+	- Perito: Qualquer criatura morta num raio de 15m (10 quadrados) conta para o ganho de PE (criaturas mortas a um alcance maior, desde que sejam mortas pelo invocador ou suas invocações, também contam).
 - Controle aprimorado:
+<<<<<<< main
 	- Básico: Permite definir o controle como "Defender Aprimorado", permite uma invocação com o comportamento "Defender" de atacar os oponentes em seu alcance.
 	- Intermediário: Permite definir o controle como" "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
 	- Mestre: Permite definir o controle como "Controle Complexo", permitindo controlar a invocação livremente nos próximos turnos, semelhante a um familiar.
 >>>>>>> origin/main
+=======
+	- Básico: Permite definir o controle como "Defender Aprimorado", permite uma invocação com o comportamento "Defender" de atacar os oponentes em seu alcance.
+	- Intermediário: Permite definir o controle como" "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
+	- Perito: Permite definir o controle como "Controle Complexo", permitindo controlar a invocação livremente nos próximos turnos, semelhante a um familiar.
+>>>>>>> origin/main
 ### Guerreiro Arcano
 - Arsenal mágico: Capazes de utilizarem armas mágicas
+<<<<<<< main
 
 #### Poderes de Subclasse: 
-- Contra-mágica aprimorada
+- Contra-mágica aprimorada=======
+
+- Poder de Guerreiro
+	- Básico: Escolha um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, aprimorar este poder é considerado como aprimorar o poder escolhido. Com esse patamar, você consegue o patamar básico do poder escolhido. Não é possível mudar o poder escolhido.
+	- Intermediário: patamar intermediário do poder escolhido.
+	- Perito: patamar perito do poder escolhido
+>>>>>>> origin/main

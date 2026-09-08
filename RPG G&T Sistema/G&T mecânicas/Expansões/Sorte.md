@@ -6,10 +6,14 @@ Seu cálculo é:
 - Para não ter que fazer este cálculo satânico, utilize a [[Planilha]]
 Para aqueles que preferem não usar um cálculo tão complexo, pode utilizar o cálculo simplificado:
 <<<<<<< main
+<<<<<<< main
 - (2 - (Maior atributo - Menor atributo)) × Patamar
 A mecânica de sorte pode ser ignorada também (mas não faça isso, ela é muito mais legal!), ou então ser atribuída de outra forma, seja criativo!
 =======
 - (2 - (Maior atributo - Menor atributo)) × Patamar <= Atualmente isto está extremamente quebrado, lowkey acho que é impossível simplificar o cálculo acima
+=======
+- (2 - (Maior atributo - Menor atributo)) × Patamar <= Atualmente isto está extremamente quebrado, lowkey acho que é impossível simplificar o cálculo acima
+>>>>>>> origin/main
 A mecânica de sorte pode ser ignorada também (mas não faça isso, ela é muito legal!), ou então ser atribuída de outra forma, seja criativo!
 >>>>>>> origin/main
 
