@@ -1,5 +1,14 @@
 Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
 
+### Habilidades de Classe:
+- Somam inteligência no dano de magias
+
+### Poderes Gerais de Classe:
+- Magia do Coração:
+	- Básico: sua fonte de poder mágico deixa de ser seu conhecimento arcano e se torna sua própria convicção e perseverança. O atributo chave para magias muda de Inteligência para Carisma, além disso, se tiver um aliado em um diamante de 4,5m (3 quadrados) de você, você recebe um bônus de +1 CD em suas magias
+- Magia Milenar
+	- Básico: o estudo de tradições, costumes e práticas antigas também é eficaz na conjuração de magias. O atributo chave para magias muda de Inteligência para Sabedoria, além disso, se estiver utilizando um foco recebe um bônus de +1 CD em suas magias
+
 ## Subclasses:
 ### Feiticeiro:
 - Capazes de fazer magias por dom natural ou utilizando um foco mágico
@@ -88,6 +97,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Deslocamento: 15m (10 Quadrados)
 	- Descrição: Uma invocação enorme que ocupa 7,5x7,5m (5x5 Quadrados), um gigante que ataca numa área de 4,5x4,5m (3x3 Quadrados), podendo acidentalmente acertar aliados
 #### Poderes de Subclasse:
+<<<<<<< main
 - Perseguir aprimorado (pré-requisito: 10o nível de invocador): Permite uma invocação com o comportamento perseguir de atacar os oponentes em seu alcance
 - Defender aprimorado: (pré-requisito 6o nível de invocador): Permite uma invocação com o comportamento defender de atacar os oponentes em seu alcance
 - Familiar Físico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
@@ -97,6 +107,25 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 - Necromancia: Ao matar uma criatura, o invocador recebe os PE equivalentes a uma invocação de seu mesmo nível, a critério do mestre (por padrão: um humano comum = 5 PE)
 - Aura da morte (pré-requisito: 10o nível de invocador, Necromancia): Não apenas as criaturas mortas pelo invocar são consumidas, quaisquer criaturas mortas num raio de 15m (um alcance de 10 quadrados, quando em batalha) tem os PE absorvidos.
 
+=======
+
+- Familiar Físico:
+	- Básico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
+	- Intermediário: permite  invocar um segundo familiar físico
+	- Mestre: permite invocar um terceiro familiar físico.
+- Incorporar invocação:
+	- Básico: Escolha uma invocação ou familiar para ser seu receptáculo, é possível ativar um pequeno bônus com uma ação padrão com duração cena baseado na invocação escolhida, com custo de 2 PE + custo em PE da invocação. Ao ser acertado o bônus é perdido, mas pode ser reativado apenas com o custo de 2 PE. A invocação escolhida só pode ser trocada ao aprimorar este poder
+	- Intermediário: O bônus recebido se torna maior, o invocador recebe metade dos PV da invocação como PV temporários, o bônus só é removido ao perder todos esses PV. O custo para ativação aumenta para 5 PE + custo em PE da invocação.
+	- Mestre: O invocador se torna a invocação, ganhando todos os seus PV como PV temporários, o invocador ganha uma habilidade da invocação, além de um bônus ainda maior.
+- Necromancia: 
+	- Básico: Ao matar uma criatura, o invocador recebe metade dos PE equivalentes a uma invocação de seu mesmo nível, a critério do mestre (por padrão: um humano comum = 5 PE, com esse poder básico, o invocador recebe 2 PE (5/2 arredondado para baixo))
+	- Intermediário: Os PE recebidos são o valor total da criatura, além disso, criaturas mortas por suas invocações também contam.
+	- Mestre: Qualquer criatura morta num raio de 15m (10 quadrados) conta para o ganho de PE (criaturas mortas a um alcance maior, desde que sejam mortas pelo invocador ou suas invocações, também contam).
+- Controle aprimorado:
+	- Básico: Permite definir o controle como "Defender Aprimorado", permite uma invocação com o comportamento "Defender" de atacar os oponentes em seu alcance.
+	- Intermediário: Permite definir o controle como" "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
+	- Mestre: Permite definir o controle como "Controle Complexo", permitindo controlar a invocação livremente nos próximos turnos, semelhante a um familiar.
+>>>>>>> origin/main
 ### Guerreiro Arcano
 - Arsenal mágico: Capazes de utilizarem armas mágicas
 

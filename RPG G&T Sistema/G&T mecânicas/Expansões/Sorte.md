@@ -2,11 +2,16 @@ Tags: #expansão #atributos
 
 A sorte é um atributo auxiliar influenciado pelos seus outros atributos, que permite você usar um dado extra ao rolar qualquer perícia.
 Seu cálculo é:
-- ((9 - Desvio padrão dos atributos × 5) × Média dos atributos/3) arredondado para baixo
+- (3 × Média dos atributos - 2 × Desvio padrão dos atributos) arredondado 
 - Para não ter que fazer este cálculo satânico, utilize a [[Planilha]]
 Para aqueles que preferem não usar um cálculo tão complexo, pode utilizar o cálculo simplificado:
+<<<<<<< main
 - (2 - (Maior atributo - Menor atributo)) × Patamar
 A mecânica de sorte pode ser ignorada também (mas não faça isso, ela é muito mais legal!), ou então ser atribuída de outra forma, seja criativo!
+=======
+- (2 - (Maior atributo - Menor atributo)) × Patamar <= Atualmente isto está extremamente quebrado, lowkey acho que é impossível simplificar o cálculo acima
+A mecânica de sorte pode ser ignorada também (mas não faça isso, ela é muito legal!), ou então ser atribuída de outra forma, seja criativo!
+>>>>>>> origin/main
 
 ## Rolagem dos dados:
 Para rolar os dados utilizando a mecânica de sorte, use a tabela a seguir para saber qual dado auxiliar usar:
@@ -15,11 +20,9 @@ Sorte 1 = D2 (pode usar uma moeda)
 Sorte 2 = D3
 Sorte 3 = D4
 Sorte 4 = D5
-Sorte 5, 6 = D6
-Sorte 7, 8 = D8
-Sorte 9 = D10
+Sorte 5 = D6
 
-Matematicamente, o máximo de sorte é 9
+O máximo de sorte é 5 e mínimo -5
 
 Por padrão, você rola 1D20 para os resultados de [[Perícias]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado é:
 - Valor do D20 + (Valor do dado auxiliar - 1) 

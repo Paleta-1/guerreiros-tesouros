@@ -5,7 +5,7 @@ Características:
 - Contatos: para receber informações, recebe +2 no teste de carisma
 ## Subclasses:
 ### Ladino:
-Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade
+Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade.
 Perícias Treinadas:
 - Ladinagem
 Proficiências: 
@@ -15,15 +15,24 @@ Habilidades:
 - Pode utilizar destreza para
 
 #### Poderes de Subclasse:
-- Passos leves: se estiver concentrado, consegue caminhar sem fazer nenhum barulho.
-- Pungista: pode roubar algo que está nas mãos de alguém, ou sob atenção de alguém sem penalidade no teste de furtividade. Isso não impede que o sumiço do objeto não seja notado depois.
+- Sorrateiro:
+	- Básico: seus passos se tornam leves, pode caminhar livremente sem fazer nenhum barulho, desde que não esteja usando armadura pesada.
+	- Intermediário: além dos benefícios do nível básico, pode roubar algo que está nas mãos, ou sob atenção de alguém, sem penalidade no teste de furtividade. Isso não impede que o sumiço do objeto não seja notado depois.
+- Truque de Mãos:
+	- Básico: pode fazer um teste de ladinagem para roubar um item do inventário de outro personagem durante a batalha, porém não pode roubar itens vestidos ou nas mãos do personagem.
+	- Intermediário: Também pode roubar itens vestidos
+	- Mestre: (Requisito: 2 de força) Também pode roubar itens nas mãos do outro personagem, necessitando um teste de ladinagem contra um teste de força.
+- Evasão:
+	- Básico: recebe +2 em esquiva
+	- Intermediário: recebe +2 em esquiva para um bônus total de +4, se um teste de resistência requer reflexos para resistência parcial, ter sucesso no teste conta como resistência total
+	- Mestre: recebe +2 em esquiva para um bônus total de +6
 - Flanqueamento Aprimorado: Consegue o bônus de flanqueamento quando estiver nas laterais do oponente, o bônus de flanqueamento por estar nas costas aumenta para +5
 - Apunhalador pelas costas: (Requisito: Flanqueamento Aprimorado) Causa 2d6 de dano extra se conseguir atacar um inimigo desprevenido por trás (desprevenido é diferente de flanqueado, ver [[Combate]]).
 - Evasão: recebe +2 em esquiva (este poder pode ser escolhido mais de uma vez)
 - Reflexos Aguçados: (Requisito: 10o nível de Ladino) Num teste de resistência em que reflexos é parcial, reflexos torna-se resistência total
 - Desarmador: Recebe um bônus de +2 em investigação para encontrar armadilhas, e rola 1d8 de vantagem para testes de ladinagem para desarmar armadilhas
-- Truque Mágico: Escolha uma magia das escolas de Encantamento ou Ilusão para aprender
-- Desarmar Aprimorado: (Requisito: 6o nível de Ladino) Requer um teste de ladinagem contra um teste de força ou reflexos do oponente, se tiver sucesso, você toma a arma ou item que o alvo tiver nas mãos, se tiver dois itens em mãos, você escolhe qual roubar, se não tiver nada em mãos, você pode escolher um item que o alvo estiver vestindo ou em seu inventário.
+- Truque Mágico (Poder Inato): Escolha duas magia das escolas de Encantamento ou Ilusão para aprender
+- Desarmar Aprimorado: (Requisito: 6o nível de Ladino, força 1) Requer um teste de ladinagem contra um teste de força ou reflexos do oponente, se tiver sucesso, você toma a arma ou item que o alvo tiver nas mãos, se tiver dois itens em mãos, você escolhe qual roubar, se não tiver nada em mãos, você pode escolher um item que o alvo estiver vestindo ou em seu inventário.
 - Sentidos Aguçados: Você não pode ser pego desprevinido
 - Ohos nas Costas: (Requisito: Sentidos Aguçados, 8o nível de Ladino) Inimigos não ganham bônus de flanqueamento contra você
 ## Bardo:
