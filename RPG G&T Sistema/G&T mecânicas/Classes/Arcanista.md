@@ -46,6 +46,6 @@ Habilidades de Subclasse
 - Arsenal mágico: Capazes de utilizarem armas mágicas
 
 - Poder de Guerreiro
-	- Básico: Escolhe um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, esse poder será considerado como se você tivesse ele.
-	- Intermediário: forma intermediária do poder escolhido
-	- Perito: forma perita 
+	- Básico: Escolha um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, aprimorar este poder é considerado como aprimorar o poder escolhido. Com esse patamar, você consegue o patamar básico do poder escolhido. Não é possível mudar o poder escolhido.
+	- Intermediário: patamar intermediário do poder escolhido.
+	- Perito: patamar perito do poder escolhido

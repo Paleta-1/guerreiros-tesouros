@@ -37,6 +37,10 @@ Perícias Treinadas: Briga e Pontaria
 - Proficiência em armas de longa distância (municiadas): arcos, armas de fogo
 
 - **Poderes de Subclasse:
-	- Mirar arma: Gasta um turno para mirar sua arma, aumentando o teste de ataque e a perfuração em +5
-	- Atirador de elite: Pode municiar e atirar uma arma com uma única ação padrão (Requisito: 10o nível de guarda)
-	- Proficiência em Armas de Alcance enorme: (Requisito: 6o nível de guarda)
+- Mirar arma: Gasta um turno para mirar sua arma, aumentando o teste de ataque e a perfuração em +5
+- Atirador de elite: Pode municiar e atirar uma arma com uma única ação padrão (Requisito: 10o nível de guarda)
+- Proficiência em Armas de Alcance enorme: (Requisito: 6o nível de guarda)
+- Marca do Atirador:
+	- Básico: Gastando 2 PE, com uma ação padrão, você pode marcar um inimigo, você ganha +5 de bônus no teste de ataque e 1 dado extra de dano contra aquele inimigo. Você só pode ter 1 inimigo marcado por vez
+	- Intermediário: Pode marcar um inimigo com uma ação livre, mas isso custo 2PE adicional, para um total de 4 PE.
+	- Perito: Sua margem de ameaça diminui em 2 para o inimigo marcado e seu multiplicador de crítico aumenta em 1. Você pode marcar mais de um inimigo
