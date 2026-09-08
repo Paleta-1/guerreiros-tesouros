@@ -44,3 +44,8 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 ### Guerreiro Arcano
 Habilidades de Subclasse
 - Arsenal mágico: Capazes de utilizarem armas mágicas
+
+- Poder de Guerreiro
+	- Básico: Escolhe um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, esse poder será considerado como se você tivesse ele.
+	- Intermediário: forma intermediária do poder escolhido
+	- Perito: forma perita 
