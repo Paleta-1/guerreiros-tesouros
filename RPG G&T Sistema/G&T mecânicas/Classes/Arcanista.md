@@ -21,7 +21,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Controle complexo: Comanda especificamente o movimento e ataque da invocação, este é o controle padrão.
 	- Definir comportamento (Perseguir): A invocação vai até um quadrado adjacente ao alvo selecionado (ou tenta ir, se o quadrado planejado não estiver ao alcance do deslocamento). A invocação não ataca
 	- Definir comportamento (Atacar): A invocação ataca os alvos que estiverem em seu alcance, se não houverem alvos, ela não faz nada.
-	- Definir comportamento (Defender): A invocação vai até um quadrado adjacente ao seu, ou o mais próximo possível. A invocação não ataca
+	- Definir comportamento (Defender): A invocação vai até um quadrado adjacente ao seu, ou o mais próximo possível. A invocação não ataca.
 #### Invocações:
 - Invocação Enxame:
 	- Custo de PE: 5
