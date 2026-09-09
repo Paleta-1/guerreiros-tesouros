@@ -13,15 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Planilha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Combate"
+              "title": "Planilha"
             }
-<<<<<<< main
-=======
           },
           {
             "id": "5bde95de953c7cbe",
@@ -29,43 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Poderes/Familiares e Invocações.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Guerreiro"
+              "title": "Familiares e Invocações"
             }
-          },
-          {
-            "id": "93fd2a6a4ac72dea",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-<<<<<<< main
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
-=======
-                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Invocações e Familiares.md",
->>>>>>> origin/main
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-<<<<<<< main
-              "title": "Astuto"
-=======
-              "title": "Invocações e Familiares"
->>>>>>> origin/main
-            }
->>>>>>> origin/main
           }
-<<<<<<< main
-        ]
-=======
         ],
         "currentTab": 1
->>>>>>> origin/main
       }
     ],
     "direction": "vertical"
@@ -243,147 +214,54 @@
       "obsidian-git:Open Git source control": false
     }
   },
-<<<<<<< main
-  "active": "50783a62d04a9e40",
-=======
   "active": "5bde95de953c7cbe",
->>>>>>> origin/main
   "lastOpenFiles": [
-<<<<<<< main
-<<<<<<< main
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
-    "Pasted image 20260819002458.png",
-    "Pasted image 20260818235804.png",
-    "Pasted image 20260818235543.png",
-    "Pasted image 20260818235152.png",
-    "Pasted image 20260818232713.png",
-    "Pasted image 20260814192043.png",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
-    "Sem título.base",
-    "Pasted image 20260819002230.png",
-    "Pasted image 20260819002242.png",
-    "Pasted image 20260819002240.png",
-    "Pasted image 20260818231449.png",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
-    "RPG G&T Sistema/G&T mecânicas/Planilha.md",
-=======
-=======
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
->>>>>>> origin/main
-    "RPG G&T Sistema/G&T mecânicas/Classes/Arcanista.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Esquiva.md",
->>>>>>> origin/main
+    "RPG G&T Sistema/G&T mecânicas/Poderes/Familiares e Invocações.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
-    "Sem título 1.base",
-    "Sem título.canvas",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
-<<<<<<< main
-<<<<<<< main
-=======
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Invocações e Familiares.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Estamina.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Poderes.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-=======
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
-    "RPG G&T Sistema/G&T mecânicas/Planilha.md",
->>>>>>> origin/main
-    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
->>>>>>> origin/main
+    "RPG G&T Sistema/G&T mecânicas/Poderes",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
-<<<<<<< main
-<<<<<<< main
-    "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
-=======
+    "RPG G&T Sistema/G&T mecânicas/Classes/Arcanista.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Armaduras.md",
+    "Sem título.canvas",
+    "Sem título.base",
+    "Sem título 1.base",
+    "Anexos/fe9014d6965b75df737db4fc35d6a225.jpg",
+    "Anexos/Representação - martelo de guerra.png",
+    "Anexos/Representação - manopla.png",
+    "Anexos/Representação - machado de guerra.png",
+    "Anexos/Representação - katana.png",
+    "Anexos/Representação - espada curta.png",
+    "Anexos/Representação - cimitarra.png",
+    "Anexos/Representação - chicote.jpg",
+    "Anexos/Representação - bastao.png",
+    "Anexos/Representação - adaga.png",
+    "Anexos",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
+    "RPG G&T Sistema/G&T mecânicas/Planilha.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Armas/Adaga.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Invocações e Familiares.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Estamina.md",
->>>>>>> origin/main
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
-<<<<<<< main
-=======
->>>>>>> origin/main
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
-<<<<<<< main
-    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Sem título",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
-=======
-=======
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
->>>>>>> origin/main
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
-<<<<<<< main
-    "RPG G&T Sistema/G&T mecânicas/Armas/Adaga.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Sabre.md",
-    "RPG G&T Sistema/G&T mecânicas/Planilha.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Chicote.md",
->>>>>>> origin/main
-    "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
-<<<<<<< main
-=======
-    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
-=======
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Poderes.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
-    "RPG G&T Sistema/G&T mecânicas/Anexos/Diamante - range.png",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Esquiva.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Sabre.md",
->>>>>>> origin/main
-    "Sem título.base",
->>>>>>> origin/main
     "Sem título 2.base",
-<<<<<<< main
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base",
-    "RPG G&T Sistema/G&T mecânicas/Anexos",
-    "RPG G&T Sistema/G&T mecânicas/Raças"
-=======
-    "Sem título 1.base",
-    "Sem título.canvas",
-    "G&T cópia/Anexos/fa26b367d6949b92c0373c8eff59b7c0.jpg",
-    "G&T cópia/Anexos/Representação - maça de ferro.jpg",
-    "G&T cópia/Anexos/Representação - martelo de guerra.png",
-    "G&T cópia/Anexos/Representação - manopla.png",
-    "G&T cópia/Anexos/Representação - machado de guerra.png",
-    "G&T cópia/Anexos/Representação - katana.png",
-    "G&T cópia/Anexos/Representação - florete.jpg",
-    "G&T cópia/Anexos/Representação - espada curta.png",
-    "G&T cópia/Anexos/Representação - cimitarra.png",
     "G&T cópia/Anexos",
     "G&T cópia/Classes/Arcanista.html",
     "G&T cópia/Classes",
     "G&T cópia/Armas/Sabre.html",
-    "G&T cópia/Armas/Montante.html",
-    "G&T cópia/Armas/Martelo de guerra.html",
-    "G&T cópia/Armas/Manopla.html"
->>>>>>> origin/main
+    "G&T cópia/Armas/Montante.html"
   ]
 }
