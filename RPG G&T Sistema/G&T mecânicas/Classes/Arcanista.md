@@ -31,12 +31,10 @@ Ações de controle:
 - Definir comportamento (Defender): A invocação vai até um quadrado adjacente ao seu, ou o mais próximo possível. A invocação não ataca.
 Um invocador começa com 3 espaços para invocações, ou seja, pode invocar até 3 invocações que gastam 1 espaço. Conforme sobe de nível, recebe mais espaços para invocações:
 - 5º nível: 4 espaços
-- 9º nível: 5
-- 13º nível: 6
-- 17º nível: 8
-- 20º nível: 10
-#### Invocações:
-
+- 9º nível: 5 espaços
+- 13º nível: 6 espaços
+- 17º nível: 8 espaços
+- 19º nível: 10 espaços
 #### Poderes de Subclasse:
 - Familiar Físico:
 	- Básico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.

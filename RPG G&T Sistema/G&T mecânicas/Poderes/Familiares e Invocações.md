@@ -12,3 +12,7 @@ Para lidar com essas questões mecanimente use as seguintes regras:
 
 ### Familiares Arcanos
 Familiares arcanos são seres magicos, que surgem de [[Itens de Invocação]]. Eles só podem ser usados por Invocadores com o poder "Familiar Físico". No entanto, se você for um meste bonzinho, pode permitir os jogadores que não tem esse poder de utilizá-los como um familiar simples.
+
+
+
+#### Aprimoramentos de Invocações:
