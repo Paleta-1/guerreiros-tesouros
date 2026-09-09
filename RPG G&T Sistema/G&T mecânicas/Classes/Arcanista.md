@@ -13,6 +13,10 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 ### Feiticeiro:
 - Os mais proficientes em uso de magia, podem conjurar sem nenhum foco mágico e tem a capacidade de usar aprimoramentos em sua magias
 ### Invocador
+O Invocador é uma classe arcanista focada em controle de invocações. Para as regras de como invocar e controlar invocações verifique [[Familiares e Invocações]]
+Todo invocador começa com:
+- 1 magia de 1º círculo de sua escolha
+- Invocação padrão 
 - Capazes de controlar familiares arcanos para fazer tarefas e enfrentar inimigos
 - Invocadores possuem 2 ações exclusivas: invocar, controlar invocação; ambas consideradas ações padrão.
 - Invocar: Chama uma Invocação para te auxiliar (ela desaparece após a cena)
