@@ -25,9 +25,9 @@ Perícias Treinadas: Briga e Pontaria
 
 - **Poderes de Subclasse:**
 Táticas Ofensivas:
-- Básico: pode usar a ação “Mirar no ponto fraco”, com uma ação padrão, gastando 2 PE, você rola um ataque que obrigatoriamente será um crítico, mas você sofre uma penalidade de -5 no teste de ataque. Se o dado rolar um crítico natural, os multiplicadores não são somados.
-- Intermediário: para armas de acuidade, sua margem de ameaça diminui em 2 e causa 1 dado de dano a mais.
-- Perito: pode usar a ação “Encadeiamento”, com uma ação padrão, gastando 3 PE para cada golpe, você pode atacar um inimigo quantas vezes conseguir, parando apenas quando acabar seus PE ou quando errar. A cada ataque adicional recebe uma penalidade de -3 no teste de ataque (1o ataque = 0, 2o ataque = -3, 3o ataque = -6, e assim por diante).
+- Básico: “Mirar no ponto fraco” - com uma ação padrão, gastando 2 PE, você rola um ataque que obrigatoriamente será um crítico, mas você sofre uma penalidade de -5 no teste de ataque. Se o dado rolar um crítico natural, os multiplicadores não são somados.
+- Intermediário: para armas de acuidade, sua margem de ameaça diminui em 1 e causa 1 dado de dano a mais quando o acerto é crítico.
+- Perito: “Encadeiamento” - com uma ação padrão, gastando 3 PE para cada golpe, você pode atacar um inimigo quantas vezes conseguir, parando apenas quando acabar seus PE ou quando errar. A cada ataque adicional recebe uma penalidade de -3 no teste de ataque (1o ataque = 0, 2o ataque = -3, 3o ataque = -6, e assim por diante). Pode encadear no máximo 3 ataques, para um total de 4.
 Táticas Defensivas:
 - Básico: ao segurar uma arma de duas mãos, pode usar a ação “Aparar”, gastando 3 PE, como uma reação. rola um teste de reflexos contra um teste de briga do oponente, se tiver sucesso, não recebe o dano
 - Intermediário (Requisito: 3 de força): pode usar a ação “Aparar” com uma arma de uma mão. Ainda que falhe, o dano é reduzido pela metade
@@ -43,7 +43,7 @@ Ataque especial:
 Estilo de Arma e Escudo (poder inato): recebe +2 de defesa quando estiver usando uma arma em uma mão
 Estilo de Duas Mãos (poder inato): causa 1 dado a mais de dano se estiver usando uma arma em duas mãos.
 Estilo de Uma Mão: se estiver usando uma arma em uma mão e a outra livre, recebe +2 no teste de ataque.
-Ambidestria (poder inato): se estiver usando uma arma em cada mão e tiver força suficiente para atingir o requisito individual de força de cada uma +2, pode atacar duas vezes por rodada, uma com cada arma, perdendo -3 em cada teste de ataque.
+Ambidestria (poder inato): Requer Força igual ao maior requisito de Força entre as duas armas + 2, se estiver usando uma arma em cada mão, pode atacar duas vezes por rodada, uma com cada arma, perdendo -3 em cada teste de ataque.
 Fintar distância (poder inato, Requisito: 6o nível de esgrimista, 2 de destreza): Você pode atacar 1 quadrado de alcance além do normal (apenas para ataques que não causam dano em área), se usar essa distância extra, recebe um bônus de +2 no teste de ataque.
 ### Berserker:
 - Proficiência em armas de impacto: maças, porretes
