@@ -21,7 +21,7 @@ Perícias Treinadas: Briga e Pontaria
 ## Subclasses:
 ### Esgrimista:
 - Proficiência em armas de corte e perfuração: espadas, lanças, alabardas
-- Somam destreza em seus bônus de ataque
+- Podem somar destreza em seus bônus de dano contra
 
 - **Poderes de Subclasse:**
 Táticas Ofensivas:
@@ -65,6 +65,10 @@ Investida:
 - Básico: Gastando 1 PE, aumenta seu deslocamento em +6m (4 quadrados)
 - Intermediário: Gastando 3 PE pode fazer um ataque de investida, gastando sua ação padrão e de movimento, você avança até um inimigo e golpeia ele, ganhando um bônus de 2 dados de dano e +2 no teste de ataque. Isso não é excludente com o aumentar o deslocamento.
 - Perito: Gastando +5 PE para um total de 8 PE, quanto maior a distância percorrida, maior o dano extra recebido, sendo 1 dado extra para cada 3m (2 quadrados). Além disso você pode aumentar seu deslocamento para até o dobro do seu deslocamento base, custando 1 PE para cada 6m (quadrados) a mais.
+Estilo de Arma e Escudo (poder inato): recebe +2 de defesa quando estiver usando uma arma em uma mão
+Estilo de Duas Mãos (poder inato): causa 1 dado a mais de dano se estiver usando uma arma em duas mãos.
+Estilo de Uma Mão: se estiver usando uma arma em uma mão e a outra livre, recebe +2 no teste de ataque.
+Ambidestria (poder inato): se estiver usando uma arma em cada mão e tiver força suficiente para atingir o requisito individual de força de cada uma +2, pode atacar duas vezes por rodada, uma com cada arma, perdendo -3 em cada teste de ataque.
 
 ### Guarda
 - Proficiência em armas de longa distância (municiadas): arcos, armas de fogo
