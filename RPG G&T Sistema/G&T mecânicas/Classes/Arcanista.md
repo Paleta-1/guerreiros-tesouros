@@ -8,6 +8,7 @@ Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas o
 	- Básico: sua fonte de poder mágico deixa de ser seu conhecimento arcano e se torna sua própria convicção e perseverança. O atributo chave para magias muda de Inteligência para Carisma, além disso, se tiver um aliado em um diamante de 4,5m (3 quadrados) de você, você recebe um bônus de +1 CD em suas magias
 - Magia Milenar
 	- Básico: o estudo de tradições, costumes e práticas antigas também é eficaz na conjuração de magias. O atributo chave para magias muda de Inteligência para Sabedoria, além disso, se estiver utilizando um foco recebe um bônus de +1 CD em suas magias
+- Cultivo de mana (poder inato): recebe +1 PE por nível. Esse poder pode ser escolhido mais de uma vez.
 
 ## Subclasses:
 ### Feiticeiro:
@@ -41,10 +42,10 @@ Suas invocações também recebem um bônus de vida dependente do seu nível:
 - 15º nível: +20 PV
 - 20º nível: +30 PV
 #### Poderes de Subclasse:
-- Familiar Físico:
-	- Básico: Você pode ter um familiar permanente que irá te acompanhar até fora das batalhas. Para invocá-lo você precisa de um item de invocação, que pode ser adquirido como espólios, comprado ou fazendo um ritual para converter uma criatura em seu familiar, além de gastar a quantidade de PE específica do familiar. Um familiar físico pode ser controlado com controle complexo livremente, ou seja, não gasta sua ação padrão. Se o PV do familiar for reduzido para abaixo de 0, ele morre, e seu item de invocação se torna inativo, necessitando um ritual de reparação.
-	- Intermediário: permite  invocar um segundo familiar físico
-	- Perito: permite invocar um terceiro familiar físico.
+- Familiar Arcano:
+	- Básico: permite que você tenha 1 familiar arcano ativo (para regras de invocação, verifique [[Familiares e Invocações]]).
+	- Intermediário: permite que você tenha 2 familiares arcano ativo.
+	- Perito: permite que você tenha 3 familiares arcano ativo.
 - Incorporar invocação:
 	- Básico: Escolha uma invocação ou familiar para ser seu receptáculo, é possível ativar um pequeno bônus com uma ação padrão com duração cena baseado na invocação escolhida, com custo de 2 PE + custo em PE da invocação. Ao ser acertado o bônus é perdido, mas pode ser reativado apenas com o custo de 2 PE. A invocação escolhida só pode ser trocada ao aprimorar este poder
 	- Intermediário: O bônus recebido se torna maior, o invocador recebe metade dos PV da invocação como PV temporários, o bônus só é removido ao perder todos esses PV. O custo para ativação aumenta para 5 PE + custo em PE da invocação.
@@ -55,31 +56,33 @@ Suas invocações também recebem um bônus de vida dependente do seu nível:
 	- Perito: Quaisquer criaturas mortas num diamante de 15m (10 quadrados), contam para o ganho de PE, porém recuperam apenas 1/4 do PE (arrendodado para baixo) se não forem mortas pelo invocador ou suas invocações.
 - Controle aprimorado:
 	- Básico: Permite definir o controle como "Defender Aprimorado", permite uma invocação com o comportamento "Defender" de atacar os oponentes em seu alcance.
-	- Intermediário: Permite definir o controle como" "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
-	- Mestre: Permite o invocador ecolher uma invocação ativa para possuir "Controle Complexo" sem uso de ação padrão. É possível mudar a invocação com uma ação padrão. Se a invocação com esse controle morrer, é permitido escolher outra livremente
-- Invocação Aprimorada:
+	- Intermediário: Permite definir o controle como "Perseguir Aprimorado", permite uma invocação com o comportamento "Perseguir" de atacar os oponentes em seu alcance.
+	- Perito: Permite o invocador ecolher uma invocação ativa para possuir "Controle Complexo" sem uso de ação padrão. É possível mudar a invocação com uma ação padrão. Se a invocação com esse controle morrer, é permitido escolher outra livremente
+- Invocação Melhorada:
 	- Básico: Suas invocações ganham +1 em testes de ataque e +1 em defesa.
 	- Intermediário: +10 PV adicionais (acumula com escala) e +1 em testes de resistência.
 	- Perito: +1 dado de dano adicional em todas as invocações. Ao serem destruídas, explodem causando 1d6 de dano mágico em área adjacente.
 - Conversão:
-	- Básico: Em batalhas, Gastando 3 PE, com uma ação padrão e fazendo um teste de arcanismo contra arcanismo ou vontade ou misticismo do invocador oponente, pode tentar transformar uma das invocações ou familiares físicos dele em sua. Invocações ainda contarão para limite de espaços. Famíliares físicos retornarão a obedecer aquele que possui seu item de invocação no fim da cena. Se falhar, os PE são gastos mesmo assim.
+	- Básico: Em batalhas, Gastando 3 PE, com uma ação padrão e fazendo um teste de arcanismo contra arcanismo ou vontade ou misticismo do invocador oponente, pode tentar transformar uma das invocações ou familiares físicos dele em sua. A invocação roubada segue suas regras normais de controle: você precisa gastar ação padrão para controlá-la, a menos que tenha Controle Aprimorado. Invocações ainda contarão para limite de espaços e se dissiparão normalmente ao fim da cena. Famíliares físicos retornarão a obedecer aquele que possui seu item de invocação no fim da cena. Se falhar, os PE são gastos mesmo assim. 
 	- Intermediário: Gastando 2 PE adicional, para um total de 5 PE, pode fazer esse teste com quaisquer arcanistas ou criaturas mágicas, para manipular suas energias mágicas e deixá-los atordoados por 1 turno. Se falhar os PE são gastos mesmo assim.
-	- Perito: Gastando 5 PE adicional, para um total de 8 PE, Pode fazer esse mesmo teste contra quaisquer criaturas, se tiver sucesso, controla as ações dela por 1 turno. Se falhar, os PE são gastos mesmo assim.
+	- Perito: Gastando 5 PE adicional, para um total de 8 PE, Pode fazer esse mesmo teste contra quaisquer criaturas, se tiver sucesso, toma controle dela por 1 turno, porém pode apenas usar a ação Agredir, não pode se movimentar, usar itens, ou lançar magias ou ataques especiais. A criatura controlada pode fazer um teste de vontade contra sua CD para evitar fazer esse ataque forçado. Se falhar, os PE são gastos mesmo assim.
 - Pacto (Poder Inato, requisito: 8º nível de invocador):
-	- Gastando o dobro de PE, pode invocar uma invocação que você não conhece de até 2 níveis acima do seu, porém, ao fim da cena ela se torna hostil e você precisará derrotá-la.
+	- Gastando o dobro de PE, pode invocar uma invocação que você não conhece, com um requisito de nível de até 2 níveis acima do seu nível de Invocador. Porém, ao fim da cena, ela se torna hostil e você precisará derrotá-la. Não é possível dissipar uma invocação criada por meio de pacto.
 - Vínculo Místico (Poder Inato, requisito: Familiar Físico):
-	- Pode ver e ouvir por meio de um familiar arcano.
+	- Gastando 1 PE por cena para manter o vínculo ativo, pode ver e ouvir por meio de um familiar arcano.
 - Invocação Rápida (Poder Inato):
-	- Com um gasto adicional de 5 PE pode invocar e definir o comportamento de uma invocação com uma única ação padrão. 
+	- Com um gasto adicional de 50% do PE (arredondado para cima), pode invocar e definir o comportamento de uma invocação com uma única ação padrão. 
 - Dissipação Controlada (Poder Inato):
-	- Se a invocação ainda estiver com a vida cheia, é possível dissipá-las recuperando os PE gastos (invocações invocadas em grupo deve ser dissipadas todas ao mesmo tempo para isso valer).
+	- Se a invocação ainda estiver com a vida cheia, é possível dissipá-la recuperando os PE gastos.
 ### Guerreiro Arcano
 - Arsenal mágico: Capazes de utilizarem armas mágicas
 
 #### Poderes de Subclasse: 
-- Contra-mágica aprimorada
+
 
 - Poder de Guerreiro
 	- Básico: Escolha um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, aprimorar este poder é considerado como aprimorar o poder escolhido. Com esse patamar, você consegue o patamar básico do poder escolhido. Não é possível mudar o poder escolhido.
 	- Intermediário: patamar intermediário do poder escolhido.
 	- Perito: patamar perito do poder escolhido
+- Contra-mágica aprimorada (Poder inato, requisito: 6o nível de Guerreiro Arcano)
+	- Gastando 3 PE adicional, pode usar contra-mágica como reação.

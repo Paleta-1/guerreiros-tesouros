@@ -6,18 +6,15 @@ Características de classe:
 - possuem proficiência em um tipo de arma (dependente da subclasse)
 - possuem proficiência em armaduras médias 
 - possuem proficiência em escudos pequenos
-- podem atacar duas vezes por turno
+- recebem 1 dado extra de dano
 
 ## Poderes de Classe:
-- Contra-ataque: Ao ser acertado por um ataque de curta distância, pode gastar 3 PE para contra-atacar como reação
-<<<<<<< main
-- Aparar: Pode gastar 2PM para anular um ataque corpo a corpo direcionado a você, fazendo um teste de reflexo com bônus +5 contra a briga de quem está atacando
-- Surto de Ação: Gastando 5PM pode fazer uma ação padrão ou de movimento adicional
-=======
-- Aparar: Pode gastar 2 PE para anular um ataque corpo a corpo direcionado a você, fazendo um teste de reflexo com bônus +5 contra a briga de quem está atacando
-- Surto de Ação: Gastando 5 PE pode fazer uma ação padrão ou de movimento adicional
->>>>>>> origin/main
-- Mestre da Arte: Soma sua inteligência no dano das armas de sua proficiência
+Contra-ataque: Ao ser acertado por um ataque de curta distância, pode gastar 3 PE para contra-atacar como reação
+Surto de Ação (Requisito: 2o nível): 
+	- Básico: gastando 5 PE pode fazer uma ação padrão ou de movimento adicional, uma vez por rodada.
+	- Intermediário: pode usar o surto de ação duas vezes por rodada, porém a segunda vez custa 8 PE
+	- Perito: pode usar o surto de ação três vezes por rodada, porém a terceira custa 11 PE.
+Mestre da Arte: Soma sua inteligência no dano das armas de sua proficiência
 
 Perícias Treinadas: Briga e Pontaria
 
@@ -27,18 +24,48 @@ Perícias Treinadas: Briga e Pontaria
 - Somam destreza em seus bônus de ataque
 
 - **Poderes de Subclasse:**
-	- Mirar no ponto fraco: gastando 2 PE, você pode forçar um crítico, sacrificando -5 em teste de ataque
-	- Grande corte (Requisito: utilizar arma de corte)
-	- Esquiva aprimorada: Ganha +2 em esquiva e em reflexos
+Táticas Ofensivas:
+- Básico: pode usar a ação “Mirar no ponto fraco”, com uma ação padrão, gastando 2 PE, você rola um ataque que obrigatoriamente será um crítico, mas você sofre uma penalidade de -5 no teste de ataque. Se o dado rolar um crítico natural, os multiplicadores não são somados.
+- Intermediário: para armas de acuidade, sua margem de ameaça diminui em 2 e causa 1 dado de dano a mais.
+- Perito: pode usar a ação “Encadeiamento”, com uma ação padrão, gastando 3 PE para cada golpe, você pode atacar um inimigo quantas vezes conseguir, parando apenas quando acabar seus PE ou quando errar. A cada ataque adicional recebe uma penalidade de -3 no teste de ataque (1o ataque = 0, 2o ataque = -3, 3o ataque = -6, e assim por diante).
+Táticas Defensivas:
+- Básico: ao segurar uma arma de duas mãos, pode usar a ação “Aparar”, gastando 3 PE, como uma reação. rola um teste de reflexos contra um teste de briga do oponente, se tiver sucesso, não recebe o dano
+- Intermediário (Requisito: 3 de força): pode usar a ação “Aparar” com uma arma de uma mão. Ainda que falhe, o dano é reduzido pela metade
+- Perito: empunhado qualquer arma, você pode bloquear como se tivesse um escudo pequeno, dando uma chance de 25% de anular um ataque recebido (essa chance não é somada se já estiver usando um escudo, deve se rolar 2 dados separados).
+Táticas de Esquiva:
+- Básico: recebe +1 em esquiva e reflexos
+- Intermediário: Se um ataque acertou por até 1 ponto a mais que sua esquiva (ex: esquiva = 15, teste de briga = 16). Você recebe apenas metade do dano.
+- Perito: Gastando 8 PE, como uma reação, pode desviar completamente de um ataque.
+Ataque especial:
+- Básico: gastando 1 PE, pode adicionar +2 no teste de ataque ou o dano de um ataque corpo a corpo. Nesse nível, você pode gastar até 2 PE, para adicionar novamente o bônus. Não obrigatoriamente os bônus precisam ser os mesmos, com 2 PE você pode escolher: 2 vezes ataque ganhando +4 no teste de ataque, 1 vez ataque e 1 vez, recebendo +2 em ataque e +2 em dano, ou 2 vezes dano, ganhando +4 de dano.
+- Intermediário: gastando 3 PE, pode adicionar amplitude no seu golpe, acertando todos os quadrados em seu alcance, mesmo aqueles que tem aliados. Ele contará como um ataque em área. Isso não é excludente com adicionar ataque ou dano. Além disso, o limite de PE que pode ser gasto em adicionar ataque ou dano aumenta para +5 PE.
+- Perito: gastando 5 PE, pode fazer um ataque de mestre, se acertar atordoa o alvo por uma rodada e causa sangramento de 1d6 por 3 rodadas. Isso não é excludente com amplitude e adicionar ataque ou dano. Além disso, o limite de PE que pode ser gasto em adicionar ataque ou dano aumenta para +10 PE.
+Estilo de Arma e Escudo (poder inato): recebe +2 de defesa quando estiver usando uma arma em uma mão
+Estilo de Duas Mãos (poder inato): causa 1 dado a mais de dano se estiver usando uma arma em duas mãos.
+Estilo de Uma Mão: se estiver usando uma arma em uma mão e a outra livre, recebe +2 no teste de ataque.
+Ambidestria (poder inato): se estiver usando uma arma em cada mão e tiver força suficiente para atingir o requisito individual de força de cada uma +2, pode atacar duas vezes por rodada, uma com cada arma, perdendo -3 em cada teste de ataque.
+Fintar distância (poder inato, Requisito: 6o nível de esgrimista, 2 de destreza): Você pode atacar 1 quadrado de alcance além do normal (apenas para ataques que não causam dano em área), se usar essa distância extra, recebe um bônus de +2 no teste de ataque.
 ### Berserker:
 - Proficiência em armas de impacto: maças, porretes
 - Somam força em seus bônus de ataque
 
-- **Poderes de Subclasse:**
-	- Fúria: Gastando 2 PE, você ganha +2 em briga, +2 de dano em ataques corpo. O efeito se mantém ativado até você ser derrubado, ou acalmado de outra forma, ou a cena terminar.
-	- Fura-coco: Gastando 2 PE, o próximo ataque recebe +5 de perfuração
-	- Vitalidade de guerra: Mesmo que seu PV esteja abaixo ou igual a 0, você não fica inconciente 
-	- Marcha: Gastando 1 PE, aumenta seu deslocamento em +6m (4 quadrados)
+#### Poderes de Subclasse:
+Fúria: 
+- Básico: Gastando 2 PE, você ganha +2 em briga, +2 de dano em ataques corpo. O efeito se mantém ativo até você ser derrubado, ou acalmado de outra forma (atordoado, sono, etc.), ou a cena terminar.
+- Intermediário:
+Ataque Brutal: 
+- Básico: Gastando 2 PE, o próximo ataque recebe +5 de perfuração.
+- Intermediário: Gastando +5 PE para um total de 7 PE, o ataque também recebe +1 no multiplicador de crítico (pode utilizar esse poder após acertar o crítico).
+- Perito: Além dos +5 de perfuração com o aprimoramento base, o ataque também deixa o oponente sem ação por 1d4 turnos.
+Vitalidade de guerra: 
+- Básico: mesmo que seu PV esteja abaixo ou igual a 0, você não fica inconsciente.
+- Intermediário: a cada 10 PV de dano que sofre, recebe +2 no teste de ataque. Esse efeito acaba no fim da cena ou ao ser acalmado de outra forma (atordoado, sono, etc.).
+- Perito: também recebe a cada 20 PV de dano que sofre, 1 dado a mais de dano. Esse efeito acaba no fim da cena ou ao ser acalmado de outra forma (atordoado, sono, etc.).
+Investida:
+- Básico: Gastando 1 PE, aumenta seu deslocamento em +6m (4 quadrados)
+- Intermediário: Gastando 3 PE pode fazer um ataque de investida, gastando sua ação padrão e de movimento, você avança até um inimigo e golpeia ele, ganhando um bônus de 2 dados de dano e +2 no teste de ataque. Isso não é excludente com o aumentar o deslocamento.
+- Perito: Gastando +5 PE para um total de 8 PE, quanto maior a distância percorrida, maior o dano extra recebido, sendo 1 dado extra para cada 3m (2 quadrados). Além disso você pode aumentar seu deslocamento para até o dobro do seu deslocamento base, custando 1 PE para cada 6m (quadrados) a mais.
+
 ### Guarda
 - Proficiência em armas de longa distância (municiadas): arcos, armas de fogo
 

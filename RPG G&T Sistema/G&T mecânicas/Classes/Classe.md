@@ -12,6 +12,7 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 	- Guarda
 - [[Arcanista]]
 	- Feiticeiro
+	- Bruxo
 	- Guerreiro arcano
 	- Invocador
 - [[Cavaleiro]]
@@ -21,7 +22,6 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 - [[Lutador]]
 	- Brigão
 	- Monge
-	- Ninja
 - [[Astuto]]
 	- Bardo
 	- Ladino
@@ -29,5 +29,4 @@ Cada classe tem as suas especialidades únicas e um leque de possibilidades pró
 - [[Inventor]]
 	- Mecânico
 	- Alquimista
-	- Construtor
 - [[Miserável]] (Classe Especial)

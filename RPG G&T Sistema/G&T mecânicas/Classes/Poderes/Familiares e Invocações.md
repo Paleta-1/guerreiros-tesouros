@@ -12,18 +12,20 @@ Para lidar com essas questões mecanimente use as seguintes regras:
 
 ### Familiares Arcanos
 Familiares arcanos são seres magicos, que surgem de Itens de Invocação. Eles só podem ser usados por Invocadores com o poder "Familiar Físico". No entanto, se você for um meste bonzinho, pode permitir os jogadores que não tem esse poder de utilizá-los como um familiar simples. A principal diferença entre um familiar simples e arcano, é que um familiar arcano não morre. Quando seu PV cai para 0 ele retorna inativo para seu item de invocação, mas pode ser restaurado com um ritual de reparação.
+Para ativar um familiar arcano, é necessário gastar seu custo em PE. Ao retornar o familiar para seu item, você não recebe os PE de volta.
+Você soma sua inteligência no dano de suas invocações e elas recebem PV adicional conforme seu nível: +5 PV no 5º nível, +10 no 10º, +20 no 15º, +30 no 20º.
 
 ### Lista de Familiares Arcanos:
 Familiar de Combate
-- PV: 20 (+5 por tier de escala)
-- Dano: 1d8 (+1 por tier)
+- PV: 20
+- Dano: 1d8
 - Deslocamento: 7,5m (5 quadrados)
 - Custo de conjuração: 4 PE
 - Habilidades: Age de forma independente em combate. Pode receber comandos simples ("proteja o aliado X", "ataque o inimigo Y"). +2 em testes de ataque.
 - Uso fora de combate: Pode fazer guarda, escoltar NPCs, intimidar com presença.
 - Incorporar: +1 dado de dano em ataques (Básico), +2 ataque (Intermediário), +2 dados de dano + crítico em 19-20 (Perito)
 Familiar Furtivo
-- PV: 10 (+5 por tier)
+- PV: 10
 - Dano: 1d4
 - Deslocamento: 12m (8 quadrados)
 - Custo de conjuração: 3 PE
@@ -31,7 +33,7 @@ Familiar Furtivo
 - Uso fora de combate: Exploração de masmorras, roubo, espionagem, desarme de armadilhas.
 - Incorporar: +5 Furtividade (Básico), +5 Furtividade + Ladinagem (Intermediário), +5 Furtividade + Ladinagem + Invisibilidade 1/cena (Perito)
 Familiar Operário:
-- PV: 25 (+5 por tier)
+- PV: 25
 - Dano: 1d6
 - Deslocamento: 6m (4 quadrados)
 - Custo de conjuração: 3 PE
@@ -39,7 +41,7 @@ Familiar Operário:
 - Uso fora de combate: Mineração, escavação, construção de barricadas, carregamento de tesouro, abertura de passagens bloqueadas.
 - Incorporar: +5 Força para testes físicos (Básico), +5 Força + RD 2 (Intermediário), +5 Força + RD 3 + pode quebrar objetos mágicos (Perito)
 Familiar Curandeiro
-- PV: 15 (+5 por tier)
+- PV: 15
 - Dano: Não causa
 - Deslocamento: 7,5m (5 quadrados)
 - Custo de conjuração: 5 PE
@@ -47,7 +49,7 @@ Familiar Curandeiro
 - Uso fora de combate: Cura entre combates, identificação de ervas, preparo de remédios simples.
 - Incorporar: Regenera 1 PV/rodada (Básico), regenera 2 PV/rodada + cura 1d6 ao incorporar (Intermediário), regenera 3 PV/rodada + aliados adjacentes regeneram 1 PV/rodada (Perito)
 Familiar Voador
-- PV: 8 (+5 por tier)
+- PV: 8
 - Dano: 1d4
 - Deslocamento: 15m (10 quadrados), voo
 - Custo de conjuração: 3 PE
@@ -55,7 +57,7 @@ Familiar Voador
 - Uso fora de combate: Exploração aérea, reconhecimento, envio de mensagens, vigilância.
 - Incorporar: Deslocamento de voo (Básico), voo + Percepção +5 (Intermediário), voo + Percepção +5 + pode atacar em voo com +1 dado de dano (Perito)
 Familiar Aquático
-- PV: 12 (+5 por tier)
+- PV: 12
 - Dano: 1d6
 - Deslocamento: 6m em terra, 12m na água
 - Custo de conjuração: 4 PE
@@ -73,7 +75,7 @@ Regras para invocação:
 - A invocação se dissipa após a cena acabar, mas pode ser dissipada manualmente pelo invocador com uma ação padrão.
 - A invocação causa dano mágico, a não ser que especificado.
 - A invocação possui alcance de 1,5m (1 quadrado) a não ser que especificado.
-- Você soma sua inteligência no dano de suas invocações e soma na vida seu bônus nível.
+- Você soma sua inteligência no dano de suas invocações e elas recebem PV adicional conforme seu nível: +5 PV no 5º nível, +10 no 10º, +20 no 15º, +30 no 20º.
 ### Lista de Invocações:
 Média:
 - Quantidade: 1
@@ -83,8 +85,8 @@ Média:
 - Dano: 1d6
 - Deslocamento: 7,5m (5 quadrados)
 Enxame (Requisito: 1º nível):
-- Quantidade: 3
-- Custo: 5 PE
+- Quantidade: 3 (pode escolher invocar menos se estiver com o espaço limitado, mas ainda gastará a quantidade total de PE)
+- Custo: 3 PE (cada uma vale 1 PE)
 - Espaços ocupados: 1 (cada)
 - PV: 1 (cada)
 - Dano: —
@@ -113,8 +115,8 @@ Montaria (Requisito: 3º nível):
 - Deslocamento: 15m (10 quadrados)
 - Carga: 30
 Escudeiras (Requisito: 5º nível):
-- Quantidade: 2
-- Custo: 8 PE
+- Quantidade: 2 (pode escolher invocar menos se estiver com o espaço limitado, mas ainda gastará a quantidade total de PE)
+- Custo: 6 PE (cada uma vale 3 PE)
 - Espaços ocupados: 2 (cada)
 - PV: 20 (cada)
 - Dano: —
@@ -139,8 +141,7 @@ Aquática (Requisito: 5º nível):
 - Espaços ocupados: 1
 - PV: 12
 - Dano: 1d6
-- Deslocamento: 12m (8 quadrados)
-- Observação: Só pode ser invocada em água
+- Deslocamento: 6m na terra (4 quadrados), 12m na água (8 quadrados)
 Montaria Voadora (Requisito: 7º nível):
 - Quantidade: 1
 - Custo: 10 PE
@@ -186,12 +187,12 @@ Aquática de Longo Alcance (Requisito: 9º nível):
 - Espaços ocupados: 3
 - PV: 10
 - Dano: 1d8
-- Deslocamento: 12m (8 quadrados)
+- Deslocamento: 4,5m na terra (3 quadrados), 9m na água (6 quadrados)
 - Alcance: 9m (6 quadrados)
 Grande (Requisito: 11º nível):
 - Quantidade: 1
 - Custo: 15 PE
-- Espaços ocupados:
+- Espaços ocupados: 4
 - PV: 50
 - Dano: 1d6
 - Deslocamento: 6m
@@ -199,7 +200,7 @@ Grande (Requisito: 11º nível):
 Gigante (Requisito: 13º nível):
 - Quantidade: 1
 - Custo: 30 PE
-- Espaços ocupados: 6
+- Espaços ocupados: 5
 - PV: 80
 - Dano: 2d6
 - Deslocamento: 6m
@@ -227,8 +228,7 @@ Aprimoramento Elemental (Requisito: 7º nível):
 - Efeito: Altera o dano da invocação para um dano elemental de sua escolha. Pode gastar componente material ao invés de PE para esse aprimoramento.
 Potência (Requisito: 9º nível):
 - Custo: +50% PE
-- Adiciona: +6 de deslocamento
+- Adiciona: +1 dado de dano
 Espelhamento (Requisito: 19º nível):
 - Custo: +100% PE
-- Efeito: Dobra a quantidade de invocações. As invocações ganham uma versão espelhada: a vida das duas é compartilhada, quando uma morre ou é dissipada a outra também morre ou é dissipada. Não pode utilizar esse efeito em Invocação Colossal.
-
+- Efeito: Dobra a quantidade de invocações. As invocações invocadas dessa forma ganham uma versão espelhada: a vida das duas é compartilhada, quando uma morre ou é dissipada a outra também morre ou é dissipada. As invocações gastam apenas o espaço de uma invocação e não das duas. Não pode utilizar esse efeito em Invocação Colossal.
