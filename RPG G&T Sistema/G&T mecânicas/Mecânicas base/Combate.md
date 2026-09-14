@@ -7,8 +7,9 @@ Tags: #ataque #defesa #combate
 O combate é um dos pilares mais importantes do RPG. Nós miramos em algo bem gameficado, é basicamente um RPG tático no papel. Primeiramente porque o autor aqui adora um RPG tático, e segundo porque essa é a parte onde os jogadores mais gostam de roubar, então fazê-la o mais técnica e simples é bom pra evitar isso.
 
 ## Grade:
-
 A primeira lei do combate do G&T é “A Grade é Sagrada”. Em todas as cenas de conflito você deve utilizar a grade e suas regras rígidas.
+Para entender a grade, é necessário saber previamente que: 1 quadrado da grade possui 1,5m de lado, portanto possui 2,25m² de área (entendeu porque é melhor contar em quadrados do que metros?)
+
 Você não precisa de muitos materiais para fazer uma grade, apenas com um lápis e papel você consegue desenhar uma grade rudimentar. Não é necessário usar cores, é possível se virar apenas com símbolos. Porém, para tornar esse guia mais didático, iremos utilizar uma planilha digital (que está disponibilizada na aba links!).
 Sugestões de como incorporar a grade de forma melhor que uma simples folha de papel e lápis:
 - Papel quadriculado: seja uma grade impressa, ou um papel que já vem divido em quadrados, já ajuda bastante não ter que tomar cuidado para acidentalmente não apagar a grade. Entretanto, papel ainda é frágil, depois de algumas várias apagadas é provável que rasgue e você precise de uma folha nova.
@@ -18,7 +19,7 @@ Sugestões de como incorporar a grade de forma melhor que uma simples folha de p
 
 Iremos utilizar as seguintes cores para cada elemento da grade:
 
-![[IMG_1037.jpeg]]
+![[IMG_1037.jpeg|276]]
 
 A explicação de cada conceito está a seguir: 
 #### Dentro e Fora da Grade:
@@ -26,24 +27,24 @@ A parte de dentro da grade é a parte válida em que personagens, itens e outros
 
 Exemplo de grade 5x5 vazia:
 
-![[IMG_1036.jpeg]]
+![[IMG_1036.jpeg|412]]
 
 O mestre pode escolher se alcançar um quadrado fora da grade é completamente impossível, ou se isso conta como fugir da cena de batalha. Ambas as opções são válidas dependendo da situação, as vezes a batalha pode estar acontecendo num campo aberto, ou numa arena fechada; é possível até mesmo misturar os dois tipos de “fora da arena” para uma luta em um corredor, por exemplo. O importante é sempre sinalizar claramente como funcionará antes da batalha começar.
 #### Personagens na Grade
 Dentro da cena de batalha existem sempre 2 grupos que se enfrentam: aliados (PJ’s e NPC’s que estão ajudando os PJ’s) e inimigos (NPC’s que querem atacar os aliados). Personagens neutros que não estão interferindo na batalha não aparecem na grade, mesmo que estejam em cena. É possível, porém, que um personagem que não ataca esteja em cena, como em uma missão de escolta, mas nesses casos é mais claro em qual grupo ele está.
-É possível que personagens do mesmo grupo se ataquem, seja não intencionalmente por meio de efeitos como *confusão* ou propositalmente. Mas se personagens do mesmo grupo estão se atacando de propósito, tem algo de muito errado com eles! 
+É possível que personagens do mesmo grupo se ataquem, seja não intencionalmente por meio de efeitos como *confusão*, ou propositalmente. Mas se personagens do mesmo grupo estão se atacando de propósito, tem algo de muito errado com eles! 
 
-Por padrão, um único personagem consegue caber em um quadrado da grade, como dito, “A Grade é Sagrada”. Porém, existem exceções para isso, detalhadas melhores em seções abaixo.
-É possível que personagens grandes ocupem mais de um único quadrado, as vezes sendo 2x2, 3x3 e alguns até mesmo 5x5 ou mais.
+Por padrão, um único personagem consegue caber em um quadrado da grade, como dito, “A Grade é Sagrada”. Porém, existem exceções para isso, detalhadas melhor em seções abaixo.
+É possível que personagens grandes ocupem mais de um único quadrado, as vezes sendo 2x2, 3x3 e alguns até mesmo mais do que isso.
 
 Dentro da grade, todo personagem deve estar olhando para uma direção, por esse motivo, eles são sinalizados com uma seta apontando para a direção que estão olhando. Isso serve para facilitar regras de flanqueamento, entre outros. Por padrão, personagens só podem olhar para direções cardinais. É possível adaptar essa regra para certas situações: se você quer permitir que os personagens olhem diagonalmente, personagens com literais olhos nas costas, ou outros casos excepcionais. Para isso, use como inspiração os *[[Expansões|Suplementos para Grade]]*. Mas recomendamos que, para um jogo mais simples e fluido, siga as regras base.
 
 Exemplo de uma grade com 2 jogadores e 1 inimigo:
 
-![[IMG_1038.jpeg]]
+![[IMG_1038.jpeg|380]]
 
 Agora você deve estar pensando “Como eu diferencio um personagem do outro?”, essa dúvida só fica ainda mais cruel se você não tiver acesso a cores.
-A solução pra isso: seja criativo! Em cada quadrado, você pode adicionar uma letra, um número ou até mesmo uma forma geométrica para diferenciar cada personagem. Quando tiver um personagem grande, você pode ou fazer múltiplas setas miradas em uma única direção e anotar cada uma com o mesmo símbolo, ou fazer uma grande seta que ocupa todos os quadrados necessários.
+A solução pra isso: seja criativo! Em cada quadrado, você pode adicionar uma letra, um número ou até mesmo uma forma geométrica para diferenciar cada personagem. Quando tiver um personagem grande, você pode, ou fazer múltiplas setas miradas em uma única direção e anotar cada uma com o mesmo símbolo, ou fazer uma grande seta que ocupa todos os quadrados necessários.
 Infelizmente para nós na planilha, é complicado adicionar essas identificações ou fazer a seta grande. Mas como aqui só precisamos diferenciar aliados de inimigos, não será problema.
 
 #### Movimentação e Ataques:
@@ -51,24 +52,30 @@ Dentro da grade, para se movimentar e atacar, é necessário estar atento ao *al
 
 De forma ainda mais simplificada e visual:
 
-![[IMG_1039.jpeg]]
+![[IMG_1039.jpeg|360]]
 
 O ponto (4, d) é nosso ponto de referência. Os outros quadrados estão numerados de acordo com a sua distância em relação a (4, d), considerando a distância de Manhattan (os outros quadrados numerados também possuem seus números de distância, porém foram deixados em branco para não ficar muito poluído. Tente preenche-los você mesmo para praticar).
 Perceba que, saindo do ponto (4, d) e se movendo 1 quadrado por rodada (sem diagonais!), o número dos quadrado é igual ao número mínimo de rodadas necessárias para alcança-los. Da mesma forma, se você fizer a subtração das coordenadas, vai conseguir o mesmo resultado,
 ex (considerando a = 1, b = 2, c = 3, d = 4, etc.): 
 - (4, 4) - (7, 4) = (-3, 0) => -3 + 0 = -3 => 3
 
-Se quiser algo ainda mais simples, já deve ter notado a forma característica de um *diamante*. E é dessa maneira (chamando de *diamante*) que iremos mencionar essa distância na grade.
+Se quiser algo ainda mais simples, já deve ter notado a forma característica de um *diamante*. E é dessa maneira (chamando de *diamante*) que iremos mencionar esse tipo de distância na grade.
 O *diamante* é usado principalmente para considerar os quadrados válidos do seu *[[Atributos|deslocamento]]* ou o *alcance* de seus ataques (detalhados melhor abaixo).
 Uma arma de alcance = 1 quadrado/um deslocamento de 1 quadrado, forma um *diamante* de tamanho 1, isto é:
 
-![[IMG_1040.jpeg]]
+![[IMG_1040.jpeg|360]]
 
 Nessa situação, o jogador pode:
 - Andar até qualquer um dos quadrados azuis com uma ação de movimento (considerando que eles estão livres), considerando que é o deslocamento
 - Atacar um dos quadrados azuis com uma ação padrão, considerando que seja o alcance de um ataque
 
-![[IMG_1041.jpeg]]
+Entretando, a regra do diamante só funciona se não houver nenhuma obstrução. Em casos como o da imagem abaixo, em que há quadrados inválidos no meio do caminho, deve-se considerar que o personagem terá de contorná-los, e por isso o formato do alcance de seu deslocamento terá uma forma menos perfeita.
+
+![[Pasted image 20260914181150.png|409]]
+
+Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento do jogador. Considerando que ele tem um deslocamento de 4 quadrados, está impedido de acessar os quadrados (4, g) e (5, g) (válidos), que normalmente poderia. Novamente, a forma mais fácil de saber até onde seu personagem pode ir, é contando de 1 em 1 o deslocamento, considerando que o personagem se move apenas para quadrados adjacentes.
+
+Quando a questão for ataques
 
 
 A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar durante o turno.
