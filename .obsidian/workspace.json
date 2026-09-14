@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Guerreiro"
+              "title": "Lutador"
             }
           }
         ],
@@ -216,6 +216,7 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
@@ -224,7 +225,6 @@
     "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Poderes",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
