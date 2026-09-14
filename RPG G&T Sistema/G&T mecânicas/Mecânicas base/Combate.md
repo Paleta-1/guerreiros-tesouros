@@ -8,17 +8,44 @@ O combate é um dos pilares mais importantes do RPG. Nós miramos em algo bem ga
 
 ## Grade:
 
-Todo combate formal se passa dentro de uma grade, com cada quadrado dela tendo lado equivalente a 1,5m
+A primeira lei do combate do G&T é “A Grade é Sagrada”. Em todas as cenas de conflito você deve utilizar a grade e suas regras rígidas.
+Você não precisa de muitos materiais para fazer uma grade, apenas com um lápis e papel você consegue desenhar uma grade rudimentar. Não é necessário usar cores, é possível se virar apenas com símbolos. Porém, para tornar esse guia mais didático, iremos utilizar uma planilha digital (que está disponibilizada na aba links!).
+Sugestões de como incorporar a grade de forma melhor que uma simples folha de papel e lápis:
+- Papel quadriculado: seja uma grade impressa, ou um papel que já vem divido em quadrados, já ajuda bastante não ter que tomar cuidado para acidentalmente não apagar a grade. Entretanto, papel ainda é frágil, depois de algumas várias apagadas é provável que rasgue e você precise de uma folha nova.
+- Quadro branco: um quadro branco padrão, apesar de não ajudar com a questão de acidentalmente apagar a grade, é possível desenhar nele e apagar infinitas vezes, apenas um vai servir pra sempre (talvez o mesmo não sirva paras as canetas (^^” ). 
+- Grade própria de RPG: a mais cara dentre as opções, porém definitivamente a melhor. Uma grade feita propriamente para RPG pode ser desenhada da mesmo forma que o quadro branco, a vantagem é que as linhas de grade não irão sumir. Além disso, elas podem ter a imagem de um campo aberto, de um chão artificial, entre outros, melhorando a ambientação. Essa é a sugestão que mais recomendamos. Atualmente existem grades de RPG bem custo benefício, mas como dito anteriormente, não é necessário gastar um tostão com isso se não quiser.
+- Planilha digital: essa é mais fácil se você estiver fazendo uma sessão on-line e no computador. Permite modificações rápidas e muito dinamismo com símbolos e cores, mas é bem inflexível, até mesmo se você tentar com um tablet ou similares.
+
+Iremos utilizar as seguintes cores para cada elemento da grade:
+
+![[IMG_1037.jpeg]]
+
+A explicação de cada conceito está a seguir: 
+#### Dentro e Fora da Grade:
+A parte de dentro da grade é a parte válida em que personagens, itens e outros elementos da cena de batalha podem estar. Como em qualquer forma de representar a grade é provável que haverão mais quadrados do que você realmente quer, certifique-se de deixar claro quais são válidos e quais não são. A sugestão para representar isso é pintá-los de preto ou hachurá-los.
 
 Exemplo de grade 5x5 vazia:
 
-![[Pasted image 20260818231449.png|325]]
+![[IMG_1036.jpeg]]
 
-Por padrão, um único personagem consegue caber em um quadrado da grade
+O mestre pode escolher se alcançar um quadrado fora da grade é completamente impossível, ou se isso conta como fugir da cena de batalha. Ambas as opções são válidas dependendo da situação, as vezes a batalha pode estar acontecendo num campo aberto, ou numa arena fechada; é possível até mesmo misturar os dois tipos de “fora da arena” para uma luta em um corredor, por exemplo. O importante é sempre sinalizar claramente como funcionará antes da batalha começar.
+#### Personagens na Grade
+Dentro da cena de batalha existem sempre 2 grupos que se enfrentam: aliados (PJ’s e NPC’s que estão ajudando os PJ’s) e inimigos (NPC’s que querem atacar os aliados). Personagens neutros que não estão interferindo na batalha não aparecem na grade, mesmo que estejam em cena. É possível, porém, que um personagem que não ataca esteja em cena, como em uma missão de escolta, mas nesses casos é mais claro em qual grupo ele está.
+É possível que personagens do mesmo grupo se ataquem, seja não intencionalmente por meio de efeitos como *confusão* ou propositalmente. Mas se personagens do mesmo grupo estão se atacando de propósito, tem algo de muito errado com eles! 
 
-Uma grade com 2 jogadores e 1 inimigo:
+Por padrão, um único personagem consegue caber em um quadrado da grade, como dito, “A Grade é Sagrada”. Porém, existem exceções para isso, detalhadas melhores em seções abaixo.
+É possível que personagens grandes ocupem mais de um único quadrado, as vezes sendo 2x2, 3x3 e alguns até mesmo 5x5 ou mais.
 
-![[Pasted image 20260818232713.png|443]]
+Dentro da grade, todo personagem deve estar olhando para uma direção, por esse motivo, eles são sinalizados com uma seta apontando para a direção que estão olhando. Isso serve para facilitar regras de flanqueamento, entre outros. Por padrão, personagens só podem olhar para direções cardinais. É possível adaptar essa regra para certas situações: se você quer permitir que os personagens olhem diagonalmente, personagens com literais olhos nas costas, ou outros casos excepcionais. Para isso, use como inspiração os *[[Expansões|Suplementos para Grade]]*. Mas recomendamos que, para um jogo mais simples e fluido, siga as regras base.
+
+Exemplo de uma grade com 2 jogadores e 1 inimigo:
+
+![[IMG_1038.jpeg]]
+
+Agora você deve estar pensando “Como eu diferencio um personagem do outro?”, essa dúvida só fica ainda mais cruel se você não tiver acesso a cores.
+A solução pra isso: seja criativo! Em cada quadrado, você pode adicionar uma letra, um número ou até mesmo uma forma geométrica para diferenciar cada personagem. Quando tiver um personagem grande, você pode ou fazer múltiplas setas miradas em uma única direção e anotar cada uma com o mesmo símbolo, ou fazer uma grande seta que ocupa todos os quadrados necessários.
+Infelizmente para nós na planilha, é complicado adicionar essas identificações ou fazer a seta grande. Mas como aqui só precisamos diferenciar aliados de inimigos, não será problema.
+
 
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
