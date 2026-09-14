@@ -46,6 +46,32 @@ Agora você deve estar pensando “Como eu diferencio um personagem do outro?”
 A solução pra isso: seja criativo! Em cada quadrado, você pode adicionar uma letra, um número ou até mesmo uma forma geométrica para diferenciar cada personagem. Quando tiver um personagem grande, você pode ou fazer múltiplas setas miradas em uma única direção e anotar cada uma com o mesmo símbolo, ou fazer uma grande seta que ocupa todos os quadrados necessários.
 Infelizmente para nós na planilha, é complicado adicionar essas identificações ou fazer a seta grande. Mas como aqui só precisamos diferenciar aliados de inimigos, não será problema.
 
+#### Movimentação e Ataques:
+Dentro da grade, para se movimentar e atacar, é necessário estar atento ao *alcance*. Em G&T utilizamos primariamente a distância de Manhattan, isto é, a distância até um ponto é igual a diferença absoluta de suas coordenadas. Parece confuso? Bem, é mesmo, são termos matemáticos, mas de forma simples, a distância até um ponto é igual a quantidade de quadrados que você deve se morrer até alcançá-lo, considerando que o personagem consegue se mover de 1 em 1 quadrado em direções cardinais (sem diagonais).
+
+De forma ainda mais simplificada e visual:
+
+![[IMG_1039.jpeg]]
+
+O ponto (4, d) é nosso ponto de referência. Os outros quadrados estão numerados de acordo com a sua distância em relação a (4, d), considerando a distância de Manhattan (os outros quadrados numerados também possuem seus números de distância, porém foram deixados em branco para não ficar muito poluído. Tente preenche-los você mesmo para praticar).
+Perceba que, saindo do ponto (4, d) e se movendo 1 quadrado por rodada (sem diagonais!), o número dos quadrado é igual ao número mínimo de rodadas necessárias para alcança-los. Da mesma forma, se você fizer a subtração das coordenadas, vai conseguir o mesmo resultado,
+ex (considerando a = 1, b = 2, c = 3, d = 4, etc.): 
+- (4, 4) - (7, 4) = (-3, 0) => -3 + 0 = -3 => 3
+
+Se quiser algo ainda mais simples, já deve ter notado a forma característica de um *diamante*. E é dessa maneira (chamando de *diamante*) que iremos mencionar essa distância na grade.
+O *diamante* é usado principalmente para considerar os quadrados válidos do seu *[[Atributos|deslocamento]]* ou o *alcance* de seus ataques (detalhados melhor abaixo).
+Uma arma de alcance = 1 quadrado/um deslocamento de 1 quadrado, forma um *diamante* de tamanho 1, isto é:
+
+![[IMG_1040.jpeg]]
+
+Nessa situação, o jogador pode:
+- Andar até qualquer um dos quadrados azuis com uma ação de movimento (considerando que eles estão livres), considerando que é o deslocamento
+- Atacar um dos quadrados azuis com uma ação padrão, considerando que seja o alcance de um ataque
+
+![[IMG_1041.jpeg]]
+
+
+A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar durante o turno.
 
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
