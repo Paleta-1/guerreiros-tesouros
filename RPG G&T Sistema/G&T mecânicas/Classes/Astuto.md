@@ -24,7 +24,7 @@ Habilidades:
 - Truque de Mãos:
 	- Básico: gastando uma ação padrão, pode fazer um teste de ladinagem (CD 15) para roubar um item do inventário de outro personagem durante a batalha, porém não pode roubar itens vestidos ou nas mãos do personagem. Custo = 1 PE, se falhar os PE são gastos da mesma forma.
 	- Intermediário: Também pode roubar itens vestidos necessitando um teste de ladinagem contra um teste de reflexos, se falhar, o alvo ganha +2 de esquiva e reflexos contra o ladino no próximo turno. Custo para roubar itens vestidos = 2 PE, se falhar os PE são gastos da mesma forma.
-	- Perito: (Requisito: 2 de força) Também pode roubar itens nas mãos do outro personagem, necessitando um teste de ladinagem contra um teste de força, se falhar, o alvo ganha +2 no teste de ataque e 1 dado extra de dano contra o ladino no próxio turno. Custo para roubar itens nas mãos = 3 PE, se falhar os PE são gastos da mesma forma.
+	- Perito: (Requisito: 2 de força) Também pode roubar itens nas mãos do outro personagem, necessitando um teste de ladinagem contra um teste de força, se falhar, o alvo ganha +2 no teste de ataque e 1 dado extra de dano contra o ladino no próximo turno. Custo para roubar itens nas mãos = 3 PE, se falhar os PE são gastos da mesma forma.
 - Evasão:
 	- Básico: recebe +1 em esquiva e em reflexos
 	- Intermediário: recebe +1 em esquiva e em reflexos para um bônus total de +2, se um teste de resistência requer reflexos para resistência parcial, ter sucesso no teste conta como resistência total
@@ -48,6 +48,7 @@ Habilidades:
 - Truque Mágico (Poder Inato): Escolha duas magia das escolas de Encantamento ou Ilusão, de qualquer círculo que seu personagem tenha acesso, para aprender.
 - Mãos Rápidas (Poder Inato): Pode consumir itens em batalha como uma ação livre ao invés de uma ação padrão.
 - Olhar Atento (Poder Inato): Pode fazer um teste de percepção como uma ação livre durante batalhas.
+>>>>>>> origin/main
 ## Bardo:
 A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situação apenas com suas habilidades musicais, podendo animar aliados e causar angústia em inimigos. Além de claro ter um charme especial
 Proficiências:
@@ -64,6 +65,8 @@ Habilidades:
 - Bardo Fisicista: (Requisito: 1 de Inteligência) pode aprender magias da escola Transmutação
 - Bardo Convocador: (Requisito: 1 de Inteligência) pode aprender magias da escola Convocação
 - Humor Contagiante: Se estiver num quadrado adjacente a um aliado, ele recebe os efeitos de Inspiração sem gasto de PM
+- Batalha de dança: Soma seu carisma na esquiva
+- Arrasa corações: Apunhalar alguém no coração é algo tão… teatral. Você soma seu carisma no dano de armas de perfuração se não estiver flanqueando o inimigo
 ### Aristocrata
 Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a capacidade de liderar os outros e de fechar acordos
 

@@ -1,6 +1,6 @@
 Seja bem vindo a "Guerreiros & Tesouros" (Abreviado para G&T). Este é um RPG criado por iniciantes (e um combeiro safado que meio que inspirou isso) para iniciantes. Seu propósito é ser um sistema simples e com um baixo teto de habilidade, mas sem sacrificar a diversão no processo.
 
-A ideia inicial era ser uma Dark Fantasy bem brutal, inspirada em Fear & Hunger e Sword & Sandals. Mas a verdade é que a ambientação é trabalho do mestre, né? (Pelo menos foi com essa filosofia que fizemos este sistema).
+A ideia inicial era ser uma Dark Fantasy bem brutal, inspirada em Fear & Hunger e Sword & Sandals. Mas a verdade é que a ambientação é trabalho do mestre né? (Pelo menos foi com essa filosofia que fizemos este sistema).
 
 Ainda que simples, a ideia é que ele seja também um sistema bem dinâmico e maleável, para que você possa fazer as suas próprias alterações conforme achar mais divertido ou condizente com sua história. Nós mesmos escrevemos nossas sugestões de mecânicas alternativas neste projeto! (dê uma olhada na aba "[[Expansões]]")
 
