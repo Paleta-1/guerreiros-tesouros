@@ -5,7 +5,7 @@ Tags: #ataque #defesa #combate
 
 
 O combate é um dos pilares mais importantes do RPG. Nós miramos em algo bem gameficado, é basicamente um RPG tático no papel. Primeiramente porque o autor aqui adora um RPG tático, e segundo porque essa é a parte onde os jogadores mais gostam de roubar, então fazê-la o mais técnica e simples é bom pra evitar isso.
-
+Dica: As mecânicas de combate do G&T são seu ponto único, e são quase que independentes do resto do sistema. É muito fácil, fazendo leves adaptações, que você mescle esse sistema de combate com o sistema de outros RPGs, então sinta-se livre!
 ## Grade:
 A primeira lei do combate do G&T é “A Grade é Sagrada”. Em todas as cenas de conflito você deve utilizar a grade e suas regras rígidas.
 Para entender a grade, é necessário saber previamente que: 1 quadrado da grade possui 1,5m de lado, portanto possui 2,25m² de área (entendeu porque é melhor contar em quadrados do que metros?)
@@ -15,7 +15,7 @@ Sugestões de como incorporar a grade de forma melhor que uma simples folha de p
 - Papel quadriculado: seja uma grade impressa, ou um papel que já vem divido em quadrados, já ajuda bastante não ter que tomar cuidado para acidentalmente não apagar a grade. Entretanto, papel ainda é frágil, depois de algumas várias apagadas é provável que rasgue e você precise de uma folha nova.
 - Quadro branco: um quadro branco padrão, apesar de não ajudar com a questão de acidentalmente apagar a grade, é possível desenhar nele e apagar infinitas vezes, apenas um vai servir pra sempre (talvez o mesmo não sirva paras as canetas (^^” ). 
 - Grade própria de RPG: a mais cara dentre as opções, porém definitivamente a melhor. Uma grade feita propriamente para RPG pode ser desenhada da mesmo forma que o quadro branco, a vantagem é que as linhas de grade não irão sumir. Além disso, elas podem ter a imagem de um campo aberto, de um chão artificial, entre outros, melhorando a ambientação. Essa é a sugestão que mais recomendamos. Atualmente existem grades de RPG bem custo benefício, mas como dito anteriormente, não é necessário gastar um tostão com isso se não quiser.
-- Planilha digital: essa é mais fácil se você estiver fazendo uma sessão on-line e no computador. Permite modificações rápidas e muito dinamismo com símbolos e cores, mas é bem inflexível, até mesmo se você tentar com um tablet ou similares.
+- Planilha digital: essa é mais fácil se você estiver fazendo uma sessão on-line e no computador. Permite modificações rápidas e muito dinamismo com símbolos e cores, mas é bem inflexível, sendo difícil de utilizar se não for nessas exatas circunstâncias, até mesmo se você tentar com um tablet ou similares.
 
 Iremos utilizar as seguintes cores para cada elemento da grade:
 
@@ -23,13 +23,13 @@ Iremos utilizar as seguintes cores para cada elemento da grade:
 
 A explicação de cada conceito está a seguir: 
 #### Dentro e Fora da Grade:
-A parte de dentro da grade é a parte válida em que personagens, itens e outros elementos da cena de batalha podem estar. Como em qualquer forma de representar a grade é provável que haverão mais quadrados do que você realmente quer, certifique-se de deixar claro quais são válidos e quais não são. A sugestão para representar isso é pintá-los de preto ou hachurá-los.
+A parte de dentro da grade é a parte válida em que personagens, itens e outros elementos da cena de batalha podem estar. Como em qualquer forma de representar a grade é provável que haverão mais quadrados do que você realmente quer, certifique-se de deixar claro quais são válidos e quais não são. A sugestão para representar isso é pintá-los completamente ou hachurá-los.
 
 Exemplo de grade 5x5 vazia:
 
 ![[IMG_1036.jpeg|412]]
 
-O mestre pode escolher se alcançar um quadrado fora da grade é completamente impossível, ou se isso conta como fugir da cena de batalha. Ambas as opções são válidas dependendo da situação, as vezes a batalha pode estar acontecendo num campo aberto, ou numa arena fechada; é possível até mesmo misturar os dois tipos de “fora da arena” para uma luta em um corredor, por exemplo. O importante é sempre sinalizar claramente como funcionará antes da batalha começar.
+O mestre pode escolher se alcançar um quadrado fora da grade é completamente impossível, ou se isso conta como fugir da cena de batalha. Ambas as opções são válidas dependendo da situação, as vezes a batalha pode estar acontecendo num campo aberto, ou numa arena fechada; é possível até mesmo misturar os dois tipos de “fora da arena” para uma luta em um corredor, por exemplo. O importante é sempre sinalizar claramente como funcionará antes da batalha começar. A sugestão para paredes é marcar o quadrado com um X.
 #### Personagens na Grade
 Dentro da cena de batalha existem sempre 2 grupos que se enfrentam: aliados (PJ’s e NPC’s que estão ajudando os PJ’s) e inimigos (NPC’s que querem atacar os aliados). Personagens neutros que não estão interferindo na batalha não aparecem na grade, mesmo que estejam em cena. É possível, porém, que um personagem que não ataca esteja em cena, como em uma missão de escolta, mas nesses casos é mais claro em qual grupo ele está.
 É possível que personagens do mesmo grupo se ataquem, seja não intencionalmente por meio de efeitos como *confusão*, ou propositalmente. Mas se personagens do mesmo grupo estão se atacando de propósito, tem algo de muito errado com eles! 
@@ -54,7 +54,7 @@ De forma ainda mais simplificada e visual:
 
 ![[IMG_1039.jpeg|360]]
 
-O ponto (4, d) é nosso ponto de referência. Os outros quadrados estão numerados de acordo com a sua distância em relação a (4, d), considerando a distância de Manhattan (os outros quadrados numerados também possuem seus números de distância, porém foram deixados em branco para não ficar muito poluído. Tente preenche-los você mesmo para praticar).
+O ponto (4, d) é nosso ponto de referência. Os outros quadrados estão numerados de acordo com a sua distância em relação a (4, d), considerando a distância de Manhattan (os outros quadrados não numerados também possuem seus números de distância, porém foram deixados em branco para não ficar muito poluído. Tente preenche-los você mesmo para praticar).
 Perceba que, saindo do ponto (4, d) e se movendo 1 quadrado por rodada (sem diagonais!), o número dos quadrado é igual ao número mínimo de rodadas necessárias para alcança-los. Da mesma forma, se você fizer a subtração das coordenadas, vai conseguir o mesmo resultado,
 ex (considerando a = 1, b = 2, c = 3, d = 4, etc.): 
 - (4, 4) - (7, 4) = (-3, 0) => -3 + 0 = -3 => 3
@@ -69,7 +69,7 @@ Nessa situação, o jogador pode:
 - Andar até qualquer um dos quadrados azuis com uma ação de movimento (considerando que eles estão livres), considerando que é o deslocamento
 - Atacar um dos quadrados azuis com uma ação padrão, considerando que seja o alcance de um ataque
 
-Entretando, a regra do diamante só funciona se não houver nenhuma obstrução. Em casos como o da imagem abaixo, em que há quadrados inválidos no meio do caminho, deve-se considerar que o personagem terá de contorná-los, e por isso o formato do alcance de seu deslocamento terá uma forma menos perfeita.
+Entretanto, a regra do diamante só funciona se não houver nenhuma obstrução. Em casos como o da imagem abaixo, em que há quadrados inválidos no meio do caminho, deve-se considerar que o personagem terá de contorná-los, e por isso o formato do alcance de seu deslocamento terá uma forma menos perfeita.
 
 ![[Pasted image 20260914181150.png|409]]
 
@@ -78,14 +78,14 @@ Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento
 
 Quando a questão for ataques, depende de que tipo de bloco inválido estamos falando.
 
-Se for um buraco, ou algum problema no piso que impeça o personagem de passar, então para ataques ele pode ser ignorado
+Se for um buraco, ou algum problema no piso que impeça o personagem de passar, então para ataques ele pode ser ignorado.
 
 ![[Pasted image 20260914221538.png|406]]
 
-Imagem: Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos invalidos
+Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos inválidos.
 
-O problema mesmo é quando esses tais blocos são uma parede, um obstáculo que obstrui completamente a passagem. Nesse caso, temos uma situação de *linha de visão*.
-Para resolver esses casos, a resolução requer uma régua, ou um objeto reto. Trace uma linha entre o centro do quadrado do personagem que irá atacar, e seu alvo.  Se a linha acertar um obstáculo, então não é possível fazer o ataque, se não acertar, será possível.
+O problema mesmo é quando esses tais blocos são uma parede, ou outro obstáculo que obstrui completamente a passagem e/ou visão. Nesse caso, temos uma situação de *linha de visão*.
+Para resolver esses casos, a resolução requer uma régua, ou um objeto reto. Trace uma linha entre o centro do quadrado do personagem que irá atacar, e seu alvo. Se a linha acertar um obstáculo, então não é possível fazer o ataque, se não acertar, será possível.
 Alguns casos são bem simples, mesmo sem uma régua, apenas no olho, podem ser resolvidos:
 
 ![[Pasted image 20260915001851.png|364]]
@@ -94,21 +94,21 @@ A linha não acerta um obstáculo. É possível fazer esse ataque se estiver den
 
 ![[Pasted image 20260915002045.png|370]]
 
-A linha acerta um obstáculo, 
+A linha acerta um obstáculo, não é possível fazer o ataque.
 
 No entanto, existem casos em que a linha pega apenas de raspão num obstáculo. Geralmente, esses são os casos que realmente vão necessitar que você pegue uma régua, um bom exemplo seria este:
 
 ![[Pasted image 20260914231651.png|406]]
 
-Em algumas situações ainda mais absurdas, como em diagonais perfeitas, a linha nem passa pelo obstáculo, apenas enconta em seu vértice:
+Em algumas situações ainda mais absurdas, como em diagonais perfeitas, a linha nem passa pelo obstáculo, apenas encosta em seu vértice:
 
 ![[Pasted image 20260915010059.png|327]]
 
-Nesses casos, o mestre deve ser piedoso, e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o alvo recebendo um bônus de +2 em esquiva e nos testes de resistência.
+Nesses casos, o mestre deve ser piedoso e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o alvo recebendo um bônus de +2 em esquiva e nos testes de resistência.
 Mas se o acordo pacífico não funcionar... vamos para os dados!
-Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruida), rolarem um teste de (AST + DES) ou (DES + DES) com ND normal. Se passarem podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
+Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de (AST + DES) ou (DES + DES) com ND normal. Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
 
-Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Por padrão, nenhuma magia é barrada só porque há uma parede no meio (se o alcance dela chegar do outro lado, claro)
+Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Por padrão, nenhuma magia é barrada só porque há uma parede no meio (se o alcance dela chegar do outro lado, claro).
 
 ## Fazendo e Sofrendo Ações:
 
@@ -121,18 +121,116 @@ Numa *[[Cena|cena]]* de combate, todo personagem tem direito a duas ações volu
 	- Defender:
 	- Trocar Item: Fazer a troca de algum item que você está usando, pegar outra arma para empunhar; trocar uma peça de armadura ou acessório.
 	- Consumir Item: Fazer uso de um item de uso único do seu inventário, como *pergaminhos*, *poções*, *comidas*, entre outros.
-	- Coletar Item: Pegar algo que está no cenário
+	- Coletar Item: Pegar algo que está no cenário e guardar no seu inventário.
 	- Convencer: Fazer um teste de pesuasão (AST + VON) para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
 
-Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma. Assim como as ações *padrão* e *de movimento*, essas só podem ser efetuadas uma única vez por turno, a não ser que específicado. Elas são
-- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A ação de Reação é a única que podem ser adiquiridas mais por turno por meio de poderes.
-- Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada livre, porém com certos poderes é possível fazer certas ações como ações livres.
+Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma. Assim como as ações *padrão* e *de movimento*, por padrão, essas só podem ser efetuadas uma única vez por turno, a não ser especificado. Elas são
+- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma.
+- Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada *livre*, porém com certos poderes é possível fazer algumas ações como ações livres.
 
 Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre o turno de cada personagem para durar apenas 1 minuto. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a pensarem no que eles querem fazer antes de chegar no turno deles, e se não pensarem, são obrigados a agirem de forma rápida.
 
 #### Atacando:
 
-A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar ou afetar durante o turno.
+Para efetuar um ataque, é necessário cumprir 2 requisitos:
+- O alvo estar dentro do alcance do ataque.
+- Gastar uma ação padrão.
+Se qualquer efeito te impedir de cumprir algum dos requisitos, você não pode efetuar o ataque.
+
+Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
+- Role o teste de acerto da sua arma (geralmente alguma combinação de VIG e DES), se o resultado total foi igual ou maior que a esquiva do alvo, você acerta. Anote o valor do maior dado desse teste (ex: o resultado de 1d8 + 1d10 deu 7 + 5, anote o 7). Não é necessário fazer um teste de ataque para alvos imóveis.
+- Role o valor do dano:
+	Seu maior dado do teste de acerto + dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
+
+Isso é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
+É especificado para todo ataque que não tem alvo único qual é a sua área de efeito.
+Ex: Uma área de efeito de um *diamante* de tamanho 1
+
+![[IMG_1043.jpeg]]
+
+O ponto numa área de efeito marca o seu centro. É o centro da área de efeito que você escolhe dentro do seu alcance. É possível rotacionar uma área de efeito em 90 graus se seu centro não for exato, porém, a maioria das áreas de efeito tem uma simetria rotacional de 90 graus e isso não muda nada (isso será explicado melhor posteriormente).
+Considerando que uma magia possui a área de efeito acima (um *diamante* de tamanho 1) e possui 2 quadrados de alcance. Ele pode selecionar qualquer um dos quadrados azuis para colocar o centro da área de efeito
+
+![[IMG_1044.jpeg]]
+
+![[IMG_1046.jpeg]]
+
+Válido, o centro da área de efeito está dentro do alcance.
+
+![[IMG_1045.jpeg]]
+
+Válido, o conjurador não recebe dano da própria magia que causa dano em uma área de efeito, porém aliados que estiverem dentrp, receberão. A única regra é que o conjurador não pode colocar o centro da *área de efeito* da magia em si mesmo, apenas em quadrados vazios ou em outro personagem.
+
+![[IMG_1047.jpeg]]
+
+Válido, o centro da área de efeito está dentro do alcance. Não há nada que impeça o resto da área de efeito de estar fora do alcance. Nesse caso, o inimigo é acertado pela magia.
+
+A possibilidade de utilizar um ataque com área de efeito colocando seu centro em um bloco inválido depende de que tipo de bloco inválido estamos falando. Um obstáculo baixo, algum problema no chão, normalmente não vão te impedir de fazer isso. Já uma parede ou um buraco, normalmente sim. Em outras palavras, fica a critério do mestre.
+
+Como citado anteriormente, algumas áreas de efeito não terão centro centralizado (que contraditório (^^”). Como explicado, você pode rotacionar essas formas em 90 graus, para aproveitar o máximo da área de efeito
+
+![[IMG_1048.jpeg]]
+
+Exemplo de um quadrado 2x2, seu centro fica no quadrado inferior esquerdo. Porém, ao ser rotacionado, pode mudar para qualquer outro quadrado.
+
+![[IMG_1049.jpeg]]
+
+![[IMG_1050.jpeg]]
+
+![[IMG_1051.jpeg]]
+
+Todas posições válidas, já que podem ser obtidas rotacionando a original em múltiplos de 90 graus.
+Algo semelhante ocorre com um quadrado 4x4:
+
+![[IMG_1053.jpeg]]
+
+![[IMG_1054.jpeg]]
+
+![[IMG_1055.jpeg]]
+
+![[IMG_1052.jpeg]]
+
+Todas as quatro são posições válidas para o centro de um quadrado 4x4.
+Todas as outras regras para área de efeitos são as mesmas para essas ocasiões.
+
+## Direção
+A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
+
+![[IMG_1056.jpeg]]
+
+As regiões são definidas por cones com a origem adjacente ao personagem. Se o ataque, especial, ou magia que você usar, afetarem os blocos com número:
+- 1: O personagem olha para cima
+- 2: O personagem olha para a direita
+- 3: O personagem olha para baixo
+- 4: O personagem olha para a esquerda
+Se o quadrado afeta estiver numa diagonal perfeita, o personagem escolhe para qual dos lados adjacentes ele vai terminar olhando. (Ex: se o ataque tiver afetado os quadrados (1, g), (2, f), (3, e), ele pode escolher se vai terminar olhando para cima ou para a direita).
+#### Flanqueamento:
+O flanqueamento é uma mecânica que dá, por padrão, bônus no teste de ataque, dependendo da posição do atacante em relação ao alvo.
+É comum que seja dito “estar nas costas do inimigo”, mas é necessário entender o que realmente é considerado.
+
+Costas:
+
+![[IMG_1057.jpeg]]
+
+É considerado *nas costas* apenas a linha reta diretamente atrás do personagem. Qualquer personagem recebe bônus de flanqueamento quando estiver *nas costas*
+
+Retaguarda:
+
+![[IMG_1058.jpeg]]
+
+É considerado *na retaguarda* os quadrados em um cone de origem adjacente ao lado oposto que o personagem está olhando. Qualquer personagem recebe bônus de flanqueamento quando estiver *na retaguarda*
+
+Laterais:
+
+
+
+
+## Controlando Inimigos:
+
+
+
+
+
 
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
