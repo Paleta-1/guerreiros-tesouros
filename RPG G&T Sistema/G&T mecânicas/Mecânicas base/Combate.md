@@ -84,7 +84,9 @@ Se for um buraco, ou algum problema no piso que impeça o personagem de passar, 
 
 Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos invalidos
 
-O problema mesmo é quando esses tais blocos são uma parede
+O problema mesmo é quando esses tais blocos são uma parede, um obstáculo que obstrui completamente a passagem. Como mestre você deve evitar isso ao máximo, pois pode causar discussões de "linha de visão do personagem"
+
+Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Mesmo através de paredes, é possível
 
 
 A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar durante o turno.
