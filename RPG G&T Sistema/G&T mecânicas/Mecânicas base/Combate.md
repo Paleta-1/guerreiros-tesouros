@@ -39,7 +39,7 @@ Por padrão, um único personagem consegue caber em um quadrado da grade, como d
 
 Dentro da grade, todo personagem deve estar olhando para uma direção, por esse motivo, eles são sinalizados com uma seta apontando para a direção que estão olhando. Isso serve para facilitar regras de flanqueamento, entre outros. Por padrão, personagens só podem olhar para direções cardinais. É possível adaptar essa regra para certas situações: se você quer permitir que os personagens olhem diagonalmente, personagens com literais olhos nas costas, ou outros casos excepcionais. Para isso, use como inspiração os *[[Expansões|Suplementos para Grade]]*. Mas recomendamos que, para um jogo mais simples e fluido, siga as regras base.
 
-Exemplo de uma grade com 2 jogadores e 1 inimigo:
+Exemplo de uma grade com 1 jogador e 2 inimigo:
 
 ![[IMG_1038.jpeg|380]]
 
@@ -82,10 +82,19 @@ Se for um buraco, ou algum problema no piso que impeça o personagem de passar, 
 
 ![[Pasted image 20260914221538.png|406]]
 
-Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos invalidos
+Imagem: Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos invalidos
 
-O problema mesmo é quando esses tais blocos são uma parede, um obstáculo que obstrui completamente a passagem. Como mestre você deve evitar isso ao máximo, pois pode causar discussões de "linha de visão do personagem"
+O problema mesmo é quando esses tais blocos são uma parede, um obstáculo que obstrui completamente a passagem. Nesse caso, temos uma situação de *linha de visão*.
+Para resolver esses casos, a resolução requer uma régua, ou um objeto reto. Trace uma linha entre o centro do quadrado do personagem que irá atacar, e seu alvo.  Se a linha acertar um obstáculo, então não é possível fazer o ataque, se não acertar, será possível.
+Alguns casos são bem simples, mesmo sem uma régua, apenas no olho, podem ser resolvidos:
 
+![[Pasted image 20260915001851.png|364]]
+
+A linha não acerta um obstáculo. É possível fazer esse ataque se estiver dentro do alcance.
+
+![[Pasted image 20260915002045.png|370]]
+
+A linha acerta um obstáculo, 
 Veja esse exemplo:
 
 ![[Pasted image 20260914231120.png|394]]
