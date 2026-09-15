@@ -76,7 +76,15 @@ Entretando, a regra do diamante só funciona se não houver nenhuma obstrução.
 (Os números são a distância até o jogador)
 Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento do jogador. Considerando que ele tem um deslocamento de 4 quadrados, está impedido de acessar os quadrados (4, g) e (5, g) (válidos), que normalmente poderia. Novamente, a forma mais fácil de saber até onde seu personagem pode ir, é contando de 1 em 1 o deslocamento, considerando que o personagem se move apenas para quadrados adjacentes.
 
-Quando a questão for ataques
+Quando a questão for ataques, depende de que tipo de bloco inválido estamos falando.
+
+Se for um buraco, ou algum problema no piso que impeça o personagem de passar, então para ataques ele pode ser ignorado
+
+![[Pasted image 20260914221538.png|406]]
+
+Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos invalidos
+
+O problema mesmo é quando esses tais blocos são uma parede
 
 
 A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar durante o turno.
