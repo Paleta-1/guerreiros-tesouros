@@ -73,6 +73,7 @@ Entretando, a regra do diamante só funciona se não houver nenhuma obstrução.
 
 ![[Pasted image 20260914181150.png|409]]
 
+(Os números são a distância até o jogador)
 Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento do jogador. Considerando que ele tem um deslocamento de 4 quadrados, está impedido de acessar os quadrados (4, g) e (5, g) (válidos), que normalmente poderia. Novamente, a forma mais fácil de saber até onde seu personagem pode ir, é contando de 1 em 1 o deslocamento, considerando que o personagem se move apenas para quadrados adjacentes.
 
 Quando a questão for ataques
