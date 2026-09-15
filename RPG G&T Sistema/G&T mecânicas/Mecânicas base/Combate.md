@@ -95,20 +95,44 @@ A linha não acerta um obstáculo. É possível fazer esse ataque se estiver den
 ![[Pasted image 20260915002045.png|370]]
 
 A linha acerta um obstáculo, 
-Veja esse exemplo:
 
-![[Pasted image 20260914231120.png|394]]
-
-Fica bem confuso saber de fato, mas parece que o jogador e o inimigo poderiam se acertar, desde que estejam dentre do alcance um do outro, certo?
+No entanto, existem casos em que a linha pega apenas de raspão num obstáculo. Geralmente, esses são os casos que realmente vão necessitar que você pegue uma régua, um bom exemplo seria este:
 
 ![[Pasted image 20260914231651.png|406]]
 
-Parece que sim, mas matematicamente, se você traçar uma linha do centro de um quadrado para o outro, verá que ela é obstruida pelo quadrado inválido. Ainda assim, parece tão injusto não poder fazer esse ataque... Por esse exato motivo que esse tipo de coisa deve ser evitado ao máximo, não existe saída fácil quando se está usando a grade, o melhor é evitar esse tipo de situação mesmo. Nesses casos em que é ambíguo se o ataque pode ou não ser feito, fica a critédio do mestre se ele vai ser linha dura, ou permitir que o ataque seja feito com uma penalidade de -2 no teste de acerto.
+Em algumas situações ainda mais absurdas, como em diagonais perfeitas, a linha nem passa pelo obstáculo, apenas enconta em seu vértice:
+
+![[Pasted image 20260915010059.png|327]]
+
+Nesses casos, o mestre deve ser piedoso, e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o alvo recebendo um bônus de +2 em esquiva e nos testes de resistência.
+Mas se o acordo pacífico não funcionar... vamos para os dados!
+Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruida), rolarem um teste de (AST + DES) ou (DES + DES) com ND normal. Se passarem podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
 
 Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Por padrão, nenhuma magia é barrada só porque há uma parede no meio (se o alcance dela chegar do outro lado, claro)
 
+## Fazendo e Sofrendo Ações:
 
-A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar durante o turno.
+Numa *[[Cena|cena]]* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
+- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu deslocamento. Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *expremido*).
+- Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
+	- Atacar: Fazer um golpe simples com uma arma de dano físico contra um alvo (geralmente um inimigo)
+	- Usar Especial: Fazer qualquer golpe ou ação que utiliza PE (exceto magias)
+	- Conjurar Magia: Fazer um feitiço
+	- Defender:
+	- Trocar Item: Fazer a troca de algum item que você está usando, pegar outra arma para empunhar; trocar uma peça de armadura ou acessório.
+	- Consumir Item: Fazer uso de um item de uso único do seu inventário, como *pergaminhos*, *poções*, *comidas*, entre outros.
+	- Coletar Item: Pegar algo que está no cenário
+	- Convencer: Fazer um teste de pesuasão (AST + VON) para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
+
+Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma. Assim como as ações *padrão* e *de movimento*, essas só podem ser efetuadas uma única vez por turno, a não ser que específicado. Elas são
+- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A ação de Reação é a única que podem ser adiquiridas mais por turno por meio de poderes.
+- Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada livre, porém com certos poderes é possível fazer certas ações como ações livres.
+
+Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre o turno de cada personagem para durar apenas 1 minuto. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a pensarem no que eles querem fazer antes de chegar no turno deles, e se não pensarem, são obrigados a agirem de forma rápida.
+
+#### Atacando:
+
+A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar ou afetar durante o turno.
 
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
