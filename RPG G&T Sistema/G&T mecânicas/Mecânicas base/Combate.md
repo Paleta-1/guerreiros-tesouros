@@ -86,7 +86,17 @@ Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através do
 
 O problema mesmo é quando esses tais blocos são uma parede, um obstáculo que obstrui completamente a passagem. Como mestre você deve evitar isso ao máximo, pois pode causar discussões de "linha de visão do personagem"
 
-Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Mesmo através de paredes, é possível
+Veja esse exemplo:
+
+![[Pasted image 20260914231120.png|394]]
+
+Fica bem confuso saber de fato, mas parece que o jogador e o inimigo poderiam se acertar, desde que estejam dentre do alcance um do outro, certo?
+
+![[Pasted image 20260914231651.png|406]]
+
+Parece que sim, mas matematicamente, se você traçar uma linha do centro de um quadrado para o outro, verá que ela é obstruida pelo quadrado inválido. Ainda assim, parece tão injusto não poder fazer esse ataque... Por esse exato motivo que esse tipo de coisa deve ser evitado ao máximo, não existe saída fácil quando se está usando a grade, o melhor é evitar esse tipo de situação mesmo. Nesses casos em que é ambíguo se o ataque pode ou não ser feito, fica a critédio do mestre se ele vai ser linha dura, ou permitir que o ataque seja feito com uma penalidade de -2 no teste de acerto.
+
+Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Por padrão, nenhuma magia é barrada só porque há uma parede no meio (se o alcance dela chegar do outro lado, claro)
 
 
 A direção para qual um personagem termina olhando no fim do turno depende de qual quadrado ele decidiu atacar durante o turno.
