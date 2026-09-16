@@ -142,16 +142,16 @@ Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seg
 - Se o ataque superar a esquiva, alguns alvos ainda pode fazer a ação *bloquear* como uma reação, se o alvo tiver sucesso nesse teste, o ataque é bloqueado e não causa dano. Caso falhe, acabaram as chances do alvo, o ataque acertou. Nesse caso, prossiga:
 - Role o valor do dano:
 	Seu maior dado do teste de acerto + dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
-- Subtraia o valor do dano pela *defesa* do personagem. Esse será o valor de PV que ele perderá
+- Subtraia o valor do dano pela *defesa* do personagem. Esse será o valor de PV que ele perderá.  Se a *defesa* for maior ou igual ao dano, o dano sofrido não será zero ou negativo, o mínimo é sempre 1, independente do quanto a *defesa* supere o dano.
 
 Para magias, é parecido, mas um pouquinho diferente. Quem deve fazer o teste é o alvo, não quem ataca:
 - O alvo rola um teste de resistência à magia (geralmente DES + DES, ou VON + VON, ou VIG + VIG). Se tiver sucesso, o que acontecerá depende do tipo de magia. Magias cuja resistência é considerada total, não causarão dano ou efeito nenhum. Se a resistência for apenas parcial, para magias que causam dano, considere um multiplicador de 0,5x, já para magias que causam efeito, verifique na magia qual será o efeito aplicado nesse caso. Caso o alvo falhe, a magia causará o dano cheio ou efeito cheio. Nesse caso, prossiga:
 - Se a magia causar um efeito, aplique-o.
 - Se causar dano, role o valor do dano:
 	Seus dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
-- Subtraia o valor do dano pela *resistência mágica* do personagem. Esse será o valor de PV que ele perderá. Se a *resistência mágica* for maior ou igual ao dano, o dano sofrido não será zero ou negativo, o mínimo é sempre 1, independente do quanto a defesa supere o ataque.
+- Subtraia o valor do dano pela *resistência mágica* do personagem. Esse será o valor de PV que ele perderá. Se a *resistência mágica* for maior ou igual ao dano, o dano sofrido não será zero ou negativo, o mínimo é sempre 1, independente do quanto a *resistência mágica* supere o dano.
 
-Isso é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
+O requisito de "o alvo estar dentro do alcance do ataque" é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
 É especificado para todo ataque que não tem alvo único qual é a sua área de efeito.
 Ex: Uma área de efeito de um *diamante* de tamanho 1
 
@@ -193,6 +193,8 @@ Algo semelhante ocorre com um quadrado 4x4:
 
 Todas as quatro são posições válidas para o centro de um quadrado 4x4.
 Todas as outras regras para área de efeitos são as mesmas para essas ocasiões.
+
+Ao usar um ataque, especial ou magia com efeito em área, o teste de ataque/magia dever ser feito para cada um dos inimigos afetados.
 ## Direção
 A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
 
@@ -250,9 +252,7 @@ De fato, continua sendo uma vantagem para os jogadores, já que eles não tem es
 A maioiria dos jogadores, que vão ter alcance curto de ataque, ainda terão de se mover para perto dos inimigos recuados para atacá-los. Essa regra apenas impede que os personagens frágeis dos jogadores sejam acertados de longe por personagens de longa distância dos inimigos, enquanto os jogadores ainda possuem essa habilidade.
 No fim das contas, a regra torna o jogo mais tático e justo.
 
-
-
-
+## Quebrando as Regras da Grade
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
 - Ataques àquele quadrado acertam ambos os personagens (sempre verdadeiro para ataques em área, esta opção é para ataques de alvo único)
@@ -262,39 +262,3 @@ Sugestões:
 
 Em batalhas muito caóticas, como uma briga generalizada, o mestre pode decidir ignorar a grade.
 
-## [[Armas]]:
-Toda arma possui:
-- Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
-- Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
-- Alcance: distância máxima que a arma consegue alcançar um inimigo (medida em quadrados; 1 quadrado = área de 1,5m por 1,5m)
-	Alcance padrão de cada arma:
-	- Desarmado, espadas, adagas: 1,5m (1 quadrado de alcance)
-	- Lanças: 3m (2 quadrados de alcance)
-	- Chicotes, objetos arremessáveis (frascos, facas, explosivos): 4,5m (3 quadrados de alcance)
-	- Arcos, armas de fogo: 9m (6 quadrados de alcance)
-## [[Armaduras]]:
-Toda armadura possui:
-- Defesa: quantidade de dano reduzida quando acertado (dano mínimo = 1)
-- Penalidade de armadura: penalidade de testes de manobra e deslocamento (a cada 5 pontos de penalidade de armadura = -1 quadrado de deslocamento)
-
-## Escudos:
-Todo escudo possui:
-- Pontos de vida (PV): quantidade de dano que o escudo pode levar antes de quebrar
-- Defesa (Def): quantidade de dano reduzida quando o escudo é acertado (dano mínimo = 1)
-- Tamanho do escudo: dimensões do escudo, afetam o peso e a chance de bloqueio; podem ser: pequenos, médios, grandes e gigantes
-- Chance de bloqueio: chance de um ataque acertar o escudo ao invés do personagem; para calcular a chance de acerto, role 1D4;
-	- Escudos pequenos: 25% de chance; valor necessário no D4 = 4
-	- Escudos médios: 50% de chance; valor necessário no D4 = 3 ou mais
-	- Escudos grandes: 75% de chance; valor necessário no D4 = 2 ou mais
-	- Escudos gigantes: 100% de chance; bloqueio garantido
-- Quanto maior o escudo, maior a penalidade de ataque, normalmente um personagem carregando um escudo gigante não pode nem mesmo usar outras armas
-### Ataque e Defesa:
-- Para atacar um inimigo, sua distância até ele deve ser menor ou igual ao alcance da sua arma.
-- Você gasta uma ação padrão para atacar.
-- Para saber se o ataque acertou: Role um teste de briga (ver [[Perícias]]), se o valor for igual ou superior à esquiva do alvo, o ataque acerta e você rola o dano
-- Para rolar o dano:
-	- Role o dano da sua arma
-	- Some os bônus que tiver
-	- Multiplique pelos multiplicadores
-	- Subtraia do dano a defesa do alvo (se a defesa for igual ou superior ao dano, o dano causado não será 0 ou negativo, será 1; um ataque que acerta sempre causa no mínimo 1 de dano no alvo)
-- Se puder fazer múltiplos ataques em um turno role o teste de briga e dano individualmente para cada ataque
