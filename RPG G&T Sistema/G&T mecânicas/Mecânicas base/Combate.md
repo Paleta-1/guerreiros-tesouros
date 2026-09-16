@@ -260,14 +260,17 @@ No fim das contas, a regra torna o jogo mais tático e justo.
 
 ## Quebrando as Regras da Grade
 
-No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
-Sugestões:
-- Ataques àquele quadrado acertam ambos os personagens (sempre verdadeiro para ataques em área, esta opção é para ataques de alvo único)
-+ -5 em testes de ataque para os personagens naquele quadrado
-+ Chance de acertar o outro personagem ao invés do alvo escolhido ao atacar (o outro personagem no quadrado deve fazer um teste de esquiva >= o teste de ataque daquele que ataca)
-+ Chance de 25%, 50% ou 75% (você decide) de acertar o outro personagem ao invés do alvo escolhido ao atacar
+Em certas ocasiões, é necessário que algumas regras da grade sejam quebradas.
+Em particular, um dos exemplos já citados são dois personagens ocupando o mesmo quadrado.
+
+Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Arcanista|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
+Os personagens que estiverem dividindo o mesmo quadrado ganham o efeito *espremido* e as penalidades por isso são as seguintes: 
+- Ataques àquele quadrado acertam todos os personagens que estiverem nele (sempre verdadeiro para ataques em área, porém nessa situação também vale para ataques de alvo único)
++ -2 em testes de ataque para cada personagem além do primeiro no quadrado, para todos os personagens naquele quadrado.
++ Conjuradores que usarem magias de efeito em área e escolherem afetar o seu próprio quadrado sofrem os efeitos da própria magia.
+O personagem pode usar uma ação de movimento para andar para fora do quadrado livremente. Ou pode fazer a ação de movimento *dispersar*, que força todos os outros personagens compartilhando o quadrado para fora dele. Eles devem ir para os quadrados adjacentes. Se estiverem bloqueados, o mestre decide se eles vão para o quadrado livre mais próximo, ou se empurram o que estiver bloqueando o caminho para outros quadrados (se for um obstáculo leve e movível ou um jogador). Como essa é uma situação qye deve ser evitada, as regras não são muito claras, então o mestre decide o que acontece.
 
 Em batalhas muito caóticas, como uma briga generalizada dentro de uma taverna, o mestre pode decidir ignorar a grade. Nesse caso, qualquer um pode atacar qualquer um, independente da posição. Bônus de flanqueamento não são contandos.
-Para compensar, o mestre pode dar uma penalidade de -2 até -4 (recomendado) no teste de ataque de todos que estiverem participando. Efeitos em área causam dano em todos os envolvidos, inclusive ao próprio conjurador, se for uma magia (que foi? Já tá quebrando a regra da grid, tem que quebrar essa também.
+Para compensar, o mestre pode dar uma penalidade de -2 até -4 no teste de ataque de todos que estiverem participando. Efeitos em área afetam todos os envolvidos, inclusive o próprio conjurador, se for uma magia.
 Rolar dados para definir se o ataque pode acertar um alvo não desejado não é recomendado. Nesse tipo de cena, as vezes não se tem nem certeza de quantas pessoas estão ali, ficar numerando-as para fazer esse tipo de teste deixa a cena muito menos fluida.
 
