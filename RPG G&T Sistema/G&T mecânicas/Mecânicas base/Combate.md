@@ -7,6 +7,7 @@ Tags: #ataque #defesa #combate
 O combate é um dos pilares mais importantes do RPG. Nós miramos em algo bem gameficado, é basicamente um RPG tático no papel. Primeiramente porque o autor aqui adora um RPG tático, e segundo porque essa é a parte onde os jogadores mais gostam de roubar, então fazê-la o mais técnica e simples é bom pra evitar isso.
 Dica: As mecânicas de combate do G&T são seu ponto único, e são quase que independentes do resto do sistema. É muito fácil, fazendo leves adaptações, que você mescle esse sistema de combate com o sistema de outros RPGs, então sinta-se livre!
 ## Grade:
+
 A primeira lei do combate do G&T é “A Grade é Sagrada”. Em todas as cenas de conflito você deve utilizar a grade e suas regras rígidas.
 Para entender a grade, é necessário saber previamente que: 1 quadrado da grade possui 1,5m de lado, portanto possui 2,25m² de área (entendeu porque é melhor contar em quadrados do que metros?)
 
@@ -23,6 +24,7 @@ Iremos utilizar as seguintes cores para cada elemento da grade:
 
 A explicação de cada conceito está a seguir: 
 #### Dentro e Fora da Grade:
+
 A parte de dentro da grade é a parte válida em que personagens, itens e outros elementos da cena de batalha podem estar. Como em qualquer forma de representar a grade é provável que haverão mais quadrados do que você realmente quer, certifique-se de deixar claro quais são válidos e quais não são. A sugestão para representar isso é pintá-los completamente ou hachurá-los.
 
 Exemplo de grade 5x5 vazia:
@@ -31,6 +33,7 @@ Exemplo de grade 5x5 vazia:
 
 O mestre pode escolher se alcançar um quadrado fora da grade é completamente impossível, ou se isso conta como fugir da cena de batalha. Ambas as opções são válidas dependendo da situação, as vezes a batalha pode estar acontecendo num campo aberto, ou numa arena fechada; é possível até mesmo misturar os dois tipos de “fora da arena” para uma luta em um corredor, por exemplo. O importante é sempre sinalizar claramente como funcionará antes da batalha começar. A sugestão para paredes é marcar o quadrado com um X.
 #### Personagens na Grade
+
 Dentro da cena de batalha existem sempre 2 grupos que se enfrentam: aliados (PJ’s e NPC’s que estão ajudando os PJ’s) e inimigos (NPC’s que querem atacar os aliados). Personagens neutros que não estão interferindo na batalha não aparecem na grade, mesmo que estejam em cena. É possível, porém, que um personagem que não ataca esteja em cena, como em uma missão de escolta, mas nesses casos é mais claro em qual grupo ele está.
 É possível que personagens do mesmo grupo se ataquem, seja não intencionalmente por meio de efeitos como *confusão*, ou propositalmente. Mas se personagens do mesmo grupo estão se atacando de propósito, tem algo de muito errado com eles! 
 
@@ -48,6 +51,7 @@ A solução pra isso: seja criativo! Em cada quadrado, você pode adicionar uma 
 Infelizmente para nós na planilha, é complicado adicionar essas identificações ou fazer a seta grande. Mas como aqui só precisamos diferenciar aliados de inimigos, não será problema.
 
 #### Movimentação e Ataques:
+
 Dentro da grade, para se movimentar e atacar, é necessário estar atento ao *alcance*. Em G&T utilizamos primariamente a distância de Manhattan, isto é, a distância até um ponto é igual a diferença absoluta de suas coordenadas. Parece confuso? Bem, é mesmo, são termos matemáticos, mas de forma simples, a distância até um ponto é igual a quantidade de quadrados que você deve se morrer até alcançá-lo, considerando que o personagem consegue se mover de 1 em 1 quadrado em direções cardinais (sem diagonais).
 
 De forma ainda mais simplificada e visual:
@@ -196,6 +200,7 @@ Todas as outras regras para área de efeitos são as mesmas para essas ocasiões
 
 Ao usar um ataque, especial ou magia com efeito em área, o teste de ataque/magia dever ser feito para cada um dos inimigos afetados.
 ## Direção
+
 A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
 
 ![[IMG_1056.jpeg|378]]
@@ -207,6 +212,7 @@ As regiões são definidas por cones com a origem adjacente ao personagem. Se o 
 - 4: O personagem olha para a esquerda
 Se o quadrado afeta estiver numa diagonal perfeita, o personagem escolhe para qual dos lados adjacentes ele vai terminar olhando. (Ex: se o ataque tiver afetado os quadrados (1, g), (2, f), (3, e), ele pode escolher se vai terminar olhando para cima ou para a direita).
 #### Flanqueamento:
+
 O flanqueamento é uma mecânica que dá, por padrão, bônus no teste de ataque, dependendo da posição do atacante em relação ao alvo.
 É comum que seja dito “estar nas costas do inimigo”, mas é necessário entender o que realmente é considerado.
 
@@ -253,6 +259,7 @@ A maioiria dos jogadores, que vão ter alcance curto de ataque, ainda terão de 
 No fim das contas, a regra torna o jogo mais tático e justo.
 
 ## Quebrando as Regras da Grade
+
 No entanto, em ocasiões especiais, como um construtor (ver [[Classe]]) carregando um personagem, arremessando ele em um quadrado que já possuía outro, ou dois personagens que decidiram se aconchegar no meio da batalha, pode ser que dois personagens ocupem o mesmo espaço. Nesse caso, a penalidade por isso pode ser decidida pelo mestre.
 Sugestões:
 - Ataques àquele quadrado acertam ambos os personagens (sempre verdadeiro para ataques em área, esta opção é para ataques de alvo único)
@@ -260,5 +267,7 @@ Sugestões:
 + Chance de acertar o outro personagem ao invés do alvo escolhido ao atacar (o outro personagem no quadrado deve fazer um teste de esquiva >= o teste de ataque daquele que ataca)
 + Chance de 25%, 50% ou 75% (você decide) de acertar o outro personagem ao invés do alvo escolhido ao atacar
 
-Em batalhas muito caóticas, como uma briga generalizada dentro de uma taverna, o mestre pode decidir ignorar a grade. Nesse caso, qualquer um pode atacar qualquer um, independente da posição. Bônus de flanqueamento não são contandos. Para compensar
+Em batalhas muito caóticas, como uma briga generalizada dentro de uma taverna, o mestre pode decidir ignorar a grade. Nesse caso, qualquer um pode atacar qualquer um, independente da posição. Bônus de flanqueamento não são contandos.
+Para compensar, o mestre pode dar uma penalidade de -2 até -4 (recomendado) no teste de ataque de todos que estiverem participando. Efeitos em área causam dano em todos os envolvidos, inclusive ao próprio conjurador, se for uma magia (que foi? Já tá quebrando a regra da grid, tem que quebrar essa também.
+Rolar dados para definir se o ataque pode acertar um alvo não desejado não é recomendado. Nesse tipo de cena, as vezes não se tem nem certeza de quantas pessoas estão ali, ficar numerando-as para fazer esse tipo de teste deixa a cena muito menos fluida.
 
