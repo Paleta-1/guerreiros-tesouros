@@ -104,7 +104,7 @@ Em algumas situações ainda mais absurdas, como em diagonais perfeitas, a linha
 
 ![[Pasted image 20260915010059.png|327]]
 
-Nesses casos, o mestre deve ser piedoso e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o alvo recebendo um bônus de +2 em esquiva e nos testes de resistência.
+Nesses casos, o mestre deve ser piedoso e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o atacante recebendo uma penalidade de -2 no teste de ataque.
 Mas se o acordo pacífico não funcionar... vamos para os dados!
 Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de (AST + DES) ou (DES + DES) com ND normal. Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
 
@@ -260,5 +260,5 @@ Sugestões:
 + Chance de acertar o outro personagem ao invés do alvo escolhido ao atacar (o outro personagem no quadrado deve fazer um teste de esquiva >= o teste de ataque daquele que ataca)
 + Chance de 25%, 50% ou 75% (você decide) de acertar o outro personagem ao invés do alvo escolhido ao atacar
 
-Em batalhas muito caóticas, como uma briga generalizada, o mestre pode decidir ignorar a grade.
+Em batalhas muito caóticas, como uma briga generalizada dentro de uma taverna, o mestre pode decidir ignorar a grade. Nesse caso, qualquer um pode atacar qualquer um, independente da posição. Bônus de flanqueamento não são contandos. Para compensar
 
