@@ -139,29 +139,38 @@ Se qualquer efeito te impedir de cumprir algum dos requisitos, você não pode e
 
 Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
 - Role o teste de acerto da sua arma (geralmente alguma combinação de VIG e DES), se o resultado total foi igual ou maior que a esquiva do alvo, você acerta. Anote o valor do maior dado desse teste (ex: o resultado de 1d8 + 1d10 deu 7 + 5, anote o 7). Não é necessário fazer um teste de ataque para alvos imóveis.
+- Se o ataque superar a esquiva, alguns alvos ainda pode fazer a ação *bloquear* como uma reação, se o alvo tiver sucesso nesse teste, o ataque é bloqueado e não causa dano. Caso falhe, acabaram as chances do alvo, o ataque acertou. Nesse caso, prossiga:
 - Role o valor do dano:
 	Seu maior dado do teste de acerto + dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
+- Subtraia o valor do dano pela *defesa* do personagem. Esse será o valor de PV que ele perderá
+
+Para magias, é parecido, mas um pouquinho diferente. Quem deve fazer o teste é o alvo, não quem ataca:
+- O alvo rola um teste de resistência à magia (geralmente DES + DES, ou VON + VON, ou VIG + VIG). Se tiver sucesso, o que acontecerá depende do tipo de magia. Magias cuja resistência é considerada total, não causarão dano ou efeito nenhum. Se a resistência for apenas parcial, para magias que causam dano, considere um multiplicador de 0,5x, já para magias que causam efeito, verifique na magia qual será o efeito aplicado nesse caso. Caso o alvo falhe, a magia causará o dano cheio ou efeito cheio. Nesse caso, prossiga:
+- Se a magia causar um efeito, aplique-o.
+- Se causar dano, role o valor do dano:
+	Seus dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
+- Subtraia o valor do dano pela *resistência mágica* do personagem. Esse será o valor de PV que ele perderá. Se a *resistência mágica* for maior ou igual ao dano, o dano sofrido não será zero ou negativo, o mínimo é sempre 1, independente do quanto a defesa supere o ataque.
 
 Isso é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
 É especificado para todo ataque que não tem alvo único qual é a sua área de efeito.
 Ex: Uma área de efeito de um *diamante* de tamanho 1
 
-![[IMG_1043.jpeg]]
+![[IMG_1043.jpeg|184]]
 
 O ponto numa área de efeito marca o seu centro. É o centro da área de efeito que você escolhe dentro do seu alcance. É possível rotacionar uma área de efeito em 90 graus se seu centro não for exato, porém, a maioria das áreas de efeito tem uma simetria rotacional de 90 graus e isso não muda nada (isso será explicado melhor posteriormente).
 Considerando que uma magia possui a área de efeito acima (um *diamante* de tamanho 1) e possui 2 quadrados de alcance. Ele pode selecionar qualquer um dos quadrados azuis para colocar o centro da área de efeito
 
-![[IMG_1044.jpeg]]
+![[IMG_1044.jpeg|362]]
 
-![[IMG_1046.jpeg]]
+![[IMG_1046.jpeg|361]]
 
 Válido, o centro da área de efeito está dentro do alcance.
 
-![[IMG_1045.jpeg]]
+![[IMG_1045.jpeg|370]]
 
-Válido, o conjurador não recebe dano da própria magia que causa dano em uma área de efeito, porém aliados que estiverem dentrp, receberão. A única regra é que o conjurador não pode colocar o centro da *área de efeito* da magia em si mesmo, apenas em quadrados vazios ou em outro personagem.
+Válido, o conjurador não recebe dano da própria magia que causa dano em uma área de efeito, porém aliados que estiverem dentro, receberão. A única regra é que o conjurador não pode colocar o centro da *área de efeito* da magia em si mesmo, apenas em quadrados vazios ou em outro personagem.
 
-![[IMG_1047.jpeg]]
+![[IMG_1047.jpeg|371]]
 
 Válido, o centro da área de efeito está dentro do alcance. Não há nada que impeça o resto da área de efeito de estar fora do alcance. Nesse caso, o inimigo é acertado pela magia.
 
@@ -169,34 +178,25 @@ A possibilidade de utilizar um ataque com área de efeito colocando seu centro e
 
 Como citado anteriormente, algumas áreas de efeito não terão centro centralizado (que contraditório (^^”). Como explicado, você pode rotacionar essas formas em 90 graus, para aproveitar o máximo da área de efeito
 
-![[IMG_1048.jpeg]]
+![[IMG_1048.jpeg|144]]
 
 Exemplo de um quadrado 2x2, seu centro fica no quadrado inferior esquerdo. Porém, ao ser rotacionado, pode mudar para qualquer outro quadrado.
 
-![[IMG_1049.jpeg]]
-
-![[IMG_1050.jpeg]]
-
-![[IMG_1051.jpeg]]
+![[IMG_1049.jpeg|140]]![[IMG_1050.jpeg|141]]![[IMG_1051.jpeg|142]]
 
 Todas posições válidas, já que podem ser obtidas rotacionando a original em múltiplos de 90 graus.
 Algo semelhante ocorre com um quadrado 4x4:
 
-![[IMG_1053.jpeg]]
+![[IMG_1053.jpeg|285]]![[IMG_1054.jpeg|285]]
 
-![[IMG_1054.jpeg]]
-
-![[IMG_1055.jpeg]]
-
-![[IMG_1052.jpeg]]
+![[IMG_1055.jpeg|293]]![[IMG_1052.jpeg|293]]
 
 Todas as quatro são posições válidas para o centro de um quadrado 4x4.
 Todas as outras regras para área de efeitos são as mesmas para essas ocasiões.
-
 ## Direção
 A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
 
-![[IMG_1056.jpeg]]
+![[IMG_1056.jpeg|378]]
 
 As regiões são definidas por cones com a origem adjacente ao personagem. Se o ataque, especial, ou magia que você usar, afetarem os blocos com número:
 - 1: O personagem olha para cima
@@ -210,24 +210,45 @@ O flanqueamento é uma mecânica que dá, por padrão, bônus no teste de ataque
 
 Costas:
 
-![[IMG_1057.jpeg]]
+![[IMG_1057.jpeg|381]]
 
-É considerado *nas costas* apenas a linha reta diretamente atrás do personagem. Qualquer personagem recebe bônus de flanqueamento quando estiver *nas costas*
+É considerado *nas costas* apenas a linha reta diretamente atrás do personagem. Qualquer personagem recebe bônus de flanqueamento quando estiver *nas costas*.
 
 Retaguarda:
 
-![[IMG_1058.jpeg]]
+![[Pasted image 20260915211551.png|375]]
 
-É considerado *na retaguarda* os quadrados em um cone de origem adjacente ao lado oposto que o personagem está olhando. Qualquer personagem recebe bônus de flanqueamento quando estiver *na retaguarda*
+É considerado *na retaguarda* os quadrados em um cone com origem no quadrado personagem se expandindo para o lado oposto que o personagem está olhando. Qualquer personagem recebe bônus de flanqueamento quando estiver *na retaguarda*.
 
-Laterais:
+Lateral:
 
+![[Pasted image 20260915211351.png|385]]
 
+É considerado *na lateral* as linhas surgindo das direções perpendiculares ao lado que o personagem está olhando, e todos os quadrados atrás (considerando a frente como o lado que o personagem está olhando). Apenas personagens com o poder *proficiente em flanquamento* recebe bônus de flanqueamento quando está *na lateral*.
 
+Para personagens grandes, considere o seguinte:
+A linha das costas deve sair de todos os quadrados que estiverem atrás (considerando a frente como o lado que o personagem está olhando):
+
+![[Pasted image 20260915212347.png|434]]
+
+A mesma coisa serve para o cone da retaguarda. Deve-se considerar um cone para cada quadrado de trás (considerando a frente como o lado que o personagem está olhando):
+
+![[Pasted image 20260915212332.png|435]]
+
+Já as linhas perpendiculares da lateral devem surgir dos quadrados da frente (considerando a frente como o lado que o personagem está olhando):
+
+![[Pasted image 20260915212541.png|440]]
 
 ## Controlando Inimigos:
 
-
+Inimigos são controlados pelo mestre (assim como NPCs aliados). No entanto eles seguem uma única regra diferente dos jogadores: independente do nível de inteligência, um inimigo só pode atacar o aliado mais próximo.
+Parece uma regra completamente sem sentido, e de fato, um inimigo inteligente deveria poder atacar estratégicamente, mas esse é o ponto, ele ainda pode.
+Um inimigo não inteligente, como [[Ameaças|monstros]] e afins, irão mesmo só atacar quem eles virem pela frente. Porém um inimigo inteligente, mesmo com essa regra, ainda é capaz de se movimentar em direção ao alvo que de fato ele quer atacar, permitindo que ele tenha essa escolha mesmo com a devida limitação.
+O objetivo dessa mecânica é fazer com que os jogadores se importem mais com o posicionamento, seguindo essa regra, é possível proteger personagens frágeis, como conjuradores, deixando eles recuados. Porém, deixando uma brecha pro inimigo alcançá-lo, ainda é possível que ele seja atacado e chegue perto de morrer por ter pouca vida. 
+Além disso, personagens com ataques em área podem acertar outros aliados além de apenas o mais próximo. Isso obriga os jogadores a evitarem se aglomerar.
+De fato, continua sendo uma vantagem para os jogadores, já que eles não tem essa limitação, porém os inimigos são balanceados considerando isso.
+A maioiria dos jogadores, que vão ter alcance curto de ataque, ainda terão de se mover para perto dos inimigos recuados para atacá-los. Essa regra apenas impede que os personagens frágeis dos jogadores sejam acertados de longe por personagens de longa distância dos inimigos, enquanto os jogadores ainda possuem essa habilidade.
+No fim das contas, a regra torna o jogo mais tático e justo.
 
 
 
@@ -240,54 +261,6 @@ Sugestões:
 + Chance de 25%, 50% ou 75% (você decide) de acertar o outro personagem ao invés do alvo escolhido ao atacar
 
 Em batalhas muito caóticas, como uma briga generalizada, o mestre pode decidir ignorar a grade.
-
-### Áreas de efeito na grade:
-
-Para o combate fluir, é necessário se atentar às áreas de efeito de cada ação. existem alguns tipos de área de efeito, a principal delas é o:
-- Diamante
-	- Um diamante é feito a partir de um quadrado (considerado um diamante 0), e a cada número a mais no diamante é adicionado um quadrado em cada lado do quadrado central e eles são conectados diagonalmente (nota, se alguém entende melhor de matemática, explica essa lei de formação de um jeito melhor). O diamante é muito comumente usado pois é a forma que surge ao medir o alcance de um personagem (note que alcance em blocos = número do diamante)
-	- Exemplos:
-		
-		Um jogador com alcance de um diamante de 0m (um único quadrado é considerado um diamante de 0m pois é apenas o quadrado que o próprio personagem está):
-		
-		![[Pasted image 20260818235152.png|293]]
-		
-		Um jogador com um alcance diamante de 1,5m (1 quadrado) (provavelmente está empunhando uma espada ou adaga, ou até mesmo desarmado)
-		
-		![[Diamante - range.png|294]]
-		
-		Um jogador com um alcance de um diamante 4,5m (3 quadrados) (provavelmente portando uma arma de média distância, como um chicote ou algo arremessável)
-		
-		![[Pasted image 20260818235804.png|303]]
-		
-	- Não necessariamente um diamante precisa ser um alcance, ele pode ser uma área de efeito
-	- Exemplos:
-		Um jogador conjurando uma magia de área de efeito de um diamante de 1,5m (1 quadrado) (área amarela) e acertando 2 inimigos:
-		
-		![[Pasted image 20260819002458.png|343]]
-		
-		
-- Quadrado:
-	- O quadrado é outra área muito comum, usada principalmente para magias e explosivos
-
-
-
-### Alcance x Área de Efeito:
-- O alcance e área de efeito são conceitos distintos que podem ser confundidos. O Alcance são os quadrados válidos que seu ataque *pode* afetar, a área de efeito são os quadrados que *de fato* são afetados pelo seu ataque. Basicamente, o alcance é onde você escolhe onde vai estar a área de efeito.
-- Exemplos:
-<<<<<<< main
-	![[IMG_1021.jpeg]] 
-	![[IMG_1018.jpeg]]
-	
-	
-	
-	
-	
-=======
-	 ![[Diamante - range.png]]
->>>>>>> origin/main
-
-
 
 ## [[Armas]]:
 Toda arma possui:
