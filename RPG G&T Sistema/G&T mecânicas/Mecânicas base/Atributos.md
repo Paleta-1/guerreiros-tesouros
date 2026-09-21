@@ -1,13 +1,13 @@
 Tags: #base #atributos
 
 ## Detalhes:
-Atributos são as características básicas do seu personagem, os 6 são:
-- Constituição
-- Destreza
-- Força
-- Inteligência
-- Sabedoria
-- Perspicácia
+Atributos são as características básicas do seu personagem, os 4 são:
+- Destreza (DES), Representa a agilidade, precisão, reflexos
+- Vigor (VIG)
+- Astúcia (AST)
+- Vontade (VON)
+
+
 
 Eles te dão bônus em [[Perícias|perícias]] e afetam outros [[Status|status]], como PV ([[Pontos de Vida]]), PM, PE, deslocamento, carga máxima.
 Por padrão:
