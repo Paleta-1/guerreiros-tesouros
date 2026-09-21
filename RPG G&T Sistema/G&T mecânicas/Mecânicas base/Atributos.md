@@ -7,6 +7,8 @@ Atributos são as características básicas do seu personagem, os 4 são:
 - Astúcia (AST), Representa a inteligência, carisma e raciocínio do personagem
 - Vontade (VON), Representa a sabedoria, conhecimentos ocultos e força de vontade do personagem
 
+Os atributos são medidos a partir de dados. Por padrão, um personagem começo com todos atributos como 1d6
+
 
 
 Eles te dão bônus em [[Perícias|perícias]] e afetam outros [[Status|status]], como PV ([[Pontos de Vida]]), PM, PE, deslocamento, carga máxima.
