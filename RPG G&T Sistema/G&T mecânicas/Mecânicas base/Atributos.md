@@ -2,10 +2,10 @@ Tags: #base #atributos
 
 ## Detalhes:
 Atributos são as características básicas do seu personagem, os 4 são:
-- Destreza (DES), Representa a agilidade, precisão, reflexos
-- Vigor (VIG)
-- Astúcia (AST)
-- Vontade (VON)
+- Destreza (DES), Representa a agilidade, precisão e reflexos do personagem.
+- Vigor (VIG), Representa a força, resistência e vitalidade do personagem.
+- Astúcia (AST), Representa a inteligência, carisma e raciocínio do personagem
+- Vontade (VON), Representa a sabedoria, conhecimentos ocultos e força de vontade do personagem
 
 
 
@@ -17,14 +17,7 @@ Por padrão:
 - Inteligência + 1 CD para resistir a magia por ponto de inteligência
 - Sabedoria + 1 PM por nível
 
-Atributos definem intrinsecamente como um personagem é, 0 é o equivalente a uma pessoa mediana, levando isso como base é possível compreender mais ou menos como distribuí-los.
-- Constituição -5 = Se encostar no personagem, ele morre (tipo o Mekamaru); +5 A pessoa mais saudável do mundo, O Duro de Matar, O Rasputin
-- Destreza -5 = paralítico tetraplégico, não mexe um músculo; +5 Usain Bolt
-- Força -5 = igualmente paralítico, Stephen Hawking; +5 Bitelo
-- Inteligência -5 = não pensa, uma pedra, lobotomia; +5 Albert Einstein
-- Sabedoria -5 = uma criança 6 7; +5 Ivern, Amigo da Floresta
-- Carisma -5 = não sabe se comunicar, calado é um poeta; +5 Getúlio Vargas
-Além disso, os seus atributos influenciam diretamente na [[Sorte]] de seu personagem
+
 
 ## Compra de atributos:
 - Cada personagem começa com 0 em todos os atributos;
