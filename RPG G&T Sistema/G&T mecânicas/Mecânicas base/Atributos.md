@@ -7,7 +7,9 @@ Atributos são as características básicas do seu personagem, os 4 são:
 - Astúcia (AST), Representa a inteligência, carisma e raciocínio do personagem
 - Vontade (VON), Representa a sabedoria, conhecimentos ocultos e força de vontade do personagem
 
-Os atributos são medidos a partir de dados. Por padrão, um personagem começo com todos atributos como 1d6
+Os atributos são medidos a partir de dados. Por padrão, um personagem começo com todos atributos como 1d6. E pode aumentá-los em 1 passo (1d4 -> 1d6 -> 1d8 -> 1d10 -> 1d12) utilizando *pontos de atributo* (PA). O aumento não é linear, para ir de:
+- 1d4 -> 1d6 -> 1d8 = custo de 1 PA
+- 1d8 -> 1d10 -> 1d12 = custo de 2 PA
 
 
 
