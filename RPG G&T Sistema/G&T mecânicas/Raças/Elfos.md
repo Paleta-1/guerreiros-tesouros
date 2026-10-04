@@ -7,7 +7,8 @@ Historicamente, eles tem uma certa rivalidade com os [[Anões]], mas quando é n
 
 
 ## Status
-- Todo elfo começa com +2 Destreza, +1 Sabedoria, -1 Força;
+- O atributo forte de um *elfo* é *destreza*, ele começa com 1 PA (1d8)  nesse atributo
+- O atributo fraco de um *elfo* é *vigor*, ele começa com -1 PA (1d4)  nesse atributo
 - O modificador de PV da raça élfica é +2;
 - Ele pode equipar até 4 poderes simultaneamente
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):

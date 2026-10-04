@@ -2,9 +2,11 @@ Tags: #raça
 
 ## Detalhes
 A raça das fadas é uma das mais intrigantes de todas. Elas são pequenas criaturas, cujo tamanho não passa de 30 centímetros. Sua tonalidade de pele é bem variável, tendo opções em verde, azul, vermelho, laranja e etc. Todas possuem um par de antenas e asas como as de uma borboleta, além de orelhas pontudas como a dos [[Elfos]]. Naturalmente elas podem conversar telepaticamente (e até preferem), mesmo podendo falar normalmente como as outras raças.
+Ao contrário do que se pensa, também existem fadas macho
 
 ## Status
-- Todas as fadas começam com +2 Sabedoria, +1 Inteligência, -1 Constituição;
+- O atributo forte de uma *fada* é *astucia*, ela começa com 1 PA (1d8)  nesse atributo
+- O atributo fraco de uma *fada* é *vigor*, ela começa com -1 PA (1d4)  nesse atributo
 - O modificador de PV da raça das fadas é de -2 (devido ao seu tamanho e fragilidade naturais);
 - Pode equipar até 4 poderes simultaneamente
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):

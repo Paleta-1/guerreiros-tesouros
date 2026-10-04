@@ -1,12 +1,13 @@
 Tags: #raça 
 
 ## Detalhes
-A raça abyssal é uma raça ardilosa e voltada para o mal. Ela é dividida em duas vertentes internas: Perfeitos e Imperfeitos.
+A raça abissal é uma raça ardilosa e voltada para o mal. Ela é dividida em duas vertentes internas: Perfeitos e Imperfeitos.
 Se você, jogador, for eventualmente escolher essa raça, pelo fato dela ser especial, terá que escolher uma das sub-raças abaixo que se enquadre melhor.
 ## Sub-raças
 ### Perfeitos
 Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito parecida com a dos [[Humanos]], exeto pelo tom avermelhado da pele, chifes negros e sua calda que geralmente é fina e preta. Eles se destacam por sua inteligência acima da média e de sua malícia incontestável, além de suas habilidades mágicas.
-- Todo Abyssal-Perfeito começa com +2 Inteligência, +2 Carisma (forte), -1 Força, -1 Sabedoria (fraco),
+- O atributo forte de um *abissal completo* é *astúcia*, ele começa com 1 PA (1d8) nesse atributo
+- O atributo fraco de um *abissal completo* é *vontade*, ele começa com -1 PA (1d4) nesse atributo
 - Eles podem equipar até 4 poderes simultaneamente;
 - O modificador de PV da raça abyssal-perfeito é +1
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):
@@ -16,4 +17,9 @@ Esses são os abyssais mais intelectuais e manipuladores, sua aparencia é muito
 
 ## Imperfeitos
 Diferente dos outros, esses abyssais são literalmente desprovidos de inteligência na maioria das vezes seguem as ordens dos Perfeitos. Eles são criaturas brutas que se aproximam do que são os [[Orcs]], só que voltados para as trevas.
+
+- O atributo forte de um *abissal incompleto* é *vigor*, ele começa com 1 PA (1d8)  nesse atributo
+- O atributo fraco de um *abissal incompleto* é *vontade*, ele começa com -1 PA (1d4)  nesse atributo
+
+
 
