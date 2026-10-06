@@ -6,6 +6,7 @@ Sua aparencia é muito parecida com a humana, se diferenciando por suas orelhas 
 Historicamente, eles tem uma certa rivalidade com os [[Anões]], mas quando é necessário diplomacia eles são mais interagíveis.
 
 
+
 ## Status
 - O atributo forte de um *elfo* é *destreza*, ele começa com 1 PA (1d8)  nesse atributo
 - O atributo fraco de um *elfo* é *vigor*, ele começa com -1 PA (1d4)  nesse atributo

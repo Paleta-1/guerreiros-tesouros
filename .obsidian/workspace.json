@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Elemental.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Elemental"
+              "title": "Humanos"
             }
           }
         ],
@@ -216,16 +216,16 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elemental.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Goblin.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Gnomo.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Goblin.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elemental.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Submersos.md",
