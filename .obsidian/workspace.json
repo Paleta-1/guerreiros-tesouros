@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fada"
+              "title": "Classe"
             }
           }
         ],
@@ -214,14 +214,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5bde95de953c7cbe",
+  "active": "ed05407066e00700",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Familiares e Invocações.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Arcanista.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Cavaleiro.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Inventor.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Goblin.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Abissal.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Gnomo.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Elfos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
@@ -236,22 +242,16 @@
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Pontos de Vida.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Armaduras.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Itens.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
-    "Sem título.md",
     "Pasted image 20260915212617.png",
     "Pasted image 20260915212541.png",
     "Pasted image 20260915212347.png",
     "Pasted image 20260915212332.png",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Astuto.md",
     "Pasted image 20260915211551.png",
     "Pasted image 20260915211351.png",
     "Anexos/IMG_1058.jpeg",
     "Anexos/IMG_1057.jpeg",
     "Anexos/IMG_1056.jpeg",
     "Anexos/IMG_1055.jpeg",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Poderes",
     "Sem título.canvas",
     "Sem título.base",
