@@ -137,7 +137,7 @@ Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias.
 	- Convencer: Fazer um teste de persuasão (AST + VON) para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
 	- Investigar: Fazer um teste de investigação (AST + AST) para conseguir alguma informação útil do cenário, ou sobre um inimigo (como o valor de algum dos seus atributos, ou sub-atributos). O mestre deve definir o ND do teste, e dependendo do quanto o valor dos dados superar, melhores detalhes devem ser dados.
 
-Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *deloscamento*. A excessão para essa regra são unidades montadas ([[Cavaleiro|cavaleiros]]), que podem mover o resto do seu *deslocamento* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
+Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *deloscamento*. A excessão para essa regra são unidades montadas ([[Cavalaria|cavaleiros]]), que podem mover o resto do seu *deslocamento* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
 
 Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma.
 - Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A contagem de ações de reação é feita por rodada, ou seja, um personagem que tem 1 ação de reação, pode reagir apenas 1 vez por rodada e não 1 vez por turno.
@@ -276,7 +276,7 @@ No fim das contas, a regra torna o jogo mais tático e justo.
 Em certas ocasiões, é necessário que algumas regras da grade sejam quebradas.
 Em particular, um dos exemplos já citados são dois personagens ocupando o mesmo quadrado.
 
-Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Arcanista|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
+Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Mago|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
 Os personagens que estiverem dividindo o mesmo quadrado ganham o efeito *espremido* e as penalidades por isso são as seguintes: 
 - Ataques àquele quadrado acertam todos os personagens (causam dano cheio para todos) que estiverem nele (sempre verdadeiro para ataques em área, porém nessa situação também vale para ataques de alvo único).
 + -2 em testes de ataque para cada personagem além do primeiro no quadrado, para todos os personagens naquele quadrado.
