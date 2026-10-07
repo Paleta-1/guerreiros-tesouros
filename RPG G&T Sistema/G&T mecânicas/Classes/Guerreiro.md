@@ -79,15 +79,3 @@ Estilo de Duas Mãos (poder inato): causa + 2 de dano se estiver usando uma arma
 Estilo de Uma Mão: se estiver usando uma arma em uma mão e a outra livre, recebe +2 no teste de ataque.
 Ambidestria (poder inato): requer Força igual ao maior requisito de Força entre as duas armas + 2, se estiver usando uma arma em cada mão, pode atacar duas vezes por rodada, uma com cada arma, perdendo -3 em cada teste de ataque.
 Fúria Reativa (poder inato): Uma vez por cena, quando o PV cai abaixo de 25% do máximo, o Berserker entra em um estado de fúria instintiva que concede 3 PE temporários (que devem ser gastos naquele turno) e +1 dado de dano no próximo ataque. Se já estiver em Fúria, o bônus de dano acumula.
-
-### Guarda
-- Proficiência em armas de longa distância (municiadas): arcos, armas de fogo
-
-- **Poderes de Subclasse:
-- Mirar arma: Gasta um turno para mirar sua arma, aumentando o teste de ataque e a perfuração em +5
-- Atirador de elite: Pode municiar e atirar uma arma com uma única ação padrão (Requisito: 10o nível de guarda)
-- Proficiência em Armas de Alcance enorme: (Requisito: 6o nível de guarda)
-- Marca do Atirador:
-	- Básico: Gastando 2 PE, com uma ação padrão, você pode marcar um inimigo, você ganha +5 de bônus no teste de ataque e 1 dado extra de dano contra aquele inimigo. Você só pode ter 1 inimigo marcado por vez. Quando um inimigo marcado morre, ou é derrotado, ele perde a marca, ou a marca pode ser dissipada com uma ação padrão, sem recuperar PE.
-	- Intermediário: Pode marcar ou desmarcar como uma ação livre, para marcar isso custa 3 PE adicional, para um total de 5 PE. Aumenta o número máximo de inimigos marcados por vez para 2.
-	- Perito: Você recebe mais 1 dado extra de dano, para um total de 2 dados. Sua margem de ameaça diminui em 2 para o inimigo marcado e seu multiplicador de crítico aumenta em 1. Aumenta o número máximo de inimigos marcados por vez para 3.

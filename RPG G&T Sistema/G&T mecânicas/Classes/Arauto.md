@@ -1,0 +1,30 @@
+Aqueles que usam da inteligência para manipular as pessoas, seja para o bem ou para o mal.
+Características:
+- +2 em testes de enganação
+## Poderes de Classe:
+- Contatos: para receber informações, recebe +2 no teste de carisma
+## Subclasses:
+
+>>>>>>> origin/main
+## Bardo:
+A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situação apenas com suas habilidades musicais, podendo animar aliados e causar angústia em inimigos. Além de claro ter um charme especial
+Proficiências:
+- Instrumentos musicais
+Habilidades:
+- +2 em testes de sedução
+- Pode aprender magias das escolas Abjuração, Adivinhação, Encantamento, Maldição e magias próprias de bardo
+- Começa com a magia ”Inspirar”
+
+#### Poderes de Subclasse
+- Delinquente: (Requisito: 1 de Força) pode utilizar seu instrumento como uma arma de impacto, para instrumentos pequenos (ocarinas, flautas) 1d6 de dano, para instrumentos médios (banjos) 1d8 de dano, para instrumentos grandes (violões), 1d10 de dano.
+- Som focado: (Requisito: 10o nível de Bardo) é possível escolher quais criaturas na área de efeito de magias produzidas via instrumento que você quer afetar
+- Bardo de Batalha: (Requisito: 1 de Inteligência) pode aprender magias da escola Evocação
+- Bardo Fisicista: (Requisito: 1 de Inteligência) pode aprender magias da escola Transmutação
+- Bardo Convocador: (Requisito: 1 de Inteligência) pode aprender magias da escola Convocação
+- Humor Contagiante: Se estiver num quadrado adjacente a um aliado, ele recebe os efeitos de Inspiração sem gasto de PM
+- Batalha de dança: Soma seu carisma na esquiva
+- Arrasa corações: Apunhalar alguém no coração é algo tão… teatral. Você soma seu carisma no dano de armas de perfuração se não estiver flanqueando o inimigo
+### Aristocrata
+Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a capacidade de liderar os outros e de fechar acordos
+
+
