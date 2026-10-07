@@ -1,20 +1,5 @@
-Arcanistas são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
 
-### Habilidades de Classe:
-- Somam inteligência no dano de magias
-
-### Poderes Gerais de Classe:
-- Magia do Coração:
-	- Básico: sua fonte de poder mágico deixa de ser seu conhecimento arcano e se torna sua própria convicção e perseverança. O atributo chave para magias muda de Inteligência para Carisma, além disso, se tiver um aliado em um diamante de 4,5m (3 quadrados) de você, você recebe um bônus de +1 CD em suas magias
-- Magia Milenar
-	- Básico: o estudo de tradições, costumes e práticas antigas também é eficaz na conjuração de magias. O atributo chave para magias muda de Inteligência para Sabedoria, além disso, se estiver utilizando um foco recebe um bônus de +1 CD em suas magias
-- Cultivo de mana (poder inato): recebe +1 PE por nível. Esse poder pode ser escolhido mais de uma vez.
-
-## Subclasses:
-### Feiticeiro:
-- Os mais proficientes em uso de magia, podem conjurar sem nenhum foco mágico e tem a capacidade de usar aprimoramentos em sua magias
-### Invocador
-O Invocador é uma classe arcanista focada em controle de invocações. Para as regras de como invocar e controlar invocações verifique [[Familiares e Invocações]]
+O Invocador é uma classe conjuradora focada em controle de invocações. Para as regras de como invocar e controlar invocações verifique [[Familiares e Invocações]]
 Todo invocador começa com:
 - 1 magia de 1º círculo de sua escolha
 - Invocação padrão + 1 Invocação de nível 1
@@ -74,15 +59,3 @@ Suas invocações também recebem um bônus de vida dependente do seu nível:
 	- Com um gasto adicional de 50% do PE (arredondado para cima), pode invocar e definir o comportamento de uma invocação com uma única ação padrão. 
 - Dissipação Controlada (Poder Inato):
 	- Se a invocação ainda estiver com a vida cheia, é possível dissipá-la recuperando os PE gastos.
-### Guerreiro Arcano
-- Arsenal mágico: Capazes de utilizarem armas mágicas
-
-#### Poderes de Subclasse: 
-
-
-- Poder de Guerreiro
-	- Básico: Escolha um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, aprimorar este poder é considerado como aprimorar o poder escolhido. Com esse patamar, você consegue o patamar básico do poder escolhido. Não é possível mudar o poder escolhido.
-	- Intermediário: patamar intermediário do poder escolhido.
-	- Perito: patamar perito do poder escolhido
-- Contra-mágica aprimorada (Poder inato, requisito: 6o nível de Guerreiro Arcano)
-	- Gastando 3 PE adicional, pode usar contra-mágica como reação.

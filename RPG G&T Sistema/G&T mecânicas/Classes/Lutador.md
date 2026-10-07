@@ -14,7 +14,6 @@ Um Contra Todos:
 
 ### Poderes de Classe:
 
-
 ## Brigão
 Bate primeiro e pergunta depois
 Habilidades:

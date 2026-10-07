@@ -1,0 +1,11 @@
+
+De onde vem o nome do cavaleiro? Do cavalo, claro! Um cavaleiro tradicional é uma unidade montada proficiente em cavalgar.
+Características: 
+- Treinado em cavalgar
+- Proficiência em lanças de justa
+- Aumenta o dano em 2 passos quando montado
+
+
+
+ 
+

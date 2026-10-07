@@ -52,7 +52,7 @@ Infelizmente para nós na planilha, é complicado adicionar essas identificaçõ
 
 #### Movimentação e Ataques:
 
-Dentro da grade, para se movimentar e atacar, é necessário estar atento ao *alcance*. Em G&T utilizamos primariamente a distância de Manhattan, isto é, a distância até um ponto é igual a diferença absoluta de suas coordenadas. Parece confuso? Bem, é mesmo, são termos matemáticos, mas de forma simples, a distância até um ponto é igual a quantidade de quadrados que você deve se morrer até alcançá-lo, considerando que o personagem consegue se mover de 1 em 1 quadrado em direções cardinais (sem diagonais).
+Dentro da grade, para se movimentar e atacar, é necessário estar atento ao *alcance*. Em G&T utilizamos primariamente a distância de Manhattan, isto é, a distância até um ponto é igual a diferença absoluta de suas coordenadas. Parece confuso? Bem, é mesmo, são termos matemáticos, mas de forma simples, a distância até um ponto é igual a quantidade de quadrados que você deve se mover até alcançá-lo, considerando que o personagem consegue se mover de 1 em 1 quadrado em direções cardinais (sem diagonais).
 
 De forma ainda mais simplificada e visual:
 
@@ -80,6 +80,8 @@ Entretanto, a regra do diamante só funciona se não houver nenhuma obstrução.
 (Os números são a distância até o jogador)
 Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento do jogador. Considerando que ele tem um deslocamento de 4 quadrados, está impedido de acessar os quadrados (4, g) e (5, g) (válidos), que normalmente poderia. Novamente, a forma mais fácil de saber até onde seu personagem pode ir, é contando de 1 em 1 o deslocamento, considerando que o personagem se move apenas para quadrados adjacentes.
 
+Quadrados que possuem aliados não são considerados inválidos, é possível passar por eles sem problemas. Já quadrados que possuem inimigos devem ser contornados. A regra é que você não pode terminar a ação de movimento parando em quadrado ocupado por outro personagem.
+
 Quando a questão for ataques, depende de que tipo de bloco inválido estamos falando.
 
 Se for um buraco, ou algum problema no piso que impeça o personagem de passar, então para ataques ele pode ser ignorado.
@@ -100,6 +102,8 @@ A linha não acerta um obstáculo. É possível fazer esse ataque se estiver den
 
 A linha acerta um obstáculo, não é possível fazer o ataque.
 
+Nesses casos em que o personagem estiver completamente obstruído, os outros não conseguiram saber se há ou não um personagem ali, e vice versa, para descobrir, o personagem pode fazer a ação *investigar*, para tentar descobrir se do outro lado há alguém.
+
 No entanto, existem casos em que a linha pega apenas de raspão num obstáculo. Geralmente, esses são os casos que realmente vão necessitar que você pegue uma régua, um bom exemplo seria este:
 
 ![[Pasted image 20260914231651.png|406]]
@@ -112,25 +116,32 @@ Nesses casos, o mestre deve ser piedoso e permitir que os jogadores (e os inimig
 Mas se o acordo pacífico não funcionar... vamos para os dados!
 Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de (AST + DES) ou (DES + DES) com ND normal. Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
 
-Certas magias podem ser conjuradas mesmo através de paredes. Você espera que uma bola de fogo ou um disparo arcano venha de frente, mas o que impede que eles sejam conjurados do teto? Por padrão, nenhuma magia é barrada só porque há uma parede no meio (se o alcance dela chegar do outro lado, claro).
+Magias de *efeito em área* podem ser conjuradas mesmo através de paredes. Já magias com um único quadrado de *área de efeito*, o conjurador precisa ter a linha de visão clara, e sofrem das condições citadas acima.
 
 ## Fazendo e Sofrendo Ações:
 
-Numa *[[Cena|cena]]* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
-- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu deslocamento. Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *expremido*).
+Antes de se iniciar uma *[[Cena|cena]]* de combate é necessário decidir qual será a ordem dos turnos de cada personagem. Isso é definido pelo teste de *iniciativa*, por padrão (DES + DES). O personagem que tirar o maior número tem o primeiro turno, o que tirou o segundo maior número, o segundo turno e assim por diante. Existem dois critérios para caso de desempate: o primeiro, é considerado se algum dos personagens possuía bônus na *iniciativa*, o valor dos dados é sempre priorizado. Ou seja, se dois personagens tiraram 12 na *iniciativa*, porém um deles tirou 12 natural e outro tirou 10 e tinha um bônus de +2, o que tirou 12 natural vai na frente. Se o valor dos dados e dos bônus forem identicos, os personagens que empataram rolam os dados novamente até um dos dois conseguir um resultado maior que o outro. Este valor serve apenas para resolver o desempate, um personagem que tirou 10 na primeira rolagem e depois teve de re-rolar e tirou 15, não terá seu turno a frente de um personagem que tirou 14 na sua primeira rolagem.
+
+Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
+- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu deslocamento. Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*).
 - Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
 	- Atacar: Fazer um golpe simples com uma arma de dano físico contra um alvo (geralmente um inimigo)
 	- Usar Especial: Fazer qualquer golpe ou ação que utiliza PE (exceto magias)
 	- Conjurar Magia: Fazer um feitiço
-	- Defender:
+	- Defender: Fazer uma posição defensiva, aumentando sua defesa em +5 e esquiva em +2
 	- Trocar Item: Fazer a troca de algum item que você está usando, pegar outra arma para empunhar; trocar uma peça de armadura ou acessório.
 	- Consumir Item: Fazer uso de um item de uso único do seu inventário, como *pergaminhos*, *poções*, *comidas*, entre outros.
+	- Entregar Item: Colocar um item do seu inventário ou nas suas mãos no inventário ou nas mãos de um personagem adjacente. O personagem deve ser obrigatoriamente um aliado e aceitar o item que você está entregando, caso contrário a ação não é feita (isso não conta como perder a ação, você deve discutir com seu aliado antes se ele vai aceitar, caso não aceite, você está livre para fazer outra ação).
+	- Forçar Item: Fazer um personagem adjacente consumir um item. Isso vale apenas para itens que possuem uma explicação plausível para serem *forçados*, como *poções* e *comidas* que podem ser dadas na boca do outro personagem, enquanto outros como *pergaminhos* que precisam ser manipulados pelas mãos de quem o ativa, não podem ser forçados. Se a ação for voluntária por parte do outro personagem (ex: forçando uma poção de cura em um aliado), não é necessário teste, mas se for involuntária (ex: forçando um veneno num inimigo), é necessário um teste de (DES + DES), ou (DES + VIG), ou (VIG + VIG) da escolha de quem está forçando o item, contra um desses testes de (DES + DES), ou (DES + VIG), ou (VIG + VIG) da escolha do personagem sofrendo a ação.
 	- Coletar Item: Pegar algo que está no cenário e guardar no seu inventário.
-	- Convencer: Fazer um teste de pesuasão (AST + VON) para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
+	- Convencer: Fazer um teste de persuasão (AST + VON) para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
+	- Investigar: Fazer um teste de investigação (AST + AST) para conseguir alguma informação útil do cenário, ou sobre um inimigo (como o valor de algum dos seus atributos, ou sub-atributos). O mestre deve definir o ND do teste, e dependendo do quanto o valor dos dados superar, melhores detalhes devem ser dados.
 
-Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma. Assim como as ações *padrão* e *de movimento*, por padrão, essas só podem ser efetuadas uma única vez por turno, a não ser especificado. Elas são
-- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma.
-- Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada *livre*, porém com certos poderes é possível fazer algumas ações como ações livres.
+Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *deloscamento*. A excessão para essa regra são unidades montadas ([[Ginete|cavaleiros]]), que podem mover o resto do seu *deslocamento* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
+
+Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma.
+- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A contagem de ações de reação é feita por rodada, ou seja, um personagem que tem 1 ação de reação, pode reagir apenas 1 vez por rodada e não 1 vez por turno.
+- Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada *livre*, porém com certos poderes é possível fazer algumas ações como ações livres. Se uma ação for considerada *livre*, ela pode ser feita no seu turno. É possível fazer apenas 1 *ação livre* por turno.
 
 Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre o turno de cada personagem para durar apenas 1 minuto. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a pensarem no que eles querem fazer antes de chegar no turno deles, e se não pensarem, são obrigados a agirem de forma rápida.
 
@@ -142,7 +153,7 @@ Para efetuar um ataque, é necessário cumprir 2 requisitos:
 Se qualquer efeito te impedir de cumprir algum dos requisitos, você não pode efetuar o ataque.
 
 Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
-- Role o teste de acerto da sua arma (geralmente alguma combinação de VIG e DES), se o resultado total foi igual ou maior que a esquiva do alvo, você acerta. Anote o valor do maior dado desse teste (ex: o resultado de 1d8 + 1d10 deu 7 + 5, anote o 7). Não é necessário fazer um teste de ataque para alvos imóveis.
+- Role o teste de acerto da sua arma (geralmente alguma combinação de VIG e DES), se o resultado total foi igual ou maior que a esquiva do alvo, você acerta. Anote o valor do maior dado desse teste (ex: o resultado de 1d8 + 1d10 deu 7 + 5, anote o 7). Não é necessário fazer um teste de ataque para alvos imóveis, apenas adicione o valor máximo do maior dado que você rolaria se fizesse o teste.
 - Se o ataque superar a esquiva, alguns alvos ainda pode fazer a ação *bloquear* como uma reação, se o alvo tiver sucesso nesse teste, o ataque é bloqueado e não causa dano. Caso falhe, acabaram as chances do alvo, o ataque acertou. Nesse caso, prossiga:
 - Role o valor do dano:
 	Seu maior dado do teste de acerto + dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
@@ -198,7 +209,7 @@ Algo semelhante ocorre com um quadrado 4x4:
 Todas as quatro são posições válidas para o centro de um quadrado 4x4.
 Todas as outras regras para área de efeitos são as mesmas para essas ocasiões.
 
-Ao usar um ataque, especial ou magia com efeito em área, o teste de ataque/magia dever ser feito para cada um dos inimigos afetados.
+Ao usar um ataque, especial ou magia com efeito em área, o teste de ataque/magia deve ser feito para cada um dos inimigos e aliados afetados.
 ## Direção
 
 A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
@@ -211,9 +222,11 @@ As regiões são definidas por cones com a origem adjacente ao personagem. Se o 
 - 3: O personagem olha para baixo
 - 4: O personagem olha para a esquerda
 Se o quadrado afeta estiver numa diagonal perfeita, o personagem escolhe para qual dos lados adjacentes ele vai terminar olhando. (Ex: se o ataque tiver afetado os quadrados (1, g), (2, f), (3, e), ele pode escolher se vai terminar olhando para cima ou para a direita).
+
+Se não atacou ou afetou nenhum quadrado, mantém a direção do turno anterior; durante o próprio turno, pode mudar de direção livremente como parte do movimento.
 #### Flanqueamento:
 
-O flanqueamento é uma mecânica que dá, por padrão, bônus no teste de ataque, dependendo da posição do atacante em relação ao alvo.
+O flanqueamento é uma mecânica que dá, por padrão, um bônus de +2 no teste de ataque, dependendo da posição do atacante em relação ao alvo.
 É comum que seja dito “estar nas costas do inimigo”, mas é necessário entender o que realmente é considerado.
 
 Costas:
@@ -251,11 +264,11 @@ Já as linhas perpendiculares da lateral devem surgir dos quadrados da frente (c
 
 Inimigos são controlados pelo mestre (assim como NPCs aliados). No entanto eles seguem uma única regra diferente dos jogadores: independente do nível de inteligência, um inimigo só pode atacar o aliado mais próximo.
 Parece uma regra completamente sem sentido, e de fato, um inimigo inteligente deveria poder atacar estratégicamente, mas esse é o ponto, ele ainda pode.
-Um inimigo não inteligente, como [[Ameaças|monstros]] e afins, irão mesmo só atacar quem eles virem pela frente. Porém um inimigo inteligente, mesmo com essa regra, ainda é capaz de se movimentar em direção ao alvo que de fato ele quer atacar, permitindo que ele tenha essa escolha mesmo com a devida limitação.
+Um inimigo não inteligente, como [[Ameaças|monstros]] e afins, irão mesmo só atacar quem eles virem pela frente. Porém um inimigo inteligente, mesmo com essa regra, ainda é capaz de se movimentar em direção ao alvo que de fato ele quer atacar, permitindo que ele tenha essa escolha mesmo com a devida limitação. O alvo mais próximo é definido após o fim da ação de movimento do inimigo. Se dois aliados estiverem da mesma distância em relação ao inimigo, o mestre (que o controla) pode escolher qual atacará.
 O objetivo dessa mecânica é fazer com que os jogadores se importem mais com o posicionamento, seguindo essa regra, é possível proteger personagens frágeis, como conjuradores, deixando eles recuados. Porém, deixando uma brecha pro inimigo alcançá-lo, ainda é possível que ele seja atacado e chegue perto de morrer por ter pouca vida. 
 Além disso, personagens com ataques em área podem acertar outros aliados além de apenas o mais próximo. Isso obriga os jogadores a evitarem se aglomerar.
 De fato, continua sendo uma vantagem para os jogadores, já que eles não tem essa limitação, porém os inimigos são balanceados considerando isso.
-A maioiria dos jogadores, que vão ter alcance curto de ataque, ainda terão de se mover para perto dos inimigos recuados para atacá-los. Essa regra apenas impede que os personagens frágeis dos jogadores sejam acertados de longe por personagens de longa distância dos inimigos, enquanto os jogadores ainda possuem essa habilidade.
+A maioria dos jogadores, que vão ter alcance curto de ataque, ainda terão de se mover para perto dos inimigos recuados para atacá-los. Essa regra apenas impede que os personagens frágeis dos jogadores sejam acertados de longe por personagens de longa distância dos inimigos, enquanto os jogadores ainda possuem essa habilidade.
 No fim das contas, a regra torna o jogo mais tático e justo.
 
 ## Quebrando as Regras da Grade
@@ -263,14 +276,14 @@ No fim das contas, a regra torna o jogo mais tático e justo.
 Em certas ocasiões, é necessário que algumas regras da grade sejam quebradas.
 Em particular, um dos exemplos já citados são dois personagens ocupando o mesmo quadrado.
 
-Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Arcanista|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
+Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Mago|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
 Os personagens que estiverem dividindo o mesmo quadrado ganham o efeito *espremido* e as penalidades por isso são as seguintes: 
-- Ataques àquele quadrado acertam todos os personagens que estiverem nele (sempre verdadeiro para ataques em área, porém nessa situação também vale para ataques de alvo único)
+- Ataques àquele quadrado acertam todos os personagens (causam dano cheio para todos) que estiverem nele (sempre verdadeiro para ataques em área, porém nessa situação também vale para ataques de alvo único).
 + -2 em testes de ataque para cada personagem além do primeiro no quadrado, para todos os personagens naquele quadrado.
 + Conjuradores que usarem magias de efeito em área e escolherem afetar o seu próprio quadrado sofrem os efeitos da própria magia.
-O personagem pode usar uma ação de movimento para andar para fora do quadrado livremente. Ou pode fazer a ação de movimento *dispersar*, que força todos os outros personagens compartilhando o quadrado para fora dele. Eles devem ir para os quadrados adjacentes. Se estiverem bloqueados, o mestre decide se eles vão para o quadrado livre mais próximo, ou se empurram o que estiver bloqueando o caminho para outros quadrados (se for um obstáculo leve e movível ou um jogador). Como essa é uma situação qye deve ser evitada, as regras não são muito claras, então o mestre decide o que acontece.
+O personagem pode usar uma ação de movimento para andar para fora do quadrado livremente. Ou pode fazer a ação de movimento *dispersar*, que força todos os outros personagens compartilhando o quadrado para fora dele. Eles devem ir para os quadrados adjacentes. Se estiverem bloqueados, o mestre decide se eles vão para o quadrado livre mais próximo, ou se empurram o que estiver bloqueando o caminho para outros quadrados (se for um obstáculo leve e movível ou um jogador). Como essa é uma situação que deve ser evitada, as regras não são muito claras, então o mestre decide o que acontece, se os personagens nos quadrados adjacentes são empurrados, ou os personagens dispersados vão para o quadrado livre mais próximo.
 
-Em batalhas muito caóticas, como uma briga generalizada dentro de uma taverna, o mestre pode decidir ignorar a grade. Nesse caso, qualquer um pode atacar qualquer um, independente da posição. Bônus de flanqueamento não são contandos.
+Em batalhas muito caóticas, como uma briga generalizada dentro de uma taverna, o mestre pode decidir ignorar a grade. Nesse caso, qualquer um pode atacar qualquer um, independente da posição. Bônus de flanqueamento não são contados.
 Para compensar, o mestre pode dar uma penalidade de -2 até -4 no teste de ataque de todos que estiverem participando. Efeitos em área afetam todos os envolvidos, inclusive o próprio conjurador, se for uma magia.
 Rolar dados para definir se o ataque pode acertar um alvo não desejado não é recomendado. Nesse tipo de cena, as vezes não se tem nem certeza de quantas pessoas estão ali, ficar numerando-as para fazer esse tipo de teste deixa a cena muito menos fluida.
 
