@@ -16,7 +16,7 @@ Marciais
 - [[Guerreiro]] (armas corpo a corpo)
 - [[Guarda]] (armas que atiram projéteis)
 - [[Defensor]] (armaduras e escudos)
-- [[Ginete]] (uso de montarias)
+- [[Jóquei]] (uso de montarias)
 - [[Lutador]] (desarmado e armas não letais)
 Conjuradoras
 - [[Mago]] (conjuração de magias)
