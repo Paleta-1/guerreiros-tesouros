@@ -1,7 +1,20 @@
-Aqueles que usam da inteligência para manipular as pessoas, seja para o bem ou para o mal.
+Arautos, no sentido literal são aqueles que anunciam algo. A especialidade de um arauto não é a luta direta e sim fortalecer seus aliados, entravar seus inimigos e fazer manobras táticas com o uso das palavras e comando. É aquele que carrega o estandarte de batalha (se estiver afim desse tipo de frufru).
+Arautos podem dar suporte individual para seus companheiros, mas os melhores são capazes de apoiar todos, ou pelo menos os próximos, simultâneamente, inclusive curá-los!
+Suas habilidades comunicativas não se resumem apenas ao campo de batalha, arautos costumam ser aqueles que resolvem questões diplomáticas para o grupo.
+
+
+
 Características:
-- +2 em testes de enganação
+- +1 em testes de (AST + AST) para convencer
 ## Poderes de Classe:
+#### Iniciais:
+Curar:
+
+Inspirar:
+
+Comandar:
+
+
 - Contatos: para receber informações, recebe +2 no teste de carisma
 ## Subclasses:
 
