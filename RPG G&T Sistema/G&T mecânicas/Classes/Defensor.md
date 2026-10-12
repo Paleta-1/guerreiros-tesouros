@@ -1,4 +1,4 @@
-Um cavaleiro é um batalhador honroso, que foca em proteger ao invés de atacar.
+Defensores são aqueles que focam em proteger ao invés de atacar. São aqueles que brandem armaduras pesadas, e grandes escudos, marchando na frente do campo de batalha para proteger seus aliados (ou aqueles só desejam sofrem muitos golpes sem se machucar tanto, seja lá qual o motivo).
 Características:
 - Proficiência em armaduras pesadas
 - Proficiência em escudos médios

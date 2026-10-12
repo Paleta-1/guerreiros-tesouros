@@ -1,7 +1,7 @@
 Tags: #classe 
 
-## Detalhes
-Guerreiros são especialistas em armas e em batalha
+Há quem pense que são sempre brutos que só querem saber de acertar os outros, porém, existem todos os tipos de guerreiro, inclusive aqueles que enxergam o manuseio de armas como uma arte, e praticam arduamente para aprimorar a si mesmos (e para acertar os outros).
+
 Características de classe:
 - possuem proficiência em um tipo de arma (dependente da subclasse)
 - possuem proficiência em armaduras médias 

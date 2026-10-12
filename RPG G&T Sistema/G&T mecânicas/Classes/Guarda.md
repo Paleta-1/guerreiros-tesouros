@@ -1,4 +1,4 @@
-
+Aproximar-se do inimigo é arriscado e muitas vezes desnecessário. Um guarda é capaz de utilizar armas de longa distância e se aproveitar do terreno e da diferença de alcance nas batalhas. 
 - Proficiência em armas de longa distância (municiadas): arcos, armas de fogo
 
 - **Poderes de Subclasse:

@@ -1,4 +1,6 @@
-Para quê lidar com as coisas diretamente, quando pode-se fazer uma ferramenta especializada no assunto? Inventores se especializam nas mais diversas áreas da ciência para criarem soluções para as mais diversas situações.
+Artífices são aqueles capazes de criar e modificar objetos feitos à mão, além de gerenciar mecanismos. Eles tem a habilidade de fabricar todo tipo de itens, sejam armas, armaduras, acessórios ou consumíveis. Conseguem consertá-los, modificá-los, e até mesmo fortalecê-los temporariamente com magia.
+Eles também podem ativar e desativar armadilhas e engenhocas.
+Os artífices são os faz-tudo de qualquer grupo,
 
 ## Subclasses:
 ### Mecânico
