@@ -5,8 +5,8 @@ Tags: #raça
 Raça guerreira, estatura maior que a dos humanos, tons de pele verdes, pouco comunicativos e brutos no geral. Não possuem barba e seu cabelo e variável, quase sempre se mantendo em um estilo tradicional de sua raça.
 
 ## Status
-- O atributo forte de um *orc* é *vigor*, ele começa com 1 PA (1d8)  nesse atributo
-- O atributo fraco de um *orc* é *astúcia*, ele começa com -1 PA (1d4)  nesse atributo
+- O atributo forte de um *orc* é *vigor*, ele começa com +3 PA (1d8)  nesse atributo
+- O atributo fraco de um *orc* é *astúcia*, ele começa com -2 PA (1d4)  nesse atributo
 - O modificador de PV da raça orc é de +5;
 - Eles podem equipar até 4 poderes simultâneos
 - Habilidades exclusivas (não são consideradas na contagem de poderes por serem passivas):

@@ -9,8 +9,8 @@ Devido à sua estatura e mãos grandes, geralmente não são bons em tarefas del
 Por causa dessas características, anões muitas vezes rivalizam com *[[elfos]]*, que são quase que seus opostos.
 
 ## Status
-- O atributo forte de um *anão* é *vigor*, ele começa com 1 PA (1d8)  nesse atributo
-- O atributo fraco de um *anão* é *destreza*, ele começa com -1 PA (1d4)  nesse atributo
+- O atributo forte de um *anão* é *vigor*, ele começa com +3 PA (1d8)  nesse atributo
+- O atributo fraco de um *anão* é *destreza*, ele começa com -2 PA (1d4)  nesse atributo
 - O modificador de PV da raça anã é +3;
 - Pode equipar até 4 poderes simultaneamente;
 - Habilidade exclusivas (entram como passivas e não contam na contagem de poderes):

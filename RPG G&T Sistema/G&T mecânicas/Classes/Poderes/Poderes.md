@@ -5,7 +5,7 @@ Alguns poderes necessitam de requisitos, que podem ser:
 - Valor mínimo de certo atributo
 - Outro poder como pré-requisito
 Certos poderes podem ter múltiplos requisitos.
-Para conseguir um poder, independente do tipo, é necessário gastar 1 *Ponto de Poder* (PP), que são ganhos a cada nível ímpar, a partir do nível 3. Não é obrigatório gastar seus PP assim que os recebe, mas só é possível gastá-los assim que se sobe de nível. Gastando 1 PP também é possível subir a etapa de um poder que possua etapas, desde que cumpra seus requisitos.
+Para conseguir um poder, independente do tipo, é necessário gastar 1 *Ponto de Poder* (PP), que são ganhos a cada nível par. Não é obrigatório gastar seus PP assim que os recebe, mas só é possível gastá-los assim que se sobe de nível. Gastando 1 PP também é possível subir a etapa de um poder que possua etapas, desde que cumpra seus requisitos.
 ## Tipos de Poderes:
 
 #### Inatos

@@ -1,3 +1,3 @@
 Gnomos são seres baixinhos, descontraidos e que adoram construir mecanismos. A altura de um gnomo adulto é por volta de 1 m, menor ainda que um [[Anões|anão]], porém, não são particularmente parrudos. Gnomos geralmente juntam-se em grupos pequenos, e como são tão baixos, costumam viver nas suas próprias vilas e cidadezinhas. Estranhamente, gnomos parecem ter boa sorte natural, apesar de serem um pouco desastrados.
-- O atributo forte de um *gnomo* é *astúcia*, ele começa com 1 PA (1d8)  nesse atributo
-- O atributo fraco de um *gnomo* é *destreza*, ele começa com -1 PA (1d4)  nesse atributo
+- O atributo forte de um *gnomo* é *astúcia*, ele começa com +3 PA (1d8)  nesse atributo
+- O atributo fraco de um *gnomo* é *destreza*, ele começa com -2 PA (1d4)  nesse atributo

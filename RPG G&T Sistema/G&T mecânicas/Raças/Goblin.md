@@ -1,2 +1,2 @@
-- O atributo forte de um *goblin* é *destreza*, ele começa com 1 PA (1d8)  nesse atributo
-- O atributo fraco de um *goblin* é *vontade*, ele começa com -1 PA (1d4)  nesse atributo
+- O atributo forte de um *goblin* é *destreza*, ele começa com +3 PA (1d8)  nesse atributo
+- O atributo fraco de um *goblin* é *vontade*, ele começa com -2 PA (1d4)  nesse atributo

@@ -8,8 +8,8 @@ Elas são muito descontraídas e adoram pregar peças, mas geralmente conseguem 
 Ao contrário do que se acredita, também existem fadas macho
 
 ## Status
-- O atributo forte de uma *fada* é *astucia*, ela começa com 1 PA (1d8)  nesse atributo
-- O atributo fraco de uma *fada* é *vigor*, ela começa com -1 PA (1d4)  nesse atributo
+- O atributo forte de uma *fada* é *astucia*, ela começa com +3 PA (1d8)  nesse atributo
+- O atributo fraco de uma *fada* é *vigor*, ela começa com -2 PA (1d4)  nesse atributo
 - O modificador de PV da raça das fadas é de -2 (devido ao seu tamanho e fragilidade naturais);
 - Pode equipar até 4 poderes simultaneamente
 - Habilidades exclusivas (entram como passivas e não contam na contagem de poderes):

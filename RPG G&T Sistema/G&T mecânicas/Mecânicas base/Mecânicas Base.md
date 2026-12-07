@@ -2,7 +2,7 @@ Tags: #base
 
 ## Mecânicas
 - [[Atributos]]
-- [[Perícias]]
+- [[Testes]]
 - [[Status]]
 - [[Raça]]
 - [[Classe]]
