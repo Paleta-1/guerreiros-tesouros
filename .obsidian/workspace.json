@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/economia_do_sistema.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/sistema_de_magias_e_grim_rio.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "economia_do_sistema"
+              "title": "sistema_de_magias_e_grim_rio"
             }
           }
         ],
@@ -216,15 +216,16 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/itens_e_equipamentos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/economia_do_sistema.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/sistema_de_magias_e_grim_rio.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Itens.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Armaduras.md",
     "Anexos/Diamante - range.png",
@@ -242,7 +243,6 @@
     "RPG G&T Sistema/G&T mecânicas/Classes/Jóquei.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Ginete.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Ladino.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
     "Pasted image 20260915212617.png",
     "Pasted image 20260915212541.png",
     "Pasted image 20260915212347.png",
