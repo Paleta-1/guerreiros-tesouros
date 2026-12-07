@@ -28,7 +28,7 @@ Sorte 5 = D6
 
 O máximo de sorte é 5 e mínimo -5
 
-Por padrão, você rola 1D20 para os resultados de [[Perícias]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado é:
+Por padrão, você rola 1D20 para os resultados de [[Testes]], porém, se sua sorte for diferente de 0, você rola um dado auxiliar. O Cálculo para o resultado é:
 - Valor do D20 + (Valor do dado auxiliar - 1) 
 - Se o valor de sorte for negativo, subtraia ao invés de somar
 

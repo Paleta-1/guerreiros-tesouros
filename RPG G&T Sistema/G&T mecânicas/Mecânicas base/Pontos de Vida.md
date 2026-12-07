@@ -2,6 +2,14 @@ Tags: #status
 
 Os pontos de vida (PV) definem a sua resistência física, seu desgaste ao desviar de ataques e até mesmo a sua vontade de lutar.
 
-## Calculo
-O calculo de seu PV se dá da seguinte forma (pode mudar se quiser Paulo):
-PV inicial (Definido por sua [[Raça]]) + Modificador de PV de [[Classe]] × Nível + Sua constituição (Ver [[Atributos]]) × Nível + Outros bônus
+## Cálculo
+PV da [[Raça]] + PV da [[Classe]] × nível + VIG × 2 + outros bônus
+
+- **PV da raça:** valor inicial, em torno de 12.
+- **PV da classe:** 2 a 4 por nível.
+- **VIG:** o valor do atributo em PA (veja [[Atributos]]).
+
+Faixa esperada: cerca de 10 a 22 PV no nível 1 e de 56 a 106 PV no nível 20.
+
+> [!warning] Pendente
+> Os "modificadores de PV" atuais das raças são do sistema antigo e serão revisados junto com as raças.

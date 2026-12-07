@@ -1,3 +1,12 @@
+## Espaços de equipamento
+Todo personagem possui 4 espaços principais:
+- **Mão esquerda** e **mão direita:** armas, escudos e outros itens empunhados.
+- **Cabeça** e **corpo:** capacetes e armaduras (dão DEF) ou outros itens, como um chapéu mágico que dá PE.
+
+Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 no nível 7 e mais 1 no nível 15 (máximo de 5). Acessórios dão bônus em subatributos (veja [[Status]]) ou concedem uma habilidade. Eles são puramente mecânicos: não há problema em usar 3 botas ou 5 colares.
+
+**Acúmulo:** entre acessórios, bônus no mesmo subatributo não se somam; vale apenas o maior. Essa regra não se aplica a armaduras e capacetes, que somam DEF normalmente.
+
 ## [[Armas]]:
 Toda arma possui:
 - Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
