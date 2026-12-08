@@ -286,7 +286,7 @@ Em certas ocasiões, é necessário que algumas regras da grade sejam quebradas.
 Em particular, um dos exemplos já citados são dois personagens ocupando o mesmo quadrado.
 
 Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Mago|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
-Os personagens que estiverem dividindo o mesmo quadrado ganham o efeito *espremido* e as penalidades por isso são as seguintes: 
+Os personagens que estiverem dividindo o mesmo quadrado ganham a condição *[[Condições|espremido]]* e as penalidades por isso são as seguintes: 
 - Ataques àquele quadrado acertam todos os personagens (causam dano cheio para todos) que estiverem nele (sempre verdadeiro para ataques em área, porém nessa situação também vale para ataques de alvo único).
 + -2 em testes de ataque para cada personagem além do primeiro no quadrado, para todos os personagens naquele quadrado.
 + Conjuradores que usarem magias de efeito em área e escolherem afetar o seu próprio quadrado sofrem os efeitos da própria magia.
