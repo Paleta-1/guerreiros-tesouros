@@ -6,3 +6,4 @@ Tags: #base
 - [[Status]]
 - [[Raça]]
 - [[Classe]]
+- [[Magias]]
