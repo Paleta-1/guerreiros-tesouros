@@ -9,8 +9,8 @@ Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 
 
 ## [[Armas]]:
 Toda arma possui:
-- Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
-- Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
+- Taxa de crítico (CRI): valor mínimo no d12 natural para o ataque ser um crítico (por padrão 12, nunca abaixo de 10). Veja [[Combate]].
+- Dados de dano: dados rolados no dano. No crítico, a quantidade de dados é dobrada.
 - Alcance: distância máxima que a arma consegue alcançar um inimigo (medida em quadrados; 1 quadrado = área de 1,5m por 1,5m)
 	Alcance padrão de cada arma:
 	- Desarmado, espadas, adagas: 1,5m (1 quadrado de alcance)

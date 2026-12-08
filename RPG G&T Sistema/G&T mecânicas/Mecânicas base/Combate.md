@@ -64,7 +64,7 @@ ex (considerando a = 1, b = 2, c = 3, d = 4, etc.):
 - (4, 4) - (7, 4) = (-3, 0) => -3 + 0 = -3 => 3
 
 Se quiser algo ainda mais simples, já deve ter notado a forma característica de um *diamante*. E é dessa maneira (chamando de *diamante*) que iremos mencionar esse tipo de distância na grade.
-O *diamante* é usado principalmente para considerar os quadrados válidos do seu *[[Atributos|deslocamento]]* ou o *alcance* de seus ataques (detalhados melhor abaixo).
+O *diamante* é usado principalmente para considerar os quadrados válidos do seu *[[Status|MOV]]* ou o *alcance* de seus ataques (detalhados melhor abaixo).
 Uma arma de alcance = 1 quadrado/um deslocamento de 1 quadrado, forma um *diamante* de tamanho 1, isto é:
 
 ![[IMG_1040.jpeg|360]]
@@ -114,30 +114,30 @@ Em algumas situações ainda mais absurdas, como em diagonais perfeitas, a linha
 
 Nesses casos, o mestre deve ser piedoso e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o atacante recebendo uma penalidade de -2 no teste de ataque.
 Mas se o acordo pacífico não funcionar... vamos para os dados!
-Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de (AST + DES) ou (DES + DES) com ND normal. Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
+Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de DES com CD 10 (veja [[Testes]]). Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
 
 Magias de *efeito em área* podem ser conjuradas mesmo através de paredes. Já magias com um único quadrado de *área de efeito*, o conjurador precisa ter a linha de visão clara, e sofrem das condições citadas acima.
 
 ## Fazendo e Sofrendo Ações:
 
-Antes de se iniciar uma *[[Cena|cena]]* de combate é necessário decidir qual será a ordem dos turnos de cada personagem. Isso é definido pelo teste de *iniciativa*, por padrão (DES + DES). O personagem que tirar o maior número tem o primeiro turno, o que tirou o segundo maior número, o segundo turno e assim por diante. Existem dois critérios para caso de desempate: o primeiro, é considerado se algum dos personagens possuía bônus na *iniciativa*, o valor dos dados é sempre priorizado. Ou seja, se dois personagens tiraram 12 na *iniciativa*, porém um deles tirou 12 natural e outro tirou 10 e tinha um bônus de +2, o que tirou 12 natural vai na frente. Se o valor dos dados e dos bônus forem identicos, os personagens que empataram rolam os dados novamente até um dos dois conseguir um resultado maior que o outro. Este valor serve apenas para resolver o desempate, um personagem que tirou 10 na primeira rolagem e depois teve de re-rolar e tirou 15, não terá seu turno a frente de um personagem que tirou 14 na sua primeira rolagem.
+Antes de se iniciar uma *[[Cena|cena]]* de combate é necessário decidir qual será a ordem dos turnos de cada personagem. Isso é definido pelo teste de *iniciativa*: 1d12 + dado de DES. O personagem que tirar o maior número tem o primeiro turno, o que tirou o segundo maior número, o segundo turno e assim por diante. Em caso de empate, vai na frente quem tirou o maior d12 natural. Se ainda houver empate, os personagens empatados rolam novamente até um deles tirar um resultado maior. Esse novo valor serve apenas para resolver o desempate: um personagem que tirou 10 na primeira rolagem e depois tirou 15 no desempate não terá seu turno à frente de um personagem que tirou 14 na primeira rolagem.
 
 Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
-- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu deslocamento. Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*).
+- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu *MOV* (veja [[Status]]). Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*).
 - Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
 	- Atacar: Fazer um golpe simples com uma arma de dano físico contra um alvo (geralmente um inimigo)
 	- Usar Especial: Fazer qualquer golpe ou ação que utiliza PE (exceto magias)
 	- Conjurar Magia: Fazer um feitiço
-	- Defender: Fazer uma posição defensiva, aumentando sua defesa em +5 e esquiva em +2
+	- Defender: Fazer uma posição defensiva. Até o início do seu próximo turno, recebe +2 em ESQ e RES e +5 em DEF.
 	- Trocar Item: Fazer a troca de algum item que você está usando, pegar outra arma para empunhar; trocar uma peça de armadura ou acessório.
 	- Consumir Item: Fazer uso de um item de uso único do seu inventário, como *pergaminhos*, *poções*, *comidas*, entre outros.
 	- Entregar Item: Colocar um item do seu inventário ou nas suas mãos no inventário ou nas mãos de um personagem adjacente. O personagem deve ser obrigatoriamente um aliado e aceitar o item que você está entregando, caso contrário a ação não é feita (isso não conta como perder a ação, você deve discutir com seu aliado antes se ele vai aceitar, caso não aceite, você está livre para fazer outra ação).
-	- Forçar Item: Fazer um personagem adjacente consumir um item. Isso vale apenas para itens que possuem uma explicação plausível para serem *forçados*, como *poções* e *comidas* que podem ser dadas na boca do outro personagem, enquanto outros como *pergaminhos* que precisam ser manipulados pelas mãos de quem o ativa, não podem ser forçados. Se a ação for voluntária por parte do outro personagem (ex: forçando uma poção de cura em um aliado), não é necessário teste, mas se for involuntária (ex: forçando um veneno num inimigo), é necessário um teste de (DES + DES), ou (DES + VIG), ou (VIG + VIG) da escolha de quem está forçando o item, contra um desses testes de (DES + DES), ou (DES + VIG), ou (VIG + VIG) da escolha do personagem sofrendo a ação.
+	- Forçar Item: Fazer um personagem adjacente consumir um item. Isso vale apenas para itens que possuem uma explicação plausível para serem *forçados*, como *poções* e *comidas* que podem ser dadas na boca do outro personagem, enquanto outros como *pergaminhos* que precisam ser manipulados pelas mãos de quem o ativa, não podem ser forçados. Se a ação for voluntária por parte do outro personagem (ex: forçando uma poção de cura em um aliado), não é necessário teste, mas se for involuntária (ex: forçando um veneno num inimigo), é necessário um teste de DES ou VIG (à escolha de quem está forçando o item) contra a ESQ do alvo.
 	- Coletar Item: Pegar algo que está no cenário e guardar no seu inventário.
-	- Convencer: Fazer um teste de persuasão (AST + VON) para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
-	- Investigar: Fazer um teste de investigação (AST + AST) para conseguir alguma informação útil do cenário, ou sobre um inimigo (como o valor de algum dos seus atributos, ou sub-atributos). O mestre deve definir o ND do teste, e dependendo do quanto o valor dos dados superar, melhores detalhes devem ser dados.
+	- Convencer: Fazer um teste de AST para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
+	- Investigar: Fazer um teste de AST para conseguir alguma informação útil do cenário, ou sobre um inimigo (como o valor de algum dos seus atributos, ou sub-atributos). O mestre deve definir a CD do teste, e dependendo do quanto o resultado superar, melhores detalhes devem ser dados.
 
-Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *deloscamento*. A excessão para essa regra são unidades montadas ([[Jóquei|cavaleiros]]), que podem mover o resto do seu *deslocamento* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
+Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *MOV*. A excessão para essa regra são unidades montadas ([[Jóquei|cavaleiros]]), que podem mover o resto do seu *MOV* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
 
 Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma.
 - Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A contagem de ações de reação é feita por rodada, ou seja, um personagem que tem 1 ação de reação, pode reagir apenas 1 vez por rodada e não 1 vez por turno.
@@ -152,19 +152,28 @@ Para efetuar um ataque, é necessário cumprir 2 requisitos:
 - Gastar uma ação padrão.
 Se qualquer efeito te impedir de cumprir algum dos requisitos, você não pode efetuar o ataque.
 
-Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
-- Role o teste de acerto da sua arma (geralmente alguma combinação de VIG e DES), se o resultado total foi igual ou maior que a esquiva do alvo, você acerta. Anote o valor do maior dado desse teste (ex: o resultado de 1d8 + 1d10 deu 7 + 5, anote o 7). Não é necessário fazer um teste de ataque para alvos imóveis, apenas adicione o valor máximo do maior dado que você rolaria se fizesse o teste.
-- Se o ataque superar a esquiva, alguns alvos ainda pode fazer a ação *bloquear* como uma reação, se o alvo tiver sucesso nesse teste, o ataque é bloqueado e não causa dano. Caso falhe, acabaram as chances do alvo, o ataque acertou. Nesse caso, prossiga:
-- Role o valor do dano:
-	Seu maior dado do teste de acerto + dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
-- Subtraia o valor do dano pela *defesa* do personagem. Esse será o valor de PV que ele perderá.  Se a *defesa* for maior ou igual ao dano, o dano sofrido não será zero ou negativo, o mínimo é sempre 1, independente do quanto a *defesa* supere o dano.
+Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se defender: ele usa seus subatributos fixos (ESQ, RES e DEF, veja [[Status]]). Isso deixa os turnos rápidos, já que cada jogador só rola no próprio turno.
 
-Para magias, é parecido, mas um pouquinho diferente. Quem deve fazer o teste é o alvo, não quem ataca:
-- O alvo rola um teste de resistência à magia (geralmente DES + DES, ou VON + VON, ou VIG + VIG). Se tiver sucesso, o que acontecerá depende do tipo de magia. Magias cuja resistência é considerada total, não causarão dano ou efeito nenhum. Se a resistência for apenas parcial, para magias que causam dano, considere um multiplicador de 0,5x, já para magias que causam efeito, verifique na magia qual será o efeito aplicado nesse caso. Caso o alvo falhe, a magia causará o dano cheio ou efeito cheio. Nesse caso, prossiga:
+##### Ataques físicos
+Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
+- **Teste de ataque:** role 1d12 (o "d12 natural") + o dado do atributo da arma (DES para armas leves e à distância, VIG para armas pesadas e ataques desarmados) + PRE. Se o total for igual ou maior que a ESQ do alvo, você acerta.
+- **Alvos imóveis** (dormindo, paralisados, amarrados, objetos) são acertados automaticamente, sem teste. Nesse caso, não há chance de crítico.
+- Alguns alvos podem usar a reação *bloquear*, se tiverem um escudo ou poder que permita. O efeito do bloqueio é descrito no escudo ou no poder.
+- **Dano:** role os dados da arma e some DAN (VIG ÷ 2) e outros bônus fixos.
+- Subtraia a DEF do alvo do dano. O resultado é a quantidade de PV que ele perde. O dano mínimo é sempre 1, não importa o quanto a DEF supere o dano.
+
+##### Magias
+Magias seguem a mesma lógica, mas com algumas diferenças:
+- **Teste de magia:** role 1d12 + o dado de VON + PRE. Se o total for igual ou maior que a RES do alvo, a magia acerta. Se não alcançar, a magia não tem nenhum efeito naquele alvo.
 - Se a magia causar um efeito, aplique-o.
-- Se causar dano, role o valor do dano:
-	Seus dados do seu *[[Atributos|dano]]* (se tiver multiplicadores, multiplique apenas os dados de *dano*) + bônus flat
-- Subtraia o valor do dano pela *resistência mágica* do personagem. Esse será o valor de PV que ele perderá. Se a *resistência mágica* for maior ou igual ao dano, o dano sofrido não será zero ou negativo, o mínimo é sempre 1, independente do quanto a *resistência mágica* supere o dano.
+- Se causar dano, role os dados da magia e some DAN (AST ÷ 2) e outros bônus fixos.
+- **Magias não são reduzidas por DEF.** O alvo perde o dano inteiro. Por isso, o dano base das magias é menor que o das armas: ou a RES barra a magia por completo, ou ela entra inteira.
+
+##### Crítico
+Se o **d12 natural** de um teste de ataque ou de magia mostrar um valor igual ou maior que a *taxa de crítico* (CRI) da arma ou magia, o golpe é um crítico. A taxa padrão é 12, e nunca pode ficar abaixo de 10.
+- Um **12 natural sempre acerta**, mesmo que o total não alcance a ESQ ou a RES do alvo.
+- Um crítico com valor abaixo de 12 (por exemplo, 10 ou 11 com uma arma de CRI 10) **só vale se o ataque acertar**.
+- **Efeito do crítico:** dobre a quantidade de dados de dano da arma ou da magia (ex: 1d8 vira 2d8). Bônus fixos, como DAN, não são dobrados.
 
 O requisito de "o alvo estar dentro do alcance do ataque" é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
 É especificado para todo ataque que não tem alvo único qual é a sua área de efeito.
@@ -209,7 +218,7 @@ Algo semelhante ocorre com um quadrado 4x4:
 Todas as quatro são posições válidas para o centro de um quadrado 4x4.
 Todas as outras regras para área de efeitos são as mesmas para essas ocasiões.
 
-Ao usar um ataque, especial ou magia com efeito em área, o teste de ataque/magia deve ser feito para cada um dos inimigos e aliados afetados.
+Ao usar um ataque, especial ou magia com efeito em área, faça **um único teste** e compare o resultado com a ESQ (ou RES, para magias) de cada inimigo e aliado afetado. Role o dano uma vez e aplique-o a todos os alvos acertados (descontando a DEF de cada um, no caso de dano físico).
 ## Direção
 
 A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
