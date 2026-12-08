@@ -12,4 +12,4 @@ Subir de nível te dá uma série de benefícios:
 - A cada nível par: +1 [[Poderes|poder]] de [[Classe]]
 - Nível 7 e nível 15: +1 espaço de acessório (veja [[Itens]])
 
-Os níveis 7 e 15 também liberam as etapas intermediária e perito dos poderes.
+As etapas intermediária e perito dos poderes são liberadas nos níveis 6 e 14 (veja [[Poderes]]).
