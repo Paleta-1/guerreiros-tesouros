@@ -7,8 +7,8 @@ Tags: #armas #combate
 As armas são os principais utensílios de combate para qualquer um que for utilizar, seja o usuário experiente ou iniciante.
 
 Toda arma possui algumas características, sendo elas:
-- Margem de ameaça: número mínimo no dado para ser considerado crítico (por padrão 20)
-- Multiplicador de crítico: número que multiplica o dano quando o acerto é crítico
+- Taxa de crítico (CRI): valor mínimo no d12 natural para o ataque ser um crítico (por padrão 12, nunca abaixo de 10). Veja [[Combate]].
+- Dados de dano: dados rolados no dano. No crítico, a quantidade de dados é dobrada.
 - Alcance: distância máxima que a arma consegue alcançar um inimigo (medida em quadrados; 1 quadrado = área de 1,5m por 1,5m)
 - Requisitos: atributos mínimos para a arma ser utilizada sem penalidades
 
