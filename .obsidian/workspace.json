@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Status"
+              "title": "Astral"
             }
           }
         ],
@@ -216,6 +216,25 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Submerso.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Licantropos.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Goblin.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Elemental.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Ameaças.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Abissal Imperfeito.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Raça.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Goblin.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Gnomo.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Elemental.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/sistema_de_magias_e_grim_rio.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
     "RPG G&T Sistema/G&T mecânicas/Armas/Arsenal Arcano.md",
@@ -224,25 +243,7 @@
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/economia_do_sistema.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Perícias.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Níveis.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Mecânicas Base.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Itens.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Armaduras.md",
     "Anexos/Diamante - range.png",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro Arcano.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Guarda.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Defensor.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Arauto.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Poderes.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Familiares e Invocações.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Invocador.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Jóquei.md",
     "Pasted image 20260915212617.png",
     "Pasted image 20260915212541.png",
     "Pasted image 20260915212347.png",
@@ -261,7 +262,6 @@
     "G&T cópia/Anexos",
     "G&T cópia/Classes/Arcanista.html",
     "G&T cópia/Classes",
-    "G&T cópia/Armas/Sabre.html",
-    "G&T cópia/Armas/Montante.html"
+    "G&T cópia/Armas/Sabre.html"
   ]
 }
