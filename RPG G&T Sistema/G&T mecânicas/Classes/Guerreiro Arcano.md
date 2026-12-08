@@ -1,3 +1,5 @@
+**PV por nível:** 3 · **PE por nível:** 3 (veja [[Status]])
+
 
 - Arsenal mágico: Capazes de utilizarem armas mágicas
 

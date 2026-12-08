@@ -1,4 +1,7 @@
 Tags: #classe 
+
+**PV por nível:** 4 · **PE por nível:** 2 (veja [[Status]])
+
 Guerreiros são os mais clássicos das classes marciais, são aqueles proficientes em armas corpo a corpo.
 Há quem pense que são sempre brutos que só querem saber de acertar os outros, porém, existem todos os tipos de guerreiro, inclusive aqueles que enxergam o manuseio de armas como uma arte, e praticam arduamente para aprimorar a si mesmos (e para acertar os outros).
 

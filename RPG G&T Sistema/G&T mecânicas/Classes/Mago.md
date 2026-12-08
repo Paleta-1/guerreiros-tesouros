@@ -1,3 +1,5 @@
+**PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
+
 Magos são usuários de magia capacitados em batalhas mágicas e diversas outras habilidades úteis. 
 
 ### Habilidades de Classe:

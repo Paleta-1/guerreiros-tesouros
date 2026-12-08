@@ -1,3 +1,5 @@
+**PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
+
 Arautos, no sentido literal são aqueles que anunciam algo. A especialidade de um arauto não é a luta direta e sim fortalecer seus aliados, entravar seus inimigos e fazer manobras táticas com o uso das palavras e comando. É aquele que carrega o estandarte de batalha (se estiver afim desse tipo de frufru).
 Arautos podem dar suporte individual para seus companheiros, mas os melhores são capazes de apoiar todos, ou pelo menos os próximos, simultâneamente, inclusive curá-los!
 Suas habilidades comunicativas não se resumem apenas ao campo de batalha, arautos costumam ser aqueles que resolvem questões diplomáticas para o grupo.
