@@ -1,3 +1,21 @@
+Tags: #raça
+
+## Detalhes
 Gnomos são seres baixinhos, descontraidos e que adoram construir mecanismos. A altura de um gnomo adulto é por volta de 1 m, menor ainda que um [[Anões|anão]], porém, não são particularmente parrudos. Gnomos geralmente juntam-se em grupos pequenos, e como são tão baixos, costumam viver nas suas próprias vilas e cidadezinhas. Estranhamente, gnomos parecem ter boa sorte natural, apesar de serem um pouco desastrados.
-- O atributo forte de um *gnomo* é *astúcia*, ele começa com +3 PA (1d8)  nesse atributo
-- O atributo fraco de um *gnomo* é *destreza*, ele começa com -2 PA (1d4)  nesse atributo
+
+## Mecânicas
+- **Atributo forte:** AST (+3 PA, começa com 1d8)
+- **Atributo fraco:** VIG (−2 PA, começa com 1d4)
+- **PV da raça:** 10
+- **MOV da raça:** 4
+- **Espaços de poder:** 4
+
+### Passiva: Sortudo
+Sempre que o d12 natural de um teste seu der 1, rerrole-o uma vez e fique com o novo resultado.
+
+### Ativa (escolha 1 na criação do personagem)
+- **Engenhoca:** Ação padrão. Um alvo a até 3 quadrados recebe −2 em ESQ até o início do seu próximo turno.
+- **Pequeno e Ligeiro:** Ação livre. Move até 2 quadrados, podendo atravessar quadrados ocupados por inimigos (mas sem terminar neles).
+
+> [!warning] Pendente
+> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
