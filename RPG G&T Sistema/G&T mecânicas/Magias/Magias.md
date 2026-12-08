@@ -59,18 +59,9 @@ As escolhas de magia são separadas dos Pontos de Poder.
 - **Duração:** "N rodadas" duram até o início do seu N-ésimo turno seguinte. "Cena" dura até o fim do combate ou da situação.
 - **Concentração:** você só pode manter 1 magia de concentração por vez. Ela termina se você conjurar outra magia de concentração, sofrer um crítico ou cair a 0 PV.
 
-## Efeitos usados pelas magias
-> [!warning] Provisório
-> Estes efeitos serão movidos para a página de Condições quando ela for criada.
+## Condições
+Os efeitos das magias (Lento, Imobilizado, Atordoado, bônus temporários de DEF ou ESQ, etc.) são [[Condições]]. Bônus e penalidades temporários não se somam: veja as regras de condições.
 
-- **Lento:** MOV reduzido à metade (arredondado para baixo).
-- **Imobilizado:** não pode se deslocar.
-- **Atordoado:** perde a ação padrão do próximo turno.
-- **Amedrontado:** −2 em testes de ataque e não pode terminar o movimento mais perto da origem do medo.
-- **Cego:** só pode atacar alvos adjacentes, com −2 no teste de ataque.
-- **Silenciado:** não pode conjurar magias.
-- **Caído:** precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2.
-- **Invisível:** não pode ser alvo de ataques nem de magias de alvo único, exceto de criaturas adjacentes, e é ignorado na regra do aliado mais próximo.
 - **PV temporários:** absorvem dano antes dos PV. Não se somam (fica o maior valor) e somem no fim da cena.
 
 ## Guia para escrever magias

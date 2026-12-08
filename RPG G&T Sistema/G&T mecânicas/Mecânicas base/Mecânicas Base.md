@@ -4,6 +4,7 @@ Tags: #base
 - [[Atributos]]
 - [[Testes]]
 - [[Status]]
+- [[Condições]]
 - [[Raça]]
 - [[Classe]]
 - [[Magias]]
