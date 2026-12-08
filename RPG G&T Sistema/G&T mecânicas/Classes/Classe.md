@@ -27,4 +27,21 @@ Táticas
 - [[Arauto]] (*buffs*, *debuffs*, e apoio tático)
 - [[Artífice]] (produção e aprimoramento de itens)
 Especial
-- [[Miserável]] 
+- [[Miserável]]
+
+## PV e PE por classe
+| Classe | PV por nível | PE por nível |
+| ------ | ------------ | ------------ |
+| [[Defensor]] | 4 | 1 |
+| [[Guerreiro]] | 4 | 2 |
+| [[Lutador]] | 4 | 2 |
+| [[Jóquei]] | 3 | 2 |
+| [[Guarda]] | 3 | 2 |
+| [[Ladino]] | 3 | 2 |
+| [[Artífice]] | 3 | 2 |
+| [[Arauto]] | 2 | 3 |
+| [[Guerreiro Arcano]] | 3 | 3 |
+| [[Mago]] | 2 | 3 |
+| [[Invocador]] | 2 | 3 |
+
+Regra usada: PV pela posição no tabuleiro (frente 4, meio 3, retaguarda 2) e PE pela dependência de PE para agir (1 a 3). Quem tem mais PE tem menos PV.

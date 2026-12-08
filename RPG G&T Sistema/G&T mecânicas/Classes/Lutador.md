@@ -1,3 +1,5 @@
+**PV por nível:** 4 · **PE por nível:** 2 (veja [[Status]])
+
 Um bruto que só pensa em bater, ou um com. O combate desarmado (ou quase) é mais versátil do que parece.
 Características:
 - Bônus de dano desarmado e com armas não letais (pode causar dano letal com esses)

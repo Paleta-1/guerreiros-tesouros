@@ -7,8 +7,7 @@ Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você s
 
 **Proficiências:** armas leves, armas de arremesso, uso de venenos.
 
-> [!warning] Pendente
-> PV e PE da classe ainda serão definidos (veja [[Status]]).
+**PV por nível:** 3 · **PE por nível:** 2 (veja [[Status]])
 
 ## Poder inicial
 - **Flanqueador:** você recebe o bônus de flanqueamento também quando estiver *na lateral* do alvo (não apenas nas costas e na retaguarda).

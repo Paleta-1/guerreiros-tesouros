@@ -18,7 +18,8 @@ Nas fórmulas, "DES", "VIG", "AST" e "VON" são o **valor** do atributo (em PA),
 | **DEF** (defesa) | apenas itens (armadura, capacete, escudo) |
 
 - **PV:** veja [[Pontos de Vida]].
-- **PE:** é o único recurso do sistema, gasto por habilidades e magias. O PE da classe é 1 ou 2 por nível.
+- **PE:** é o único recurso do sistema, gasto por habilidades e magias.
+- **PV e PE da classe:** 2 a 4 PV e 1 a 3 PE por nível. Veja a tabela em [[Classe]].
 - **MOV:** número de quadrados que o personagem pode andar com uma ação de movimento.
 - **ESQ:** o número que um ataque físico precisa alcançar para acertar.
 - **RES:** o número que uma magia precisa alcançar para acertar.
@@ -38,6 +39,9 @@ Estes valores dependem da arma ou magia usada, então cada arma tem o seu.
 
 ## Limite para bônus de itens
 Como +1 em um teste equivale a cerca de 2 PA, itens e acessórios devem dar no máximo **+1 ou +2** em ESQ, RES e PRE. PV e PE podem receber bônus maiores (+5, +10).
+
+## Descanso
+8 horas de descanso em um lugar adequado recuperam todos os PV e PE. Em um dia cheio, um grupo pode enfrentar até cerca de 3 combates entre descansos; os PE das classes foram calibrados para isso.
 
 ## Outros status
 - [[Limite de Carga]]

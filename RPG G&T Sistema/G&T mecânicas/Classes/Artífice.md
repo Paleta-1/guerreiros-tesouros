@@ -1,3 +1,5 @@
+**PV por nível:** 3 · **PE por nível:** 2 (veja [[Status]])
+
 Artífices são aqueles capazes de criar e modificar objetos feitos à mão, além de gerenciar mecanismos. Eles tem a habilidade de fabricar todo tipo de itens, sejam armas, armaduras, acessórios ou consumíveis. Conseguem consertá-los, modificá-los, e até mesmo fortalecê-los temporariamente com magia.
 Eles também podem ativar e desativar armadilhas e engenhocas.
 Os artífices são os faz-tudo de qualquer grupo,

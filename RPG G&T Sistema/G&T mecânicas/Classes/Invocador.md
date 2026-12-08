@@ -1,3 +1,5 @@
+**PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
+
 
 O Invocador é uma classe conjuradora focada em controle de invocações. Para as regras de como invocar e controlar invocações verifique [[Familiares e Invocações]]
 Todo invocador começa com:
