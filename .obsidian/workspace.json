@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Magias/Abjuração.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Artífice"
+              "title": "Abjuração"
             }
           }
         ],
@@ -216,6 +216,16 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Transmutação.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Translocação.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Maldição.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Magias.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Ilusão.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Evocação.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Adivinhação.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Abjuração.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias",
     "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Poderes Gerais.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Arauto.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
@@ -234,15 +244,6 @@
     "RPG G&T Sistema/G&T mecânicas/Raças/Goblin.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Gnomo.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Elemental.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/sistema_de_magias_e_grim_rio.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Arsenal Arcano.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/itens_e_equipamentos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
     "Anexos/Diamante - range.png",
     "Pasted image 20260915212617.png",
     "Pasted image 20260915212541.png",
@@ -261,7 +262,6 @@
     "Sem título 2.base",
     "G&T cópia/Anexos",
     "G&T cópia/Classes/Arcanista.html",
-    "G&T cópia/Classes",
-    "G&T cópia/Armas/Sabre.html"
+    "G&T cópia/Classes"
   ]
 }
