@@ -20,6 +20,7 @@ Nas fórmulas, "DES", "VIG", "AST" e "VON" são o **valor** do atributo (em PA),
 - **PV:** veja [[Pontos de Vida]].
 - **PE:** é o único recurso do sistema, gasto por habilidades e magias.
 - **PV e PE da classe:** 2 a 4 PV e 1 a 3 PE por nível. Veja a tabela em [[Classe]].
+- **O atributo não é multiplicado pelo nível.** VIG × 2 e VON × 2 são somados uma única vez. Um atributo negativo reduz um pouco o valor inicial, mas todo nível sempre dá pelo menos +2 PV e +1 PE (o valor da classe).
 - **MOV:** número de quadrados que o personagem pode andar com uma ação de movimento.
 - **ESQ:** o número que um ataque físico precisa alcançar para acertar.
 - **RES:** o número que uma magia precisa alcançar para acertar.
