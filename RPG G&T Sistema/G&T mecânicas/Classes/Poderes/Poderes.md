@@ -20,7 +20,7 @@ Com 4 espaços e 10 PP, nunca é possível ter 4 poderes no nível perito (isso 
 
 ## Tipos de Poderes
 #### Iniciais
-*Poderes iniciais* são adquiridos de graça no nível 1 e definidos pela sua classe. Normalmente a classe oferece 2 ou 3 opções: escolha 1. As opções não escolhidas passam a ser consideradas *poderes inatos* e podem ser adquiridas depois. Poderes iniciais não ocupam espaços e não possuem etapas.
+*Poderes iniciais* são adquiridos de graça no nível 1 e definidos pela sua classe. Algumas classes têm um único poder inicial, que funciona como a característica da classe. Outras oferecem 2 ou 3 opções: escolha 1. As opções não escolhidas passam a ser consideradas *poderes inatos* e podem ser adquiridas depois. Poderes iniciais não ocupam espaços e não possuem etapas.
 
 #### Inatos
 *Poderes inatos* custam 1 PP, não ocupam espaços de poder e não possuem etapas. São efeitos pequenos e servem também como destino para os PP quando os espaços já estão cheios.
@@ -46,5 +46,5 @@ Esses níveis dividem a campanha em três fases de tamanho parecido (níveis 1�
 	- Perito: muda a forma de usar o poder.
 - **Escala dos números:** +1 em um teste equivale a cerca de 2 PA (veja [[Atributos]]). Nenhum poder deve passar de +2 ou +3 em testes, ESQ, RES ou PRE, mesmo no perito.
 - **Custos de PE:** 1 a 3 PE no básico e 4 a 6 PE no perito. Um personagem de nível 1 tem entre 2 e 13 PE (veja [[Status]]).
-- **Quantidade por classe:** 2 a 3 poderes iniciais, 6 a 8 poderes comuns e 2 a 4 poderes inatos.
+- **Quantidade por classe:** 1 a 3 poderes iniciais, 6 a 8 poderes comuns e 2 a 4 poderes inatos.
 - **Evite sobreposição** com as habilidades raciais (veja [[Raça]]) e com o papel de outras classes.
