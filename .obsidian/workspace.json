@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Astral"
+              "title": "Artífice"
             }
           }
         ],
@@ -216,6 +216,9 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Poderes Gerais.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Arauto.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Submerso.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Licantropos.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Goblin.md",
@@ -233,7 +236,6 @@
     "RPG G&T Sistema/G&T mecânicas/Raças/Fada.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Elemental.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Anões.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Status.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/sistema_de_magias_e_grim_rio.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
@@ -241,8 +243,6 @@
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Limite de Carga.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/itens_e_equipamentos.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Introdução.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/economia_do_sistema.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
     "Anexos/Diamante - range.png",
     "Pasted image 20260915212617.png",
     "Pasted image 20260915212541.png",
