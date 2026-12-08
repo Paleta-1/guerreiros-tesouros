@@ -1,4 +1,8 @@
-Tags: #raça 
+Tags: #ameaça
+
+> [!info] Ficha antiga
+> Esta era uma raça jogável. Os atributos abaixo são da ficha de raça antiga e serão adaptados para o formato de ameaça.
+
 
 ## Detalhes
 A raça das fadas é uma das mais intrigantes de todas. Elas são pequenas criaturas, cujo tamanho não passa de 30 centímetros. Sua tonalidade de pele é bem variável, tendo opções em verde, azul, vermelho, laranja e etc. Todas possuem um par de antenas e asas como as de uma borboleta, além de orelhas pontudas como a dos [[Elfos]]. Naturalmente elas podem conversar telepaticamente (e até preferem), mesmo podendo falar normalmente como as outras raças.

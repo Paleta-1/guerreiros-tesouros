@@ -8,11 +8,19 @@ Baixinhos, de poucas palavras e ótimos trabalhadores braçais. *Anões* tem a a
 Devido à sua estatura e mãos grandes, geralmente não são bons em tarefas delicadas, ou que requerem agilidade.
 Por causa dessas características, anões muitas vezes rivalizam com *[[elfos]]*, que são quase que seus opostos.
 
-## Status
-- O atributo forte de um *anão* é *vigor*, ele começa com +3 PA (1d8)  nesse atributo
-- O atributo fraco de um *anão* é *destreza*, ele começa com -2 PA (1d4)  nesse atributo
-- O modificador de PV da raça anã é +3;
-- Pode equipar até 4 poderes simultaneamente;
-- Habilidade exclusivas (entram como passivas e não contam na contagem de poderes):
-	- Vigor Anão: Eles são praticamente incansáveis, acostumados a trabalhar o dia inteiro, por isso eles gastam metade dos PE (pontos de energia) usuais para atacar e recuperam o dobro em um descanso.
-	- Impactante: Devido a sua habilidade em combate atrelada a sua força, eles possuem mais um passo de dano para armas que causam dano de impacto.
+## Mecânicas
+- **Atributo forte:** VIG (+3 PA, começa com 1d8)
+- **Atributo fraco:** DES (−2 PA, começa com 1d4)
+- **PV da raça:** 14
+- **MOV da raça:** 4
+- **Espaços de poder:** 4
+
+### Passiva: Inabalável
+Anões não podem ser empurrados, puxados ou derrubados contra a própria vontade.
+
+### Ativa (escolha 1 na criação do personagem)
+- **Golpe Pesado:** O próximo ataque com uma arma pesada (que usa VIG no teste) causa +1 dado de dano.
+- **Pele de Pedra:** Reação. Ao ser acertado por um ataque físico, recebe metade do dano (arredondado para baixo).
+
+> [!warning] Pendente
+> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
