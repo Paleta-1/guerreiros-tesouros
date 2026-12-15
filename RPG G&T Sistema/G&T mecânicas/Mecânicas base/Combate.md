@@ -82,9 +82,6 @@ Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento
 
 Quadrados que possuem aliados não são considerados inválidos, é possível passar por eles sem problemas. Já quadrados que possuem inimigos devem ser contornados. A regra é que você não pode terminar a ação de movimento parando em quadrado ocupado por outro personagem.
 
-##### Terreno difícil
-Lama, escombros, vegetação densa, água rasa, gelo e outros terrenos que atrapalham a passagem são *terreno difícil*. Entrar em um quadrado de terreno difícil custa **2 quadrados** de movimento. Criaturas *voando* (veja [[Condições]]) e alguns poderes ignoram terreno difícil. Terreno difícil não atrapalha ataques nem a linha de visão.
-
 Quando a questão for ataques, depende de que tipo de bloco inválido estamos falando.
 
 Se for um buraco, ou algum problema no piso que impeça o personagem de passar, então para ataques ele pode ser ignorado.
@@ -120,6 +117,25 @@ Mas se o acordo pacífico não funcionar... vamos para os dados!
 Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de DES com CD 10 (veja [[Testes]]). Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
 
 Magias de *efeito em área* podem ser conjuradas mesmo através de paredes. Já magias com um único quadrado de *área de efeito*, o conjurador precisa ter a linha de visão clara, e sofrem das condições citadas acima.
+
+#### Terrenos
+Cada quadrado do mapa pode ter um tipo de terreno. O mestre marca os tipos no mapa (com cores ou símbolos) antes do combate.
+
+| Terreno | Exemplos | Efeito |
+| ------- | -------- | ------ |
+| **Normal** | Chão, estrada, piso | Nenhum. |
+| **Difícil** | Lama, neve, escombros, água rasa, gelo | Entrar no quadrado custa **2 quadrados** de movimento. |
+| **Mata** | Floresta, ruínas, vegetação alta | Conta como terreno difícil, e quem está nele recebe +1 de ESQ. |
+| **Elevação** | Colina, muralha, telhado | Ataques à distância feitos de um quadrado de elevação recebem +1 de alcance e +1 no teste de ataque contra alvos que estejam mais baixos. |
+| **Fortificação** | Forte, trincheira, barricada | Quem está nele recebe +2 de DEF. |
+| **Perigoso** | Fogo, espinhos, lava | Quem entra no quadrado ou começa o turno nele sofre 1d6 de dano (ou mais, a critério do mestre). Dano de terreno não é reduzido por DEF. |
+| **Intransponível** | Água funda, abismo, parede | Não pode ser atravessado. Água funda pode ser atravessada nadando, e abismos, voando. |
+
+- **Terreno não é condição:** os bônus de terreno são situacionais, como o flanqueamento, e somam normalmente com as [[Condições]].
+- **Terrenos combinados:** um quadrado pode ter dois tipos (mata sobre uma colina, por exemplo); os dois efeitos se aplicam.
+- **Voando:** criaturas voando (veja [[Condições]]) ignoram o custo de movimento de Difícil e Mata (mas não recebem o +1 de ESQ da Mata), o dano de chão Perigoso e os abismos. Alguns poderes também ignoram terreno difícil.
+- **Ataques e visão:** Difícil, Mata e Perigoso não bloqueiam ataques nem linha de visão. Para obstáculos, veja a linha de visão acima.
+- **Terreno homogêneo:** quando um terreno cobre o mapa inteiro (uma batalha no meio de uma floresta, no alto de um monte, dentro de um forte), ele conta como **Normal**: os bônus e o custo de movimento não se aplicam, porque valeriam igualmente para todos. Só os quadrados que se destacam do cenário recebem um tipo (uma clareira, um rochedo, uma trincheira).
 
 ## Fazendo e Sofrendo Ações:
 
