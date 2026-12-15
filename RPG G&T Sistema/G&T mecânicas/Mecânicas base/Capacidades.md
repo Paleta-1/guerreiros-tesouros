@@ -100,6 +100,13 @@ As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mu
 - **13:** consertar uma arma ou armadura danificada.
 - **(prov.) 13:** forjar uma arma ou armadura comum. Depende das regras de criação de itens.
 
+#### Adestrar animais
+*VON.* Treinar animais para obedecer. Acalmar ou lidar com um animal no momento é um teste comum de VON (veja [[Testes]]).
+- **10:** ensinar um comando simples a um animal doméstico.
+- **13:** adestrar um animal de carga ou de guarda.
+- **16:** adestrar um animal selvagem.
+- **(prov.) 13:** adestrar uma montaria para combate. Depende das regras do [[Jóquei]].
+
 #### Herbalismo
 *VON.*
 - **7:** identificar uma planta comum.
