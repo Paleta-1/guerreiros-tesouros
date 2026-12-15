@@ -9,6 +9,9 @@ Se o total for igual ou maior que a dificuldade (CD), o teste é um sucesso. Use
 
 O mestre decide qual atributo é usado, mas os jogadores podem propor outro se a ação justificar. Abrir um baú pode ser um teste de VIG (forçar a tampa), DES ou AST (abrir a fechadura). Tudo depende do que o personagem está fazendo e do que o mestre permitir.
 
+## Testes e capacidades
+Qualquer personagem pode tentar os testes desta página. Tarefas que exigem conhecimento técnico (cozinhar, forjar, preparar poções, escrever pergaminhos) dependem de [[Capacidades]].
+
 ## Dificuldades
 | CD | Dificuldade | Chance com d6 | d8 | d10 | d12 |
 | -- | ----------- | ------------- | -- | --- | --- |
