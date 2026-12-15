@@ -82,6 +82,9 @@ Nessa situação, há uma linha de blocos inválidos, que dificultam o movimento
 
 Quadrados que possuem aliados não são considerados inválidos, é possível passar por eles sem problemas. Já quadrados que possuem inimigos devem ser contornados. A regra é que você não pode terminar a ação de movimento parando em quadrado ocupado por outro personagem.
 
+##### Terreno difícil
+Lama, escombros, vegetação densa, água rasa, gelo e outros terrenos que atrapalham a passagem são *terreno difícil*. Entrar em um quadrado de terreno difícil custa **2 quadrados** de movimento. Criaturas *voando* (veja [[Condições]]) e alguns poderes ignoram terreno difícil. Terreno difícil não atrapalha ataques nem a linha de visão.
+
 Quando a questão for ataques, depende de que tipo de bloco inválido estamos falando.
 
 Se for um buraco, ou algum problema no piso que impeça o personagem de passar, então para ataques ele pode ser ignorado.
@@ -140,7 +143,8 @@ Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias.
 Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *MOV*. A excessão para essa regra são unidades montadas ([[Jóquei|cavaleiros]]), que podem mover o resto do seu *MOV* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
 
 Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma.
-- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A contagem de ações de reação é feita por rodada, ou seja, um personagem que tem 1 ação de reação, pode reagir apenas 1 vez por rodada e não 1 vez por turno.
+- Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A contagem de ações de reação é feita por rodada, ou seja, um personagem que tem 1 ação de reação, pode reagir apenas 1 vez por rodada e não 1 vez por turno. Todo personagem pode usar sua reação para fazer um *ataque de oportunidade* (veja abaixo); outras reações precisam de um poder, magia ou item que as permita.
+	- **Ataque de oportunidade:** quando um inimigo que está adjacente a você usa a ação de movimento para sair do seu alcance corpo a corpo, você pode usar sua reação para fazer um ataque corpo a corpo contra ele, antes que ele saia. Ser empurrado, puxado ou teleportado não provoca ataques de oportunidade. Invocações e familiares só fazem ataques de oportunidade se uma habilidade permitir.
 - Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada *livre*, porém com certos poderes é possível fazer algumas ações como ações livres. Se uma ação for considerada *livre*, ela pode ser feita no seu turno. É possível fazer apenas 1 *ação livre* por turno.
 
 Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre o turno de cada personagem para durar apenas 1 minuto. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a pensarem no que eles querem fazer antes de chegar no turno deles, e se não pensarem, são obrigados a agirem de forma rápida.

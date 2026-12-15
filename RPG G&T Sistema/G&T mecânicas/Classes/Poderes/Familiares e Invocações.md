@@ -54,7 +54,7 @@ Uma criatura de combate equilibrada. Conta como aliado para o flanqueamento.
 | II | 6 PE | 20 | 2 | 1d10 + 2 |
 | III | 10 PE | 30 | 3 | 2d8 + 3 |
 
-- **III:** *Interceptar*: como reação, quando um inimigo adjacente se afasta dela, ela o ataca (uma vez por rodada).
+- **III:** *Interceptar*: pode fazer ataques de oportunidade (veja [[Combate]]), sem precisar de comando.
 
 #### Enxame
 *1 espaço · MOV 6 · ESQ 10 · RES 7 · DEF 0 · não ataca*
