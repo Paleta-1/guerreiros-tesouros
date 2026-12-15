@@ -1,234 +1,227 @@
-## Familiares
-Familiares são companheiros animais, mágicos ou não, que acompanham o jogador. Existem duas categorias de familiar:
-- Familiares simples
-- Familiares arcanos
-### Familiares simples
-Familiares simples são seres não magicos, geralmente animais de estimação mesmo. Eles não dão nenhum bônus direto para seu dono, mas podem fazer coisas úteis. Alguns podem até ajudar em batalha, como um Javali ou um tigre. Mas o principal ponto deles é mais para a questão narrativa, as vezes está na história do seu personagem que ele tem um bichinho, vai querer mesmo que ele fique de fora da jogatina?
-Para lidar com essas questões mecanimente use as seguintes regras:
-- Busque basear os atributos dos familiares simples nos familiares arcanos e nas invocações (estarão listados a seguir).
-- Outros animais, como papagaios, micos, podem não servir para batalha, mas podem servir para pegar itens leves, por exemplo. Considere que estes animais possuem 0 em todos os atributos e faça um teste com o CD igualmente difícil se fizesse para os jogadores. Um animal do porte dos citados deve ter no máximo o limite de carga de 0,5. Animais maiores podem ter mais, lembre-se de tomar como referência as montarias.
-- Bichinhos que vão ser puramente de estimação, como um gatinho ou um shi tzu podem simplesmente dar um bônus de +2 em vontade (é a motivação que eles te dão por existir!). Ou não fazer nada, se você for um mestre cruel
-- Seja plausível no adestramento de familiares simples. Adotar um desses pequenos é mais fácil, apenas deixe comida para ele por uns 2 ou 3 dias e eles vão se tornar leais a você. Mas para animais maiores, mais úteis e até selvagens, isso dele levar questão de diversos dias, além da necessidade da [[Perícias]] "Adestramento" treinada. (Se você não fizer isso, assim que seus jogadores passarem por uma floresta, irão tentar adestrar TODOS os animais e fazer um exército animalesco. Deixe isso para os invocadores!)
+Tags: #poderes
 
-### Familiares Arcanos
-Familiares arcanos são seres magicos, que surgem de Itens de Invocação. Eles só podem ser usados por Invocadores com o poder "Familiar Físico". No entanto, se você for um meste bonzinho, pode permitir os jogadores que não tem esse poder de utilizá-los como um familiar simples. A principal diferença entre um familiar simples e arcano, é que um familiar arcano não morre. Quando seu PV cai para 0 ele retorna inativo para seu item de invocação, mas pode ser restaurado com um ritual de reparação.
-Para ativar um familiar arcano, é necessário gastar seu custo em PE. Ao retornar o familiar para seu item, você não recebe os PE de volta.
-Você soma sua inteligência no dano de suas invocações e elas recebem PV adicional conforme seu nível: +5 PV no 5º nível, +10 no 10º, +20 no 15º, +30 no 20º.
+Regras das criaturas controladas pelo [[Invocador]]: **invocações**, criadas com PE para uma cena, e **familiares**, companheiros presos a itens de invocação.
 
-### Lista de Familiares Arcanos:
-Familiar de Combate
-- PV: 20
-- Dano: 1d8
-- Deslocamento: 7,5m (5 quadrados)
-- Custo de conjuração: 4 PE
-- Habilidades: Age de forma independente em combate. Pode receber comandos simples ("proteja o aliado X", "ataque o inimigo Y"). +2 em testes de ataque.
-- Uso fora de combate: Pode fazer guarda, escoltar NPCs, intimidar com presença.
-- Incorporar: +1 dado de dano em ataques (Básico), +2 ataque (Intermediário), +2 dados de dano + crítico em 19-20 (Perito)
-Familiar Furtivo
-- PV: 10
-- Dano: 1d4
-- Deslocamento: 12m (8 quadrados)
-- Custo de conjuração: 3 PE
-- Habilidades: +5 em Furtividade. Pode realizar testes de Ladinagem por conta própria (usando seu próprio bônus, que escala com o nível do invocador). Pode roubar itens pequenos, abrir fechaduras simples e desarmar armadilhas básicas.
-- Uso fora de combate: Exploração de masmorras, roubo, espionagem, desarme de armadilhas.
-- Incorporar: +5 Furtividade (Básico), +5 Furtividade + Ladinagem (Intermediário), +5 Furtividade + Ladinagem + Invisibilidade 1/cena (Perito)
-Familiar Operário:
-- PV: 25
-- Dano: 1d6
-- Deslocamento: 6m (4 quadrados)
-- Custo de conjuração: 3 PE
-- Habilidades: Pode quebrar materiais (madeira, pedra, metal fino) com teste de Força. Reduz o tempo de tarefas físicas (mineração, escavação, construção) pela metade. Pode carregar até 20 pontos de carga.
-- Uso fora de combate: Mineração, escavação, construção de barricadas, carregamento de tesouro, abertura de passagens bloqueadas.
-- Incorporar: +5 Força para testes físicos (Básico), +5 Força + RD 2 (Intermediário), +5 Força + RD 3 + pode quebrar objetos mágicos (Perito)
-Familiar Curandeiro
-- PV: 15
-- Dano: Não causa
-- Deslocamento: 7,5m (5 quadrados)
-- Custo de conjuração: 5 PE
-- Habilidades: Pode curar aliados adjacentes gastando PE do invocador (1 PE = 1d6 de cura). Pode usar poções em aliados como ação. Conhece os efeitos de poções e ervas medicinais por instinto.
-- Uso fora de combate: Cura entre combates, identificação de ervas, preparo de remédios simples.
-- Incorporar: Regenera 1 PV/rodada (Básico), regenera 2 PV/rodada + cura 1d6 ao incorporar (Intermediário), regenera 3 PV/rodada + aliados adjacentes regeneram 1 PV/rodada (Perito)
-Familiar Voador
-- PV: 8
-- Dano: 1d4
-- Deslocamento: 15m (10 quadrados), voo
-- Custo de conjuração: 3 PE
-- Habilidades: Pode voar livremente. O invocador pode ver e ouvir através dele como ação livre (não consome ação). +5 em Percepção. Pode carregar mensagens entre pontos.
-- Uso fora de combate: Exploração aérea, reconhecimento, envio de mensagens, vigilância.
-- Incorporar: Deslocamento de voo (Básico), voo + Percepção +5 (Intermediário), voo + Percepção +5 + pode atacar em voo com +1 dado de dano (Perito)
-Familiar Aquático
-- PV: 12
-- Dano: 1d6
-- Deslocamento: 6m em terra, 12m na água
-- Custo de conjuração: 4 PE
-- Habilidades: Pode respirar debaixo d'água. Pode agarrar inimigos na água (teste de Força). Pode recuperar itens submersos. +2 em testes de ataque na água.
-- Uso fora de combate: Exploração subaquática, resgate de afogados, recuperação de tesouro submerso, combate aquático.
-- Incorporar: Respiração aquática + deslocamento aquático (Básico), + resistência a frio (Intermediário), + pode conceder respiração aquática a aliados adjacentes (Perito)
-## Invocações:
-Invocações são criaturas temporárias, invocadas por um invocador para serem usadas em batalha. Certas invocações também tem sua utilidade fora, especialmente montarias, porém, como possuem duração cena, só podem ser usadas rapidamente, ou necessitam de um gasto constante de mana.
-Regras para invocação:
-- O invocador deve ter aprendido aquela invocação (exceto com poder Pacto).
-- Ele deve gastar o custo da invocação em PE.
-- A invocação ocupa certa quantidade de espaços, os espaços ocupados não podem exceder o limite máximo do evocador.
-- É possível colocar aprimoramentos na invocação ao invocá-la, se tiver aprendido o aprimoramento e gastando os PE adicionais necessários.
-- A Invocação sempre é criada num quadrado adjacente ao invocador, ou no mais próximo, se não for possível.
-- A invocação se dissipa após a cena acabar, mas pode ser dissipada manualmente pelo invocador com uma ação padrão.
-- A invocação causa dano mágico, a não ser que especificado.
-- A invocação possui alcance de 1,5m (1 quadrado) a não ser que especificado.
-- Você soma sua inteligência no dano de suas invocações e elas recebem PV adicional conforme seu nível: +5 PV no 5º nível, +10 no 10º, +20 no 15º, +30 no 20º.
-### Lista de Invocações:
-Média:
-- Quantidade: 1
-- Custo: 5 PE
-- Espaços ocupados: 1
-- PV: 15
-- Dano: 1d6
-- Deslocamento: 7,5m (5 quadrados)
-Enxame (Requisito: 1º nível):
-- Quantidade: 3 (pode escolher invocar menos se estiver com o espaço limitado, mas ainda gastará a quantidade total de PE)
-- Custo: 3 PE (cada uma vale 1 PE)
-- Espaços ocupados: 1 (cada)
-- PV: 1 (cada)
-- Dano: —
-- Deslocamento: 9m (6 quadrados)
-Rápida (Requisito: 1º nível):
-- Quantidade: 1
-- Custo: 4 PE
-- Espaços ocupados: 1
-- PV: 8
-- Dano: 1d4
-- Deslocamento: 15m (10 quadrados)
-Ataque a Distância (Requisito: 3º nível):
-- Quantidade: 1
-- Custo: 7 PE
-- Espaços ocupados: 2
-- PV: 10
-- Dano: 1d8
-- Deslocamento: 6m (4 quadrados)
-- Alcance: 6m (4 quadrados)
-Montaria (Requisito: 3º nível):
-- Quantidade: 1
-- Custo: 6 PE
-- Espaços ocupados: 2
-- PV: 30
-- Dano: —
-- Deslocamento: 15m (10 quadrados)
-- Carga: 30
-Escudeiras (Requisito: 5º nível):
-- Quantidade: 2 (pode escolher invocar menos se estiver com o espaço limitado, mas ainda gastará a quantidade total de PE)
-- Custo: 6 PE (cada uma vale 3 PE)
-- Espaços ocupados: 2 (cada)
-- PV: 20 (cada)
-- Dano: —
-- Deslocamento: 4,5m (3 quadrados)
-Robusta (Requisito: 5º nível):
-- Quantidade: 1
-- Custo: 8 PE
-- Espaços ocupados: 2
-- PV: 35
-- Dano: 1d8
-- Deslocamento: 3m (2 quadrados)
-Ofensiva (Requisito: 5º nível):
-- Quantidade: 1
-- Custo: 8 PE
-- Espaços ocupados: 2
-- PV: 15
-- Dano: 2d8
-- Deslocamento: 7,5m (5 quadrados)
-Aquática (Requisito: 5º nível):
-- Quantidade: 1
-- Custo: 5 PE
-- Espaços ocupados: 1
-- PV: 12
-- Dano: 1d6
-- Deslocamento: 6m na terra (4 quadrados), 12m na água (8 quadrados)
-Montaria Voadora (Requisito: 7º nível):
-- Quantidade: 1
-- Custo: 10 PE
-- Espaços ocupados: 3
-- PV: 15
-- Dano: —
-- Deslocamento: 15m (10 quadrados), voa 9m acima do solo
-- Carga: 20
-Montaria Aquática (Requisito: 7º nível):
-- Quantidade: 1
-- Custo: 8 PE
-- Espaços ocupados: 3
-- PV: 25
-- Dano: —
-- Deslocamento: 15m (10 quadrados)
-- Carga: 25
-- Observação: Enquanto montado o invocador pode respirar debaixo d'água
-Muralha (Requisito: 9º nível):
-- Quantidade: 1
-- Custo: 12 PE
-- Espaços ocupados: 3
-- PV: 50
-- Dano: —
-- Deslocamento: 3m (2 quadrados)
-Investidora (Requisito: 9º nível):
-- Quantidade: 1
-- Custo: 10 PE
-- Espaços ocupados: 3
-- PV: 20
-- Dano: 2d6
-- Deslocamento: 15m (10 quadrados)
-Longo Alcance (Requisito: 9º nível):
-- Quantidade: 1
-- Custo: 9 PE
-- Espaços ocupados: 3
-- PV: 12
-- Dano: 1d10
-- Deslocamento: 6m
-- Alcance: 18m (12 quadrados)
-Aquática de Longo Alcance (Requisito: 9º nível):
-- Quantidade: 1
-- Custo: 8 PE
-- Espaços ocupados: 3
-- PV: 10
-- Dano: 1d8
-- Deslocamento: 4,5m na terra (3 quadrados), 9m na água (6 quadrados)
-- Alcance: 9m (6 quadrados)
-Grande (Requisito: 11º nível):
-- Quantidade: 1
-- Custo: 15 PE
-- Espaços ocupados: 4
-- PV: 50
-- Dano: 1d6
-- Deslocamento: 6m
-- Observação: Ocupa uma área de 2x2 no mapa
-Gigante (Requisito: 13º nível):
-- Quantidade: 1
-- Custo: 30 PE
-- Espaços ocupados: 5
-- PV: 80
-- Dano: 2d6
-- Deslocamento: 6m
-- Observação: Ocupa uma área de 3x3 no mapa
-Colossal (Requisito: 17º nível):
-- Quantidade: 1
-- Custo: 100 PE
-- Espaços ocupados: 8
-- PV: 300
-- Dano: 4d12
-- Deslocamento: 15m (10 quadrados)
-- Observação: Ocupa uma área de 5x5 no mapa
-#### Aprimoramentos de Invocações:
-Velocidade (Requisito: 3º nível):
-- Custo: +2 PE
-- Adiciona: +6 de deslocamento
-Resistência (Requisito: 3º nível):
-- Custo: +3 PE
-- Adiciona: +10 PV
-Couraça (Requisito: 5º nível):
-- Custo: +3 PE
-- Adiciona: +5 de defesa
-Aprimoramento Elemental (Requisito: 7º nível):
-- Custo: +50% PE
-- Efeito: Altera o dano da invocação para um dano elemental de sua escolha. Pode gastar componente material ao invés de PE para esse aprimoramento.
-Potência (Requisito: 9º nível):
-- Custo: +50% PE
-- Adiciona: +1 dado de dano
-Espelhamento (Requisito: 19º nível):
-- Custo: +100% PE
-- Efeito: Dobra a quantidade de invocações. As invocações invocadas dessa forma ganham uma versão espelhada: a vida das duas é compartilhada, quando uma morre ou é dissipada a outra também morre ou é dissipada. As invocações gastam apenas o espaço de uma invocação e não das duas. Não pode utilizar esse efeito em Invocação Colossal.
+## Regras comuns
+- **Ficha mínima:** cada criatura tem apenas PV, MOV, ESQ, RES, DEF, ataque, espaços e habilidade. Elas não têm atributos.
+- **Ataque:** usa o teste de magia do Invocador (1d12 + dado de VON + PRE) contra a ESQ do alvo. O dano soma o DAN mágico do Invocador (AST ÷ 2) e é reduzido pela DEF do alvo, como um ataque físico. O crítico funciona normalmente (veja [[Combate]]).
+- **Outros testes** (abrir uma fechadura, agarrar) usam 1d12 + o dado do atributo do Invocador que o mestre indicar.
+- **Sem turno próprio:** criaturas só agem quando comandadas pelo Invocador (veja as ações em [[Invocador]]). Sem comando, ficam paradas, mas ocupam o quadrado e mantêm as habilidades passivas.
+- **Espaços:** todas as criaturas ativas, invocações e familiares, somam espaços dentro do limite do Invocador.
+- **Condições:** criaturas recebem condições normalmente (veja [[Condições]]).
+
+# Invocações
+## Regras
+- **Aprender:** o Invocador aprende invocações com as *escolhas de invocação* (veja [[Invocador]]). Cada escolha aprende uma invocação nova (patamar I) ou sobe em 1 o patamar de uma invocação conhecida.
+- **Círculos e patamares:** seguem as mesmas regras das [[Magias]]: os círculos são liberados nos níveis 1, 6, 10 e 14, e cada novo círculo libera o próximo patamar das invocações anteriores.
+- **Custo:** depende da potência (círculo + patamar − 1). Por durar a cena inteira, uma invocação custa o dobro de uma magia da mesma potência:
+
+| Potência | 1 | 2 | 3 | 4 |
+| -------- | - | - | - | - |
+| Custo | 2 PE | 6 PE | 10 PE | 16 PE |
+
+- Ao invocar, você escolhe qualquer patamar que já aprendeu daquela invocação.
+- **Surgimento:** em um quadrado vazio adjacente ao Invocador.
+- **Duração:** até o fim da cena, ou até ser dissipada ou chegar a 0 PV.
+- **Forma aquática:** qualquer invocação pode surgir em forma aquática, sem custo extra: nada com seu MOV normal e respira debaixo d'água.
+
+## Condições de incorporação
+Usadas pelo poder *Incorporar* do [[Invocador]].
+
+| Receptáculo | Condição |
+| ----------- | -------- |
+| Combatente, Familiar de Combate | Fortalecido +1d4 |
+| Enxame, Familiar Furtivo | Evasivo +1 |
+| Batedora, Familiar Voador | Acelerado +2 |
+| Escudeira, Familiar Operário | Protegido +2 |
+| Atiradora | Preciso +1 |
+| Montaria, Familiar Aquático | Acelerado +3 |
+| Guardiã | Protegido +3 |
+| Investidora | Fortalecido +1d6 |
+| Familiar Curandeiro | Regenerando 1d4 |
+| Colossal | não pode ser receptáculo |
+
+## Lista de invocações
+
+### 1º círculo
+#### Combatente
+*1 espaço · MOV 5 · ESQ 8 · RES 8 · corpo a corpo*
+Uma criatura de combate equilibrada. Conta como aliado para o flanqueamento.
+
+| Patamar | Custo | PV | DEF | Dano |
+| ------- | ----- | -- | --- | ---- |
+| I | 2 PE | 12 | 1 | 1d6 |
+| II | 6 PE | 20 | 2 | 1d10 + 2 |
+| III | 10 PE | 30 | 3 | 2d8 + 3 |
+
+- **III:** *Interceptar*: como reação, quando um inimigo adjacente se afasta dela, ela o ataca (uma vez por rodada).
+
+#### Enxame
+*1 espaço · MOV 6 · ESQ 10 · RES 7 · DEF 0 · não ataca*
+Uma nuvem de insetos, morcegos ou espíritos menores.
+- **Revoada:** no turno em que é invocado, o Enxame pode se mover imediatamente até o MOV dele, sem precisar de comando.
+- **Infestar:** pode entrar e ficar no quadrado de um inimigo, que fica Espremido (veja [[Combate]]).
+- **Distração:** inimigos adjacentes ou no mesmo quadrado ficam *Abalado 1* (*Abalado 2* no III).
+
+| Patamar | Custo | PV |
+| ------- | ----- | -- |
+| I | 2 PE | 6 |
+| II | 6 PE | 10 |
+| III | 10 PE | 15 |
+
+#### Batedora
+*1 espaço · MOV 8, voa · ESQ 10 · RES 8 · DEF 0 · corpo a corpo*
+Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir através dela (ação livre).
+
+| Patamar | Custo | PV | Dano |
+| ------- | ----- | -- | ---- |
+| I | 2 PE | 8 | 1d4 |
+| II | 6 PE | 12 | 1d6 |
+| III | 10 PE | 18 | 1d10 + 2 |
+
+- **II:** *Marcar*: no lugar de atacar, deixa um inimigo adjacente *Desprotegido 1* por 1 rodada.
+- **III:** *Marcar* aplica *Desprotegido 2*.
+
+### 2º círculo
+#### Escudeira
+*2 espaços · MOV 3 · ESQ 7 · RES 9 · não ataca*
+Uma guardiã com escudo, feita para atrair golpes.
+- **Provocação:** um inimigo adjacente à Escudeira que fizer um ataque precisa escolhê-la como alvo, se puder. Funciona sem comando.
+
+| Patamar | Custo | PV | DEF |
+| ------- | ----- | -- | --- |
+| I | 6 PE | 20 | 3 |
+| II | 10 PE | 30 | 4 |
+| III | 16 PE | 45 | 6 |
+
+- **III:** aliados adjacentes à Escudeira ficam *Protegido +2*.
+
+#### Atiradora
+*1 espaço · MOV 4 · ESQ 8 · RES 8 · à distância*
+- **Firmeza:** se não se moveu neste turno, fica *Preciso +1* no ataque.
+
+| Patamar | Custo | PV | DEF | Alcance | Dano |
+| ------- | ----- | -- | --- | ------- | ---- |
+| I | 6 PE | 12 | 0 | 4 | 1d8 |
+| II | 10 PE | 18 | 1 | 6 | 2d6 + 1 |
+| III | 16 PE | 25 | 1 | 8 | 2d8 + 3 |
+
+#### Montaria
+*2 espaços · MOV 8 · ESQ 8 · RES 8 · não ataca*
+Carrega um cavaleiro (dois no III). Enquanto montado, o cavaleiro usa o MOV da montaria.
+
+| Patamar | Custo | PV | DEF |
+| ------- | ----- | -- | --- |
+| I | 6 PE | 25 | 1 |
+| II | 10 PE | 35 | 2 |
+| III | 16 PE | 50 | 3 |
+
+- **II:** ao invocar, escolha se ela voa ou nada.
+- **III:** carrega dois cavaleiros.
+
+> [!warning] Pendente
+> As regras de combate montado serão definidas junto com o [[Jóquei]].
+
+### 3º círculo
+#### Guardiã
+*2 espaços · ocupa 2x2 · MOV 3 · ESQ 7 · RES 9 · corpo a corpo*
+Uma muralha viva.
+- **Bloqueio:** quando um inimigo entra em um quadrado adjacente à Guardiã, a ação de movimento dele termina ali. No turno seguinte, ele se move normalmente (pode sair ou contorná-la), mas para de novo se entrar em outro quadrado adjacente a ela. Funciona sem comando.
+
+| Patamar | Custo | PV | DEF | Dano |
+| ------- | ----- | -- | --- | ---- |
+| I | 10 PE | 40 | 4 | 2d6 + 1 |
+| II | 16 PE | 60 | 6 | 2d8 + 3 |
+
+#### Investidora
+*2 espaços · MOV 6 · ESQ 8 · RES 8 · corpo a corpo*
+- **Atropelar:** quando comandada, pode avançar até 8 quadrados em linha reta e atacar cada criatura no caminho com um único teste. Cada criatura atingida é empurrada 1 quadrado para o lado.
+
+| Patamar | Custo | PV | DEF | Dano |
+| ------- | ----- | -- | --- | ---- |
+| I | 10 PE | 30 | 2 | 2d6 + 1 |
+| II | 16 PE | 45 | 3 | 2d8 + 3 |
+
+### 4º círculo
+#### Colossal
+*4 espaços · ocupa 3x3 · MOV 4 · ESQ 6 · RES 10 · DEF 4 · 60 PV · 16 PE*
+- **Esmagar:** quando comandada, ataca todas as criaturas adjacentes com um único teste: 2d8 + 3 de dano.
+- Não pode ser curada, e só pode existir uma Colossal por vez.
+
+# Familiares
+## Familiares simples
+Familiares simples são animais comuns que acompanham o personagem: um cão, um falcão, um gato. Qualquer personagem pode ter um.
+- Use as fichas das invocações e dos familiares arcanos como referência para os números de um animal útil em combate (um lobo é parecido com uma Combatente).
+- Animais pequenos, como papagaios e micos, não lutam, mas podem fazer tarefas simples (pegar um item leve). Os testes deles usam 1d12 + 1d6.
+- Adotar um animal doméstico leva alguns dias de cuidado. Animais maiores ou selvagens exigem a capacidade *Adestrar animais* e muito mais tempo (veja [[Capacidades]]).
+
+## Familiares arcanos
+Familiares arcanos são seres mágicos que vivem em um **item de invocação**. Apenas Invocadores com o poder *Familiar Arcano* podem usá-los.
+- **Pacto:** o Invocador mantém pacto com 1 familiar (2 com o perito do poder). Ele pode carregar quantos itens quiser, mas só os itens com pacto funcionam. Trocar um pacto exige um ritual feito durante um descanso. Itens sem pacto podem ser guardados, vendidos ou, se o mestre permitir, usados por outro personagem como familiar simples.
+- **Sempre ativo:** um familiar com pacto está sempre presente e não custa PE. Ocupa espaços de invocação como qualquer criatura.
+- **Mais forte que uma invocação:** familiares têm cerca de 1,5 vez os PV e o dano de uma invocação do mesmo patamar, mas ocupam mais espaço e o patamar não pode ser reduzido para economizar.
+- **Patamar:** é definido pelo item. Itens de patamar I são comuns; de patamar II, raros (por volta do nível 6); de patamar III, lendários (por volta do nível 10). Um familiar melhora quando o Invocador encontra (ou cria) um item melhor.
+- **Derrota:** ao chegar a 0 PV, o familiar volta para o item e só retorna depois de um descanso (ou com o *Retorno*, do poder Familiar Arcano).
+
+> [!warning] Pendente
+> Criar ou melhorar itens de invocação vai depender das regras de criação de itens (capacidade *Encantamento*).
+
+## Lista de familiares arcanos
+#### Familiar de Combate
+*2 espaços · MOV 5 · ESQ 8 · RES 8 · corpo a corpo*
+- **Leal:** como reação, quando o Invocador é atacado estando adjacente ao familiar, o familiar se torna o alvo do ataque.
+
+| Patamar | PV | DEF | Dano |
+| ------- | -- | --- | ---- |
+| I | 18 | 2 | 1d8 |
+| II | 30 | 3 | 1d10 + 3 |
+| III | 45 | 4 | 2d8 + 4 |
+
+Fora de combate: guarda, escolta, intimidação.
+
+#### Familiar Furtivo
+*1 espaço · MOV 8 · ESQ 11 · RES 8 · DEF 0 · corpo a corpo*
+
+| Patamar | PV | Dano | Utilidade |
+| ------- | -- | ---- | --------- |
+| I | 8 | 1d4 | Explora e espiona sem ser notado; passa por frestas |
+| II | 12 | 1d6 | Também abre fechaduras simples e desarma armadilhas simples |
+| III | 18 | 1d8 | Também pode ficar Invisível uma vez por cena |
+
+#### Familiar Voador
+*1 espaço · MOV 10, voa · ESQ 10 · RES 8 · DEF 0 · corpo a corpo*
+
+| Patamar | PV | Dano | Utilidade |
+| ------- | -- | ---- | --------- |
+| I | 8 | 1d4 | Leva mensagens e objetos leves; reconhecimento aéreo |
+| II | 12 | 1d6 | O Invocador vê e ouve através dele sem gastar PE |
+| III | 18 | 1d8 | Ao atacar, deixa o alvo *Desprotegido 1* por 1 rodada |
+
+#### Familiar Operário
+*1 espaço · MOV 4 · ESQ 7 · RES 8 · corpo a corpo*
+
+| Patamar | PV | DEF | Dano | Utilidade |
+| ------- | -- | --- | ---- | --------- |
+| I | 20 | 2 | 1d6 | Carrega peso; reduz pela metade o tempo de tarefas físicas (escavar, construir) |
+| II | 32 | 3 | 1d8 | Também quebra madeira, pedra e metal fino |
+| III | 45 | 4 | 1d10 + 2 | Também abre uma passagem em uma parede (1 quadrado) uma vez por cena |
+
+#### Familiar Curandeiro
+*1 espaço · MOV 5 · ESQ 9 · RES 9 · DEF 0 · não ataca*
+Quando comandado, cura um aliado adjacente gastando PE do Invocador, na mesma escala da magia *Cura* (veja [[Abjuração]]). Fora de combate, identifica ervas e remédios.
+
+| Patamar | PV | Cura disponível |
+| ------- | -- | --------------- |
+| I | 10 | 1d6 por 1 PE |
+| II | 16 | ou 1d10 + 2 por 3 PE |
+| III | 24 | ou 2d8 + 3 por 5 PE |
+
+#### Familiar Aquático
+*1 espaço · MOV 4 em terra, 8 na água · ESQ 8 · RES 8 · DEF 1 · corpo a corpo*
+Respira debaixo d'água.
+
+| Patamar | PV | Dano | Utilidade |
+| ------- | -- | ---- | --------- |
+| I | 12 | 1d6 | Explora debaixo d'água e recupera itens submersos |
+| II | 20 | 1d8 | Na água, um ataque que acerta deixa o alvo Imobilizado por 1 rodada |
+| III | 30 | 1d10 + 2 | Concede respiração aquática a aliados adjacentes |
