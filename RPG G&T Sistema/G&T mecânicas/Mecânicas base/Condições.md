@@ -14,15 +14,15 @@ Condições são efeitos temporários, positivos ou negativos, que magias, poder
 ## Condições numéricas
 Estas condições têm um valor (por exemplo, *Protegido +3*).
 
-| Positiva | Efeito | Negativa | Efeito |
-| -------- | ------ | -------- | ------ |
-| **Protegido** | +X de DEF | **Exposto** | −X de DEF |
-| **Evasivo** | +X de ESQ | **Desprotegido** | −X de ESQ |
-| **Resguardado** | +X de RES | **Vulnerável** | −X de RES |
-| **Preciso** | +X em testes de ataque e de magia | **Abalado** | −X em testes de ataque e de magia |
-| **Fortalecido** | +X de dano (pode ser um dado, como +1d4) | **Enfraquecido** | −X de dano |
-| **Acelerado** | +X de MOV | **Lento** | MOV reduzido à metade (arredondado para baixo) |
-| **Regenerando** | recupera X PV no início de cada turno | **Envenenado** | sofre X de dano no início de cada turno |
+| Positiva        | Efeito                                   | Negativa         | Efeito                                         |
+| --------------- | ---------------------------------------- | ---------------- | ---------------------------------------------- |
+| **Protegido**   | +X de DEF                                | **Exposto**      | −X de DEF                                      |
+| **Evasivo**     | +X de ESQ                                | **Desprotegido** | −X de ESQ                                      |
+| **Resguardado** | +X de RES                                | **Vulnerável**   | −X de RES                                      |
+| **Preciso**     | +X em testes de ataque e de magia        | **Abalado**      | −X em testes de ataque e de magia              |
+| **Fortalecido** | +X de dano (pode ser um dado, como +1d4) | **Enfraquecido** | −X de dano                                     |
+| **Acelerado**   | +X de MOV                                | **Lento**        | MOV reduzido à metade (arredondado para baixo) |
+| **Regenerando** | recupera X PV no início de cada turno    | **Envenenado**   | sofre X de dano no início de cada turno        |
 
 - *Envenenado* representa qualquer dano contínuo: venenos, queimaduras, sangramentos e pragas.
 - *Lento* não tem valor; ele está na tabela porque é o oposto de *Acelerado*.
