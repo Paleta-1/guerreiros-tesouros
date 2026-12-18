@@ -8,15 +8,8 @@ Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 
 **Acúmulo:** entre acessórios, bônus no mesmo subatributo não se somam; vale apenas o maior. Essa regra não se aplica a armaduras e capacetes, que somam DEF normalmente.
 
 ## [[Armas]]:
-Toda arma possui:
-- Taxa de crítico (CRI): valor mínimo no d12 natural para o ataque ser um crítico (por padrão 12, nunca abaixo de 10). Veja [[Combate]].
-- Dados de dano: dados rolados no dano. No crítico, a quantidade de dados é dobrada.
-- Alcance: distância máxima que a arma consegue alcançar um inimigo (medida em quadrados; 1 quadrado = área de 1,5m por 1,5m)
-	Alcance padrão de cada arma:
-	- Desarmado, espadas, adagas: 1,5m (1 quadrado de alcance)
-	- Lanças: 3m (2 quadrados de alcance)
-	- Chicotes, objetos arremessáveis (frascos, facas, explosivos): 4,5m (3 quadrados de alcance)
-	- Arcos, armas de fogo: 9m (6 quadrados de alcance)
+Categorias, perfis, propriedades, qualidade e proficiências estão em [[Armas]].
+
 ## [[Armaduras]]:
 Toda armadura possui:
 - Defesa: quantidade de dano reduzida quando acertado (dano mínimo = 1)

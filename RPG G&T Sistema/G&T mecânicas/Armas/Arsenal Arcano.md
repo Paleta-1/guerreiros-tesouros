@@ -1,5 +1,8 @@
 # Arsenal Arcano
 
+> [!warning] Pendente
+> Esta página ainda usa a escala antiga (crítico 19–20/x2, Ação Bônus, metros, tipos de dano). Ela será convertida para as regras de [[Armas]] (armas com a propriedade Foco) junto com o [[Guerreiro Arcano]].
+
 O **Arsenal Arcano** é uma categoria especial de armamentos forjados com ligas condutoras de éter (como Oricalco e Cristais de Mana), projetados especificamente para combatentes capazes de fundir técnicas marciais com conjuração — em especial a classe [[Guerreiro Arcano]].
 
 > [!info] Regras Gerais do Arsenal Arcano
