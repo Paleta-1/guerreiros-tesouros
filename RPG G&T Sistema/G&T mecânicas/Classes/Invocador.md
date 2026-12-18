@@ -51,7 +51,7 @@ Escolha uma invocação que você conhece ou um familiar seu para ser seu *recep
 #### Controle Aprimorado
 - **Básico:** *Comando Duplo*: ao comandar com a ação de movimento, duas criaturas se movem; apenas uma delas pode atacar ou usar habilidade.
 - **Intermediário:** as duas criaturas comandadas podem atacar ou usar habilidade.
-- **Perito:** *Autonomia*: escolha uma invocação ou familiar. No fim de cada um dos seus turnos, ela age sozinha, sem gastar suas ações, seguindo a regra dos inimigos: avança e ataca a criatura inimiga mais próxima. Trocar a criatura autônoma custa uma ação de movimento; se ela for derrotada, você escolhe outra livremente.
+- **Perito:** *Autonomia*: escolha uma invocação ou familiar. No fim de cada um dos seus turnos, ela age sozinha, sem gastar suas ações, com um comportamento fixo: avança em direção à criatura inimiga mais próxima e a ataca, se puder. Trocar a criatura autônoma custa uma ação de movimento; se ela for derrotada, você escolhe outra livremente.
 
 #### Invocação Melhorada
 Vale para todas as suas invocações e familiares.

@@ -54,7 +54,7 @@ Os PE são gastos mesmo se o teste falhar.
 - **Perito:** se o grupo começar um combate sem ter sido detectado, antes do primeiro turno você pode se posicionar em qualquer quadrado vazio a até o dobro do seu MOV.
 
 ## Poderes inatos
-- **Retirada:** sair de quadrados adjacentes a inimigos não provoca ataques de oportunidade.
+- **Retirada:** sair do alcance corpo a corpo de inimigos não provoca ataques de oportunidade.
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
 

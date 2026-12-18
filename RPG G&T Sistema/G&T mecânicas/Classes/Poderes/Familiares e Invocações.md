@@ -86,7 +86,7 @@ Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir atrav�
 #### Escudeira
 *2 espaços · MOV 3 · ESQ 7 · RES 9 · não ataca*
 Uma guardiã com escudo, feita para atrair golpes.
-- **Provocação:** um inimigo adjacente à Escudeira que fizer um ataque precisa escolhê-la como alvo, se puder. Funciona sem comando.
+- **Provocação:** um inimigo que **começa o turno** adjacente à Escudeira só pode atacar a Escudeira naquele turno. Ele ainda pode se mover, mas, se se afastar dela, não ataca ninguém. Funciona sem comando.
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |
@@ -119,8 +119,8 @@ Carrega um cavaleiro (dois no III). Enquanto montado, o cavaleiro usa o MOV da m
 - **II:** ao invocar, escolha se ela voa ou nada.
 - **III:** carrega dois cavaleiros.
 
-> [!warning] Pendente
-> As regras de combate montado serão definidas junto com o [[Jóquei]].
+- **Quem pode montar:** qualquer aliado pode montar a Montaria invocada (ação de movimento) e usa o MOV dela. Ela **não absorve dano**: é uma criatura separada, que pode ser alvo de ataques.
+- **Jóquei:** um Jóquei pode usar a Montaria invocada como montaria de batalha (veja [[Montarias]]). Nesse caso, ela segue as regras de combate montado, mas não tem habilidade especial.
 
 ### 3º círculo
 #### Guardiã
