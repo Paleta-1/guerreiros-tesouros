@@ -35,7 +35,7 @@ As classes são proficientes em categorias, não em armas específicas.
 - **Sem DAN:** o dano não soma o DAN do atacante.
 - **Arremessável:** a arma pode ser arremessada contra um alvo a até 3 quadrados. Depois, precisa ser recuperada.
 - **Perfura-armadura:** o ataque ignora 2 de DEF do alvo.
-- **Foco:** permite conjurar magias com a arma na mão. O bônus de qualidade da arma também vale para os testes de magia. Veja *Focos* abaixo.
+- **Foco:** permite conjurar magias com a arma na mão. O bônus de PRE da arma também vale para os testes de magia. Veja *Focos* abaixo.
 
 ## Variações
 Para criar uma arma nova dentro de uma categoria, use o perfil padrão e faça **no máximo uma troca** de valor equivalente:
@@ -49,27 +49,17 @@ Os degraus de dado são: d4 → d6 → d8 → d10 → d12.
 Todo personagem pode atacar desarmado, como uma arma **Simples** (1d4). O [[Lutador]] tem regras próprias para lutar desarmado e para usar manoplas.
 
 ## Focos
-Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na mão, focos de qualidade alta podem ter uma **magia gravada**: qualquer conjurador proficiente em Focos pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurar a magia gravada em um patamar que o personagem já tenha liberado (veja [[Magias]]).
+Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na mão, focos especiais podem ter uma **magia gravada**: qualquer conjurador proficiente em Focos pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurar a magia gravada em um patamar que o personagem já tenha liberado (veja [[Magias]]).
 
 > [!warning] Pendente
-> As regras de magias gravadas (qualidade mínima, runas) serão definidas junto com a progressão das armas. O [[Arsenal Arcano]] será convertido para estas regras (armas com a propriedade Foco) junto com o [[Guerreiro Arcano]].
+> As regras de magias gravadas serão definidas junto com a progressão das armas.
 
 ## Munição
 A munição de arcos, bestas e armas de fogo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
 
-## Qualidade
-A qualidade da arma segue a [[economia_do_sistema|economia]]:
-
-| Qualidade | Efeito |
-| --------- | ------ |
-| Precária | −1 no teste de ataque e no dano |
-| Comum | — |
-| Refinada | +1 no teste de ataque |
-| Artesanal de Mestre | +1 no teste de ataque e no dano. Aceita runas |
-| Lendária | Propriedades únicas |
-
+## Progressão
 > [!warning] Pendente
-> A progressão das armas (qualidades, runas, armas especiais como a besta de repetição) ainda será detalhada.
+> A progressão das armas (qualidade, melhorias, armas especiais como a besta de repetição) ainda será definida.
 
 ## Proficiências por classe
 > [!info] Provisório
@@ -88,28 +78,29 @@ A qualidade da arma segue a [[economia_do_sistema|economia]]:
 | [[Arauto]] | Simples, Focos, Arcos |
 | [[Artífice]] | Simples, Focos, Bestas, Pólvora |
 
-## Lista de armas
+## Exemplos de armas
+Exemplos de como as variações criam armas diferentes dentro das categorias:
+
 | Arma | Categoria | Perfil |
 | ---- | --------- | ------ |
-| [[Adaga]] | Leves | 1d4 · PRE +1 · CRI 11 · 1 mão · Arremessável |
-| [[Espada curta]] | Leves | 1d6 · PRE +1 · CRI 11 · 1 mão |
-| [[Florete]] | Leves | 1d4 · PRE +1 · CRI 10 · 1 mão |
-| [[Chicote]] | Leves | 1d4 · PRE +1 · CRI 11 · 1 mão · Alcance 2 |
-| [[Cimitara\|Cimitarra]] | Balanceadas | 1d6 (1d8 com duas mãos) · CRI 11 |
-| [[Maça de ferro]] | Balanceadas | 1d6 (1d8 com duas mãos) · Perfura-armadura |
-| [[Machado de guerra]] | Balanceadas | 1d10 (1d12 com duas mãos) · PRE −1 |
-| [[Katana]] | Balanceadas | 1d8 · CRI 11 · 2 mãos |
+| Adaga | Leves | 1d4 · PRE +1 · CRI 11 · 1 mão · Arremessável |
+| Espada curta | Leves | 1d6 · PRE +1 · CRI 11 · 1 mão |
+| Florete | Leves | 1d4 · PRE +1 · CRI 10 · 1 mão |
+| Chicote | Leves | 1d4 · PRE +1 · CRI 11 · 1 mão · Alcance 2 |
 | Espada longa | Balanceadas | 1d8 (1d10 com duas mãos) |
+| Cimitarra | Balanceadas | 1d6 (1d8 com duas mãos) · CRI 11 |
+| Maça | Balanceadas | 1d6 (1d8 com duas mãos) · Perfura-armadura |
+| Machado de guerra | Balanceadas | 1d10 (1d12 com duas mãos) · PRE −1 |
+| Katana | Balanceadas | 1d8 · CRI 11 · 2 mãos |
 | Montante | Pesadas | 1d12 · PRE −1 · 2 mãos |
-| [[Martelo de guerra]] | Pesadas | 1d10 · PRE −1 · 2 mãos · Perfura-armadura |
-| [[Lança]] | Longas | 1d6 · 2 mãos · Alcance 2 |
+| Martelo de guerra | Pesadas | 1d10 · PRE −1 · 2 mãos · Perfura-armadura |
+| Lança | Longas | 1d6 · 2 mãos · Alcance 2 |
 | Alabarda | Longas | 1d8 · PRE −1 · 2 mãos · Alcance 2 |
-| [[Bastão de combate]] | Simples | 1d6 · 2 mãos |
-| Arco curto / longo | Arcos | 1d8 · Alcance 2 a 6 |
+| Bastão | Simples | 1d6 · 2 mãos |
+| Arco | Arcos | 1d8 · Alcance 2 a 6 |
 | Besta leve | Bestas | 1d12 · Alcance 2 a 8 · Recarga · Sem DAN |
 | Mosquete | Pólvora | 2d8 · Alcance 2 a 10 · Linha reta · Recarga · Sem DAN |
 | Pistola | Pólvora | 2d6 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga · Sem DAN |
-| [[Manopla]] | (Lutador) | Para os demais personagens, conta como desarmado (Simples) |
 
 > [!warning] Provisório
 > Os números das armas de disparo ainda serão testados em mesa.
