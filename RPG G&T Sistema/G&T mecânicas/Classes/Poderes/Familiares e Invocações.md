@@ -86,7 +86,7 @@ Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir atrav�
 #### Escudeira
 *2 espaços · MOV 3 · ESQ 7 · RES 9 · não ataca*
 Uma guardiã com escudo, feita para atrair golpes.
-- **Provocação:** um inimigo adjacente à Escudeira que fizer um ataque precisa escolhê-la como alvo, se puder. Funciona sem comando.
+- **Provocação:** um inimigo que **começa o turno** adjacente à Escudeira só pode atacar a Escudeira naquele turno. Ele ainda pode se mover, mas, se se afastar dela, não ataca ninguém. Funciona sem comando.
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |

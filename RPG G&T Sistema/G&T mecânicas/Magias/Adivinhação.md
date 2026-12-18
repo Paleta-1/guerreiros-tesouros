@@ -62,8 +62,8 @@ Você expõe os pontos fracos de uma criatura. Ataques e magias dos seus aliados
 - **II (8 PE):** +1d6.
 
 #### Leitura do Campo
-*Reação, quando um inimigo vai começar o turno na fase dos inimigos · Médio · Instantânea*
-Você prevê o próximo movimento do inimigo e avisa seus aliados a tempo.
+*Reação, quando um inimigo termina o movimento e antes de ele atacar · Médio · Instantânea*
+Você prevê o golpe e avisa seus aliados a tempo. Como um inimigo só pode atacar o aliado mais próximo de onde terminou o movimento (veja [[Combate]]), tirar o alvo do lugar pode deixar o inimigo sem ataque ou obrigá-lo a atacar outro.
 - **I (5 PE):** um aliado dentro do alcance se move até 2 quadrados, sem provocar ataques de oportunidade.
 - **II (8 PE):** dois aliados se movem até 2 quadrados cada, ou um aliado se move até o MOV dele, sem provocar ataques de oportunidade.
 
