@@ -31,6 +31,7 @@ Estas condições têm um valor (por exemplo, *Protegido +3*).
 - **Invisível:** não pode ser alvo de ataques nem de magias de alvo único, exceto de criaturas adjacentes, e é ignorado na regra do aliado mais próximo (veja [[Combate]]).
 - **Voando:** ignora terreno difícil, buracos e obstáculos baixos.
 - **Purificado:** não pode receber novas condições negativas.
+- **Furioso:** efeito da *Fúria* do [[Guerreiro]], com os bônus descritos no poder. Enquanto estiver Furioso, a criatura não pode ficar *Fortalecida* nem *Protegida* por outros efeitos: os bônus da Fúria substituem esses.
 
 ## Outras condições negativas
 - **Imobilizado:** não pode se deslocar.

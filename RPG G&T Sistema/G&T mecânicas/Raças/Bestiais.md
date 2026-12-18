@@ -34,7 +34,7 @@ Bestiais não podem ser surpreendidos e só sofrem bônus de flanqueamento de at
 
 ### Ativa (definida pela linhagem)
 - **Fera — Garras:** ação livre. Faz um ataque desarmado extra (1d6 + DAN) contra um inimigo adjacente.
-- **Caçador — Bote:** +2 de MOV neste turno e +2 no teste do próximo ataque.
+- **Caçador — Bote:** +2 de MOV neste turno, e o próximo ataque recebe +2 no teste de ataque.
 - **Arcano — Ressonância:** a próxima magia causa +1 dado de dano.
 
 > [!warning] Pendente
