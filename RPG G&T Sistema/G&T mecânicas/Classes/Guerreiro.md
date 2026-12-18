@@ -58,8 +58,8 @@ A Fúria deixa você *Furioso*, uma condição especial (veja [[Condições]]). 
 
 #### Frenesi
 - **Básico:** quando um ataque corpo a corpo seu reduz um inimigo a 0 PV, você pode gastar 3 PE para fazer um ataque corpo a corpo contra outro inimigo no seu alcance. Uma vez por turno.
-- **Intermediário:** *Embalo*: o ataque do Frenesi recebe +1 no teste de ataque para cada inimigo que você já reduziu a 0 PV neste turno (máximo +3).
-- **Perito:** o Frenesi pode ser usado sem limite de vezes por turno (pagando os 3 PE de cada ataque). O Embalo continua se acumulando a cada inimigo derrubado.
+- **Intermediário:** *Embalo*: o ataque do Frenesi recebe +1 no teste de ataque.
+- **Perito:** o Frenesi pode ser usado sem limite de vezes por turno (pagando os 3 PE de cada ataque), e o Embalo se acumula: cada novo ataque do Frenesi no mesmo turno recebe +1 no teste de ataque a mais que o anterior (+1, +2, +3…).
 
 #### Surto de Ação
 - **Básico:** uma vez por turno, gastando 5 PE, você ganha uma ação padrão ou de movimento extra. A ação de movimento extra pode ser usada mesmo depois de uma ação padrão.
