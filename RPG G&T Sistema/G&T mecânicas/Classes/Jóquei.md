@@ -6,10 +6,10 @@ O Jóquei não é só um cavaleiro: é um mestre de montarias. Cavalos, lobos, u
 
 **Papel:** combate montado. Mobilidade, investidas e transporte de aliados pelo campo.
 
-**Proficiências:** lanças. Montado, uma lança longa tem **alcance 2**.
+**Proficiências:** armas Simples, Balanceadas e Longas (veja [[Armas]]).
 
 > [!warning] Pendente
-> As propriedades exatas das lanças dependem da revisão das [[Armas]].
+> Como toda arma Longa já tem alcance 2, o básico do *Lanceiro Montado* precisa ser revisto.
 
 ## Poder inicial
 - **Montaria de Batalha:** você pode lutar montado (regras em [[Montarias]]) e começa com uma montaria de patamar I à sua escolha: Cavalo, Mula ou Lobo.
