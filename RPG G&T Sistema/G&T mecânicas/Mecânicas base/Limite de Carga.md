@@ -1,13 +1,17 @@
 Tags: #base 
 
+O limite de carga define o quanto seu personagem pode carregar e está atrelado ao seu **VIG** (veja [[Atributos]]).
+
+## Cálculo
+Segue a mesma lógica dos [[Status|subatributos]]:
+
+**Carga = 10 + VIG × 2**
+
+- **Até a Carga:** o personagem se move normalmente.
+- **Acima da Carga, até 1,5 × Carga:** o personagem fica *Lento* (veja [[Condições]]).
+- **Acima de 1,5 × Carga:** o personagem não consegue se mover carregando o peso.
+
+Como nos outros subatributos, o VIG é o valor do atributo em PA (não o dado), e não é multiplicado pelo nível. A faixa vai de 6 (VIG −2) a 26 (VIG 8).
+
 > [!warning] Pendente
-> A fórmula abaixo é do sistema antigo (Força). Ela será refeita com base no VIG.
-
-O limite de carga define o quanto seu personagem pode carregar e está diretamente atrelado a sua força (porque não é possível um velho decrepito com -4 de força carregando 50 quilos de peixe nas costas).
-Além disso, por mais que você consiga carregar o seu limite de carga propriamente dito, se estiver carregando uma carga acima da metade de sua capacidade serão aplicadas penalidades (é a mesma coisa de correr com mochila da escola e sem mochila)
-
----
-## Calculo
-*O calculo de sua carga segue a seguinte dinâmica:
-| 10 + Modificador de Força = carga média
-| 1,5 x carga média = limite de carga*
+> O peso de cada item será definido junto com o sistema de itens. A carga das montarias é contada em cavaleiros (veja [[Montarias]]).

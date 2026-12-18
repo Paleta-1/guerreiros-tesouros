@@ -56,7 +56,7 @@ As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mu
 *DES.* Andar a cavalo em ritmo normal não exige teste.
 - **10:** galopar em terreno difícil.
 - **13:** saltar um obstáculo ou participar de uma perseguição.
-- **(prov.) 10:** controlar uma montaria em combate. Depende das regras de montaria do [[Jóquei]].
+- Cavalgar permite usar montarias para transporte, mas não para lutar montado: combate montado é exclusivo do [[Jóquei]] (veja [[Montarias]]).
 
 #### Tocar um instrumento
 *DES ou AST.* Cada família de instrumentos (cordas, sopro, percussão) é uma capacidade.
@@ -105,7 +105,7 @@ As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mu
 - **10:** ensinar um comando simples a um animal doméstico.
 - **13:** adestrar um animal de carga ou de guarda.
 - **16:** adestrar um animal selvagem.
-- **(prov.) 13:** adestrar uma montaria para combate. Depende das regras do [[Jóquei]].
+- **13 / 16 / 19:** domar uma montaria selvagem de patamar I / II / III (veja [[Montarias]]).
 
 #### Herbalismo
 *VON.*

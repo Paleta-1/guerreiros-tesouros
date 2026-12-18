@@ -119,8 +119,8 @@ Carrega um cavaleiro (dois no III). Enquanto montado, o cavaleiro usa o MOV da m
 - **II:** ao invocar, escolha se ela voa ou nada.
 - **III:** carrega dois cavaleiros.
 
-> [!warning] Pendente
-> As regras de combate montado serão definidas junto com o [[Jóquei]].
+- **Quem pode montar:** qualquer aliado pode montar a Montaria invocada (ação de movimento) e usa o MOV dela. Ela **não absorve dano**: é uma criatura separada, que pode ser alvo de ataques.
+- **Jóquei:** um Jóquei pode usar a Montaria invocada como montaria de batalha (veja [[Montarias]]). Nesse caso, ela segue as regras de combate montado, mas não tem habilidade especial.
 
 ### 3º círculo
 #### Guardiã

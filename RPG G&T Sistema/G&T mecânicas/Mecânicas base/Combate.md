@@ -139,8 +139,18 @@ Cada quadrado do mapa pode ter um tipo de terreno. O mestre marca os tipos no ma
 
 ## Fazendo e Sofrendo Ações:
 
-Antes de se iniciar uma *[[Cena|cena]]* de combate é necessário decidir qual será a ordem dos turnos de cada personagem. Isso é definido pelo teste de *iniciativa*: 1d12 + dado de DES. O personagem que tirar o maior número tem o primeiro turno, o que tirou o segundo maior número, o segundo turno e assim por diante. Em caso de empate, vai na frente quem tirou o maior d12 natural. Se ainda houver empate, os personagens empatados rolam novamente até um deles tirar um resultado maior. Esse novo valor serve apenas para resolver o desempate: um personagem que tirou 10 na primeira rolagem e depois tirou 15 no desempate não terá seu turno à frente de um personagem que tirou 14 na primeira rolagem.
+#### Fases
+O combate é dividido em **rodadas**, e cada rodada tem duas **fases**, como em Fire Emblem:
+1. **Fase dos jogadores:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada personagem faz o turno completo (movimento e ação) antes que o próximo comece. NPCs aliados agem nesta fase, quando o mestre decidir.
+2. **Fase dos inimigos:** todos os inimigos agem, na ordem que o mestre quiser, seguindo a regra de [[#Controlando Inimigos:|controle de inimigos]].
 
+Quando as duas fases terminam, começa uma nova rodada.
+
+**Quem começa:** a fase dos jogadores vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração; em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, a primeira fase é a dos inimigos. Personagens que não podem ser surpreendidos (como os que têm o poder *Alerta* ou a passiva *Sentidos Apurados*) podem fazer o turno deles antes dessa primeira fase dos inimigos.
+
+**Durações:** efeitos que duram "até o início do seu próximo turno" ou "N rodadas" continuam contando pelos turnos de quem os aplicou (veja [[Magias]]).
+
+#### Ações
 Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
 - Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu *MOV* (veja [[Status]]). Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*).
 - Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
@@ -156,14 +166,14 @@ Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias.
 	- Convencer: Fazer um teste de AST para tentar negociar com o inimigo, seja uma rendição ou outra condição que pode alterar o rumo da batalha.
 	- Investigar: Fazer um teste de AST para conseguir alguma informação útil do cenário, ou sobre um inimigo (como o valor de algum dos seus atributos, ou sub-atributos). O mestre deve definir a CD do teste, e dependendo do quanto o resultado superar, melhores detalhes devem ser dados.
 
-Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *MOV*. A excessão para essa regra são unidades montadas ([[Jóquei|cavaleiros]]), que podem mover o resto do seu *MOV* após uma ação padrão, mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
+Por padrão, um personagem, ao performar uma *ação padrão*, não pode mais fazer sua *ação de movimento*, mesmo que não tenha feito ela antes, ou não tenha utilizado todo seu *MOV*. A excessão para essa regra são unidades montadas ([[Jóquei|cavaleiros]]), que podem mover o resto do seu *MOV* após uma ação padrão (veja [[Montarias]]), mas apenas se essa ação não for: *ataque*, *especial* (que causa dano), ou *magia* (que causa dano).
 
 Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam de algum poder que permita utilizar alguma ação dessa forma.
 - Ação de Reação: quando sofre alguma ação contra você, pode utilizar sua ação de reação para reagir ao que foi feito, seja contra-atacar, tentar dissipar a magia, ou fugir do efeito de alguma outra forma. A contagem de ações de reação é feita por rodada, ou seja, um personagem que tem 1 ação de reação, pode reagir apenas 1 vez por rodada e não 1 vez por turno. Todo personagem pode usar sua reação para fazer um *ataque de oportunidade* (veja abaixo); outras reações precisam de um poder, magia ou item que as permita.
 	- **Ataque de oportunidade:** quando um inimigo que está adjacente a você usa a ação de movimento para sair do seu alcance corpo a corpo, você pode usar sua reação para fazer um ataque corpo a corpo contra ele, antes que ele saia. Ser empurrado, puxado ou teleportado não provoca ataques de oportunidade. Invocações e familiares só fazem ataques de oportunidade se uma habilidade permitir.
 - Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada *livre*, porém com certos poderes é possível fazer algumas ações como ações livres. Se uma ação for considerada *livre*, ela pode ser feita no seu turno. É possível fazer apenas 1 *ação livre* por turno.
 
-Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre o turno de cada personagem para durar apenas 1 minuto. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a pensarem no que eles querem fazer antes de chegar no turno deles, e se não pensarem, são obrigados a agirem de forma rápida.
+Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre a fase dos jogadores: **1 minuto por personagem para a fase inteira** (4 jogadores, 4 minutos), para planejar e agir juntos. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a planejarem durante a fase dos inimigos.
 
 #### Atacando:
 
