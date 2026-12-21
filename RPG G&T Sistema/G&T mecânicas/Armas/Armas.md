@@ -23,7 +23,7 @@ As classes são proficientes em categorias, não em armas específicas.
 | **Arcos** | Arco curto, arco longo, funda | DES | 1d8 | 0 | 12 | 2 | Alcance 2 a 6 |
 | **Bestas** | Besta leve, besta pesada | DES | 1d12 | 0 | 12 | 2 | Alcance 2 a 8 · Recarga · Sem DAN |
 | **Pólvora** | Mosquete, bacamarte, pistola | DES | 2d8 | 0 | 12 | 2 | Alcance 2 a 10 · Linha reta · Recarga · Sem DAN |
-| **Focos** | Cajado, varinha, orbe, tomo | VIG (corpo a corpo) | 1d4 | 0 | 12 | 1 | Foco |
+| **Focos** | Cajado, varinha, orbe, tomo | VIG (corpo a corpo) | 1d4 (1d6 com duas mãos) | 0 | 12 | 1 ou 2 | Foco |
 
 **As armas de disparo formam uma escala:** quanto menos flexível, mais dano. O **arco** atira em qualquer direção e não precisa recarregar. A **besta** também atira em qualquer direção, mas precisa recarregar. A **arma de fogo** precisa recarregar e só atira em linha reta, mas causa o maior dano. Bestas e armas de fogo são mecânicas: não dependem da força do atirador (não somam DAN).
 
@@ -41,7 +41,7 @@ As classes são proficientes em categorias, não em armas específicas.
 Para criar uma arma nova dentro de uma categoria, use o perfil padrão e faça **no máximo uma troca** de valor equivalente:
 - **−1 degrau de dado** (d8 → d6) em troca de **+1 de PRE**, **−1 de CRI** ou **uma propriedade** (Arremessável, Alcance 2, Perfura-armadura).
 - **+1 degrau de dado** em troca de **−1 de PRE**.
-- **Usar duas mãos** vale **+1 degrau de dado** (já está embutido nas Balanceadas).
+- **Usar duas mãos** vale **+1 degrau de dado** (já está embutido nas Balanceadas e nos Focos).
 
 Os degraus de dado são: d4 → d6 → d8 → d10 → d12.
 
@@ -50,6 +50,8 @@ Todo personagem pode atacar desarmado, como uma arma **Simples** (1d4). O [[Luta
 
 ## Focos
 Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na mão, focos especiais podem ter uma **magia gravada**: qualquer conjurador proficiente em Focos pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurar a magia gravada em um patamar que o personagem já tenha liberado (veja [[Magias]]).
+
+Um foco pode ser usado com uma ou duas mãos. Com duas mãos, ele pode trocar o degrau extra de dado por uma variação, como o cajado de CRI 11 dos exemplos (veja *Variações*). A taxa de crítico do foco vale para a *rolagem de apoio* do [[Arauto]]. Nas magias, só o PRE do foco conta, no teste de magia.
 
 > [!warning] Pendente
 > As regras de magias gravadas serão definidas junto com a progressão das armas.
@@ -75,7 +77,7 @@ A munição de arcos, bestas e armas de fogo não é contada em combate. Conside
 | [[Lutador]] | Simples (e desarmado próprio) |
 | [[Guerreiro Arcano]] | Simples, Leves, Balanceadas (e armas com a propriedade Foco) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |
-| [[Arauto]] | Simples, Focos, Arcos |
+| [[Arauto]] | Simples, Leves, Focos, Arcos |
 | [[Artífice]] | Simples, Focos, Bestas, Pólvora |
 
 ## Exemplos de armas
@@ -101,6 +103,7 @@ Exemplos de como as variações criam armas diferentes dentro das categorias:
 | Besta leve | Bestas | 1d12 · Alcance 2 a 8 · Recarga · Sem DAN |
 | Mosquete | Pólvora | 2d8 · Alcance 2 a 10 · Linha reta · Recarga · Sem DAN |
 | Pistola | Pólvora | 2d6 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga · Sem DAN |
+| Cajado | Focos | 1d4 · CRI 11 · 2 mãos |
 
 > [!warning] Provisório
 > Os números das armas de disparo ainda serão testados em mesa.

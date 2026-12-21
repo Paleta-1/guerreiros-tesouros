@@ -13,3 +13,9 @@ Faixa esperada: cerca de 10 a 22 PV no nível 1 e de 56 a 106 PV no nível 20.
 
 > [!warning] Pendente
 > Os "modificadores de PV" atuais das raças são do sistema antigo e serão revisados junto com as raças.
+
+## PV temporários
+Algumas magias e poderes dão PV temporários, como a *Sobrecura* do [[Arauto]].
+- Eles absorvem dano antes dos PV.
+- Não se somam: se você já tiver PV temporários, fica o maior valor.
+- Somem no fim da cena.
