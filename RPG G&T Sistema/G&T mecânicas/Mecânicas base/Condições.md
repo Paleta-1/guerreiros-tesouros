@@ -1,44 +1,67 @@
 Tags: #base #condições
 
-Condições são efeitos temporários, positivos ou negativos, que magias, poderes, habilidades raciais e itens aplicam em uma criatura. Cada condição é anotada na área de Condições da ficha: o nome, o valor (se houver) e a duração.
+Condições são efeitos temporários, positivos ou negativos, que magias, poderes, habilidades raciais e itens aplicam em uma criatura. Elas são de dois tipos, e cada tipo tem a sua tabela na ficha:
+- **Bônus e penalidades:** números que somam ou subtraem de um valor, como +2 de DEF.
+- **Condições com nome:** efeitos com regras próprias, como *Imobilizado* ou *Cego*.
 
-## Regras gerais
-1. **Uma criatura tem ou não tem uma condição.** A mesma condição nunca aparece duas vezes na ficha.
-2. **Reaplicar uma condição não soma.** Se uma condição que já está ativa for aplicada de novo, ela fica com o **maior valor** e a **maior duração** entre o efeito ativo e o novo. Exemplo: um personagem *Protegido +2* por 1 rodada recebe *Protegido +3* por 3 rodadas e passa a ficar *Protegido +3* por 3 rodadas. Se a nova aplicação fosse +1 por 3 rodadas, ele ficaria com +2 por 3 rodadas.
-3. **Condições diferentes no mesmo valor também não somam.** Entre as condições ativas, vale apenas o maior bônus e a maior penalidade de cada valor (ESQ, DEF, testes de ataque, etc.). O bônus e a penalidade se compensam. Exemplo: *Amedrontado* (−2 no ataque) e *Abalado −1* resultam em −2; com *Preciso +1* também ativo, o resultado é −1.
-4. **Condições somam com o resto.** Bônus permanentes (atributos, itens, poderes passivos) e situacionais (flanqueamento, linha de visão de raspão) não são condições e somam normalmente com elas.
-5. **Todo bônus ou penalidade temporário é uma condição.** Se uma magia, poder ou habilidade der um bônus ou uma penalidade temporária em um dos valores da tabela de condições numéricas, ela aplica a condição correspondente, mesmo que o texto não cite o nome. Exemplo: a magia *Barreira* (+2 de DEF) aplica *Protegido +2*, e a ação *Defender* aplica *Protegido +5*, *Evasivo +2* e *Resguardado +2*.
-6. **Duração.** As durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte de quem aplicou a condição. Algumas condições duram até um evento (como "até o próximo ataque") e acabam quando ele acontece. Condições de uma magia de concentração acabam junto com a concentração.
-7. **Remoção.** Uma condição termina quando a duração acaba, quando o evento indicado acontece, ou quando é removida por um efeito (como a magia *Purificar*).
+## Bônus e penalidades
+Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, mesmo que o texto do efeito não fale dela. Por exemplo, a magia *Barreira* dá +2 de DEF, e a ação *Defender* dá +5 de DEF, +2 de ESQ e +2 de RES.
 
-## Condições numéricas
-Estas condições têm um valor (por exemplo, *Protegido +3*).
+| Valor | Bônus | Penalidade |
+| ----- | ----- | ---------- |
+| **DEF** | +X de DEF | −X de DEF |
+| **ESQ** | +X de ESQ | −X de ESQ |
+| **RES** | +X de RES | −X de RES |
+| **PRE** | +X nos testes de ataque e de magia | −X nos testes de ataque e de magia |
+| **DAN** | +X de dano (pode ser um dado, como +1d4) | −X de dano |
+| **MOV** | +X de MOV | MOV ÷ 2 (arredondado para baixo) |
+| **PV por turno** | recupera X PV no início de cada turno | sofre X de dano no início de cada turno |
 
-| Positiva        | Efeito                                   | Negativa         | Efeito                                         |
-| --------------- | ---------------------------------------- | ---------------- | ---------------------------------------------- |
-| **Protegido**   | +X de DEF                                | **Exposto**      | −X de DEF                                      |
-| **Evasivo**     | +X de ESQ                                | **Desprotegido** | −X de ESQ                                      |
-| **Resguardado** | +X de RES                                | **Vulnerável**   | −X de RES                                      |
-| **Preciso**     | +X em testes de ataque e de magia        | **Abalado**      | −X em testes de ataque e de magia              |
-| **Fortalecido** | +X de dano (pode ser um dado, como +1d4) | **Enfraquecido** | −X de dano                                     |
-| **Acelerado**   | +X de MOV                                | **Lento**        | MOV reduzido à metade (arredondado para baixo) |
-| **Regenerando** | recupera X PV no início de cada turno    | **Envenenado**   | sofre X de dano no início de cada turno        |
+### Regras
+1. **Um bônus e uma penalidade por valor.** Cada valor tem no máximo um bônus e uma penalidade ao mesmo tempo, cada um com a sua duração.
+2. **Mesmo sinal: fica o maior.** Se um valor que já tem um bônus receber outro, fica o de maior valor, com a duração dele. Se os dois forem iguais, fica a maior duração: é assim que se renova um efeito. Um bônus menor é ignorado. As penalidades seguem a mesma regra. Exemplo: um personagem com +1 de DEF por 3 rodadas recebe +3 de DEF por 1 rodada e fica com +3 por 1 rodada.
+3. **Sinais opostos: se compensam.** O bônus e a penalidade de um valor se compensam enquanto os dois durarem, e cada um termina no seu tempo. Exemplo: um personagem com −1 de DEF por 3 rodadas recebe +2 de DEF por 1 rodada. Ele fica com +1 na primeira rodada e com −1 nas 2 rodadas seguintes.
+4. **Somam com o resto.** Bônus permanentes (atributos, itens, poderes passivos) e situacionais (flanqueamento, linha de visão de raspão) não entram na tabela e somam normalmente com ela.
+5. **Dados.** Para comparar um dado com um número na regra 2, use a média do dado: 1d4 vale 2,5, 1d6 vale 3,5, 1d8 vale 4,5, e assim por diante.
+6. **MOV.** Toda penalidade de MOV é ÷ 2. Se houver bônus e penalidade ao mesmo tempo, some o bônus antes de dividir.
 
-- *Envenenado* representa qualquer dano contínuo: venenos, queimaduras, sangramentos e pragas.
-- *Lento* não tem valor; ele está na tabela porque é o oposto de *Acelerado*.
+### Apelidos
+Três entradas da tabela têm nome, porque aparecem em muitos efeitos:
+- **Lento:** penalidade de MOV (÷ 2).
+- **Regenerando X:** bônus de X PV por turno.
+- **Envenenado X:** penalidade de X PV por turno. Representa qualquer dano contínuo: venenos, queimaduras, sangramentos e pragas.
 
-## Outras condições positivas
+### Na ficha
+| Valor | Bônus | Duração | Penalidade | Duração |
+| ----- | ----- | ------- | ---------- | ------- |
+| DEF | +2 | 1 rodada | −1 | 3 rodadas |
+| PRE | +1 | 1 rodada | −2 (Amedrontado) | 2 rodadas |
+| MOV | | | ÷ 2 (Lento) | 2 rodadas |
+| PV por turno | | | −1d6 (Envenenado) | 1 rodada |
+
+A duração pode ser em rodadas ou um evento, como *cena*, *concentração*, *até o próximo ataque*, *enquanto estiver montado* ou *Fúria*.
+
+## Condições com nome
+São efeitos com regras que não são números. Na ficha, ficam numa tabela própria, só com o nome e a duração:
+
+| Condição | Duração |
+| -------- | ------- |
+| Amedrontado | 2 rodadas |
+| Imobilizado | 1 rodada |
+
+Reaplicar uma condição com nome que já está ativa não soma nada: fica a maior duração. Se a condição também tiver um número, como o −2 de PRE do *Amedrontado*, ele vai para a tabela de bônus e penalidades e segue as regras dela. Esse número só acaba junto com a condição.
+
+### Positivas
 - **Invisível:** não pode ser alvo de ataques nem de magias de alvo único, exceto de criaturas adjacentes, e é ignorado na regra do aliado mais próximo (veja [[Combate]]).
 - **Voando:** ignora terreno difícil, buracos e obstáculos baixos.
-- **Purificado:** não pode receber novas condições negativas.
-- **Furioso:** efeito da *Fúria* do [[Guerreiro]], com os bônus descritos no poder. Enquanto estiver Furioso, a criatura não pode ficar *Fortalecida* nem *Protegida* por outros efeitos: os bônus da Fúria substituem esses.
+- **Purificado:** não pode receber novas penalidades nem novas condições negativas.
 
-## Outras condições negativas
+### Negativas
 - **Imobilizado:** não pode se deslocar.
 - **Atordoado:** perde a ação padrão do próximo turno.
 - **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
-- **Amedrontado:** −2 em testes de ataque e de magia, e não pode terminar o movimento mais perto da origem do medo.
-- **Cego:** só pode atacar alvos adjacentes, com −2 no teste de ataque.
+- **Amedrontado:** −2 de PRE (testes de ataque e de magia), e não pode terminar o movimento mais perto da origem do medo.
+- **Cego:** −2 de PRE (testes de ataque e de magia), e só pode atacar alvos adjacentes.
 - **Silenciado:** não pode conjurar magias.
 - **Confuso:** no turno dele, o mestre escolhe o alvo dos ataques dele, que pode ser um aliado.
 - **Enfeitiçado:** vê quem o enfeitiçou como um amigo e não o ataca. Termina se for atacado por ele ou pelos aliados dele.
@@ -46,7 +69,9 @@ Estas condições têm um valor (por exemplo, *Protegido +3*).
 - **Caído:** precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2.
 - **Espremido:** dividindo um quadrado com outro personagem (veja [[Combate]]).
 
-As penalidades em testes de *Amedrontado* e *Cego* contam como *Abalado* para a regra 3: não somam com outras penalidades em testes de ataque.
+## Duração e remoção
+- **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.
+- **Remoção:** um efeito termina quando a duração acaba, quando o evento indicado acontece ou quando é removido por outro efeito (como a magia *Purificar*).
 
 ## O que não é condição
 - **PV temporários:** são um recurso. Também não se somam: fica o maior valor (veja [[Pontos de Vida]]).

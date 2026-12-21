@@ -17,7 +17,7 @@ Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os qu
 O Arauto tem os três estilos desde o nível 1, sem precisar escolher: vale o estilo do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar de estilo no meio da luta custa um turno.
 
 - **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco. *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
-- **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica *Exposto 2* (−2 de DEF) até o início do seu próximo turno.
+- **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica com −2 de DEF até o início do seu próximo turno.
 - **Instrumentação** (instrumento musical, que ocupa as duas mãos): a área do seu *Inspirar* aumenta em 1 (diamante de tamanho 3), e com ela as áreas da *Cura em Grupo* e da *Fonte de Ânimo*. O instrumento tem taxa de crítico 11 na rolagem de apoio.
 
 Você pode empunhar um foco em uma mão e uma arma de uma mão na outra: conjura normalmente e ataca com a arma, mas não recebe o Golpe Tático.
@@ -51,7 +51,7 @@ São os valores de uma magia de cura da mesma potência, com o DAN mágico (AST 
 
 #### Inspirar
 *Ação de movimento ou padrão · 1 PE*
-Você e os aliados na área do Inspirar ficam *Preciso +1* (+1 nos testes de ataque e de magia) até o início do seu próximo turno.
+Você e os aliados na área do Inspirar recebem +1 de PRE (testes de ataque e de magia) até o início do seu próximo turno.
 
 #### Comandar
 Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele age na hora, sem gastar as ações dele, e paga com os próprios PE os poderes e magias que usar. Não vale para invocações e familiares.
@@ -84,17 +84,17 @@ Reações para quando um aliado sofre algo. Todas gastam a sua reação da rodad
 #### Estandarte
 - **Básico:** com uma ação de movimento ou padrão e 3 PE, você planta o seu estandarte em um quadrado adjacente, até o fim da cena. Você e os aliados num diamante de tamanho 1 centrado nele ficam com os efeitos do seu Inspirar enquanto estiverem na área, sem custo e sem rolagem de apoio. O estandarte não bloqueia o quadrado. Um inimigo adjacente a ele pode derrubá-lo com uma ação de movimento, e plantá-lo de novo custa a ação e os 3 PE outra vez.
 - **Intermediário:** a área do estandarte aumenta para diamante de tamanho 2.
-- **Perito:** a área aumenta para diamante de tamanho 3, e quem está nela também fica *Acelerado +1* (+1 de MOV).
+- **Perito:** a área aumenta para diamante de tamanho 3, e quem está nela também recebe +1 de MOV.
 
 #### Palavras de Coragem
-- **Básico:** o Inspirar também remove *Amedrontado* e *Abalado*.
-- **Intermediário:** o Inspirar também deixa *Resguardado +1* (+1 de RES).
-- **Perito:** o Inspirar passa a dar *Preciso +2* (+2 nos testes de ataque e de magia).
+- **Básico:** o Inspirar também remove *Amedrontado* e as penalidades de PRE.
+- **Intermediário:** o Inspirar também dá +1 de RES.
+- **Perito:** o Inspirar passa a dar +2 de PRE (testes de ataque e de magia).
 
 ### Comando (exigem Comandar)
 #### Liderança Tática
 Melhora o Comandar. Este poder não move ninguém: quem age é o aliado.
-- **Básico:** *Ordem de Ataque*: durante a ação comandada, o aliado fica *Fortalecido +2* (+2 de dano).
+- **Básico:** *Ordem de Ataque*: durante a ação comandada, o aliado recebe +2 de dano.
 - **Intermediário:** *Ordem em Cadeia*: se o aliado comandado causar um crítico ou derrotar um inimigo com a ação comandada, você pode usar o Comandar de novo neste turno, em outro aliado, sem gastar ação (pagando o custo).
 - **Perito:** *Comando Duplo*: o Comandar pode afetar dois aliados de uma vez. Você paga o custo de cada um.
 
@@ -107,7 +107,7 @@ O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nad
 ### Sem requisito
 #### Alvo Prioritário
 - **Básico:** com uma ação livre e 1 PE, você marca um inimigo que possa ver, até o fim da cena ou até marcar outro. Contra ele, a sua taxa de crítico e a dos aliados diminui em 1 (mínimo 10).
-- **Intermediário:** o alvo marcado também fica *Desprotegido 1* e *Vulnerável 1* (−1 de ESQ e −1 de RES).
+- **Intermediário:** o alvo marcado também fica com −1 de ESQ e −1 de RES.
 - **Perito:** quando você ou um aliado causa um crítico no alvo marcado, você recupera 2 PE.
 
 ## Poderes inatos

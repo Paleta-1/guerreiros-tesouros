@@ -62,7 +62,7 @@ As escolhas de magia são separadas dos Pontos de Poder.
 - **Concentração:** você só pode manter 1 magia de concentração por vez. Ela termina se você conjurar outra magia de concentração, sofrer um crítico ou cair a 0 PV.
 
 ## Condições
-Os efeitos das magias (Lento, Imobilizado, Atordoado, bônus temporários de DEF ou ESQ, etc.) são [[Condições]]. Bônus e penalidades temporários não se somam: veja as regras de condições.
+Os efeitos das magias (Lento, Imobilizado, Atordoado, bônus temporários de DEF ou ESQ, etc.) são [[Condições]]. Bônus e penalidades temporários seguem as regras de bônus e penalidades de [[Condições]].
 
 - **PV temporários:** algumas magias dão PV temporários. As regras estão em [[Pontos de Vida]].
 

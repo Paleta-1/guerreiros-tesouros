@@ -30,14 +30,14 @@ Usadas pelo poder *Incorporar* do [[Invocador]].
 
 | Receptáculo | Condição |
 | ----------- | -------- |
-| Combatente, Familiar de Combate | Fortalecido +1d4 |
-| Enxame, Familiar Furtivo | Evasivo +1 |
-| Batedora, Familiar Voador | Acelerado +2 |
-| Escudeira, Familiar Operário | Protegido +2 |
-| Atiradora | Preciso +1 |
-| Montaria, Familiar Aquático | Acelerado +3 |
-| Guardiã | Protegido +3 |
-| Investidora | Fortalecido +1d6 |
+| Combatente, Familiar de Combate | +1d4 de dano |
+| Enxame, Familiar Furtivo | +1 de ESQ |
+| Batedora, Familiar Voador | +2 de MOV |
+| Escudeira, Familiar Operário | +2 de DEF |
+| Atiradora | +1 de PRE (testes de ataque e de magia) |
+| Montaria, Familiar Aquático | +3 de MOV |
+| Guardiã | +3 de DEF |
+| Investidora | +1d6 de dano |
 | Familiar Curandeiro | Regenerando 1d4 |
 | Colossal | não pode ser receptáculo |
 
@@ -61,7 +61,7 @@ Uma criatura de combate equilibrada. Conta como aliado para o flanqueamento.
 Uma nuvem de insetos, morcegos ou espíritos menores.
 - **Revoada:** no turno em que é invocado, o Enxame pode se mover imediatamente até o MOV dele, sem precisar de comando.
 - **Infestar:** pode entrar e ficar no quadrado de um inimigo, que fica Espremido (veja [[Combate]]).
-- **Distração:** inimigos adjacentes ou no mesmo quadrado ficam *Abalado 1* (*Abalado 2* no III).
+- **Distração:** inimigos adjacentes ou no mesmo quadrado ficam com −1 de PRE (testes de ataque e de magia), ou −2 no III.
 
 | Patamar | Custo | PV |
 | ------- | ----- | -- |
@@ -79,8 +79,8 @@ Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir atrav�
 | II | 6 PE | 12 | 1d6 |
 | III | 10 PE | 18 | 1d10 + 2 |
 
-- **II:** *Marcar*: no lugar de atacar, deixa um inimigo adjacente *Desprotegido 1* por 1 rodada.
-- **III:** *Marcar* aplica *Desprotegido 2*.
+- **II:** *Marcar*: no lugar de atacar, deixa um inimigo adjacente com −1 de ESQ por 1 rodada.
+- **III:** *Marcar* aplica −2 de ESQ.
 
 ### 2º círculo
 #### Escudeira
@@ -94,11 +94,11 @@ Uma guardiã com escudo, feita para atrair golpes.
 | II | 10 PE | 30 | 4 |
 | III | 16 PE | 45 | 6 |
 
-- **III:** aliados adjacentes à Escudeira ficam *Protegido +2*.
+- **III:** aliados adjacentes à Escudeira recebem +2 de DEF.
 
 #### Atiradora
 *1 espaço · MOV 4 · ESQ 8 · RES 8 · à distância*
-- **Firmeza:** se não se moveu neste turno, fica *Preciso +1* no ataque.
+- **Firmeza:** se não se moveu neste turno, recebe +1 de PRE no teste de ataque deste turno.
 
 | Patamar | Custo | PV | DEF | Alcance | Dano |
 | ------- | ----- | -- | --- | ------- | ---- |
@@ -195,7 +195,7 @@ Fora de combate: guarda, escolta, intimidação.
 | ------- | -- | ---- | --------- |
 | I | 8 | 1d4 | Leva mensagens e objetos leves; reconhecimento aéreo |
 | II | 12 | 1d6 | O Invocador vê e ouve através dele sem gastar PE |
-| III | 18 | 1d8 | Ao atacar, deixa o alvo *Desprotegido 1* por 1 rodada |
+| III | 18 | 1d8 | Ao atacar, deixa o alvo com −1 de ESQ por 1 rodada |
 
 #### Familiar Operário
 *1 espaço · MOV 4 · ESQ 7 · RES 8 · corpo a corpo*
