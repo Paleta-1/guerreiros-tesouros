@@ -152,7 +152,7 @@ Quando as duas fases terminam, começa uma nova rodada.
 
 #### Ações
 Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
-- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu *MOV* (veja [[Status]]). Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*).
+- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu *MOV* (veja [[Status]]). Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*). Tudo o que custa uma ação de movimento, exceto se deslocar, também pode ser feito com a ação padrão: por exemplo, recarregar uma arma, mirar ou se levantar.
 - Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
 	- Atacar: Fazer um golpe simples com uma arma de dano físico contra um alvo (geralmente um inimigo)
 	- Usar Especial: Fazer qualquer golpe ou ação que utiliza PE (exceto magias)
