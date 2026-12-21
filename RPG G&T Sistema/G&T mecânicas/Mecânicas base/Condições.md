@@ -49,5 +49,5 @@ Estas condições têm um valor (por exemplo, *Protegido +3*).
 As penalidades em testes de *Amedrontado* e *Cego* contam como *Abalado* para a regra 3: não somam com outras penalidades em testes de ataque.
 
 ## O que não é condição
-- **PV temporários:** são um recurso. Também não se somam: fica o maior valor (veja [[Magias]]).
+- **PV temporários:** são um recurso. Também não se somam: fica o maior valor (veja [[Pontos de Vida]]).
 - **Concentração:** é um estado do conjurador, não uma condição.

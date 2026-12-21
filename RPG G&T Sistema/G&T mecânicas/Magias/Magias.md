@@ -16,6 +16,7 @@ A magia em G&T é canalizada pelos **Pontos de Energia (PE)** do conjurador. Nã
 - O [[Mago]] acessa todas as escolas. Adivinhação, Ilusão e Translocação são exclusivas dele.
 - As outras classes conjuradoras acessam **uma escola**, sem restrição de círculo ou patamar.
 - **Afinidade:** magias da escola da sua classe custam **1 PE a menos** (mínimo 1 PE). Cada classe também tem uma interação própria com a sua escola, descrita na página da classe. O Mago não tem Afinidade.
+- O [[Arauto]] só pode conjurar empunhando um foco (veja a página da classe).
 - Invocações não fazem parte das escolas: são exclusivas do Invocador (veja [[Familiares e Invocações]]).
 
 ## Círculos e patamares
@@ -45,7 +46,8 @@ Cada **escolha de magia** permite aprender uma magia nova (no patamar I) ou subi
 | Classe | Escolhas de magia | Total no nível 20 |
 | ------ | ----------------- | ----------------- |
 | Mago | 3 no nível 1, +1 a cada nível seguinte e +1 extra nos níveis 6, 10 e 14 | 25 |
-| Arauto, Invocador, Artífice, Guerreiro Arcano | 1 no nível 1 e +1 a cada nível par | 11 |
+| Invocador, Artífice, Guerreiro Arcano | 1 no nível 1 e +1 a cada nível par | 11 |
+| Arauto | 1 a cada nível ímpar (1, 3, 5… 19) | 10 |
 
 As escolhas de magia são separadas dos Pontos de Poder.
 
@@ -62,7 +64,7 @@ As escolhas de magia são separadas dos Pontos de Poder.
 ## Condições
 Os efeitos das magias (Lento, Imobilizado, Atordoado, bônus temporários de DEF ou ESQ, etc.) são [[Condições]]. Bônus e penalidades temporários não se somam: veja as regras de condições.
 
-- **PV temporários:** absorvem dano antes dos PV. Não se somam (fica o maior valor) e somem no fim da cena.
+- **PV temporários:** algumas magias dão PV temporários. As regras estão em [[Pontos de Vida]].
 
 ## Guia para escrever magias
 Valores de referência por potência, antes do DAN mágico:

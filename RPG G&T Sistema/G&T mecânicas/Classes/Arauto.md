@@ -1,43 +1,115 @@
+Tags: #classe
+
 **PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
 
-Arautos, no sentido literal são aqueles que anunciam algo. A especialidade de um arauto não é a luta direta e sim fortalecer seus aliados, entravar seus inimigos e fazer manobras táticas com o uso das palavras e comando. É aquele que carrega o estandarte de batalha (se estiver afim desse tipo de frufru).
-Arautos podem dar suporte individual para seus companheiros, mas os melhores são capazes de apoiar todos, ou pelo menos os próximos, simultâneamente, inclusive curá-los!
-Suas habilidades comunicativas não se resumem apenas ao campo de batalha, arautos costumam ser aqueles que resolvem questões diplomáticas para o grupo.
-## Características:
+### Arauto
+Arautos, no sentido literal, são aqueles que anunciam algo. A especialidade de um arauto não é a luta direta, e sim fortalecer os aliados, atrapalhar os inimigos e fazer manobras táticas com palavras e comandos. É ele quem carrega o estandarte de batalha (se estiver a fim desse tipo de frufru).
+Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os que estão por perto ao mesmo tempo, e ainda os curam! Suas habilidades de comunicação não se resumem ao campo de batalha: costumam ser os arautos que resolvem as questões diplomáticas do grupo.
 
-- +1 em testes de (AST + AST) para convencer
-## Poderes de Classe:
-#### Iniciais:
-Curar:
+**Papel:** apoio tático. O Arauto cura, fortalece e comanda os aliados. Ele é frágil e precisa ficar perto deles para ser efetivo, então o grupo precisa protegê-lo.
 
-Inspirar:
+**Proficiências:** armas Simples, Leves, Arcos e Focos (veja [[Armas]]).
 
-Comandar:
+> [!warning] Pendente
+> A proficiência em escudos pequenos será decidida junto com a revisão das regras de escudo (veja [[Itens]]) e do [[Defensor]].
 
+## Estilos
+O Arauto tem os três estilos desde o nível 1, sem precisar escolher: vale o estilo do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar de estilo no meio da luta custa um turno.
 
-- Contatos: para receber informações, recebe +2 no teste de carisma
-## Subclasses:
+- **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco. *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
+- **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica *Exposto 2* (−2 de DEF) até o início do seu próximo turno.
+- **Instrumentação** (instrumento musical, que ocupa as duas mãos): a área do seu *Inspirar* aumenta em 1 (diamante de tamanho 3), e com ela as áreas da *Cura em Grupo* e da *Fonte de Ânimo*. O instrumento tem taxa de crítico 11 na rolagem de apoio.
 
->>>>>>> origin/main
-## Bardo:
-A música conecta as pessoas. Um bardo é capaz de mudar o clima de uma situação apenas com suas habilidades musicais, podendo animar aliados e causar angústia em inimigos. Além de claro ter um charme especial
-Proficiências:
-- Instrumentos musicais
-Habilidades:
-- +2 em testes de sedução
-- Pode aprender magias das escolas Abjuração, Adivinhação, Encantamento, Maldição e magias próprias de bardo
-- Começa com a magia ”Inspirar”
+Você pode empunhar um foco em uma mão e uma arma de uma mão na outra: conjura normalmente e ataca com a arma, mas não recebe o Golpe Tático.
 
-#### Poderes de Subclasse
-- Delinquente: (Requisito: 1 de Força) pode utilizar seu instrumento como uma arma de impacto, para instrumentos pequenos (ocarinas, flautas) 1d6 de dano, para instrumentos médios (banjos) 1d8 de dano, para instrumentos grandes (violões), 1d10 de dano.
-- Som focado: (Requisito: 10o nível de Bardo) é possível escolher quais criaturas na área de efeito de magias produzidas via instrumento que você quer afetar
-- Bardo de Batalha: (Requisito: 1 de Inteligência) pode aprender magias da escola Evocação
-- Bardo Fisicista: (Requisito: 1 de Inteligência) pode aprender magias da escola Transmutação
-- Bardo Convocador: (Requisito: 1 de Inteligência) pode aprender magias da escola Convocação
-- Humor Contagiante: Se estiver num quadrado adjacente a um aliado, ele recebe os efeitos de Inspiração sem gasto de PM
-- Batalha de dança: Soma seu carisma na esquiva
-- Arrasa corações: Apunhalar alguém no coração é algo tão… teatral. Você soma seu carisma no dano de armas de perfuração se não estiver flanqueando o inimigo
-### Aristocrata
-Alguém da elite, ou ao menos alguém com a capacidade de ser. Possuem a capacidade de liderar os outros e de fechar acordos
+Alguns efeitos dependem de o item continuar nas suas mãos:
+- Se você deixar de empunhar o instrumento, o Inspirar que usou com ele termina.
+- Se você deixar de empunhar o foco, as suas magias de concentração terminam.
 
+## Regras dos poderes
+- **Voz, não magia:** os poderes do Arauto vêm da voz e da presença, e não são magias. *Dissipar Magia* e *Contramágica* não os afetam, e a condição *Silenciado* não impede o uso.
+- **Uma vez por turno:** cada poder do Arauto pode ser usado uma vez por turno, a menos que o poder diga o contrário. Poderes diferentes podem ser usados no mesmo turno (por exemplo, o Inspirar com a ação de movimento e o Curar com a ação padrão). Reações seguem a regra normal: uma por rodada.
+- **Ação de movimento ou padrão:** os poderes marcados assim podem usar qualquer uma das duas ações. Depois da ação padrão não é possível fazer a ação de movimento: para se mover e curar, mova-se primeiro e use o Curar com a ação padrão.
+- **Rolagem de apoio:** ao usar o Curar ou o Inspirar, role o d12 natural. Essa rolagem nunca falha: ela só decide se o efeito é crítico. A taxa de crítico é a do foco ou do instrumento que você empunha (12 se não empunhar nenhum dos dois, e nunca abaixo de 10). No crítico, o Curar dobra a quantidade de dados de cura, e o Inspirar dá +1 a mais.
+- **Área do Inspirar:** diamante de tamanho 2 centrado em você (3 com a Instrumentação). Alguns poderes usam essa área mesmo que você não tenha o Inspirar.
 
+## Poderes iniciais
+Escolha um. Os outros dois passam a contar como poderes inatos e podem ser adquiridos depois (veja [[Poderes]]). Cada linha de poderes comuns exige o poder inicial correspondente.
+
+#### Curar
+*Ação de movimento ou padrão · Toque*
+Você ou um aliado adjacente recupera PV. Escolha a potência ao usar, até a maior que você já liberou:
+
+| Potência | Liberada no nível | Custo | Cura |
+| -------- | ----------------- | ----- | ---- |
+| 1 | 1 | 1 PE | 1d6 + AST ÷ 2 |
+| 2 | 6 | 3 PE | 1d10 + 2 + AST ÷ 2 |
+| 3 | 10 | 5 PE | 2d8 + 3 + AST ÷ 2 |
+| 4 | 14 | 8 PE | 2d10 + 6 + AST ÷ 2 |
+
+São os valores de uma magia de cura da mesma potência, com o DAN mágico (AST ÷ 2) incluído (veja [[Magias]]).
+
+#### Inspirar
+*Ação de movimento ou padrão · 1 PE*
+Você e os aliados na área do Inspirar ficam *Preciso +1* (+1 nos testes de ataque e de magia) até o início do seu próximo turno.
+
+#### Comandar
+Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele age na hora, sem gastar as ações dele, e paga com os próprios PE os poderes e magias que usar. Não vale para invocações e familiares.
+
+| Você gasta | O aliado faz | Custo |
+| ---------- | ------------ | ----- |
+| Ação de movimento | Uma ação de movimento | 1 PE |
+| Ação padrão | Uma ação padrão | 3 PE |
+| Ação padrão | Uma ação de movimento e depois uma ação padrão | 4 PE |
+
+## Poderes comuns
+### Cura (exigem Curar)
+#### Cura de Campo
+- **Básico:** o Curar também remove 1 condição à sua escolha entre *Envenenado*, *Lento*, *Imobilizado* e *Cego*. Cada condição extra removida custa +1 PE, sem limite.
+- **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção de condições vale para cada um.
+- **Perito:** *Sobrecura*: a cura que passar do máximo de PV vira PV temporários (veja [[Pontos de Vida]]).
+
+#### Ânimo
+- **Básico:** *Fôlego*: com uma ação de movimento ou padrão, você passa até 3 PE seus para um aliado adjacente, pagando 1 PE a mais (passar 3 PE custa 4). O aliado não pode passar do máximo de PE dele.
+- **Intermediário:** *Ordem Canalizada*: você pode usar o Comandar com a ação padrão, mesmo sem ter esse poder, para um aliado usar um poder ou magia. Você paga com os seus PE o custo dele (mínimo 3 PE) no lugar do custo do Comandar, e o aliado não gasta nada. Conta como o uso do Comandar no turno.
+- **Perito:** *Fonte de Ânimo*: uma vez por rodada, sem gastar ação, quando um aliado na área do Inspirar ou do Estandarte usar um poder ou magia, você pode pagar até 4 PE do custo.
+
+#### Amparo
+Reações para quando um aliado sofre algo. Todas gastam a sua reação da rodada.
+- **Básico:** *Socorro*: quando um aliado a até 6 quadrados sofrer dano, você usa o Curar nele, à distância, pagando o custo normal.
+- **Intermediário:** *Cuidado!*: 3 PE. Quando um inimigo tirar um crítico contra você ou um aliado a até 6 quadrados, o ataque deixa de ser crítico: ele só acerta se o teste de ataque ou de magia alcançar a ESQ ou a RES do alvo.
+- **Perito:** *Último Recurso*: 5 PE. Quando um aliado a até 6 quadrados chegaria a 0 PV, ele fica com 1 PV e você usa o Curar nele, pagando o custo do Curar. Uma vez por cena para cada aliado.
+
+### Inspiração (exigem Inspirar)
+#### Estandarte
+- **Básico:** com uma ação de movimento ou padrão e 3 PE, você planta o seu estandarte em um quadrado adjacente, até o fim da cena. Você e os aliados num diamante de tamanho 1 centrado nele ficam com os efeitos do seu Inspirar enquanto estiverem na área, sem custo e sem rolagem de apoio. O estandarte não bloqueia o quadrado. Um inimigo adjacente a ele pode derrubá-lo com uma ação de movimento, e plantá-lo de novo custa a ação e os 3 PE outra vez.
+- **Intermediário:** a área do estandarte aumenta para diamante de tamanho 2.
+- **Perito:** a área aumenta para diamante de tamanho 3, e quem está nela também fica *Acelerado +1* (+1 de MOV).
+
+#### Palavras de Coragem
+- **Básico:** o Inspirar também remove *Amedrontado* e *Abalado*.
+- **Intermediário:** o Inspirar também deixa *Resguardado +1* (+1 de RES).
+- **Perito:** o Inspirar passa a dar *Preciso +2* (+2 nos testes de ataque e de magia).
+
+### Comando (exigem Comandar)
+#### Liderança Tática
+Melhora o Comandar. Este poder não move ninguém: quem age é o aliado.
+- **Básico:** *Ordem de Ataque*: durante a ação comandada, o aliado fica *Fortalecido +2* (+2 de dano).
+- **Intermediário:** *Ordem em Cadeia*: se o aliado comandado causar um crítico ou derrotar um inimigo com a ação comandada, você pode usar o Comandar de novo neste turno, em outro aliado, sem gastar ação (pagando o custo).
+- **Perito:** *Comando Duplo*: o Comandar pode afetar dois aliados de uma vez. Você paga o custo de cada um.
+
+#### Manobra
+O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nada deste poder provoca ataques de oportunidade.
+- **Básico:** *Troca*: com uma ação de movimento ou padrão e 1 PE, dois aliados adjacentes entre si, a até 6 quadrados de você, trocam de lugar. Um deles pode ser você.
+- **Intermediário:** *Alerta!*: reação, 3 PE, quando um inimigo termina o movimento e antes de ele atacar. Um aliado a até 6 quadrados se desloca 1 quadrado ou faz uma Troca. Como o inimigo só pode atacar o aliado mais próximo de onde terminou o movimento (veja [[Combate]]), isso pode deixá-lo sem alvo ou obrigá-lo a atacar outro.
+- **Perito:** *Formação*: o Alerta! pode afetar até 3 aliados, pagando 3 PE por aliado.
+
+### Sem requisito
+#### Alvo Prioritário
+- **Básico:** com uma ação livre e 1 PE, você marca um inimigo que possa ver, até o fim da cena ou até marcar outro. Contra ele, a sua taxa de crítico e a dos aliados diminui em 1 (mínimo 10).
+- **Intermediário:** o alvo marcado também fica *Desprotegido 1* e *Vulnerável 1* (−1 de ESQ e −1 de RES).
+- **Perito:** quando você ou um aliado causa um crítico no alvo marcado, você recupera 2 PE.
+
+## Poderes inatos
+- **Curar**, **Inspirar** ou **Comandar:** os poderes iniciais que você não escolheu.
+- **Reconhecimento:** +2 em testes de AST para obter informações, seja com contatos, boatos e interrogatórios, seja com a ação *Investigar* em combate (veja [[Combate]]), inclusive para descobrir atributos de inimigos.
