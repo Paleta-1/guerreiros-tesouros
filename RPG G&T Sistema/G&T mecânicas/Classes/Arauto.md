@@ -65,8 +65,8 @@ Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele 
 ## Poderes comuns
 ### Cura (exigem Curar)
 #### Cura de Campo
-- **Básico:** o Curar também remove 1 condição à sua escolha entre *Envenenado*, *Lento*, *Imobilizado* e *Cego*. Cada condição extra removida custa +1 PE, sem limite.
-- **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção de condições vale para cada um.
+- **Básico:** o Curar também remove 1 efeito à sua escolha entre *Envenenado*, *Lento*, *Imobilizado*, *Cego* e uma penalidade de PRE. Cada efeito extra removido custa +1 PE, sem limite. Por exemplo, para remover o *Cego* e o −2 de PRE da magia *Cegueira*, você paga +1 PE.
+- **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção do básico vale para cada um.
 - **Perito:** *Sobrecura*: a cura que passar do máximo de PV vira PV temporários (veja [[Pontos de Vida]]).
 
 #### Ânimo

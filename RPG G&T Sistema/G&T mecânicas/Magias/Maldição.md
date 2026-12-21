@@ -18,7 +18,7 @@ Você causa dano e recupera metade dele (arredondado para baixo) em PV.
 
 #### Aura de Terror
 *Ação padrão · Pessoal · Instantânea · contra RES*
-As criaturas em um diamante ao seu redor ficam Amedrontadas.
+As criaturas em um diamante ao seu redor ficam Amedrontadas e com −2 de PRE (testes de ataque e de magia).
 - **I (1 PE):** diamante de tamanho 1; 1 rodada.
 - **II (3 PE):** diamante de tamanho 1; 2 rodadas.
 - **III (5 PE):** diamante de tamanho 2; 2 rodadas.
@@ -45,9 +45,10 @@ Um feixe negro drena a força do alvo.
 
 #### Cegueira
 *Ação padrão · Curto · Concentração · contra RES*
-- **I (3 PE):** o alvo fica Cego por 1 rodada.
-- **II (5 PE):** Cego por 2 rodadas.
-- **III (8 PE):** até 2 alvos ficam Cegos por 2 rodadas.
+O alvo fica Cego e com −2 de PRE (testes de ataque e de magia).
+- **I (3 PE):** 1 rodada.
+- **II (5 PE):** 2 rodadas.
+- **III (8 PE):** até 2 alvos; 2 rodadas.
 
 ## 3º círculo
 #### Dominar
@@ -75,7 +76,7 @@ Você drena todas as criaturas em um diamante de tamanho 1 ao seu redor e recupe
 
 #### Palavra de Pavor
 *Ação padrão · Médio · 1 rodada · 8 PE · contra RES*
-Até 4 inimigos ficam Caídos, largam o que estão segurando e ficam Amedrontados. Eles não podem se levantar até o fim do próximo turno deles.
+Até 4 inimigos ficam Caídos, largam o que estão segurando e ficam Amedrontados e com −2 de PRE (testes de ataque e de magia). Eles não podem se levantar até o fim do próximo turno deles.
 
 #### Vínculo de Sofrimento
 *Ação padrão · Curto · Concentração, até 3 rodadas · 8 PE · contra RES*

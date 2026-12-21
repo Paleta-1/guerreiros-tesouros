@@ -35,7 +35,7 @@ Três entradas da tabela têm nome, porque aparecem em muitos efeitos:
 | Valor | Bônus | Duração | Penalidade | Duração |
 | ----- | ----- | ------- | ---------- | ------- |
 | DEF | +2 | 1 rodada | −1 | 3 rodadas |
-| PRE | +1 | 1 rodada | −2 (Amedrontado) | 2 rodadas |
+| PRE | +1 | 1 rodada | −2 (Aura de Terror) | 2 rodadas |
 | MOV | | | ÷ 2 (Lento) | 2 rodadas |
 | PV por turno | | | −1d6 (Envenenado) | 1 rodada |
 
@@ -49,7 +49,9 @@ São efeitos com regras que não são números. Na ficha, ficam numa tabela pró
 | Amedrontado | 2 rodadas |
 | Imobilizado | 1 rodada |
 
-Reaplicar uma condição com nome que já está ativa não soma nada: fica a maior duração. Se a condição também tiver um número, como o −2 de PRE do *Amedrontado*, ele vai para a tabela de bônus e penalidades e segue as regras dela. Esse número só acaba junto com a condição.
+Reaplicar uma condição com nome que já está ativa não soma nada: fica a maior duração.
+
+Condições com nome não têm números. Se um efeito também dá um bônus ou uma penalidade (por exemplo, a magia *Cegueira* deixa o alvo *Cego* e com −2 de PRE), o número está escrito no próprio efeito e vai para a tabela de bônus e penalidades. Os dois contam como efeitos separados: remover um não remove o outro.
 
 ### Positivas
 - **Invisível:** não pode ser alvo de ataques nem de magias de alvo único, exceto de criaturas adjacentes, e é ignorado na regra do aliado mais próximo (veja [[Combate]]).
@@ -60,8 +62,8 @@ Reaplicar uma condição com nome que já está ativa não soma nada: fica a mai
 - **Imobilizado:** não pode se deslocar.
 - **Atordoado:** perde a ação padrão do próximo turno.
 - **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
-- **Amedrontado:** −2 de PRE (testes de ataque e de magia), e não pode terminar o movimento mais perto da origem do medo.
-- **Cego:** −2 de PRE (testes de ataque e de magia), e só pode atacar alvos adjacentes.
+- **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
+- **Cego:** só pode atacar alvos adjacentes.
 - **Silenciado:** não pode conjurar magias.
 - **Confuso:** no turno dele, o mestre escolhe o alvo dos ataques dele, que pode ser um aliado.
 - **Enfeitiçado:** vê quem o enfeitiçou como um amigo e não o ataca. Termina se for atacado por ele ou pelos aliados dele.
