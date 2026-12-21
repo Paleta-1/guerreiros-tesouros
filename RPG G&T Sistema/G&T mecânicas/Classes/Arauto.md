@@ -13,8 +13,8 @@ Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os qu
 > [!warning] Pendente
 > A proficiência em escudos pequenos será decidida junto com a revisão das regras de escudo (veja [[Itens]]) e do [[Defensor]].
 
-## Estilos
-O Arauto tem os três estilos desde o nível 1, sem precisar escolher: vale o estilo do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar de estilo no meio da luta custa um turno.
+## Habilidades
+O Arauto tem os três habilidades desde o nível 1, sem precisar escolher: vale a habilidade do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar a habilidade ativa no meio da luta custa um turno.
 
 - **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco. *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
 - **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica com −2 de DEF até o início do seu próximo turno.
