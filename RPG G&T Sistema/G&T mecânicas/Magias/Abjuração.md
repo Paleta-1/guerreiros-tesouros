@@ -25,8 +25,8 @@ Um disco de energia surge entre o golpe e o alvo.
 
 #### Purificar
 *Ação padrão · Curto · Instantânea*
-- **I (1 PE):** remove efeitos de dano contínuo (venenos, sangramentos, queimaduras) de um aliado.
-- **II (3 PE):** também remove Lento, Imobilizado, Amedrontado e Cego.
+- **I (1 PE):** remove a penalidade de PV por turno (venenos, sangramentos, queimaduras) de um aliado.
+- **II (3 PE):** também remove a penalidade de MOV e as condições Imobilizado, Amedrontado e Cego.
 - **III (5 PE):** remove qualquer efeito negativo, e o alvo fica imune a novos efeitos negativos até o início do seu próximo turno.
 
 ## 2º círculo
@@ -59,7 +59,7 @@ O aliado recupera PV no início de cada um dos turnos dele.
 
 #### Santuário
 *Ação padrão · Pessoal · Concentração*
-Uma aura cobre um diamante centrado em você. Aliados dentro dela não podem receber novos efeitos negativos (Lento, Amedrontado, etc.).
+Uma aura cobre um diamante centrado em você. Aliados dentro dela não podem receber novas penalidades nem novas condições negativas.
 - **I (5 PE):** diamante de tamanho 1.
 - **II (8 PE):** diamante de tamanho 2, e os aliados dentro dele também recebem +1 de RES.
 
