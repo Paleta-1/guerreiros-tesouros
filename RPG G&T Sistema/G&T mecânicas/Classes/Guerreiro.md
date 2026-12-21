@@ -32,7 +32,7 @@ Exemplo: no perito, um ataque com +1 no teste de ataque, +1 dado de dano e Ampli
 #### Ponto Fraco
 - **Básico:** gastando 2 PE, você faz um ataque corpo a corpo com −2 no teste de ataque. Se acertar, o ataque é um crítico.
 - **Intermediário:** com armas corpo a corpo, sua taxa de crítico diminui em 1 (mínimo 10).
-- **Perito:** quando você causa um crítico, recupera 2 PE e o alvo fica *Desprotegido 2* por 1 rodada.
+- **Perito:** quando você causa um crítico, recupera 2 PE e o alvo fica com −2 de ESQ por 1 rodada.
 
 #### Contra-ataque
 - **Básico:** como reação, quando um inimigo adjacente acerta você com um ataque corpo a corpo, você pode gastar 2 PE para fazer um ataque corpo a corpo contra ele.
@@ -51,8 +51,8 @@ O Guerreiro segura a linha: inimigos que tentam passar por ele para alcançar al
 - **Perito:** *Sentinela*: quando um ataque de oportunidade seu acerta, o alvo para: a ação de movimento dele termina no quadrado em que ele estava, ainda dentro do seu alcance.
 
 #### Fúria
-A Fúria deixa você *Furioso*, uma condição especial (veja [[Condições]]). Ela dura até o fim da cena e termina antes se você ficar *Atordoado*, *Adormecido* ou *Dominado*, ou cair a 0 PV. Enquanto estiver Furioso, você não pode ficar *Fortalecido* nem *Protegido* por outros efeitos: os bônus da Fúria substituem esses.
-- **Básico:** com uma ação livre e 2 PE, você fica Furioso: +2 de dano em ataques corpo a corpo.
+A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Adormecido* ou *Dominado*, ou cair a 0 PV. Os bônus dela seguem as regras de bônus e penalidades (veja [[Condições]]): na ficha, anote-os com a duração "Fúria", e todos acabam juntos quando ela termina. Um bônus maior de outra fonte substitui o da Fúria naquele valor.
+- **Básico:** com uma ação livre e 2 PE, você entra em Fúria: +2 de dano em ataques corpo a corpo.
 - **Intermediário:** custa 3 PE, e a Fúria também dá +2 de DEF.
 - **Perito:** custa 5 PE. O bônus de dano passa a ser +1 dado de dano da arma (no lugar do +2) e o de DEF passa a ser +3. Uma vez por cena, durante a Fúria, você pode rerrolar um teste de ataque que errou.
 

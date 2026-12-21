@@ -29,7 +29,7 @@ Bater e se afastar a galope.
 #### Garupa
 - **Básico:** *Resgate*: com uma ação de movimento, um aliado adjacente sobe na sua montaria. Enquanto é carregado, ele não age. Depois de se mover, você pode soltá-lo em um quadrado vazio adjacente, e ele age normalmente no turno dele.
 - **Intermediário:** *Garupa*: o passageiro pode agir no turno dele, mas apenas com ataques e magias de **alcance 2 ou mais**. Ele não se move sozinho: vai aonde você for. Para desmontar, gasta a ação de movimento dele.
-- **Perito:** *Escolta*: o passageiro fica *Protegido +2* enquanto estiver montado.
+- **Perito:** *Escolta*: o passageiro recebe +2 de DEF enquanto estiver montado.
 
 O passageiro conta como um segundo cavaleiro para a carga da montaria (veja [[Montarias]]), e o dano que ele sofre também vai primeiro para a montaria.
 
@@ -47,7 +47,7 @@ Requisito: estar usando uma lança.
 #### Vínculo
 Escolha uma montaria sua para ser sua montaria vinculada. Os bônus abaixo valem enquanto você estiver montado nela.
 - **Básico:** +1 de PRE. Montar e desmontar dela são ações livres.
-- **Intermediário:** +1 de RES. Além disso, como reação, quando você for alvo de um ataque ou magia, antes da rolagem, pode receber *Evasivo +2* ou *Resguardado +2* contra ele.
+- **Intermediário:** +1 de RES. Além disso, como reação, quando você for alvo de um ataque ou magia, antes da rolagem, pode receber +2 de ESQ ou +2 de RES contra ele.
 - **Perito:** o bônus de PRE aumenta para +2. Uma vez por cena, quando a montaria vinculada chegaria a 0 PV, ela fica com 1 PV. *Sincronia*: a habilidade dela pode ser usada como ação livre, uma vez por turno.
 
 **Trocando o vínculo:** você pode escolher outra montaria vinculada sempre que subir a etapa deste poder. Depois do perito, trocar custa 1 PP. Se a montaria vinculada morrer por razões de história, você pode se vincular a outra, sem custo, depois de um descanso.
@@ -58,6 +58,6 @@ Escolha uma montaria sua para ser sua montaria vinculada. Os bônus abaixo valem
 - **Perito:** uma vez por rodada, você pode sair do alcance de um inimigo sem provocar ataque de oportunidade.
 
 ## Poderes inatos
-- **Assobio:** com uma ação de movimento, sua montaria, esteja ela no mapa ou fora dele, chega até você e você já monta. Até o fim do seu próximo turno, você fica *Preciso +2* e *Acelerado +2*. Não funciona se a montaria estiver abatida.
+- **Assobio:** com uma ação de movimento, sua montaria, esteja ela no mapa ou fora dele, chega até você e você já monta. Até o fim do seu próximo turno, você recebe +2 de PRE (testes de ataque e de magia) e +2 de MOV. Não funciona se a montaria estiver abatida.
 - **Montaria de Carga:** suas montarias carregam 2 cavaleiros sem sobrecarga.
 - **Equitação Acrobática:** montar e desmontar são ações livres para você, em qualquer montaria.
