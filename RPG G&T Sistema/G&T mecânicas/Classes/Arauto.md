@@ -14,7 +14,7 @@ Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os qu
 > A proficiência em escudos pequenos será decidida junto com a revisão das regras de escudo (veja [[Itens]]) e do [[Defensor]].
 
 ## Habilidades
-O Arauto tem os três habilidades desde o nível 1, sem precisar escolher: vale a habilidade do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar a habilidade ativa no meio da luta custa um turno.
+O Arauto tem as três habilidades desde o nível 1, sem precisar escolher: vale a habilidade do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar a habilidade ativa no meio da luta custa um turno.
 
 - **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco. *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
 - **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica com −2 de DEF até o início do seu próximo turno.
@@ -65,8 +65,8 @@ Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele 
 ## Poderes comuns
 ### Cura (exigem Curar)
 #### Cura de Campo
-- **Básico:** o Curar também remove 1 condição à sua escolha entre *Envenenado*, *Lento*, *Imobilizado* e *Cego*. Cada condição extra removida custa +1 PE, sem limite.
-- **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção de condições vale para cada um.
+- **Básico:** o Curar também remove 1 efeito à sua escolha entre a penalidade de PV por turno, a de MOV, a de PRE e as condições *Imobilizado* e *Cego*. Cada efeito extra removido custa +1 PE, sem limite. Por exemplo, para remover o *Cego* e a penalidade de PRE da magia *Cegueira*, você paga +1 PE.
+- **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção do básico vale para cada um.
 - **Perito:** *Sobrecura*: a cura que passar do máximo de PV vira PV temporários (veja [[Pontos de Vida]]).
 
 #### Ânimo

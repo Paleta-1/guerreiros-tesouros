@@ -69,7 +69,7 @@ Cria uma cópia de você em um quadrado vazio. Você pode conjurar magias como s
 ## 4º círculo
 #### Assassino Fantasmagórico
 *Ação padrão · Médio · Concentração, até 3 rodadas · 8 PE · contra RES*
-Uma ilusão aterrorizante, visível apenas para o alvo: ele fica Amedrontado e sofre 2d8 + 3 de dano no início de cada turno dele.
+Uma ilusão aterrorizante, visível apenas para o alvo: ele fica Amedrontado e com −2 de PRE (testes de ataque e de magia), e sofre 2d8 + 3 de dano no início de cada turno dele.
 
 #### Sugestão em Massa
 *Ação padrão · Médio · Cena · 8 PE · contra RES*
