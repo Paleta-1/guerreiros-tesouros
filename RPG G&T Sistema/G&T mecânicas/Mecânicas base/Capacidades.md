@@ -44,7 +44,7 @@ Qualquer capacidade pode ser aprendida durante o jogo, desde que alguém a ensin
 As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Muito difícil 16 · Lendário 19.
 
 > [!warning] CDs provisórias
-> CDs marcadas com **(prov.)** dependem de sistemas que ainda não existem (criação de itens, poções, pergaminhos, montarias em combate, regras de morte) e serão revistas quando esses sistemas forem feitos.
+> CDs marcadas com **(prov.)** dependem de sistemas que ainda não existem (criação de itens, poções, pergaminhos, montarias em combate) e serão revistas quando esses sistemas forem feitos.
 
 ## Capacidades simples
 #### Idioma adicional
@@ -149,9 +149,10 @@ Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra
 - **(prov.) 13:** construir uma engenhoca de combate. Depende dos poderes do [[Artífice]].
 
 #### Cirurgia
-*AST.* Tratamento de ferimentos graves. Primeiros socorros continuam sendo um teste comum de medicina (veja [[Testes]]).
+*AST.* Tratamento de ferimentos graves. Primeiros socorros continuam sendo um teste comum de medicina (veja [[Testes]]). Em combate, cada uso custa a ação padrão (veja *0 PV* em [[Pontos de Vida]]).
+- **Sem rolar:** acordar um personagem *Desmaiado* ou remover uma penalidade de PV (veneno, sangramento, queimadura).
+- **10:** salvar um personagem *Morrendo*, que fica com 1 PV.
 - **13:** tratar uma fratura, retirar uma flecha cravada ou fazer uma amputação.
-- **(prov.) 16:** estabilizar um personagem que caiu a 0 PV. Depende das regras de morte.
 
 #### Forja de armas finas
 *VIG.* Requisito: Ferraria.

@@ -38,7 +38,7 @@ Usadas pelo poder *Incorporar* do [[Invocador]].
 | Montaria, Familiar Aquático | +3 de MOV |
 | Guardiã | +3 de DEF |
 | Investidora | +1d6 de dano |
-| Familiar Curandeiro | Regenerando 1d4 |
+| Familiar Curandeiro | +1d4 de PV por rodada |
 | Colossal | não pode ser receptáculo |
 
 ## Lista de invocações

@@ -39,9 +39,9 @@ Corrói a armadura do alvo.
 
 #### Lentidão
 *Ação padrão · Médio · 2 rodadas · contra RES*
-- **I (3 PE):** o alvo fica Lento.
-- **II (5 PE):** o alvo fica Lento e recebe −1 de ESQ.
-- **III (8 PE):** todas as criaturas em um diamante de tamanho 1 ficam Lentas e recebem −1 de ESQ.
+- **I (3 PE):** o alvo fica com MOV ÷ 2.
+- **II (5 PE):** o alvo fica com MOV ÷ 2 e −1 de ESQ.
+- **III (8 PE):** todas as criaturas em um diamante de tamanho 1 ficam com MOV ÷ 2 e −1 de ESQ.
 
 #### Aumentar ou Reduzir
 *Ação padrão · Curto · Concentração*
@@ -73,7 +73,7 @@ Você assume a forma de uma fera (urso, lobo, águia). Enquanto estiver transfor
 ## 4º círculo
 #### Velocidade Suprema
 *Ação padrão · Toque · 2 rodadas · 8 PE*
-O alvo recebe uma ação padrão extra em cada turno. Quando o efeito termina, ele fica Lento por 1 rodada.
+O alvo recebe uma ação padrão extra em cada turno. Quando o efeito termina, ele fica com MOV ÷ 2 por 1 rodada.
 
 #### Carne em Pedra
 *Ação padrão · Curto · Concentração, até 3 rodadas · 8 PE · contra RES*

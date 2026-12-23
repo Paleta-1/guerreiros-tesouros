@@ -38,6 +38,7 @@ As classes são proficientes em categorias, não em armas específicas.
 - **Indireto:** o ataque não precisa de linha de visão até o centro da área: o disparo passa por cima de obstáculos e criaturas.
 - **Arremessável:** a arma pode ser arremessada contra um alvo a até 3 quadrados. Depois, precisa ser recuperada.
 - **Perfura-armadura:** o ataque ignora 2 de DEF do alvo.
+- **Não letal:** um inimigo derrotado com a arma fica com 1 PV e *Desmaiado*, em vez de *Morrendo* (veja *0 PV* em [[Pontos de Vida]]). Têm esta propriedade os ataques desarmados, os porretes e os bastões.
 - **Foco:** permite conjurar magias com a arma na mão. O bônus de PRE da arma também vale para os testes de magia. Veja *Focos* abaixo.
 
 ## Variações
@@ -49,7 +50,9 @@ Para criar uma arma nova dentro de uma categoria, use o perfil padrão e faça *
 Os degraus de dado são: d4 → d6 → d8 → d10 → d12.
 
 ## Desarmado
-Todo personagem pode atacar desarmado, como uma arma **Simples** (1d4). O [[Lutador]] tem regras próprias para lutar desarmado e para usar manoplas.
+Todo personagem pode atacar desarmado, como uma arma **Simples** (1d4) com a propriedade *Não letal*, ou usar as *Ações de luta* (veja [[Combate]]).
+
+O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpes, desarmado ou com armas *Não letais*. Soqueiras e manoplas não são armas, e sim acessórios de mão (veja [[Itens]]).
 
 ## Focos
 Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na mão, focos especiais podem ter uma **magia gravada**: qualquer conjurador proficiente em Focos pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurar a magia gravada em um patamar que o personagem já tenha liberado (veja [[Magias]]).
@@ -79,7 +82,7 @@ Todo personagem é proficiente em armas Simples. A proficiência em Arcos vale t
 | [[Ladino]] | Simples, Leves |
 | [[Guarda]] | Simples, Arcos (inclui Bestas), Pólvora (inclui Morteiros) |
 | [[Jóquei]] | Simples, Balanceadas, Longas |
-| [[Lutador]] | Simples (e desarmado próprio) |
+| [[Lutador]] | Simples |
 | [[Guerreiro Arcano]] | Simples, Leves, Balanceadas (e armas com a propriedade Foco) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |
 | [[Arauto]] | Simples, Leves, Focos, Arcos (inclui Bestas) |
@@ -103,7 +106,7 @@ Exemplos de como as variações criam armas diferentes dentro das categorias:
 | Martelo de guerra | Pesadas | 1d10 · PRE −1 · 2 mãos · Perfura-armadura |
 | Lança | Longas | 1d6 · 2 mãos · Alcance 2 |
 | Alabarda | Longas | 1d8 · PRE −1 · 2 mãos · Alcance 2 |
-| Bastão | Simples | 1d6 · 2 mãos |
+| Bastão | Simples | 1d6 · 2 mãos · Não letal |
 | Arco | Arcos | 1d8 · Alcance 6 |
 | Besta leve | Bestas | 1d12 · Alcance 8 · Recarga · Sem DAN |
 | Mosquete | Pólvora | 2d8 · Alcance 2 a 10 · Linha reta · Recarga · Sem DAN |

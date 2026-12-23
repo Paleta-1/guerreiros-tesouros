@@ -33,7 +33,7 @@ Esta lista é uma referência, não uma regra fechada.
 
 | Atributo | Em combate | Exploração e social |
 | -------- | ---------- | ------------------- |
-| **DES** | Ataque com armas leves e à distância | Furtividade, acrobacia e equilíbrio, furtar e truques de mão, abrir fechaduras, desarmar armadilhas |
-| **VIG** | Ataque com armas pesadas e desarmado, agarrar e empurrar | Forçar, quebrar e erguer, escalar, nadar e saltar, aguentar veneno, doença, frio, fome e cansaço |
-| **AST** | Investigar (descobrir os atributos de um inimigo) | Deduzir e achar pistas, conhecimento (história, nobreza, geografia, criaturas), decifrar, persuadir e negociar, enganar e disfarçar, etiqueta, criar e consertar itens, medicina |
+| **DES** | Ataque com armas leves e à distância, ataque desarmado e ações de luta (DES ou VIG) | Furtividade, acrobacia e equilíbrio, furtar e truques de mão, abrir fechaduras, desarmar armadilhas |
+| **VIG** | Ataque com armas pesadas, ataque desarmado e ações de luta (DES ou VIG) | Forçar, quebrar e erguer, escalar, nadar e saltar, aguentar veneno, doença, frio, fome e cansaço |
+| **AST** | Investigar (descobrir os atributos de um inimigo), primeiros socorros | Deduzir e achar pistas, conhecimento (história, nobreza, geografia, criaturas), decifrar, persuadir e negociar, enganar e disfarçar, etiqueta, criar e consertar itens, medicina |
 | **VON** | Conjurar magias, resistir a medo e controle | Perceber (emboscadas, sons, detalhes), perceber mentiras e intenções, sobrevivência, rastrear e orientar-se, conhecimento arcano e oculto, identificar magia, lidar com animais, concentração |

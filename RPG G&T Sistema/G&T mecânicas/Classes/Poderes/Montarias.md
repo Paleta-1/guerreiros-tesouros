@@ -25,7 +25,7 @@ Se o Jóquei desmontar por vontade própria (para entrar em um prédio, por exem
 ### Carga
 - Toda montaria carrega **1 cavaleiro** com o equipamento dele.
 - Algumas montarias (indicado na lista) e o poder inato *Montaria de Carga* permitem carregar **2 cavaleiros**.
-- **Sobrecarga:** com um cavaleiro a mais do que pode carregar, a montaria fica *Lenta* (veja [[Condições]]).
+- **Sobrecarga:** com um cavaleiro a mais do que pode carregar, a montaria fica com MOV ÷ 2 (veja [[Condições]]).
 
 ### Terreno
 Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indicado na lista). As outras regras de [[Combate|terreno]] valem normalmente. Montarias que voam seguem as regras de *Voando*.
@@ -62,7 +62,7 @@ Habilidades marcadas com **(ação)** usam a ação padrão do Jóquei.
 | Montaria | MOV | PV | Mata | Habilidade |
 | -------- | --- | -- | ---- | ---------- |
 | **Grifo** | 8, voa | 25 | — | **Mergulho:** se voar 3 quadrados ou mais antes de atacar, o ataque causa +1 dado de dano (não precisa ser em linha reta). |
-| **Wyvern** | 7, voa | 25 | — | **Cauda (ação):** teste de ataque contra a ESQ de um inimigo adjacente. Se acertar, causa 1d8 de dano e o deixa *Envenenado 1d6* por 2 rodadas. |
+| **Wyvern** | 7, voa | 25 | — | **Cauda (ação):** teste de ataque contra a ESQ de um inimigo adjacente. Se acertar, causa 1d8 de dano e um veneno: −1d6 de PV por rodada, por 2 rodadas. |
 | **Unicórnio** | 8 | 25 | 1 | **Pureza:** no início de cada turno do Jóquei, remove uma penalidade ou uma condição negativa dele. |
 | **Rinoceronte** | 6 | 35 | 3 | **Atropelar (ação):** avança até 6 quadrados em linha reta e faz um único teste contra a ESQ de cada criatura no caminho: 2d6 + 1 de dano, e cada uma é empurrada 1 quadrado para o lado. Carrega 2 cavaleiros. |
 

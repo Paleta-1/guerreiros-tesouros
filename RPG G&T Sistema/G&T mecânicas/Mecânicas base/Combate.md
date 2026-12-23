@@ -156,6 +156,7 @@ Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias.
 - Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
 	- Atacar: Fazer um golpe simples com uma arma de dano físico contra um alvo (geralmente um inimigo)
 	- Usar Especial: Fazer qualquer golpe ou ação que utiliza PE (exceto magias)
+	- Ação de luta: Agarrar, derrubar ou empurrar um inimigo adjacente (veja *Ações de luta* abaixo)
 	- Conjurar Magia: Fazer um feitiço
 	- Defender: Fazer uma posição defensiva. Até o início do seu próximo turno, recebe +2 em ESQ e RES e +5 em DEF.
 	- Trocar Item: Fazer a troca de algum item que você está usando, pegar outra arma para empunhar; trocar uma peça de armadura ou acessório.
@@ -186,11 +187,12 @@ Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se d
 
 ##### Ataques físicos
 Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
-- **Teste de ataque:** role 1d12 (o "d12 natural") + o dado do atributo da arma (DES para armas leves e à distância, VIG para armas pesadas e ataques desarmados) + PRE. Se o total for igual ou maior que a ESQ do alvo, você acerta.
+- **Teste de ataque:** role 1d12 (o "d12 natural") + o dado do atributo da arma (DES para armas leves e à distância, VIG para armas pesadas, DES ou VIG para ataques desarmados; veja [[Armas]]) + PRE. Se o total for igual ou maior que a ESQ do alvo, você acerta.
 - **Alvos imóveis** (dormindo, paralisados, amarrados, objetos) são acertados automaticamente, sem teste. Nesse caso, não há chance de crítico.
 - Alguns alvos podem usar a reação *bloquear*, se tiverem um escudo ou poder que permita. O efeito do bloqueio é descrito no escudo ou no poder.
 - **Dano:** role os dados da arma e some DAN (VIG ÷ 2) e outros bônus fixos.
 - Subtraia a DEF do alvo do dano. O resultado é a quantidade de PV que ele perde. O dano mínimo é sempre 1, não importa o quanto a DEF supere o dano.
+- Se os PV do alvo chegarem a 0 ou menos, veja *0 PV* em [[Pontos de Vida]].
 
 ##### Magias
 Magias seguem a mesma lógica, mas com algumas diferenças:
@@ -249,6 +251,17 @@ Todas as quatro são posições válidas para o centro de um quadrado 4x4.
 Todas as outras regras para área de efeitos são as mesmas para essas ocasiões.
 
 Ao usar um ataque, especial ou magia com efeito em área, faça **um único teste** e compare o resultado com a ESQ (ou RES, para magias) de cada inimigo e aliado afetado. Role o dano uma vez e aplique-o a todos os alvos acertados (descontando a DEF de cada um, no caso de dano físico).
+
+#### Ações de luta
+Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de DES ou VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
+- **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
+	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, CD 10.
+	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado*, *Adormecido* ou *Desmaiado*.
+- **Derrubar:** o alvo fica *Caído*. Não funciona contra criaturas *Voando*.
+- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se o destino estiver ocupado ou bloqueado, ele não se move.
+
+Como um inimigo só pode atacar o aliado mais próximo (veja *Controlando Inimigos*), um inimigo agarrado só pode atacar quem está adjacente a ele. Os inimigos também podem usar ações de luta. O [[Lutador]] tem poderes que melhoram todas elas.
+
 ## Direção
 
 A direção para qual um personagem olha importa mais para ataques externos, do que para seu próprio turno. Portanto, ela é definida no fim do turno, dependente de qual quadrado ele decidiu atacar ou afetar durante o turno.
@@ -303,7 +316,7 @@ Já as linhas perpendiculares da lateral devem surgir dos quadrados da frente (c
 
 Inimigos são controlados pelo mestre (assim como NPCs aliados). No entanto eles seguem uma única regra diferente dos jogadores: independente do nível de inteligência, um inimigo só pode atacar o aliado mais próximo.
 A regra vale **no momento do ataque, depois da ação de movimento**: o inimigo pode se mover livremente (inclusive em direção a um alvo frágil) e, de onde terminar o movimento, só pode atacar o aliado mais próximo. Cabe aos jogadores impedir essa perseguição com posicionamento e poderes, ou puni-la com ataques de oportunidade.
-Para esta regra, contam como aliados todas as criaturas do lado dos jogadores: os personagens dos jogadores, NPCs aliados, invocações, familiares e montarias sem cavaleiro (um Jóquei montado conta como uma criatura só). Ilusões só contam quando a magia disser.
+Para esta regra, contam como aliados todas as criaturas do lado dos jogadores: os personagens dos jogadores, NPCs aliados, invocações, familiares e montarias sem cavaleiro (um Jóquei montado conta como uma criatura só). Ilusões só contam quando a magia disser, e personagens *Desmaiados* não contam.
 Parece uma regra completamente sem sentido, e de fato, um inimigo inteligente deveria poder atacar estratégicamente, mas esse é o ponto, ele ainda pode.
 Um inimigo não inteligente, como [[Ameaças|monstros]] e afins, irão mesmo só atacar quem eles virem pela frente. Porém um inimigo inteligente, mesmo com essa regra, ainda é capaz de se movimentar em direção ao alvo que de fato ele quer atacar, permitindo que ele tenha essa escolha mesmo com a devida limitação. O alvo mais próximo é definido após o fim da ação de movimento do inimigo. Se dois aliados estiverem da mesma distância em relação ao inimigo, o mestre (que o controla) pode escolher qual atacará.
 O objetivo dessa mecânica é fazer com que os jogadores se importem mais com o posicionamento, seguindo essa regra, é possível proteger personagens frágeis, como conjuradores, deixando eles recuados. Porém, deixando uma brecha pro inimigo alcançá-lo, ainda é possível que ele seja atacado e chegue perto de morrer por ter pouca vida. 

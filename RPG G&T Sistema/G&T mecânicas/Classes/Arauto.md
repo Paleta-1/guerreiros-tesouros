@@ -47,6 +47,8 @@ Você ou um aliado adjacente recupera PV. Escolha a potência ao usar, até a ma
 | 3 | 10 | 5 PE | 2d8 + 3 + AST ÷ 2 |
 | 4 | 14 | 8 PE | 2d10 + 6 + AST ÷ 2 |
 
+No lugar de recuperar PV, você pode remover a penalidade de PV do alvo (veja *Como ajudar* em [[Pontos de Vida]]).
+
 São os valores de uma magia de cura da mesma potência, com o DAN mágico (AST ÷ 2) incluído (veja [[Magias]]).
 
 #### Inspirar
@@ -65,7 +67,7 @@ Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele 
 ## Poderes comuns
 ### Cura (exigem Curar)
 #### Cura de Campo
-- **Básico:** o Curar também remove 1 efeito à sua escolha entre a penalidade de PV por turno, a de MOV, a de PRE e as condições *Imobilizado* e *Cego*. Cada efeito extra removido custa +1 PE, sem limite. Por exemplo, para remover o *Cego* e a penalidade de PRE da magia *Cegueira*, você paga +1 PE.
+- **Básico:** o Curar também remove 1 efeito à sua escolha entre a penalidade de PV, a de MOV, a de PRE e as condições *Imobilizado* e *Cego*. Cada efeito extra removido custa +1 PE, sem limite. Por exemplo, para remover o *Cego* e a penalidade de PRE da magia *Cegueira*, você paga +1 PE.
 - **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção do básico vale para cada um.
 - **Perito:** *Sobrecura*: a cura que passar do máximo de PV vira PV temporários (veja [[Pontos de Vida]]).
 

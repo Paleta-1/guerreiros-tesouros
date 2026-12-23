@@ -7,6 +7,8 @@ Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 
 
 **Acúmulo:** entre acessórios, bônus no mesmo subatributo não se somam; vale apenas o maior. Essa regra não se aplica a armaduras e capacetes, que somam DEF normalmente.
 
+**Acessórios nas mãos:** o [[Lutador]] também pode usar acessórios nos espaços de mão em que não empunha nada. Soqueiras, manoplas e faixas são *acessórios de mão*: só funcionam nesses espaços e melhoram os golpes dele. A lista deles será criada junto com o sistema de itens.
+
 ## [[Armas]]:
 Categorias, perfis, propriedades, qualidade e proficiências estão em [[Armas]].
 

@@ -48,7 +48,7 @@ Cria uma esfera de fogo em um quadrado vazio. Com sua ação de movimento, você
 
 #### Lança de Gelo
 *Ação padrão · Longo · Instantânea · contra RES*
-- **I (3 PE):** 1d8 de dano, e o alvo fica Lento por 1 rodada.
+- **I (3 PE):** 1d8 de dano, e o alvo fica com MOV ÷ 2 por 1 rodada.
 - **II (5 PE):** 2d6 + 1 de dano, e o alvo fica Imobilizado por 1 rodada.
 - **III (8 PE):** 2d8 + 3 de dano, e o alvo fica Imobilizado por 1 rodada.
 
@@ -78,4 +78,4 @@ Um pilar de fogo desce sobre um diamante de tamanho 1: 2d10 + 6 de dano.
 
 #### Tempestade Glacial
 *Ação padrão · Longo · Instantânea · 8 PE · contra RES*
-Granizo cai sobre um diamante de tamanho 3: 2d8 + 3 de dano, e os alvos atingidos ficam Lentos por 1 rodada. A área vira terreno difícil por 2 rodadas.
+Granizo cai sobre um diamante de tamanho 3: 2d8 + 3 de dano, e os alvos atingidos ficam com MOV ÷ 2 por 1 rodada. A área vira terreno difícil por 2 rodadas.
