@@ -15,7 +15,7 @@ Os inimigos só podem atacar o aliado mais próximo (veja *Controlando Inimigos*
 ## Poder inicial
 Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois (veja [[Poderes]]).
 - **Atirador de Elite:** +1 no teste de ataque e −1 de CRI com armas à distância.
-- **Poder de Fogo:** +1 de dano com armas à distância, inclusive nas que não somam DAN.
+- **Poder de Fogo:** +1 de DAN com armas à distância.
 
 ## Poderes comuns
 #### Disparo Poderoso

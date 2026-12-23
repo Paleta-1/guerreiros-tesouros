@@ -68,7 +68,7 @@ A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Ad
 
 ## Poderes inatos
 - **Esgrimista** ou **Berserker:** o poder inicial que você não escolheu.
-- **Mestre da Arte:** você pode usar AST ÷ 2 no lugar de VIG ÷ 2 no DAN de ataques corpo a corpo.
+- **Mestre da Arte:** no DAN de ataques corpo a corpo, você pode somar metade da AST no lugar de metade do atributo-chave da arma.
 - **Estocada:** uma vez por turno, um ataque corpo a corpo seu alcança 1 quadrado além do normal (não vale para ataques em área).
 - **Fúria Reativa:** uma vez por cena, quando seus PV caem para 1/4 do máximo ou menos, você recebe 3 PE temporários (que somem no fim do turno) e seu próximo ataque causa +1 dado de dano.
 - **Teimosia:** uma vez por cena, quando você chegaria a 0 PV, fica com 1 PV.

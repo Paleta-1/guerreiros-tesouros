@@ -26,15 +26,26 @@ Nas fórmulas, "DES", "VIG", "AST" e "VON" são o **valor** do atributo (em PA),
 - **DEF:** reduz o dano físico recebido (dano mínimo 1). Magias não são reduzidas por DEF.
 
 ## Perfil de ataque
-Estes valores dependem da arma ou magia usada, então cada arma tem o seu.
+Estes valores dependem da arma ou magia usada, então cada arma tem o seu. Três termos definem o dano:
+
+| Termo | De onde vem | Exemplo: espada longa, VIG 6 |
+| ----- | ----------- | ---------------------------- |
+| **Dado** | da arma ou da magia | 1d8 |
+| **Atributo-chave** | do tipo de ataque | VIG |
+| **DAN** | dado + metade do atributo-chave (arredondada para baixo) + outros bônus | 1d8 + 3 |
+
+Na ficha, anote em cada arma o DAN já pronto (1d8 + 3). O **dano** é o que sobra depois de rolar o DAN e descontar a DEF do alvo.
+
+- **Ataques físicos:** o atributo-chave é o da arma (veja [[Armas]]). Ele vale para o teste de ataque **e** para o DAN. Se a arma aceita DES ou VIG, escolha um dos dois para as duas coisas.
+- **Magias:** usam dois atributos: VON no teste de magia e AST como atributo-chave do DAN.
 
 | Subatributo | Fórmula |
 | ----------- | ------- |
 | **PRE** (precisão) | AST ÷ 3 + bônus da arma |
-| **DAN** (dano) | VIG ÷ 2 (ataques físicos) ou AST ÷ 2 (magias). É um número fixo, somado aos dados da arma ou da magia e a outros bônus |
+| **DAN** (dano) | dado + metade do atributo-chave + outros bônus |
 | **CRI** (taxa de crítico) | definida apenas pela arma e por itens (12, 11 ou no máximo 10) |
 
-- **Teste de ataque físico:** 1d12 + dado do atributo da arma + PRE, contra a ESQ do alvo.
+- **Teste de ataque físico:** 1d12 + dado do atributo-chave + PRE, contra a ESQ do alvo.
 - **Teste de magia:** 1d12 + dado de VON + PRE, contra a RES do alvo.
 
 ## Limite para bônus de itens

@@ -35,15 +35,15 @@ Use esta tabela para não fazer contas na mesa. As divisões são sempre arredon
 | Valor (PA) | −2 | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | ---------- | -- | -- | - | - | - | - | - | - | - | - | - |
 | Dado | d4 | d4 | d6 | d6 | d8 | d8 | d10 | d10 | d10 | d12 | d12 |
-| ÷2 (ESQ, RES, DAN) | −1 | −1 | 0 | 0 | +1 | +1 | +2 | +2 | +3 | +3 | +4 |
+| Metade, ÷2 (ESQ, RES, DAN) | −1 | −1 | 0 | 0 | +1 | +1 | +2 | +2 | +3 | +3 | +4 |
 | ÷3 (PRE) | −1 | −1 | 0 | 0 | 0 | +1 | +1 | +1 | +2 | +2 | +2 |
 | ÷4 (MOV) | −1 | −1 | 0 | 0 | 0 | 0 | +1 | +1 | +1 | +1 | +2 |
 
 ## O que cada atributo afeta
 | Atributo | Testes | Subatributos |
 | -------- | ------ | ------------ |
-| DES | ataques com armas leves, à distância e desarmados | ESQ, MOV |
-| VIG | ataques com armas pesadas e desarmados | PV, DAN de ataques físicos |
+| DES | ataques à distância e com as armas corpo a corpo que aceitam DES | ESQ, MOV, DAN desses ataques |
+| VIG | ataques com qualquer arma corpo a corpo | PV, DAN desses ataques |
 | AST | testes de conhecimento e sociais | PRE, DAN de magias |
 | VON | magias, percepção | RES, PE |
 

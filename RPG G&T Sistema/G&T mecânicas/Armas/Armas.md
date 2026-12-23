@@ -1,39 +1,39 @@
 Tags: #armas #combate 
 
 # Armas
-As armas de G&T são divididas em **categorias** (arquétipos). Cada categoria tem um perfil padrão: o atributo usado no teste, os dados de dano, a precisão, a taxa de crítico, as mãos e as propriedades. Cada arma específica pertence a uma categoria e usa o perfil dela, com no máximo uma variação (veja *Variações*).
+As armas de G&T são divididas em **categorias** (arquétipos). Cada categoria tem um perfil padrão: o atributo-chave, o dado, a precisão, a taxa de crítico, as mãos e as propriedades. Cada arma específica pertence a uma categoria e usa o perfil dela, com no máximo uma variação (veja *Variações*).
 
 As classes são proficientes em categorias, não em armas específicas.
 
 ## Como uma arma funciona
-- **Teste de ataque:** 1d12 + dado do atributo da categoria + PRE (veja [[Status]]). O PRE soma AST ÷ 3 e o bônus da arma.
-- **Dano:** dados da arma + DAN (VIG ÷ 2) + outros bônus, menos a DEF do alvo. Armas com a propriedade *Sem DAN* não somam o DAN.
+- **Atributo-chave:** o atributo da arma (coluna *Atributo* da tabela). Ele vale para o teste de ataque **e** para o DAN. Se a arma aceita DES ou VIG, escolha um dos dois para as duas coisas.
+- **Teste de ataque:** 1d12 + dado do atributo-chave + PRE (veja [[Status]]). O PRE soma AST ÷ 3 e o bônus da arma.
+- **DAN:** dado da arma + metade do atributo-chave + outros bônus. O dano é o DAN rolado menos a DEF do alvo.
 - **Taxa de crítico (CRI):** valor mínimo no d12 natural para o ataque ser um crítico (nunca abaixo de 10). No crítico, a quantidade de dados de dano é dobrada. Veja [[Combate]].
 - **Alcance:** em quadrados. Armas corpo a corpo têm alcance 1, a menos que a propriedade diga outra coisa.
 - **Sem proficiência:** qualquer personagem pode usar uma arma de categoria em que não é proficiente, com −2 no teste de ataque. Em armas com Recarga, ele também só pode recarregar com a ação padrão.
 
 ## Categorias
-| Categoria | Exemplos | Teste | Dano | PRE | CRI | Mãos | Propriedades |
-| --------- | -------- | ----- | ---- | --- | --- | ---- | ------------ |
+| Categoria | Exemplos | Atributo | Dado | PRE | CRI | Mãos | Propriedades |
+| --------- | -------- | -------- | ---- | --- | --- | ---- | ------------ |
 | **Simples** | Faca, porrete, tocha, ferramentas, desarmado | DES ou VIG | 1d4 | 0 | 12 | 1 | Qualquer personagem é proficiente |
-| **Leves** | Adaga, espada curta, florete, sabre leve | DES | 1d6 | +1 | 11 | 1 | — |
+| **Leves** | Adaga, espada curta, florete, sabre leve | DES ou VIG | 1d6 | +1 | 11 | 1 | — |
 | **Balanceadas** | Espada, cimitarra, maça, machado de guerra, katana | DES ou VIG | 1d8 (1d10 com duas mãos) | 0 | 12 | 1 ou 2 | — |
 | **Pesadas** | Montante, machado grande, martelo de guerra | VIG | 1d12 | −1 | 12 | 2 | — |
 | **Longas** | Lança, alabarda, glaive | DES ou VIG | 1d6 | 0 | 12 | 2 | Alcance 2 |
-| **Arcos** | Arco curto, arco longo, funda | DES | 1d8 | 0 | 12 | 2 | Alcance 6 |
-| **Bestas** | Besta leve, besta pesada | DES | 1d12 | 0 | 12 | 2 | Alcance 8 · Recarga · Sem DAN |
-| **Pólvora** | Mosquete, bacamarte, pistola | DES | 2d8 | 0 | 12 | 2 | Alcance 2 a 10 · Linha reta · Recarga · Sem DAN |
-| **Morteiros** | Morteiro, trabuco, lança-granadas | DES | 1d8 | 0 | 12 | 2 | Alcance 4 a 10 · Área (diamante 1) · Indireto · Recarga · Sem DAN |
+| **Arcos** | Arco curto, arco longo, funda | DES | 1d6 | 0 | 12 | 2 | Alcance 6 |
+| **Bestas** | Besta leve, besta pesada | DES | 1d10 | 0 | 12 | 2 | Alcance 8 · Recarga |
+| **Pólvora** | Mosquete, bacamarte, pistola | DES | 2d6 | 0 | 12 | 2 | Alcance 2 a 10 · Linha reta · Recarga |
+| **Morteiros** | Morteiro, trabuco, lança-granadas | DES | 1d4 | 0 | 12 | 2 | Alcance 4 a 10 · Área (diamante 1) · Indireto · Recarga |
 | **Focos** | Cajado, varinha, orbe, tomo | VIG (corpo a corpo) | 1d4 (1d6 com duas mãos) | 0 | 12 | 1 ou 2 | Foco |
 
-**As armas de disparo formam uma escala:** quanto menos flexível, mais dano. O **arco** atira em qualquer direção, inclusive em alvos adjacentes, e não precisa recarregar. A **besta** também, mas precisa recarregar. A **arma de fogo** precisa recarregar, só atira em linha reta e não atira em alvos adjacentes (sem treino específico, o disparo explode perto demais), mas causa o maior dano. O **morteiro** troca o alvo único por uma área: atira por cima de obstáculos e da linha de frente, mas não acerta nada perto do atirador e pode atingir aliados. Bestas, armas de fogo e morteiros são mecânicos: não dependem da força do atirador (não somam DAN).
+**As armas de disparo formam uma escala:** quanto menos flexível, mais dano. O **arco** atira em qualquer direção, inclusive em alvos adjacentes, e não precisa recarregar. A **besta** também, mas precisa recarregar. A **arma de fogo** precisa recarregar, só atira em linha reta e não atira em alvos adjacentes (sem treino específico, o disparo explode perto demais), mas causa o maior dano. O **morteiro** troca o alvo único por uma área: atira por cima de obstáculos e da linha de frente, mas não acerta nada perto do atirador e pode atingir aliados.
 
 ## Propriedades
 - **Alcance N:** a arma ataca alvos a até N quadrados.
 - **Alcance mínimo** (escrito "Alcance M a N"): a arma não pode atacar alvos a menos de M quadrados. Com alcance mínimo 2, ela não ataca alvos adjacentes.
 - **Linha reta:** só ataca alvos na mesma linha ou coluna do atacante (sem diagonais). A linha de visão segue as regras normais.
 - **Recarga:** depois de disparar, a arma fica descarregada. Recarregar custa uma ação de movimento, que também pode ser feita com a ação padrão (sem proficiência, só com a ação padrão). Toda arma começa o combate carregada.
-- **Sem DAN:** o dano não soma o DAN do atacante.
 - **Área (diamante 1):** o ataque atinge todas as criaturas num diamante de tamanho 1 centrado num quadrado dentro do alcance, inclusive aliados. Faça um único teste de ataque e compare com a ESQ de cada criatura.
 - **Indireto:** o ataque não precisa de linha de visão até o centro da área: o disparo passa por cima de obstáculos e criaturas.
 - **Arremessável:** a arma pode ser arremessada contra um alvo a até 3 quadrados. Depois, precisa ser recuperada.
@@ -107,10 +107,10 @@ Exemplos de como as variações criam armas diferentes dentro das categorias:
 | Lança | Longas | 1d6 · 2 mãos · Alcance 2 |
 | Alabarda | Longas | 1d8 · PRE −1 · 2 mãos · Alcance 2 |
 | Bastão | Simples | 1d6 · 2 mãos · Não letal |
-| Arco | Arcos | 1d8 · Alcance 6 |
-| Besta leve | Bestas | 1d12 · Alcance 8 · Recarga · Sem DAN |
-| Mosquete | Pólvora | 2d8 · Alcance 2 a 10 · Linha reta · Recarga · Sem DAN |
-| Pistola | Pólvora | 2d6 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga · Sem DAN |
+| Arco | Arcos | 1d6 · Alcance 6 |
+| Besta leve | Bestas | 1d10 · Alcance 8 · Recarga |
+| Mosquete | Pólvora | 2d6 · Alcance 2 a 10 · Linha reta · Recarga |
+| Pistola | Pólvora | 2d4 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga |
 | Cajado | Focos | 1d4 · CRI 11 · 2 mãos |
 
 > [!warning] Provisório

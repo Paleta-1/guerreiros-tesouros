@@ -21,11 +21,11 @@ Lutando desarmado ou com armas *Não letais* (veja [[Armas]]), você pode trocar
 
 No começo, a única ação de golpe é **Atacar**: um ataque corpo a corpo, com o corpo ou com a arma que você empunha. Você escolhe a cada golpe:
 
-| Golpe com | Custa | Teste de ataque | Dano |
-| --------- | ----- | --------------- | ---- |
-| **O corpo** (socos, chutes, cabeçadas) | 1 ação de golpe | +1 | 1d4 + DAN |
-| **Arma de uma mão** | 1 ação de golpe | sem o +1 | dado da arma + DAN |
-| **Arma de duas mãos** | 2 ações de golpe | sem o +1 | dado da arma + o atributo inteiro (DES ou VIG, sem dividir por 2) |
+| Golpe com | Custa | Teste de ataque | DAN |
+| --------- | ----- | --------------- | --- |
+| **O corpo** (socos, chutes, cabeçadas) | 1 ação de golpe | +1 | 1d4 + metade do atributo-chave |
+| **Arma de uma mão** | 1 ação de golpe | sem o +1 | dado da arma + metade do atributo-chave |
+| **Arma de duas mãos** | 2 ações de golpe | sem o +1 | dado da arma + o atributo-chave **inteiro** |
 
 Os golpes com o corpo têm taxa de crítico 12. Os golpes com armas usam o PRE, a taxa de crítico e as propriedades da arma.
 
@@ -42,8 +42,8 @@ Os poderes liberam outras ações de golpe:
 O que não está na tabela continua custando a ação padrão inteira. Sem esses poderes, você ainda pode usar as ações de luta com a ação padrão, como qualquer personagem, com +1 no teste de ataque.
 
 - **Alvos:** cada ação de golpe tem o próprio teste de ataque e pode ter um alvo diferente.
-- **DES ou VIG:** escolha um dos dois para o teste de ataque. O mesmo atributo entra no DAN dos golpes (DES ÷ 2 ou VIG ÷ 2).
-- **Bônus de dano:** só o DAN do atributo entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
+- **Atributo-chave:** DES ou VIG, à sua escolha. Ele vale para o teste de ataque e para o DAN dos golpes (veja *Perfil de ataque* em [[Status]]).
+- **Bônus de dano:** só o atributo-chave entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
 - **Limite:** no máximo 6 ações de golpe por turno, somando todos os poderes.
 - **Reações:** um ataque de oportunidade, ou qualquer outra reação que seja um ataque corpo a corpo, é um golpe só, com o corpo ou com uma arma de uma mão.
 - **Segurando alguém:** isso não atrapalha os seus golpes com o corpo.
@@ -100,7 +100,7 @@ Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois 
 O Reflexos não vale contra ataques corpo a corpo: aparar esses golpes é papel do [[Guerreiro]].
 
 #### Corpo de Ferro
-- **Básico:** *Adrenalina*: quando dois golpes seus acertam no mesmo turno, você pode gastar 1 PE para receber PV temporários iguais a 2 + DAN (veja [[Pontos de Vida]]). Aqui, DAN é só o valor fixo do atributo (DES ÷ 2 ou VIG ÷ 2), não o dano que você causou: com VIG 6, são 5 PV temporários.
+- **Básico:** *Adrenalina*: quando dois golpes seus acertam no mesmo turno, você pode gastar 1 PE para receber PV temporários iguais a 2 + metade do atributo-chave dos seus golpes (veja [[Pontos de Vida]]). Com VIG 6, são 5 PV temporários.
 - **Intermediário:** *Segundo Fôlego*: uma vez por cena, no começo da fase dos jogadores, se você estiver *Desmaiado*, pode se levantar e agir normalmente, mesmo que ainda esteja *Morrendo*. Enquanto estiver de pé e *Morrendo*, você pode gastar a ação padrão para ficar com 1/4 dos seus PV máximos e deixar de estar *Morrendo*. Cuidado: de pé, você volta a ser um alvo, e cada ataque que o acertar aumenta a contagem.
 - **Perito:** *Inabalável*: enquanto tiver PV temporários, da Adrenalina ou de qualquer outra fonte, você não pode ser empurrado nem ficar *Caído*, *Imobilizado* ou *Atordoado*.
 

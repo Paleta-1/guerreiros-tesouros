@@ -66,9 +66,9 @@ O alvo voa: ignora terreno difícil, buracos e obstáculos baixos, e recebe +1 d
 
 #### Metamorfose
 *Ação padrão · Pessoal · Concentração*
-Você assume a forma de uma fera (urso, lobo, águia). Enquanto estiver transformado, não pode conjurar magias.
-- **I (5 PE):** recebe 2d8 + 3 PV temporários e ataques naturais de 1d10 + DAN físico.
-- **II (8 PE):** recebe 2d10 + 6 PV temporários e ataques naturais de 2d6 + DAN físico.
+Você assume a forma de uma fera (urso, lobo, águia). Enquanto estiver transformado, não pode conjurar magias. O atributo-chave dos ataques naturais é DES ou VIG, à sua escolha (veja *Perfil de ataque* em [[Status]]).
+- **I (5 PE):** recebe 2d8 + 3 PV temporários e ataques naturais com dado 1d10.
+- **II (8 PE):** recebe 2d10 + 6 PV temporários e ataques naturais com dado 2d6.
 
 ## 4º círculo
 #### Velocidade Suprema
