@@ -187,10 +187,10 @@ Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se d
 
 ##### Ataques físicos
 Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
-- **Teste de ataque:** role 1d12 (o "d12 natural") + o dado do atributo da arma (DES para armas leves e à distância, VIG para armas pesadas, DES ou VIG para ataques desarmados; veja [[Armas]]) + PRE. Se o total for igual ou maior que a ESQ do alvo, você acerta.
+- **Teste de ataque:** role 1d12 (o "d12 natural") + o dado do atributo-chave da arma (DES ou VIG; veja [[Armas]]) + PRE. Se o total for igual ou maior que a ESQ do alvo, você acerta.
 - **Alvos imóveis** (dormindo, paralisados, amarrados, objetos) são acertados automaticamente, sem teste. Nesse caso, não há chance de crítico.
 - Alguns alvos podem usar a reação *bloquear*, se tiverem um escudo ou poder que permita. O efeito do bloqueio é descrito no escudo ou no poder.
-- **Dano:** role os dados da arma e some DAN (VIG ÷ 2) e outros bônus fixos.
+- **Dano:** role o DAN da arma: o dado dela + metade do atributo-chave + outros bônus (veja *Perfil de ataque* em [[Status]]).
 - Subtraia a DEF do alvo do dano. O resultado é a quantidade de PV que ele perde. O dano mínimo é sempre 1, não importa o quanto a DEF supere o dano.
 - Se os PV do alvo chegarem a 0 ou menos, veja *0 PV* em [[Pontos de Vida]].
 
@@ -198,14 +198,14 @@ Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seg
 Magias seguem a mesma lógica, mas com algumas diferenças:
 - **Teste de magia:** role 1d12 + o dado de VON + PRE. Se o total for igual ou maior que a RES do alvo, a magia acerta. Se não alcançar, a magia não tem nenhum efeito naquele alvo.
 - Se a magia causar um efeito, aplique-o.
-- Se causar dano, role os dados da magia e some DAN (AST ÷ 2) e outros bônus fixos.
+- Se causar dano, role o DAN da magia: os dados dela + metade da AST + outros bônus.
 - **Magias não são reduzidas por DEF.** O alvo perde o dano inteiro. Por isso, o dano base das magias é menor que o das armas: ou a RES barra a magia por completo, ou ela entra inteira.
 
 ##### Crítico
 Se o **d12 natural** de um teste de ataque ou de magia mostrar um valor igual ou maior que a *taxa de crítico* (CRI) da arma ou magia, o golpe é um crítico. A taxa padrão é 12, e nunca pode ficar abaixo de 10.
 - Um **12 natural sempre acerta**, mesmo que o total não alcance a ESQ ou a RES do alvo.
 - Um crítico com valor abaixo de 12 (por exemplo, 10 ou 11 com uma arma de CRI 10) **só vale se o ataque acertar**.
-- **Efeito do crítico:** dobre a quantidade de dados de dano da arma ou da magia (ex: 1d8 vira 2d8). Bônus fixos, como DAN, não são dobrados.
+- **Efeito do crítico:** dobre a quantidade de dados de dano da arma ou da magia (ex: 1d8 + 3 vira 2d8 + 3). Só os dados dobram: a metade do atributo-chave e os outros bônus continuam iguais.
 
 O requisito de "o alvo estar dentro do alcance do ataque" é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
 É especificado para todo ataque que não tem alvo único qual é a sua área de efeito.

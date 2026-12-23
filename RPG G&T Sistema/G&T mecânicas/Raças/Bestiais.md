@@ -33,7 +33,7 @@ Bestiais arcanos são aqueles cuja parte animal é de algum animal com conhecida
 Bestiais não podem ser surpreendidos e só sofrem bônus de flanqueamento de atacantes que estejam **nas costas** (ataques da retaguarda não recebem o bônus). Veja [[Combate]].
 
 ### Ativa (definida pela linhagem)
-- **Fera — Garras:** ação livre. Faz um ataque desarmado extra (1d6 + DAN) contra um inimigo adjacente.
+- **Fera — Garras:** ação livre. Faz um ataque desarmado extra contra um inimigo adjacente, com dado 1d6 (veja *Perfil de ataque* em [[Status]]).
 - **Caçador — Bote:** +2 de MOV neste turno, e o próximo ataque recebe +2 no teste de ataque.
 - **Arcano — Ressonância:** a próxima magia causa +1 dado de dano.
 

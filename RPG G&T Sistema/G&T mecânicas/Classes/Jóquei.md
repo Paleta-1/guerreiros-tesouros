@@ -41,8 +41,8 @@ Requisito: estar usando uma lança.
 
 #### Pisotear
 - **Básico:** montado, você pode atravessar quadrados ocupados por inimigos durante o movimento (sem terminar neles).
-- **Intermediário:** o **primeiro** inimigo atravessado no turno sofre um ataque (teste contra a ESQ dele): se acertar, ele sofre 1d6 + DAN de dano e fica *Caído*.
-- **Perito:** **todos** os inimigos atravessados sofrem o dano (com um único teste), mas apenas o primeiro fica *Caído*.
+- **Intermediário:** o **primeiro** inimigo atravessado no turno sofre um ataque (teste de ataque contra a ESQ dele, com DES ou VIG): se acertar, ele sofre 1d6 + metade desse atributo de dano e fica *Caído*.
+- **Perito:** **todos** os inimigos atravessados sofrem o dano (com um único teste de ataque), mas apenas o primeiro fica *Caído*.
 
 #### Vínculo
 Escolha uma montaria sua para ser sua montaria vinculada. Os bônus abaixo valem enquanto você estiver montado nela.

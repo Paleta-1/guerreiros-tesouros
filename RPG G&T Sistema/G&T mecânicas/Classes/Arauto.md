@@ -49,7 +49,7 @@ Você ou um aliado adjacente recupera PV. Escolha a potência ao usar, até a ma
 
 No lugar de recuperar PV, você pode remover a penalidade de PV do alvo (veja *Como ajudar* em [[Pontos de Vida]]).
 
-São os valores de uma magia de cura da mesma potência, com o DAN mágico (AST ÷ 2) incluído (veja [[Magias]]).
+São os valores de uma magia de cura da mesma potência, com a metade da AST já incluída (veja [[Magias]]).
 
 #### Inspirar
 *Ação de movimento ou padrão · 1 PE*
