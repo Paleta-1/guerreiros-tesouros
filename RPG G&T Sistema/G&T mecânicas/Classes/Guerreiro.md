@@ -73,4 +73,4 @@ A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Ad
 - **Fúria Reativa:** uma vez por cena, quando seus PV caem para 1/4 do máximo ou menos, você recebe 3 PE temporários (que somem no fim do turno) e seu próximo ataque causa +1 dado de dano.
 - **Teimosia:** uma vez por cena, quando você chegaria a 0 PV, fica com 1 PV.
 
-Os estilos de combate (Uma Mão, Duas Mãos, Arma e Escudo) e a Ambidestria, que eram poderes inatos do Guerreiro, agora são [[Poderes Gerais]].
+Os estilos de combate (Uma Mão, Duas Mãos, Arma e Escudo), que eram poderes inatos do Guerreiro, agora são [[Poderes Gerais]].
