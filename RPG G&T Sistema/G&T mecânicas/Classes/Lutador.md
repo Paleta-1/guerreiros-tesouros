@@ -42,7 +42,7 @@ Os poderes liberam outras ações de golpe:
 O que não está na tabela continua custando a ação padrão inteira. Sem esses poderes, você ainda pode usar as ações de luta com a ação padrão, como qualquer personagem, com +1 no teste de ataque.
 
 - **Alvos:** cada ação de golpe tem o próprio teste de ataque e pode ter um alvo diferente.
-- **Atributo-chave:** DES ou VIG, à sua escolha. Ele vale para o teste de ataque e para o DAN dos golpes (veja *Perfil de ataque* em [[Status]]).
+- **Atributo-chave:** DES ou VIG, à sua escolha, mesmo com armas que normalmente só usam VIG. Ele vale para o teste de ataque e para o DAN dos golpes, e também para as suas ações de luta (veja *Perfil de ataque* em [[Status]]).
 - **Bônus de dano:** só o atributo-chave entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
 - **Limite:** no máximo 6 ações de golpe por turno, somando todos os poderes.
 - **Reações:** um ataque de oportunidade, ou qualquer outra reação que seja um ataque corpo a corpo, é um golpe só, com o corpo ou com uma arma de uma mão.

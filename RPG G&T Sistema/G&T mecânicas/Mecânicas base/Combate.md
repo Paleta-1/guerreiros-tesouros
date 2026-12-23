@@ -91,8 +91,8 @@ Se for um buraco, ou algum problema no piso que impeça o personagem de passar, 
 Um personagem com 2 de alcance nesse mesmo mapa. Ele pode atacar por através dos blocos inválidos.
 
 O problema mesmo é quando esses tais blocos são uma parede, ou outro obstáculo que obstrui completamente a passagem e/ou visão. Nesse caso, temos uma situação de *linha de visão*.
-Para resolver esses casos, a resolução requer uma régua, ou um objeto reto. Trace uma linha entre o centro do quadrado do personagem que irá atacar, e seu alvo. Se a linha acertar um obstáculo, então não é possível fazer o ataque, se não acertar, será possível.
-Alguns casos são bem simples, mesmo sem uma régua, apenas no olho, podem ser resolvidos:
+Para resolver esses casos, trace uma linha entre o centro do quadrado do personagem que irá atacar e o centro do quadrado do alvo. Dá para fazer isso no olho, ou com uma régua, se preferir. Se a linha acertar um obstáculo, não é possível fazer o ataque; se não acertar, é possível.
+A maioria dos casos é bem simples:
 
 ![[Pasted image 20260915001851.png|364]]
 
@@ -104,7 +104,7 @@ A linha acerta um obstáculo, não é possível fazer o ataque.
 
 Nesses casos em que o personagem estiver completamente obstruído, os outros não conseguiram saber se há ou não um personagem ali, e vice versa, para descobrir, o personagem pode fazer a ação *investigar*, para tentar descobrir se do outro lado há alguém.
 
-No entanto, existem casos em que a linha pega apenas de raspão num obstáculo. Geralmente, esses são os casos que realmente vão necessitar que você pegue uma régua, um bom exemplo seria este:
+No entanto, existem casos em que a linha pega apenas de raspão num obstáculo, como neste exemplo:
 
 ![[Pasted image 20260914231651.png|406]]
 
@@ -112,9 +112,8 @@ Em algumas situações ainda mais absurdas, como em diagonais perfeitas, a linha
 
 ![[Pasted image 20260915010059.png|327]]
 
-Nesses casos, o mestre deve ser piedoso e permitir que os jogadores (e os inimigos) possam fazer o ataque, com o atacante recebendo uma penalidade de -2 no teste de ataque.
-Mas se o acordo pacífico não funcionar... vamos para os dados!
-Os jogadores podem escolher, nessas ocasiões (especialmente nas de desacordo se a linha realmente só passou de raspão, ou se foi obstruída), rolarem um teste de DES com CD 10 (veja [[Testes]]). Se passarem, podem fazer o ataque normalmente, se falharem, nem tem essa possibilidade. Esse teste só pode ser feito 1 vez por turno. 
+**Nesses casos, o ataque é permitido normalmente**, sem penalidade e sem rolar nada, tanto para os jogadores quanto para os inimigos. Raramente um obstáculo é um bloco sólido que ocupa o quadrado inteiro (1,5 m × 1,5 m), então considere que o personagem se inclinou um pouco para conseguir ver o alvo.
+A linha de visão só é bloqueada quando o obstáculo claramente tapa o alvo. Na dúvida, o mestre decide, de preferência a favor de quem está atacando.
 
 Magias de *efeito em área* podem ser conjuradas mesmo através de paredes. Já magias com um único quadrado de *área de efeito*, o conjurador precisa ter a linha de visão clara, e sofrem das condições citadas acima.
 
@@ -253,7 +252,7 @@ Todas as outras regras para área de efeitos são as mesmas para essas ocasiões
 Ao usar um ataque, especial ou magia com efeito em área, faça **um único teste** e compare o resultado com a ESQ (ou RES, para magias) de cada inimigo e aliado afetado. Role o dano uma vez e aplique-o a todos os alvos acertados (descontando a DEF de cada um, no caso de dano físico).
 
 #### Ações de luta
-Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de DES ou VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
+Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
 - **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
 	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, CD 10.
 	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado*, *Adormecido* ou *Desmaiado*.

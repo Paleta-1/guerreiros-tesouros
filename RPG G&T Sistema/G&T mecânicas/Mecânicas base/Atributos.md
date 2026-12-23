@@ -42,7 +42,7 @@ Use esta tabela para não fazer contas na mesa. As divisões são sempre arredon
 ## O que cada atributo afeta
 | Atributo | Testes | Subatributos |
 | -------- | ------ | ------------ |
-| DES | ataques à distância e com as armas corpo a corpo que aceitam DES | ESQ, MOV, DAN desses ataques |
+| DES | ataques à distância e com armas Leves | ESQ, MOV, DAN desses ataques |
 | VIG | ataques com qualquer arma corpo a corpo | PV, DAN desses ataques |
 | AST | testes de conhecimento e sociais | PRE, DAN de magias |
 | VON | magias, percepção | RES, PE |

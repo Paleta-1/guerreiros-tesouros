@@ -1,12 +1,12 @@
 Tags: #armas #combate 
 
 # Armas
-As armas de G&T são divididas em **categorias** (arquétipos). Cada categoria tem um perfil padrão: o atributo-chave, o dado, a precisão, a taxa de crítico, as mãos e as propriedades. Cada arma específica pertence a uma categoria e usa o perfil dela, com no máximo uma variação (veja *Variações*).
+As armas de G&T são divididas em **categorias** (arquétipos). Cada categoria tem um perfil padrão (Arcos e Pólvora têm dois): o atributo-chave, o dado, a precisão, a taxa de crítico, as mãos e as propriedades. Cada arma específica pertence a uma categoria e usa o perfil dela, com no máximo uma variação (veja *Variações*).
 
 As classes são proficientes em categorias, não em armas específicas.
 
 ## Como uma arma funciona
-- **Atributo-chave:** o atributo da arma (coluna *Atributo* da tabela). Ele vale para o teste de ataque **e** para o DAN. Se a arma aceita DES ou VIG, escolha um dos dois para as duas coisas.
+- **Atributo-chave:** o atributo da arma (coluna *Atributo* da tabela). Ele vale para o teste de ataque **e** para o DAN. Armas de disparo usam DES. Armas corpo a corpo usam VIG, mas as **Leves** também aceitam DES: escolha um dos dois para as duas coisas.
 - **Teste de ataque:** 1d12 + dado do atributo-chave + PRE (veja [[Status]]). O PRE soma AST ÷ 3 e o bônus da arma.
 - **DAN:** dado da arma + metade do atributo-chave + outros bônus. O dano é o DAN rolado menos a DEF do alvo.
 - **Taxa de crítico (CRI):** valor mínimo no d12 natural para o ataque ser um crítico (nunca abaixo de 10). No crítico, a quantidade de dados de dano é dobrada. Veja [[Combate]].
@@ -16,16 +16,18 @@ As classes são proficientes em categorias, não em armas específicas.
 ## Categorias
 | Categoria | Exemplos | Atributo | Dado | PRE | CRI | Mãos | Propriedades |
 | --------- | -------- | -------- | ---- | --- | --- | ---- | ------------ |
-| **Simples** | Faca, porrete, tocha, ferramentas, desarmado | DES ou VIG | 1d4 | 0 | 12 | 1 | Qualquer personagem é proficiente |
-| **Leves** | Adaga, espada curta, florete, sabre leve | DES ou VIG | 1d6 | +1 | 11 | 1 | — |
-| **Balanceadas** | Espada, cimitarra, maça, machado de guerra, katana | DES ou VIG | 1d8 (1d10 com duas mãos) | 0 | 12 | 1 ou 2 | — |
+| **Simples** | Faca, porrete, tocha, ferramentas, desarmado | VIG | 1d4 | 0 | 12 | 1 | Qualquer personagem é proficiente |
+| **Leves** | Adaga, espada curta, florete, sabre leve, katana | DES ou VIG | 1d6 | +1 | 11 | 1 | — |
+| **Balanceadas** | Espada, cimitarra, maça, machado de guerra | VIG | 1d8 (1d10 com duas mãos) | 0 | 12 | 1 ou 2 | — |
 | **Pesadas** | Montante, machado grande, martelo de guerra | VIG | 1d12 | −1 | 12 | 2 | — |
-| **Longas** | Lança, alabarda, glaive | DES ou VIG | 1d6 | 0 | 12 | 2 | Alcance 2 |
+| **Longas** | Lança, alabarda, glaive | VIG | 1d6 | 0 | 12 | 2 | Alcance 2 |
 | **Arcos** | Arco curto, arco longo, funda | DES | 1d6 | 0 | 12 | 2 | Alcance 6 |
-| **Bestas** | Besta leve, besta pesada | DES | 1d10 | 0 | 12 | 2 | Alcance 8 · Recarga |
+| **Arcos** (bestas) | Besta leve, besta pesada | DES | 1d10 | 0 | 12 | 2 | Alcance 8 · Recarga |
 | **Pólvora** | Mosquete, bacamarte, pistola | DES | 2d6 | 0 | 12 | 2 | Alcance 2 a 10 · Linha reta · Recarga |
-| **Morteiros** | Morteiro, trabuco, lança-granadas | DES | 1d4 | 0 | 12 | 2 | Alcance 4 a 10 · Área (diamante 1) · Indireto · Recarga |
+| **Pólvora** (morteiros) | Morteiro, trabuco, lança-granadas | DES | 1d4 | 0 | 12 | 2 | Alcance 4 a 10 · Área (diamante 1) · Indireto · Recarga |
 | **Focos** | Cajado, varinha, orbe, tomo | VIG (corpo a corpo) | 1d4 (1d6 com duas mãos) | 0 | 12 | 1 ou 2 | Foco |
+
+**Arcos** e **Pólvora** têm dois perfis, mas cada uma é uma categoria só: quem é proficiente nela sabe usar os dois.
 
 **As armas de disparo formam uma escala:** quanto menos flexível, mais dano. O **arco** atira em qualquer direção, inclusive em alvos adjacentes, e não precisa recarregar. A **besta** também, mas precisa recarregar. A **arma de fogo** precisa recarregar, só atira em linha reta e não atira em alvos adjacentes (sem treino específico, o disparo explode perto demais), mas causa o maior dano. O **morteiro** troca o alvo único por uma área: atira por cima de obstáculos e da linha de frente, mas não acerta nada perto do atirador e pode atingir aliados.
 
@@ -52,7 +54,7 @@ Os degraus de dado são: d4 → d6 → d8 → d10 → d12.
 ## Desarmado
 Todo personagem pode atacar desarmado, como uma arma **Simples** (1d4) com a propriedade *Não letal*, ou usar as *Ações de luta* (veja [[Combate]]).
 
-O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpes, desarmado ou com armas *Não letais*. Soqueiras e manoplas não são armas, e sim acessórios de mão (veja [[Itens]]).
+O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpes, desarmado ou com armas *Não letais*, e escolhe entre DES e VIG em todos eles. Soqueiras e manoplas não são armas, e sim acessórios de mão (veja [[Itens]]).
 
 ## Focos
 Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na mão, focos especiais podem ter uma **magia gravada**: qualquer conjurador proficiente em Focos pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurar a magia gravada em um patamar que o personagem já tenha liberado (veja [[Magias]]).
@@ -63,7 +65,7 @@ Um foco pode ser usado com uma ou duas mãos. Com duas mãos, ele pode trocar o 
 > As regras de magias gravadas serão definidas junto com a progressão das armas.
 
 ## Munição
-A munição de arcos, bestas, armas de fogo e morteiros não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
+A munição das armas de disparo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
 
 ## Progressão
 > [!warning] Pendente
@@ -73,20 +75,20 @@ A munição de arcos, bestas, armas de fogo e morteiros não é contada em comba
 > [!info] Provisório
 > As proficiências serão confirmadas na revisão de cada classe.
 
-Todo personagem é proficiente em armas Simples. A proficiência em Arcos vale também para Bestas, e a de Pólvora vale também para Morteiros.
+Todo personagem é proficiente em armas Simples.
 
 | Classe | Categorias |
 | ------ | ---------- |
 | [[Guerreiro]] | Simples, Leves, Balanceadas, Pesadas, Longas |
 | [[Defensor]] | Simples, Leves, Balanceadas |
 | [[Ladino]] | Simples, Leves |
-| [[Guarda]] | Simples, Arcos (inclui Bestas), Pólvora (inclui Morteiros) |
+| [[Guarda]] | Simples, Arcos, Pólvora |
 | [[Jóquei]] | Simples, Balanceadas, Longas |
 | [[Lutador]] | Simples |
 | [[Guerreiro Arcano]] | Simples, Leves, Balanceadas (e armas com a propriedade Foco) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |
-| [[Arauto]] | Simples, Leves, Focos, Arcos (inclui Bestas) |
-| [[Artífice]] | Simples, Focos, Bestas, Pólvora (inclui Morteiros) |
+| [[Arauto]] | Simples, Leves, Focos, Arcos |
+| [[Artífice]] | Simples, Focos, Arcos, Pólvora |
 
 ## Exemplos de armas
 Exemplos de como as variações criam armas diferentes dentro das categorias:
@@ -97,18 +99,18 @@ Exemplos de como as variações criam armas diferentes dentro das categorias:
 | Espada curta | Leves | 1d6 · PRE +1 · CRI 11 · 1 mão |
 | Florete | Leves | 1d4 · PRE +1 · CRI 10 · 1 mão |
 | Chicote | Leves | 1d4 · PRE +1 · CRI 11 · 1 mão · Alcance 2 |
+| Katana | Leves | 1d8 · PRE +1 · CRI 11 · 2 mãos |
 | Espada longa | Balanceadas | 1d8 (1d10 com duas mãos) |
 | Cimitarra | Balanceadas | 1d6 (1d8 com duas mãos) · CRI 11 |
 | Maça | Balanceadas | 1d6 (1d8 com duas mãos) · Perfura-armadura |
 | Machado de guerra | Balanceadas | 1d10 (1d12 com duas mãos) · PRE −1 |
-| Katana | Balanceadas | 1d8 · CRI 11 · 2 mãos |
 | Montante | Pesadas | 1d12 · PRE −1 · 2 mãos |
 | Martelo de guerra | Pesadas | 1d10 · PRE −1 · 2 mãos · Perfura-armadura |
 | Lança | Longas | 1d6 · 2 mãos · Alcance 2 |
 | Alabarda | Longas | 1d8 · PRE −1 · 2 mãos · Alcance 2 |
 | Bastão | Simples | 1d6 · 2 mãos · Não letal |
 | Arco | Arcos | 1d6 · Alcance 6 |
-| Besta leve | Bestas | 1d10 · Alcance 8 · Recarga |
+| Besta leve | Arcos | 1d10 · Alcance 8 · Recarga |
 | Mosquete | Pólvora | 2d6 · Alcance 2 a 10 · Linha reta · Recarga |
 | Pistola | Pólvora | 2d4 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga |
 | Cajado | Focos | 1d4 · CRI 11 · 2 mãos |
