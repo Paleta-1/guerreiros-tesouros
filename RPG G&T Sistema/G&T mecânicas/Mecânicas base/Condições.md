@@ -28,15 +28,12 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 ### Penalidade de PV
 Venenos, sangramentos, queimaduras e pragas são todos a mesma coisa: uma **penalidade de PV** (−X/rodada). O que muda é a duração. Um veneno costuma durar algumas rodadas. Um sangramento costuma durar a **cena** inteira, a menos que alguém cuide dele (veja *Como ajudar* em [[Pontos de Vida]]).
 
-### Lento
-**Lento** é o nome da penalidade de MOV (÷ 2). É a única entrada da tabela com nome próprio, porque aparece em muitos efeitos.
-
 ### Na ficha
 | Valor | Bônus | Duração | Penalidade | Duração |
 | ----- | ----- | ------- | ---------- | ------- |
 | DEF | +2 | 1 rodada | −1 | 3 rodadas |
 | PRE | +1 | 1 rodada | −2 (Aura de Terror) | 2 rodadas |
-| MOV | | | ÷ 2 (Lento) | 2 rodadas |
+| MOV | | | ÷ 2 | 2 rodadas |
 | PV | | | −1d6/rodada | cena |
 
 A duração pode ser em rodadas ou um evento. ***Cena*** quer dizer até o fim da cena, e serve para qualquer bônus ou penalidade. Outros eventos: *concentração*, *até o próximo ataque*, *enquanto estiver montado* ou *Fúria*.

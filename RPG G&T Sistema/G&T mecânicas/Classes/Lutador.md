@@ -6,20 +6,30 @@ Tags: #classe
 Um bruto que só pensa em bater, ou um monge que compreende a batalha antes de atacar? O combate desarmado (ou quase) é mais versátil do que parece.
 Enquanto o [[Guerreiro]] resolve a luta com um golpe só, o lutador acerta vários golpes menores, agarra, derruba e, se precisar, arremessa gente pelo campo de batalha.
 
-**Papel:** golpes múltiplos e controle de perto. O Lutador quase nunca erra tudo e rende mais contra alvos leves ou difíceis de acertar. Contra armaduras pesadas, cada golpe perde dano para a DEF, e controlar o inimigo passa a valer mais que bater. Ele segura a linha de frente com PV ou ESQ, e não com DEF.
+**Papel:** golpes múltiplos e controle de perto. O Lutador quase nunca erra tudo e rende mais contra alvos leves ou difíceis de acertar. Contra armaduras pesadas, cada golpe perde dano para a DEF: nessas horas, vale mais controlar o inimigo ou usar uma arma de duas mãos. Ele segura a linha de frente com PV ou ESQ, e não com DEF.
 
-**Proficiências:** armas Simples e Punhos (veja [[Armas]]) e armaduras leves. Não usa escudos.
+**Proficiências:** armas Simples (veja [[Armas]]) e armaduras leves. Não usa escudos.
 
 > [!warning] Pendente
-> O que os itens da categoria Punhos (soqueiras, manoplas) dão a mais será definido junto com a progressão das armas.
+> Os acessórios de mão (soqueiras, manoplas, faixas) serão criados junto com o sistema de itens. São eles que melhoram os golpes com o corpo ao longo da campanha.
 
 ## Habilidades
 O Lutador tem estas habilidades desde o nível 1.
 
 #### Golpes
-Lutando desarmado, com Punhos ou com armas *Não letais* (veja [[Armas]]), você pode trocar a sua ação padrão por **2 ações de golpe**.
+Lutando desarmado ou com armas *Não letais* (veja [[Armas]]), você pode trocar a sua ação padrão por **2 ações de golpe**.
 
-No começo, a única ação de golpe é **Atacar**: um ataque corpo a corpo que causa 1d4 + DAN, com +1 no teste de ataque e taxa de crítico 12. Os poderes liberam outras:
+No começo, a única ação de golpe é **Atacar**: um ataque corpo a corpo, com o corpo ou com a arma que você empunha. Você escolhe a cada golpe:
+
+| Golpe com | Custa | Teste de ataque | Dano |
+| --------- | ----- | --------------- | ---- |
+| **O corpo** (socos, chutes, cabeçadas) | 1 ação de golpe | +1 | 1d4 + DAN |
+| **Arma de uma mão** | 1 ação de golpe | sem o +1 | dado da arma + DAN |
+| **Arma de duas mãos** | 2 ações de golpe | sem o +1 | dado da arma + DAN duas vezes |
+
+Os golpes com o corpo têm taxa de crítico 12. Os golpes com armas usam o PRE, a taxa de crítico e as propriedades da arma.
+
+Os poderes liberam outras ações de golpe:
 
 | Ação de golpe | Poder que libera |
 | ------------- | ---------------- |
@@ -33,11 +43,17 @@ O que não está na tabela continua custando a ação padrão inteira. Sem esses
 
 - **Alvos:** cada ação de golpe tem o próprio teste de ataque e pode ter um alvo diferente.
 - **DES ou VIG:** escolha um dos dois para o teste de ataque. O mesmo atributo entra no DAN dos golpes (DES ÷ 2 ou VIG ÷ 2).
-- **Armas:** todo golpe usa esse perfil, com ou sem arma. De uma arma *Não letal*, valem só as propriedades, como o alcance.
 - **Bônus de dano:** só o DAN do atributo entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
 - **Limite:** no máximo 6 ações de golpe por turno, somando todos os poderes.
-- **Reações:** um ataque de oportunidade, ou qualquer outra reação que seja um ataque corpo a corpo, é um golpe só.
-- **Mãos:** segurar alguém não atrapalha os seus golpes (chutes, joelhadas e cabeçadas também contam), e Punhos contam como mãos livres para agarrar.
+- **Reações:** um ataque de oportunidade, ou qualquer outra reação que seja um ataque corpo a corpo, é um golpe só, com o corpo ou com uma arma de uma mão.
+- **Segurando alguém:** isso não atrapalha os seus golpes com o corpo.
+- **"O dano de um golpe":** quando um poder usa essa expressão, é o dano de um golpe com o corpo.
+
+#### Acessórios nas mãos
+Cada espaço de mão em que você não empunha nada pode levar 1 acessório (veja [[Itens]]). As mãos continuam livres para golpear e agarrar.
+- Uma arma ocupa o espaço da mão que a empunha, e uma arma de duas mãos ocupa os dois.
+- As regras de acúmulo são as normais: bônus de acessórios no mesmo subatributo não se somam.
+- **Acessórios de mão**, como soqueiras, manoplas e faixas, melhoram os golpes com o corpo. Eles só funcionam nesses espaços.
 
 #### Dano não letal
 Os seus golpes deixam o inimigo derrotado com 1 PV e *Desmaiado*, em vez de *Morrendo* (veja *0 PV* em [[Pontos de Vida]]). Se quiser, você pode causar dano letal com eles.

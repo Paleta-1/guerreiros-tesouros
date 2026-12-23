@@ -25,7 +25,7 @@ Se o Jóquei desmontar por vontade própria (para entrar em um prédio, por exem
 ### Carga
 - Toda montaria carrega **1 cavaleiro** com o equipamento dele.
 - Algumas montarias (indicado na lista) e o poder inato *Montaria de Carga* permitem carregar **2 cavaleiros**.
-- **Sobrecarga:** com um cavaleiro a mais do que pode carregar, a montaria fica *Lenta* (veja [[Condições]]).
+- **Sobrecarga:** com um cavaleiro a mais do que pode carregar, a montaria fica com MOV ÷ 2 (veja [[Condições]]).
 
 ### Terreno
 Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indicado na lista). As outras regras de [[Combate|terreno]] valem normalmente. Montarias que voam seguem as regras de *Voando*.
