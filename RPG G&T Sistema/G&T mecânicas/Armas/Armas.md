@@ -8,8 +8,8 @@ As classes são proficientes em categorias, não em armas específicas.
 ## Como uma arma funciona
 - **Atributo-chave:** o atributo da arma (coluna *Atributo* da tabela). Ele vale para o teste de ataque **e** para o DAN. Armas de disparo usam DES. Armas corpo a corpo usam VIG, mas as **Leves** também aceitam DES: escolha um dos dois para as duas coisas.
 - **Teste de ataque:** 1d12 + dado do atributo-chave + PRE (veja [[Status]]). O PRE soma AST ÷ 3 e o bônus da arma.
-- **DAN:** dado da arma + metade do atributo-chave + outros bônus. O dano é o DAN rolado menos a DEF do alvo.
-- **Taxa de crítico (CRI):** valor mínimo no d12 natural para o ataque ser um crítico (nunca abaixo de 10). No crítico, a quantidade de dados de dano é dobrada. Veja [[Combate]].
+- **DAN:** dado da arma + metade do atributo-chave + bônus do material (veja *Materiais*) + outros bônus. O dano é o DAN rolado menos a DEF do alvo.
+- **Taxa de crítico (CRI):** valor mínimo no d12 natural para o ataque ser um crítico (nunca abaixo de 10). No crítico, a quantidade de dados da arma é dobrada, mas o bônus do material não. Veja [[Combate]].
 - **Alcance:** em quadrados. Armas corpo a corpo têm alcance 1, a menos que a propriedade diga outra coisa.
 - **Sem proficiência:** qualquer personagem pode usar uma arma de categoria em que não é proficiente, com −2 no teste de ataque. Em armas com Recarga, ele também só pode recarregar com a ação padrão.
 
@@ -62,14 +62,37 @@ Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na
 Um foco pode ser usado com uma ou duas mãos. Com duas mãos, ele pode trocar o degrau extra de dado por uma variação, como o cajado de CRI 11 dos exemplos (veja *Variações*). A taxa de crítico do foco vale para a *rolagem de apoio* do [[Arauto]]. Nas magias, só o PRE do foco conta, no teste de magia.
 
 > [!warning] Pendente
-> As regras de magias gravadas serão definidas junto com a progressão das armas.
+> As regras de magias gravadas serão definidas na revisão do sistema de itens.
 
 ## Munição
 A munição das armas de disparo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
 
-## Progressão
+## Materiais
+Toda arma é feita de um **material**, que soma um bônus ao DAN. O bônus é igual para todas as armas, e o dado da arma não muda.
+
+| Material | Bônus de DAN | Forjada | Níveis |
+| -------- | ------------ | ------- | ------ |
+| **Ferro** | — | +1 | 1 a 5 |
+| **Aço** | +1d4 | +1d4 + 1 | 6 a 13 |
+| **Prata** | +1d8 | +1d8 + 1 | 14 a 20 |
+
+Exemplo: uma espada longa de aço forjada, com VIG 8, tem DAN 1d8 + 1d4 + 5 (4 da metade do VIG e 1 da forja).
+
+- **Níveis:** indicam quando cada material costuma aparecer. Não são um requisito para usar a arma: o mestre decide, como com qualquer tesouro.
+- **Só no DAN:** o material nunca entra no teste de ataque.
+- **Crítico:** só dobram os dados da arma, incluindo os que os poderes somam. O bônus do material entra uma vez só. Um crítico com a arma do exemplo causa 2d8 + 1d4 + 5.
+- **"+1 dado de dano":** quando um poder ou uma habilidade usa essa expressão, é mais um dado da arma, nunca do material.
+- **Vários ataques no mesmo turno:** cada ataque soma o bônus do material. A exceção são os golpes do [[Lutador]]: o bônus entra em um golpe por turno.
+- **Armas de disparo** usam o material da arma, não o da munição. Arcos, bastões e cajados usam os mesmos nomes: o metal está nos reforços.
+- **Desarmado** não tem material.
+
+### Forjar e reforjar
+Um ferreiro, ou um personagem com a capacidade *Forja de armas finas* (veja [[Capacidades]]), pode melhorar uma arma de duas formas:
+- **Forjar:** a arma recebe o +1 de DAN da coluna *Forjada*. Cada arma só pode ser forjada uma vez em cada material.
+- **Reforjar:** a arma é refeita em um material melhor. O metal pode ser comprado ou vir de qualquer arma desse material, que é derretida no processo. A arma mantém a categoria, o dado e a variação, mas perde o +1 da forja anterior e pode ser forjada de novo.
+
 > [!warning] Pendente
-> A progressão das armas (qualidade, melhorias, armas especiais como a besta de repetição) ainda será definida.
+> Preço, tempo e CD da forja serão definidos na revisão do sistema de itens, assim como o efeito do material nas magias conjuradas com focos e as armas especiais (como a besta de repetição). Os números dos materiais ainda serão testados em mesa.
 
 ## Proficiências por classe
 > [!info] Provisório
@@ -83,7 +106,7 @@ Todo personagem é proficiente em armas Simples.
 | [[Defensor]] | Simples, Leves, Balanceadas |
 | [[Ladino]] | Simples, Leves |
 | [[Guarda]] | Simples, Arcos, Pólvora |
-| [[Jóquei]] | Simples, Balanceadas, Longas |
+| [[Jóquei]] | Simples, Leves, Balanceadas, Longas |
 | [[Lutador]] | Simples |
 | [[Guerreiro Arcano]] | Simples, Leves, Balanceadas (e armas com a propriedade Foco) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |

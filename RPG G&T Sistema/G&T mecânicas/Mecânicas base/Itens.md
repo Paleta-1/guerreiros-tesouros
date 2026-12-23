@@ -10,7 +10,7 @@ Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 
 **Acessórios nas mãos:** o [[Lutador]] também pode usar acessórios nos espaços de mão em que não empunha nada. Soqueiras, manoplas e faixas são *acessórios de mão*: só funcionam nesses espaços e melhoram os golpes dele. A lista deles será criada junto com o sistema de itens.
 
 ## [[Armas]]:
-Categorias, perfis, propriedades, qualidade e proficiências estão em [[Armas]].
+Categorias, perfis, propriedades, materiais e proficiências estão em [[Armas]].
 
 ## [[Armaduras]]:
 Toda armadura possui:

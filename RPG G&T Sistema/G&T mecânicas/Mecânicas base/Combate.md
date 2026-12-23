@@ -204,7 +204,7 @@ Magias seguem a mesma lógica, mas com algumas diferenças:
 Se o **d12 natural** de um teste de ataque ou de magia mostrar um valor igual ou maior que a *taxa de crítico* (CRI) da arma ou magia, o golpe é um crítico. A taxa padrão é 12, e nunca pode ficar abaixo de 10.
 - Um **12 natural sempre acerta**, mesmo que o total não alcance a ESQ ou a RES do alvo.
 - Um crítico com valor abaixo de 12 (por exemplo, 10 ou 11 com uma arma de CRI 10) **só vale se o ataque acertar**.
-- **Efeito do crítico:** dobre a quantidade de dados de dano da arma ou da magia (ex: 1d8 + 3 vira 2d8 + 3). Só os dados dobram: a metade do atributo-chave e os outros bônus continuam iguais.
+- **Efeito do crítico:** dobre a quantidade de dados de dano da arma ou da magia (ex: 1d8 + 3 vira 2d8 + 3). Só esses dados dobram: a metade do atributo-chave, o bônus do material da arma (veja *Materiais* em [[Armas]]) e os outros bônus continuam iguais.
 
 O requisito de "o alvo estar dentro do alcance do ataque" é válido para ataques corpo a corpo, ou para especiais e magias que possuem um único quadrado de área de efeito. Porém, quando esse não for o caso, é um pouco diferente.
 É especificado para todo ataque que não tem alvo único qual é a sua área de efeito.
