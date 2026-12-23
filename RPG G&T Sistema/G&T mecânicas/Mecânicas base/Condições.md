@@ -15,7 +15,7 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 | **PRE** | +X nos testes de ataque e de magia | −X nos testes de ataque e de magia |
 | **DAN** | +X de dano (pode ser um dado, como +1d4) | −X de dano |
 | **MOV** | +X de MOV | MOV ÷ 2 (arredondado para baixo) |
-| **PV por turno** | recupera X PV no início de cada turno | sofre X de dano no início de cada turno |
+| **PV** | +X/rodada: recupera X PV no início de cada turno | −X/rodada: sofre X de dano no início de cada turno |
 
 ### Regras
 1. **Um bônus e uma penalidade por valor.** Cada valor tem no máximo um bônus e uma penalidade ao mesmo tempo, cada um com a sua duração.
@@ -25,11 +25,11 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 5. **Dados.** Para comparar um dado com um número na regra 2, use a média do dado: 1d4 vale 2,5, 1d6 vale 3,5, 1d8 vale 4,5, e assim por diante.
 6. **MOV.** Toda penalidade de MOV é ÷ 2. Se houver bônus e penalidade ao mesmo tempo, some o bônus antes de dividir.
 
-### Apelidos
-Três entradas da tabela têm nome, porque aparecem em muitos efeitos:
-- **Lento:** penalidade de MOV (÷ 2).
-- **Regenerando X:** bônus de X PV por turno.
-- **Envenenado X:** penalidade de X PV por turno. Representa qualquer dano contínuo: venenos, queimaduras, sangramentos e pragas.
+### Penalidade de PV
+Venenos, sangramentos, queimaduras e pragas são todos a mesma coisa: uma **penalidade de PV** (−X/rodada). O que muda é a duração. Um veneno costuma durar algumas rodadas. Um sangramento costuma durar a **cena** inteira, a menos que alguém cuide dele (veja *Como ajudar* em [[Pontos de Vida]]).
+
+### Lento
+**Lento** é o nome da penalidade de MOV (÷ 2). É a única entrada da tabela com nome próprio, porque aparece em muitos efeitos.
 
 ### Na ficha
 | Valor | Bônus | Duração | Penalidade | Duração |
@@ -37,9 +37,9 @@ Três entradas da tabela têm nome, porque aparecem em muitos efeitos:
 | DEF | +2 | 1 rodada | −1 | 3 rodadas |
 | PRE | +1 | 1 rodada | −2 (Aura de Terror) | 2 rodadas |
 | MOV | | | ÷ 2 (Lento) | 2 rodadas |
-| PV por turno | | | −1d6 (Envenenado) | 1 rodada |
+| PV | | | −1d6/rodada | cena |
 
-A duração pode ser em rodadas ou um evento, como *cena*, *concentração*, *até o próximo ataque*, *enquanto estiver montado* ou *Fúria*.
+A duração pode ser em rodadas ou um evento. ***Cena*** quer dizer até o fim da cena, e serve para qualquer bônus ou penalidade. Outros eventos: *concentração*, *até o próximo ataque*, *enquanto estiver montado* ou *Fúria*.
 
 ## Condições com nome
 São efeitos com regras que não são números. Na ficha, ficam numa tabela própria, só com o nome e a duração:
@@ -51,7 +51,11 @@ São efeitos com regras que não são números. Na ficha, ficam numa tabela pró
 
 Reaplicar uma condição com nome que já está ativa não soma nada: fica a maior duração.
 
-Condições com nome não têm números. Se um efeito também dá um bônus ou uma penalidade (por exemplo, a magia *Cegueira* deixa o alvo *Cego* e com −2 de PRE), o número está escrito no próprio efeito e vai para a tabela de bônus e penalidades. Os dois contam como efeitos separados: remover um não remove o outro.
+O *Morrendo* tem um espaço próprio na ficha, com duas partes:
+- **uma bolinha**, marcada enquanto ele estiver ativo e desmarcada quando o personagem é salvo;
+- **uma barra de 3 partes**, a contagem até a morte, que só zera no fim da cena.
+
+Fora o *Morrendo*, condições com nome não têm números. Se um efeito também dá um bônus ou uma penalidade (por exemplo, a magia *Cegueira* deixa o alvo *Cego* e com −2 de PRE), o número está escrito no próprio efeito e vai para a tabela de bônus e penalidades. Os dois contam como efeitos separados: remover um não remove o outro.
 
 ### Positivas
 - **Invisível:** não pode ser alvo de ataques nem de magias de alvo único, exceto de criaturas adjacentes, e é ignorado na regra do aliado mais próximo (veja [[Combate]]).
@@ -68,8 +72,10 @@ Condições com nome não têm números. Se um efeito também dá um bônus ou u
 - **Confuso:** no turno dele, o mestre escolhe o alvo dos ataques dele, que pode ser um aliado.
 - **Enfeitiçado:** vê quem o enfeitiçou como um amigo e não o ataca. Termina se for atacado por ele ou pelos aliados dele.
 - **Dominado:** quem o dominou decide as ações dele. Termina se sofrer dano.
-- **Caído:** precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2.
+- **Caído:** precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2 no teste de ataque.
 - **Espremido:** dividindo um quadrado com outro personagem (veja [[Combate]]).
+- **Desmaiado:** não age nem reage, perde a concentração e é ignorado na regra do aliado mais próximo. Dura até o fim da cena (veja *0 PV* em [[Pontos de Vida]]).
+- **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre (veja *0 PV* em [[Pontos de Vida]]).
 
 ## Duração e remoção
 - **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.

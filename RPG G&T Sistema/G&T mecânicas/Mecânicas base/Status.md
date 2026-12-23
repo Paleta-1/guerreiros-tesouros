@@ -31,7 +31,7 @@ Estes valores dependem da arma ou magia usada, então cada arma tem o seu.
 | Subatributo | Fórmula |
 | ----------- | ------- |
 | **PRE** (precisão) | AST ÷ 3 + bônus da arma |
-| **DAN** (dano) | dados da arma + VIG ÷ 2 (ataques físicos) ou AST ÷ 2 (magias) + outros bônus |
+| **DAN** (dano) | VIG ÷ 2 (ataques físicos) ou AST ÷ 2 (magias). É um número fixo, somado aos dados da arma ou da magia e a outros bônus |
 | **CRI** (taxa de crítico) | definida apenas pela arma e por itens (12, 11 ou no máximo 10) |
 
 - **Teste de ataque físico:** 1d12 + dado do atributo da arma + PRE, contra a ESQ do alvo.

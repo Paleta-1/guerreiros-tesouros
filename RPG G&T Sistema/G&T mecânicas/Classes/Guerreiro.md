@@ -18,14 +18,14 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 O Berserker causa mais dano contra alvos comuns; o Esgrimista rende mais contra alvos difíceis de acertar e com armas de dados grandes.
 
 ## Poderes comuns
-#### Ataque Especial
+#### Ataque Poderoso
 Antes de um ataque corpo a corpo, você pode melhorá-lo gastando PE. Há dois tipos de melhoria:
 - **Opções** (1 PE cada): +1 no teste de ataque, +1 dado de dano ou ignorar 2 de DEF do alvo. Cada opção só pode ser escolhida uma vez por ataque, e a etapa do poder limita quantas opções o mesmo ataque pode ter.
 - **Técnicas:** são liberadas nas etapas mais altas, não contam no limite de opções e podem ser combinadas com elas.
 
 - **Básico:** até 1 opção por ataque.
 - **Intermediário:** até 2 opções por ataque. Libera a técnica *Amplitude* (3 PE): o ataque atinge todas as criaturas no seu alcance (inclusive aliados), com um único teste de ataque.
-- **Perito:** até 3 opções por ataque. Libera a técnica *Golpe de Mestre* (5 PE): se o ataque acertar, o alvo fica *Atordoado* e *Envenenado 1d6* (sangramento) por 3 rodadas (veja [[Condições]]).
+- **Perito:** até 3 opções por ataque. Libera a técnica *Golpe de Mestre* (5 PE): se o ataque acertar, o alvo fica *Atordoado* (perde a ação padrão do próximo turno dele) e sangrando: −1d6 de PV por rodada, com duração *cena* (veja [[Condições]]).
 
 Exemplo: no perito, um ataque com +1 no teste de ataque, +1 dado de dano e Amplitude custa 1 + 1 + 3 = 5 PE.
 
@@ -51,7 +51,7 @@ O Guerreiro segura a linha: inimigos que tentam passar por ele para alcançar al
 - **Perito:** *Sentinela*: quando um ataque de oportunidade seu acerta, o alvo para: a ação de movimento dele termina no quadrado em que ele estava, ainda dentro do seu alcance.
 
 #### Fúria
-A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Adormecido* ou *Dominado*, ou cair a 0 PV. Os bônus dela seguem as regras de bônus e penalidades (veja [[Condições]]): na ficha, anote-os com a duração "Fúria", e todos acabam juntos quando ela termina. Um bônus maior de outra fonte substitui o da Fúria naquele valor.
+A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Adormecido*, *Dominado* ou *Desmaiado*. Os bônus dela seguem as regras de bônus e penalidades (veja [[Condições]]): na ficha, anote-os com a duração "Fúria", e todos acabam juntos quando ela termina. Um bônus maior de outra fonte substitui o da Fúria naquele valor.
 - **Básico:** com uma ação livre e 2 PE, você entra em Fúria: +2 de dano em ataques corpo a corpo.
 - **Intermediário:** custa 3 PE, e a Fúria também dá +2 de DEF.
 - **Perito:** custa 5 PE. O bônus de dano passa a ser +1 dado de dano da arma (no lugar do +2) e o de DEF passa a ser +3. Uma vez por cena, durante a Fúria, você pode rerrolar um teste de ataque que errou.

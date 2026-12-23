@@ -59,7 +59,7 @@ As escolhas de magia são separadas dos Pontos de Poder.
 - **Alcances:** Pessoal (você), Toque (quadrado adjacente), Curto (3 quadrados), Médio (6 quadrados), Longo (10 quadrados).
 - **Áreas:** usam as formas da grade, como o *diamante* (veja [[Combate]]). *Linha N* são N quadrados em linha reta, começando em um quadrado adjacente a você. Uma área centrada em você não afeta você.
 - **Duração:** "N rodadas" duram até o início do seu N-ésimo turno seguinte. "Cena" dura até o fim do combate ou da situação.
-- **Concentração:** você só pode manter 1 magia de concentração por vez. Ela termina se você conjurar outra magia de concentração, sofrer um crítico ou cair a 0 PV.
+- **Concentração:** você só pode manter 1 magia de concentração por vez. Ela termina se você conjurar outra magia de concentração, sofrer um crítico ou ficar *Desmaiado*.
 
 ## Condições
 Os efeitos das magias (Lento, Imobilizado, Atordoado, bônus temporários de DEF ou ESQ, etc.) são [[Condições]]. Bônus e penalidades temporários seguem as regras de bônus e penalidades de [[Condições]].

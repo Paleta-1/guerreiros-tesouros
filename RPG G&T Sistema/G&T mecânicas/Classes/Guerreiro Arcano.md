@@ -12,6 +12,9 @@
 	- Perito: patamar perito do poder escolhido
 - Contra-mágica aprimorada (Poder inato, requisito: 6o nível de Guerreiro Arcano)
 	- Gastando 3 PE adicional, pode usar contra-mágica como reação.
+
+> [!note] Ideia guardada
+> *Golpe Fantasma* (era do [[Lutador]]): o ataque acerta uma vez só, mas o alvo acredita que recebeu dois golpes. Adaptar quando esta classe for revisada.
 	  
 
 ---

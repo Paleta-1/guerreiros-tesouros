@@ -1,31 +1,103 @@
+Tags: #classe
+
 **PV por nível:** 4 · **PE por nível:** 2 (veja [[Status]])
 
-Um bruto que só pensa em bater, ou um com. O combate desarmado (ou quase) é mais versátil do que parece.
-Características:
-- Bônus de dano desarmado e com armas não letais (pode causar dano letal com esses)
+### Lutador
+Um bruto que só pensa em bater, ou um monge que compreende a batalha antes de atacar? O combate desarmado (ou quase) é mais versátil do que parece.
+Enquanto o [[Guerreiro]] resolve a luta com um golpe só, o lutador acerta vários golpes menores, agarra, derruba e, se precisar, arremessa gente pelo campo de batalha.
 
-Todos Contra Um:
-- Básico: Se estiver dentro do alcance de 2 ou mais inimigos (que podem causar dano a você na rodada), mesmo que eles não estejam dentro do seu alcance, recebe um bônus de +2 na esquiva
-- Intermediário: Recebe adicionalmente +1 de esquiva para cada inimigo além do 2º que você estiver dentro do alcance.
-- Perito: Recebe também +3 de defesa, e para cada inimigo além do 2º recebe +2 de defesa adicionais
+**Papel:** golpes múltiplos e controle de perto. O Lutador quase nunca erra tudo e rende mais contra alvos leves ou difíceis de acertar. Contra armaduras pesadas, cada golpe perde dano para a DEF, e controlar o inimigo passa a valer mais que bater. Ele segura a linha de frente com PV ou ESQ, e não com DEF.
 
-Um Contra Todos:
-- Básico: Se 2 ou mais inimigos estiverem dentro do seu alcance, recebe +3 no teste de ataque
-- Intermediário: "Batalha Assimétrica" - Gastando 2 PE para cada alvo, pode fazer um ataque contra todos que estiverem em seu alcance. Este ataque não pode ser especial, é uma ação "atacar" padrão. Além disso recebe +2 no teste de ataque para cada inimigo além do 2º
-- Perito: Pode combinar o "Batalha Assimétrica" com ataques especiais, porém deve gastar os PE dos ataques especiais individualmente para cada inimigo, não necessariamente é necessário usar o mesmo ataque especial para cada inimigo. Não é possível adicionar ataques múltiplos, eles terão de ser golpes separados e individuais, é possível adicionar "Golpe Fantasma" mas obrigatoriamente deve ser no mesmo inimigo.
+**Proficiências:** armas Simples e Punhos (veja [[Armas]]) e armaduras leves. Não usa escudos.
 
-### Poderes de Classe:
+> [!warning] Pendente
+> O que os itens da categoria Punhos (soqueiras, manoplas) dão a mais será definido junto com a progressão das armas.
 
-## Brigão
-Bate primeiro e pergunta depois
-Habilidades:
-- Fúria: Pode atacar múltiplas vezes em troca de uma penalidade em teste de ataque
-### Monge
-Compreende a batalha antes de atacar
-Habilidades:
-- Bloqueio: Pode defender ataques, gastando 1PE para cada 4 de dano que o ataque causaria
-- Aparar: Pode rebater um ataque e contra-atacar, gasta 5PE para reduzir o dano do ataque recebido pela metade (arredondado para cima) e contra-atacar
-- Conhecimento Marcial: Pode gastar 2 PM para estudar o estilo de luta do oponente, ganhando bônus em testes de luta, esquiva, bloqueio e aparar contra aquele oponente específico
--  Golpe Fantasma: ataca apenas uma vez, se acertar, e se o inimigo falhar num teste de vontade, ele acredita que recebeu dois golpes
--  Imagem Espelhada:
+## Habilidades
+O Lutador tem estas habilidades desde o nível 1.
 
+#### Golpes
+Lutando desarmado, com Punhos ou com armas *Não letais* (veja [[Armas]]), você pode trocar a sua ação padrão por **2 ações de golpe**.
+
+No começo, a única ação de golpe é **Atacar**: um ataque corpo a corpo que causa 1d4 + DAN, com +1 no teste de ataque e taxa de crítico 12. Os poderes liberam outras:
+
+| Ação de golpe | Poder que libera |
+| ------------- | ---------------- |
+| Atacar | nenhum (desde o nível 1) |
+| Derrubar e Empurrar (veja *Ações de luta* em [[Combate]]) | Golpe Técnico, básico |
+| Agarrar (veja *Ações de luta* em [[Combate]]) | Agarrão, básico |
+| Arremessar um aliado, ou um inimigo agarrado desde um turno anterior | Levantar e Arremessar (inato) |
+| *Investigar* | Conhecimento Marcial (inato) |
+
+O que não está na tabela continua custando a ação padrão inteira. Sem esses poderes, você ainda pode usar as ações de luta com a ação padrão, como qualquer personagem, com +1 no teste de ataque.
+
+- **Alvos:** cada ação de golpe tem o próprio teste de ataque e pode ter um alvo diferente.
+- **DES ou VIG:** escolha um dos dois para o teste de ataque. O mesmo atributo entra no DAN dos golpes (DES ÷ 2 ou VIG ÷ 2).
+- **Armas:** todo golpe usa esse perfil, com ou sem arma. De uma arma *Não letal*, valem só as propriedades, como o alcance.
+- **Bônus de dano:** só o DAN do atributo entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
+- **Limite:** no máximo 6 ações de golpe por turno, somando todos os poderes.
+- **Reações:** um ataque de oportunidade, ou qualquer outra reação que seja um ataque corpo a corpo, é um golpe só.
+- **Mãos:** segurar alguém não atrapalha os seus golpes (chutes, joelhadas e cabeçadas também contam), e Punhos contam como mãos livres para agarrar.
+
+#### Dano não letal
+Os seus golpes deixam o inimigo derrotado com 1 PV e *Desmaiado*, em vez de *Morrendo* (veja *0 PV* em [[Pontos de Vida]]). Se quiser, você pode causar dano letal com eles.
+
+## Poder inicial
+Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois (veja [[Poderes]]).
+- **Brigão** (bate primeiro e pergunta depois): você recebe +1 PV por nível. São 5 PV por nível, o maior valor do jogo.
+- **Monge** (compreende a batalha antes de atacar): sem armadura e sem escudo, você recebe +2 de ESQ.
+
+## Poderes comuns
+#### Rajada
+- **Básico:** gastando 1 PE, você tem 1 ação de golpe a mais no turno (3 no total).
+- **Intermediário:** gastando +2 PE (3 PE no total), você tem mais uma (4 no total).
+- **Perito:** *Ritmo*: cada crítico em uma ação de golpe dá outra ação de golpe, sem custo.
+
+#### Golpe Técnico
+- **Básico:** *Derrubar* e *Empurrar* podem ser usados como ação de golpe.
+- **Intermediário:** quando a ação de golpe *Atacar* acerta, você pode gastar PE para somar um efeito ao dano, sem outro teste de ataque. Cada golpe pode ter um efeito, e golpes diferentes podem ter efeitos diferentes:
+	- *Impacto* (1 PE): o golpe também derruba ou empurra o alvo.
+	- *Ponto de Pressão* (2 PE): o alvo fica com −2 de PRE (testes de ataque e de magia) até o fim do próximo turno dele.
+	- *Desarmar* (3 PE): um item que o alvo está segurando cai em um quadrado adjacente a ele, à sua escolha.
+- **Perito:** novo efeito, *Nocaute* (5 PE): o alvo fica *Atordoado*, ou seja, perde a ação padrão do próximo turno dele. Uma vez por cena para cada alvo.
+
+#### Agarrão
+- **Básico:** *Agarrar* pode ser usado como ação de golpe. Além disso, você pode se deslocar levando quem estiver segurando, com MOV ÷ 2.
+- **Intermediário:** *Escudo Humano*: como reação, quando você for alvo de um ataque ou magia de alvo único, antes da rolagem, pode gastar 2 PE para que o alvo passe a ser o inimigo que você está segurando. Além disso, a CD para se soltar de você passa a ser 13.
+- **Perito:** *Estrangular*: enquanto você o segurar, o inimigo também fica *Silenciado* e, no início de cada turno seu, sofre o dano de um golpe, sem teste de ataque.
+
+#### Todos Contra Um
+- **Básico:** você recebe +1 de ESQ para cada inimigo adjacente a você além do primeiro (máximo +2).
+- **Intermediário:** inimigos adjacentes a você não recebem o bônus de flanqueamento contra você.
+- **Perito:** *Fogo Amigo*: como reação, quando um ataque corpo a corpo erra você, ele passa a mirar outro inimigo adjacente a você. Se o mesmo teste de ataque alcançar a ESQ dele, ele sofre o dano.
+
+#### Um Contra Todos
+- **Básico:** entre uma ação de golpe e outra, você pode se mover 1 quadrado sem provocar ataques de oportunidade.
+- **Intermediário:** *Próximo!*: sempre que uma ação de golpe sua derrota um inimigo (ele fica *Desmaiado* ou *Morrendo*), você ganha outra ação de golpe.
+- **Perito:** *Efeito Dominó*: cada inimigo diferente que você acertar no turno dá outra ação de golpe, que só pode ser usada contra um inimigo que você ainda não acertou neste turno.
+
+#### Reflexos
+- **Básico:** *Apanhar*: como reação, quando um ataque físico à distância de alvo único acerta você, você pode gastar 1 PE para apanhar o projétil e receber metade do dano (arredondado para baixo).
+- **Intermediário:** *Devolver*: gastando +1 PE, você joga o projétil de volta. Faça um teste de ataque contra a ESQ de quem atirou: se acertar, ele sofre o dano do próprio tiro (menos a DEF dele).
+- **Perito:** *Palma Espelhada*: você também pode reagir a magias de dano de alvo único. Por 3 PE, você recebe metade do dano. Gastando +2 PE, você devolve a outra metade: faça um teste de ataque contra a RES do conjurador.
+
+O Reflexos não vale contra ataques corpo a corpo: aparar esses golpes é papel do [[Guerreiro]].
+
+#### Corpo de Ferro
+- **Básico:** *Adrenalina*: quando dois golpes seus acertam no mesmo turno, você pode gastar 1 PE para receber PV temporários iguais a 2 + DAN (veja [[Pontos de Vida]]). Aqui, DAN é só o valor fixo do atributo (DES ÷ 2 ou VIG ÷ 2), não o dano que você causou: com VIG 6, são 5 PV temporários.
+- **Intermediário:** *Segundo Fôlego*: uma vez por cena, no começo da fase dos jogadores, se você estiver *Desmaiado*, pode se levantar e agir normalmente, mesmo que ainda esteja *Morrendo*. Enquanto estiver de pé e *Morrendo*, você pode gastar a ação padrão para ficar com 1/4 dos seus PV máximos e deixar de estar *Morrendo*. Cuidado: de pé, você volta a ser um alvo, e cada ataque que o acertar aumenta a contagem.
+- **Perito:** *Inabalável*: enquanto tiver PV temporários, da Adrenalina ou de qualquer outra fonte, você não pode ser empurrado nem ficar *Caído*, *Imobilizado* ou *Atordoado*.
+
+## Poderes inatos
+- **Brigão** ou **Monge:** o poder inicial que você não escolheu.
+- **Levantar e Arremessar:** uma vez por turno, você arremessa um personagem para um quadrado a até 3 quadrados de você, por cima de obstáculos e de outros personagens. Só funciona com criaturas que ocupam um único quadrado, e ser arremessado não provoca ataques de oportunidade.
+	- *Aliado adjacente* (que aceite ou esteja *Desmaiado*): uma ação de golpe. Ele cai de pé e joga o turno dele normalmente.
+	- *Agarrar e arremessar:* com a ação padrão inteira, sem ações de golpe antes ou depois, faça um teste de ataque contra a ESQ de um inimigo adjacente. Se acertar, você o agarra e o arremessa.
+	- *Inimigo agarrado desde um turno anterior:* uma ação de golpe, sem outro teste de ataque.
+	- *Consequências para o inimigo:* ele escolhe entre sofrer o dano de um golpe ou ficar *Caído*. Se o quadrado estiver ocupado, os dois ficam *Espremidos* (veja [[Combate]]).
+- **Conhecimento Marcial:** *Investigar* pode ser usado como ação de golpe (veja [[Combate]]). Ao investigar um inimigo, você pode gastar 2 PE e escolher uma adaptação ao estilo de luta dele, mesmo que o teste de AST falhe. Ela só vale contra ele e dura a cena, ou até você se adaptar a outro inimigo:
+	- *Contra blindados:* seus golpes ignoram 2 de DEF.
+	- *Contra ágeis:* +2 no teste de ataque.
+	- *Contra agressivos:* +2 de ESQ contra os ataques dele.
+	- *Contra conjuradores:* +2 de RES contra as magias dele.
+- **Pés Leves:** sem armadura, você recebe +1 de MOV e ignora o custo de movimento de terreno Difícil e Mata.

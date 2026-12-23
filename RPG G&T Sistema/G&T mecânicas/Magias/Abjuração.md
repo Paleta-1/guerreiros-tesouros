@@ -19,13 +19,14 @@ Um disco de energia surge entre o golpe e o alvo.
 
 #### Cura
 *Ação padrão · Curto · Instantânea*
+No lugar de recuperar PV, você pode remover a penalidade de PV do aliado (veja *Como ajudar* em [[Pontos de Vida]]).
 - **I (1 PE):** um aliado recupera 1d6 PV.
 - **II (3 PE):** recupera 1d10 + 2 PV. Alcance médio.
 - **III (5 PE):** recupera 2d8 + 3 PV. Alcance médio.
 
 #### Purificar
 *Ação padrão · Curto · Instantânea*
-- **I (1 PE):** remove a penalidade de PV por turno (venenos, sangramentos, queimaduras) de um aliado.
+- **I (1 PE):** remove a penalidade de PV (venenos, sangramentos, queimaduras) de um aliado.
 - **II (3 PE):** também remove a penalidade de MOV e as condições Imobilizado, Amedrontado e Cego.
 - **III (5 PE):** remove qualquer efeito negativo, e o alvo fica imune a novos efeitos negativos até o início do seu próximo turno.
 
@@ -47,9 +48,9 @@ Uma cúpula translúcida cobre um diamante de tamanho 1 centrado em você. Você
 #### Regeneração
 *Ação padrão · Curto · 3 rodadas*
 O aliado recupera PV no início de cada um dos turnos dele.
-- **I (3 PE):** 1d4 PV por turno.
-- **II (5 PE):** 1d8 PV por turno.
-- **III (8 PE):** 1d8 PV por turno, em até 2 aliados.
+- **I (3 PE):** +1d4 de PV por rodada.
+- **II (5 PE):** +1d8 de PV por rodada.
+- **III (8 PE):** +1d8 de PV por rodada, em até 2 aliados.
 
 ## 3º círculo
 #### Contramágica
@@ -76,4 +77,4 @@ Cria uma parede invisível em uma linha de até 5 quadrados. Nada a atravessa: e
 
 #### Ressurgir
 *Ação padrão · Toque · Instantânea · 8 PE*
-Um aliado que caiu a 0 PV nesta cena volta a ficar consciente com 2d10 + 6 PV.
+Um aliado *Morrendo* ou *Desmaiado* acorda e recupera 2d10 + 6 PV. Se os PV dele estiverem negativos, a cura conta a partir de 0 (veja *0 PV* em [[Pontos de Vida]]). Não traz de volta quem já morreu.
