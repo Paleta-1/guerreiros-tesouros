@@ -25,7 +25,7 @@ No começo, a única ação de golpe é **Atacar**: um ataque corpo a corpo, com
 | --------- | ----- | --------------- | ---- |
 | **O corpo** (socos, chutes, cabeçadas) | 1 ação de golpe | +1 | 1d4 + DAN |
 | **Arma de uma mão** | 1 ação de golpe | sem o +1 | dado da arma + DAN |
-| **Arma de duas mãos** | 2 ações de golpe | sem o +1 | dado da arma + DAN duas vezes |
+| **Arma de duas mãos** | 2 ações de golpe | sem o +1 | dado da arma + o atributo inteiro (DES ou VIG, sem dividir por 2) |
 
 Os golpes com o corpo têm taxa de crítico 12. Os golpes com armas usam o PRE, a taxa de crítico e as propriedades da arma.
 
