@@ -8,7 +8,7 @@ Os inimigos só podem atacar o aliado mais próximo (veja *Controlando Inimigos*
 
 **Papel:** dano à distância, derrubar suportes e vigiar a fase dos inimigos.
 
-**Proficiências:** armas Simples, Arcos e Pólvora (veja [[Armas]]).
+**Proficiências:** armas Simples, Arcos e Pólvora (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]).
 
 **Ações:** mirar e recarregar custam a ação de movimento, mas também podem ser feitos com a ação padrão (veja [[Combate]]). Sem proficiência na arma, recarregar só pode ser feito com a ação padrão.
 

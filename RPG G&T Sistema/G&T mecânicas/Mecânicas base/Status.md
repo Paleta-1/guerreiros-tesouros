@@ -36,7 +36,7 @@ Estes valores dependem da arma ou magia usada, então cada arma tem o seu. Três
 
 Na ficha, anote em cada arma o DAN já pronto (1d8 + 3). O **dano** é o que sobra depois de rolar o DAN e descontar a DEF do alvo.
 
-- **Ataques físicos:** o atributo-chave é o da arma (veja [[Armas]]). Ele vale para o teste de ataque **e** para o DAN. As armas Leves aceitam DES ou VIG: escolha um dos dois para as duas coisas. O material da arma entra nos *outros bônus* do DAN (veja *Materiais* em [[Armas]]).
+- **Ataques físicos:** o atributo-chave é o da arma (veja [[Armas]]). Ele vale para o teste de ataque **e** para o DAN. As armas Leves aceitam DES ou VIG: escolha um dos dois para as duas coisas. O material da arma define quantos dados ela rola (veja *Materiais* em [[Armas]]).
 - **Magias:** usam dois atributos: VON no teste de magia e AST como atributo-chave do DAN.
 
 | Subatributo | Fórmula |

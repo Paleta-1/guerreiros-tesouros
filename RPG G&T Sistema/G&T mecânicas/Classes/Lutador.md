@@ -8,7 +8,7 @@ Enquanto o [[Guerreiro]] resolve a luta com um golpe só, o lutador acerta vári
 
 **Papel:** golpes múltiplos e controle de perto. O Lutador quase nunca erra tudo e rende mais contra alvos leves ou difíceis de acertar. Contra armaduras pesadas, cada golpe perde dano para a DEF: nessas horas, vale mais controlar o inimigo ou usar uma arma de duas mãos. Ele segura a linha de frente com PV ou ESQ, e não com DEF.
 
-**Proficiências:** armas Simples (veja [[Armas]]) e armaduras leves. Não usa escudos.
+**Proficiências:** armas Simples (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]). Não usa escudos.
 
 > [!warning] Pendente
 > Os acessórios de mão (soqueiras, manoplas, faixas) serão criados junto com o sistema de itens. São eles que melhoram os golpes com o corpo ao longo da campanha.
@@ -61,7 +61,7 @@ Os seus golpes deixam o inimigo derrotado com 1 PV e *Desmaiado*, em vez de *Mor
 ## Poder inicial
 Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois (veja [[Poderes]]).
 - **Brigão** (bate primeiro e pergunta depois): você recebe +1 PV por nível. São 5 PV por nível, o maior valor do jogo.
-- **Monge** (compreende a batalha antes de atacar): sem armadura e sem escudo, você recebe +2 de ESQ.
+- **Monge** (compreende a batalha antes de atacar): sem armadura e sem escudo, você recebe +2 de ESQ. Roupas e capacetes não contam como armadura.
 
 ## Poderes comuns
 #### Rajada

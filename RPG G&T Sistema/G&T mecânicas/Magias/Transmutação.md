@@ -22,7 +22,7 @@ O alvo recebe PV temporários:
 Corrói a armadura do alvo.
 - **I (1 PE):** −1 de DEF.
 - **II (3 PE):** −2 de DEF.
-- **III (5 PE):** −2 de DEF, e a arma do alvo perde o bônus do material no DAN (veja *Materiais* em [[Armas]]).
+- **III (5 PE):** −2 de DEF, e a arma do alvo rola 1 dado de dano a menos (mínimo 1 dado).
 
 #### Queda Suave
 *Reação, quando uma criatura cair · Curto · 1 minuto*
