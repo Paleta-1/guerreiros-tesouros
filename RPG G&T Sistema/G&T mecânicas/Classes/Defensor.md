@@ -4,7 +4,7 @@ Defensores são aqueles que focam em proteger ao invés de atacar. São aqueles 
 Características:
 - Proficiência em armaduras leves e pesadas (veja [[Armaduras]])
 - Ignora a penalidade de MOV das armaduras pesadas
-- Proficiência em escudos médios
+- Proficiência em escudos leves e pesados (veja [[Escudos]])
 
 ### Poderes de Classe:
 - Protetor: Usando uma ação padrão você pode marcar um inimigo, se ele atacar um aliado seu, você pode dar um ataque ataque de oportunidade se a distância até ele for no máximo metade do seu deslocamento + seu alcance. 
@@ -16,4 +16,4 @@ Características:
 - Menor penalidade por usar armaduras pesadas
 ### Escudeiro:
 Características:
-- Proficiência em escudos gigantes
+- *Pendente:* os escudos gigantes foram cortados. O Escudeiro será refeito na revisão da classe.

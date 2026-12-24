@@ -28,7 +28,7 @@ O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pes
 > As proficiências do Artífice e do Guerreiro Arcano serão confirmadas na revisão de cada classe.
 
 ## Lista de armaduras
-> [!info] Proposta em revisão
+> [!info] Provisório
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
 A DEF está na ordem dos materiais, sem o +1 da forja ou do reforço.

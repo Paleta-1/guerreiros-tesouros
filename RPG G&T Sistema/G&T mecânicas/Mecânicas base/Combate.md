@@ -188,7 +188,7 @@ Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se d
 Se for possível fazer o ataque e você quiser fazê-lo, o procedimento é o seguinte:
 - **Teste de ataque:** role 1d12 (o "d12 natural") + o dado do atributo-chave da arma (DES ou VIG; veja [[Armas]]) + PRE. Se o total for igual ou maior que a ESQ do alvo, você acerta.
 - **Alvos imóveis** (dormindo, paralisados, amarrados, objetos) são acertados automaticamente, sem teste. Nesse caso, não há chance de crítico.
-- Alguns alvos podem usar a reação *bloquear*, se tiverem um escudo ou poder que permita. O efeito do bloqueio é descrito no escudo ou no poder.
+- Se o alvo tiver um escudo, ele pode usar a reação *Bloquear* depois do acerto e antes da rolagem de dano (veja [[Escudos]]).
 - **Dano:** role o DAN da arma: o dado dela + metade do atributo-chave + outros bônus (veja *Perfil de ataque* em [[Status]]).
 - Subtraia a DEF do alvo do dano. O resultado é a quantidade de PV que ele perde. O dano mínimo é sempre 1, não importa o quanto a DEF supere o dano.
 - Se os PV do alvo chegarem a 0 ou menos, veja *0 PV* em [[Pontos de Vida]].

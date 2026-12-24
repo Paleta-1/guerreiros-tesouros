@@ -4,6 +4,8 @@ Poderes gerais podem ser adquiridos por qualquer [[Classe|classe]]. Funcionam co
 
 > [!warning] Proposta em revisão
 > Lista montada a partir de poderes inatos que já existiam em classes, adaptados para a escala atual. Os valores ainda serão revisados.
+>
+> **Pendente:** decidir se os *estilos de combate* continuam no jogo. O *Estilo de Arma e Escudo* ainda não foi adaptado às regras de [[Escudos]].
 
 ## Estilos de combate
 - **Estilo de Uma Mão** (antes do Guerreiro): usando uma arma em uma mão e com a outra mão livre, recebe +1 no teste de ataque.
