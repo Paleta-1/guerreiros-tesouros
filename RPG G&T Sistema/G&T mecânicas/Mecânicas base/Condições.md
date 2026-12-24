@@ -66,6 +66,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 - **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
 - **Cego:** só pode atacar alvos adjacentes.
 - **Silenciado:** não pode conjurar magias.
+- **Irresponsivo:** não pode usar reações, nem mesmo o ataque de oportunidade.
 - **Confuso:** no turno dele, o mestre escolhe o alvo dos ataques dele, que pode ser um aliado.
 - **Enfeitiçado:** vê quem o enfeitiçou como um amigo e não o ataca. Termina se for atacado por ele ou pelos aliados dele.
 - **Dominado:** quem o dominou decide as ações dele. Termina se sofrer dano.

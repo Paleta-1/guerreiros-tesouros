@@ -24,7 +24,7 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 *Requisito: Provocador.*
 - **Básico:** uma vez por turno, com uma ação livre e 2 PE, escolha quantos inimigos quiser a até 3 quadrados de você. Eles ficam *Provocados* até o início do seu próximo turno.
 - **Intermediário:** bloquear o ataque de um inimigo *Provocado* por você não gasta reação (veja [[Escudos]]). Não importa com qual poder ele foi provocado.
-- **Perito:** *Cegos de Raiva*: inimigos *Provocados* por você ficam com −2 de ESQ e não podem usar reações.
+- **Perito:** *Cegos de Raiva*: enquanto estiverem *Provocados* por você, os inimigos também ficam *Irresponsivos* e com −2 de ESQ (veja [[Condições]]).
 
 #### Sacrifício
 *Requisito: Guarda-costas.*

@@ -107,7 +107,7 @@ O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nad
 #### Alvo Prioritário
 - **Básico:** com uma ação livre e 1 PE, você marca um inimigo que possa ver, até o fim da cena ou até marcar outro. Contra ele, a sua taxa de crítico e a dos aliados diminui em 1 (mínimo 10).
 - **Intermediário:** o alvo marcado também fica com −1 de ESQ e −1 de RES.
-- **Perito:** quando você ou um aliado causa um crítico no alvo marcado, você recupera 2 PE.
+- **Perito:** *Ataque em Conjunto*: uma vez por rodada, quando você ou um aliado causa um crítico no alvo marcado, outro personagem do grupo que tenha o alvo no alcance (você inclusive) pode atacá-lo na hora com uma arma, sem gastar ação nem reação. Para o [[Lutador]], é um golpe só.
 
 ## Poderes inatos
 - **Curar**, **Inspirar** ou **Comandar:** os poderes iniciais que você não escolheu.
