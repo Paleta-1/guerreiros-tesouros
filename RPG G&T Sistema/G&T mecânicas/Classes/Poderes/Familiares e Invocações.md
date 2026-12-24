@@ -160,7 +160,7 @@ Familiares arcanos são seres mágicos que vivem em um **item de invocação**. 
 - **Pacto:** o Invocador mantém pacto com 1 familiar (2 com o perito do poder). Ele pode carregar quantos itens quiser, mas só os itens com pacto funcionam. Trocar um pacto exige um ritual feito durante um descanso. Itens sem pacto podem ser guardados, vendidos ou, se o mestre permitir, usados por outro personagem como familiar simples.
 - **Sempre ativo:** um familiar com pacto está sempre presente e não custa PE. Ocupa espaços de invocação como qualquer criatura.
 - **Mais forte que uma invocação:** familiares têm cerca de 1,5 vez os PV e o dano de uma invocação do mesmo patamar, mas ocupam mais espaço e o patamar não pode ser reduzido para economizar.
-- **Patamar:** é definido pelo item. Itens de patamar I são comuns; de patamar II, raros (por volta do nível 6); de patamar III, lendários (por volta do nível 10). Um familiar melhora quando o Invocador encontra (ou cria) um item melhor.
+- **Patamar:** é definido pelo item. Itens de patamar I são comuns; de patamar II, raros (por volta do nível 6); de patamar III, lendários (por volta do nível 14). Um familiar melhora quando o Invocador encontra (ou cria) um item melhor.
 - **Derrota:** ao chegar a 0 PV, o familiar volta para o item e só retorna depois de um descanso (ou com o *Retorno*, do poder Familiar Arcano).
 
 > [!warning] Pendente
