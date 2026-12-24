@@ -24,7 +24,7 @@ Quando o Ladino é o alvo mais próximo de um inimigo (ou está empatado e o mes
 - **Intermediário:** o inimigo escolhe outro alvo com resultado 1 ou 2.
 - **Perito:** além do intermediário, quando um inimigo é obrigado a escolher outro alvo, você recebe +2 no próximo teste de ataque contra ele até o fim do seu próximo turno.
 
-Um inimigo marcado por outro poder que o obrigue a atacar um personagem específico (como os do [[Defensor]]) ignora este poder.
+Um inimigo *Provocado* (veja [[Condições]]) ignora este poder.
 
 #### Evasão
 - **Básico:** se você terminar sua ação de movimento a pelo menos 2 quadrados de onde começou, recebe +1 de ESQ até o início do seu próximo turno.

@@ -69,6 +69,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 - **Confuso:** no turno dele, o mestre escolhe o alvo dos ataques dele, que pode ser um aliado.
 - **Enfeitiçado:** vê quem o enfeitiçou como um amigo e não o ataca. Termina se for atacado por ele ou pelos aliados dele.
 - **Dominado:** quem o dominou decide as ações dele. Termina se sofrer dano.
+- **Provocado:** no turno dele, só pode atacar quem o provocou, com armas ou magias. Se não conseguir, não ataca ninguém. Um ataque em área pode atingir outros, desde que também atinja quem o provocou. Reações, como o ataque de oportunidade, continuam valendo contra qualquer um.
 - **Caído:** precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2 no teste de ataque.
 - **Espremido:** dividindo um quadrado com outro personagem (veja [[Combate]]).
 - **Desmaiado:** não age nem reage, perde a concentração e é ignorado na regra do aliado mais próximo. Dura até o fim da cena (veja *0 PV* em [[Pontos de Vida]]).
