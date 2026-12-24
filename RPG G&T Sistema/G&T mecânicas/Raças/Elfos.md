@@ -8,7 +8,7 @@ Historicamente, eles tem uma certa rivalidade com os [[Anões]], mas quando é n
 ## Mecânicas
 - **Atributo forte:** DES (+3 PA, começa com 1d8)
 - **Atributo fraco:** VIG (−2 PA, começa com 1d4)
-- **PV da raça:** 10
+- **PV da raça:** 14
 - **MOV da raça:** 5
 - **Espaços de poder:** 4
 

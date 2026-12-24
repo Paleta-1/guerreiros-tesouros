@@ -35,7 +35,7 @@ Use esta tabela para não fazer contas na mesa. As divisões são sempre arredon
 | Valor (PA) | −2 | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | ---------- | -- | -- | - | - | - | - | - | - | - | - | - |
 | Dado | d4 | d4 | d6 | d6 | d8 | d8 | d10 | d10 | d10 | d12 | d12 |
-| Metade, ÷2 (ESQ, RES, DAN) | −1 | −1 | 0 | 0 | +1 | +1 | +2 | +2 | +3 | +3 | +4 |
+| Metade, ÷2 (ESQ, RES) | −1 | −1 | 0 | 0 | +1 | +1 | +2 | +2 | +3 | +3 | +4 |
 | ÷3 (PRE) | −1 | −1 | 0 | 0 | 0 | +1 | +1 | +1 | +2 | +2 | +2 |
 | ÷4 (MOV) | −1 | −1 | 0 | 0 | 0 | 0 | +1 | +1 | +1 | +1 | +2 |
 

@@ -8,7 +8,7 @@ As classes são proficientes em categorias, não em armas específicas.
 ## Como uma arma funciona
 - **Atributo-chave:** o atributo da arma (coluna *Atributo* da tabela). Ele vale para o teste de ataque **e** para o DAN. Armas de disparo usam DES. Armas corpo a corpo usam VIG, mas as **Leves** também aceitam DES: escolha um dos dois para as duas coisas.
 - **Teste de ataque:** 1d12 + dado do atributo-chave + PRE (veja [[Status]]). O PRE soma AST ÷ 3 e o bônus da arma.
-- **DAN:** dados da arma + metade do atributo-chave + outros bônus. O material define quantos dados a arma rola (veja *Materiais*). O dano é o DAN rolado menos a DEF do alvo.
+- **DAN:** dados da arma + atributo-chave + outros bônus. O material define quantos dados a arma rola (veja *Materiais*). O dano é o DAN rolado menos a DEF do alvo.
 - **Taxa de crítico (CRI):** valor mínimo no d12 natural para o ataque ser um crítico (nunca abaixo de 10). No crítico, a quantidade de dados de dano é dobrada. Veja [[Combate]].
 - **Alcance:** em quadrados. Armas corpo a corpo têm alcance 1, a menos que a propriedade diga outra coisa.
 - **Sem proficiência:** qualquer personagem pode usar uma arma de categoria em que não é proficiente, com −2 no teste de ataque. Em armas com Recarga, ele também só pode recarregar com a ação padrão.
@@ -59,7 +59,7 @@ Toda arma é feita de um **material**, que define **quantos dados** ela rola.
 
 Uma arma **forjada** soma +1 ao DAN.
 
-Exemplo: uma espada longa de aço forjada, com VIG 8, tem DAN 2d8 + 5 (4 da metade do VIG e 1 da forja). Um crítico com ela causa 4d8 + 5.
+Exemplo: uma espada longa de aço forjada, com VIG 8, tem DAN 2d8 + 9 (8 do VIG e 1 da forja). Um crítico com ela causa 4d8 + 9.
 
 - **Níveis:** indicam quando cada material costuma aparecer. Não são um requisito para usar a arma: o mestre decide, como com qualquer tesouro.
 - **Só no DAN:** o material nunca entra no teste de ataque.

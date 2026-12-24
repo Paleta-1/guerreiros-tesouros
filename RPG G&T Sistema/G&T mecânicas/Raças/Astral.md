@@ -6,7 +6,7 @@ Tags: #raça
 ## Mecânicas
 - **Atributo forte:** VON (+3 PA, começa com 1d8)
 - **Atributo fraco:** DES (−2 PA, começa com 1d4)
-- **PV da raça:** 10
+- **PV da raça:** 14
 - **MOV da raça:** 4
 - **Espaços de poder:** 4
 

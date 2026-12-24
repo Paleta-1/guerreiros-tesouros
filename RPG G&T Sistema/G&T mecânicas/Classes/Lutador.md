@@ -43,11 +43,12 @@ O que não está na tabela continua custando a ação padrão inteira. Sem esses
 
 - **Alvos:** cada ação de golpe tem o próprio teste de ataque e pode ter um alvo diferente.
 - **Atributo-chave:** DES ou VIG, à sua escolha, mesmo com armas que normalmente só usam VIG. Ele vale para o teste de ataque e para o DAN dos golpes, e também para as suas ações de luta (veja *Perfil de ataque* em [[Status]]).
-- **Bônus de dano:** só o atributo-chave entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
+- **Golpe forte:** uma vez por turno, um golpe seu que acertar soma o atributo-chave **inteiro**, e não a metade. Escolha depois de acertar, antes de rolar o dano. Também vale para um golpe feito como reação.
+- **Bônus de dano:** só a metade do atributo-chave entra em todos os golpes. Qualquer outro bônus de dano (condições, itens, poderes) entra em um golpe por turno, à sua escolha.
 - **Limite:** no máximo 6 ações de golpe por turno, somando todos os poderes.
 - **Reações:** um ataque de oportunidade, ou qualquer outra reação que seja um ataque corpo a corpo, é um golpe só, com o corpo ou com uma arma de uma mão.
 - **Segurando alguém:** isso não atrapalha os seus golpes com o corpo.
-- **"O dano de um golpe":** quando um poder usa essa expressão, é o dano de um golpe com o corpo.
+- **"O dano de um golpe":** quando um poder usa essa expressão, é o dano de um golpe com o corpo, com metade do atributo-chave.
 
 #### Acessórios nas mãos
 Cada espaço de mão em que você não empunha nada pode levar 1 acessório (veja [[Itens]]). As mãos continuam livres para golpear e agarrar.
