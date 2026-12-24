@@ -5,11 +5,11 @@ Os pontos de vida (PV) definem a sua resistência física, seu desgaste ao desvi
 ## Cálculo
 PV da [[Raça]] + PV da [[Classe]] × nível + VIG × 2 + outros bônus
 
-- **PV da raça:** valor inicial, em torno de 12.
+- **PV da raça:** valor inicial, em torno de 16 (veja a tabela em [[Raça]]).
 - **PV da classe:** 2 a 4 por nível (veja a tabela em [[Classe]]).
 - **VIG:** o valor do atributo em PA (veja [[Atributos]]).
 
-Faixa esperada: cerca de 10 a 22 PV no nível 1 e de 56 a 106 PV no nível 20 (até 20 a mais para um [[Lutador]] com o poder *Brigão*).
+Faixa esperada: cerca de 14 a 26 PV no nível 1 e de 60 a 110 PV no nível 20 (até 20 a mais para um [[Lutador]] com o poder *Brigão*).
 
 > [!warning] Pendente
 > Os "modificadores de PV" atuais das raças são do sistema antigo e serão revisados junto com as raças.

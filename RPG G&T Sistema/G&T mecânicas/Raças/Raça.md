@@ -5,14 +5,14 @@ A raça, como o próprio nome sugere, são as diferentes espécies de seres que 
 ## Raças jogáveis
 | Raça | Atributo forte | Atributo fraco | PV da raça | MOV da raça |
 | ---- | -------------- | -------------- | ---------- | ----------- |
-| [[Humanos]] | — | — | 12 | 4 |
-| [[Elfos]] | DES | VIG | 10 | 5 |
-| [[Anões]] | VIG | DES | 14 | 4 |
-| [[Orcs]] | VIG | AST | 14 | 4 |
-| [[Gnomo]] | AST | VIG | 10 | 4 |
-| [[Abissal]] | AST | VON | 12 | 4 |
-| [[Astral]] | VON | DES | 10 | 4 |
-| [[Bestiais]] | por linhagem | AST | 12 | 4 |
+| [[Humanos]] | — | — | 16 | 4 |
+| [[Elfos]] | DES | VIG | 14 | 5 |
+| [[Anões]] | VIG | DES | 18 | 4 |
+| [[Orcs]] | VIG | AST | 18 | 4 |
+| [[Gnomo]] | AST | VIG | 14 | 4 |
+| [[Abissal]] | AST | VON | 16 | 4 |
+| [[Astral]] | VON | DES | 14 | 4 |
+| [[Bestiais]] | por linhagem | AST | 16 | 4 |
 
 ## O que a raça define
 - **Atributo forte e fraco:** o forte começa com +3 PA (1d8) e o fraco com −2 PA (1d4). Humanos não têm nenhum dos dois e recebem 4 PA livres. Veja [[Atributos]].

@@ -32,17 +32,18 @@ Estes valores dependem da arma ou magia usada, então cada arma tem o seu. Três
 | ----- | ----------- | ---------------------------- |
 | **Dado** | da arma ou da magia | 1d8 |
 | **Atributo-chave** | do tipo de ataque | VIG |
-| **DAN** | dado + metade do atributo-chave (arredondada para baixo) + outros bônus | 1d8 + 3 |
+| **DAN** | dado + atributo-chave + outros bônus | 1d8 + 6 |
 
-Na ficha, anote em cada arma o DAN já pronto (1d8 + 3). O **dano** é o que sobra depois de rolar o DAN e descontar a DEF do alvo.
+Na ficha, anote em cada arma o DAN já pronto (1d8 + 6). O **dano** é o que sobra depois de rolar o DAN e descontar a DEF do alvo.
 
 - **Ataques físicos:** o atributo-chave é o da arma (veja [[Armas]]). Ele vale para o teste de ataque **e** para o DAN. As armas Leves aceitam DES ou VIG: escolha um dos dois para as duas coisas. O material da arma define quantos dados ela rola (veja *Materiais* em [[Armas]]).
 - **Magias:** usam dois atributos: VON no teste de magia e AST como atributo-chave do DAN.
+- **Vários ataques por turno:** quem ataca muitas vezes no mesmo turno soma só metade do atributo-chave (arredondada para baixo) em cada ataque. É o caso dos golpes do [[Lutador]] e das criaturas do [[Invocador]]. A página de cada um explica como.
 
 | Subatributo | Fórmula |
 | ----------- | ------- |
 | **PRE** (precisão) | AST ÷ 3 + bônus da arma |
-| **DAN** (dano) | dado + metade do atributo-chave + outros bônus |
+| **DAN** (dano) | dado + atributo-chave + outros bônus |
 | **CRI** (taxa de crítico) | definida apenas pela arma e por itens (12, 11 ou no máximo 10) |
 
 - **Teste de ataque físico:** 1d12 + dado do atributo-chave + PRE, contra a ESQ do alvo.

@@ -7,7 +7,7 @@ Raça guerreira, estatura maior que a dos humanos, tons de pele verdes, pouco co
 ## Mecânicas
 - **Atributo forte:** VIG (+3 PA, começa com 1d8)
 - **Atributo fraco:** AST (−2 PA, começa com 1d4)
-- **PV da raça:** 14
+- **PV da raça:** 18
 - **MOV da raça:** 4
 - **Espaços de poder:** 4
 

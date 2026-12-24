@@ -11,7 +11,7 @@ Por causa dessas características, anões muitas vezes rivalizam com *[[elfos]]*
 ## Mecânicas
 - **Atributo forte:** VIG (+3 PA, começa com 1d8)
 - **Atributo fraco:** DES (−2 PA, começa com 1d4)
-- **PV da raça:** 14
+- **PV da raça:** 18
 - **MOV da raça:** 4
 - **Espaços de poder:** 4
 

@@ -12,7 +12,7 @@ A magia de ataque básica de todo conjurador.
 
 #### Mísseis Mágicos
 *Ação padrão · Médio · Instantânea*
-Dardos de força que **acertam automaticamente**, sem teste (e por isso sem crítico). Distribua os dardos entre os alvos como quiser. A metade da AST é somada uma vez por alvo.
+Dardos de força que **acertam automaticamente**, sem teste (e por isso sem crítico). Distribua os dardos entre os alvos como quiser. A AST é somada uma vez por alvo.
 - **I (1 PE):** 1 dardo de 1d4.
 - **II (3 PE):** 2 dardos de 1d4 + 1.
 - **III (5 PE):** 3 dardos de 1d4 + 1.

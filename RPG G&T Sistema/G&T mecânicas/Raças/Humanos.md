@@ -7,7 +7,7 @@ Humanos são os seres mais adaptáveis dentre todas as raças. Eles são capazes
 
 ## Mecânicas
 - **Atributos:** humanos não têm atributo forte nem fraco. Começam com **4 PA** para distribuir como quiserem (veja [[Atributos]]).
-- **PV da raça:** 12
+- **PV da raça:** 16
 - **MOV da raça:** 4
 - **Espaços de poder:** 4
 

@@ -12,7 +12,7 @@ Os abissais brutos e desprovidos de inteligência, conhecidos como *imperfeitos*
 ## Mecânicas
 - **Atributo forte:** AST (+3 PA, começa com 1d8)
 - **Atributo fraco:** VON (−2 PA, começa com 1d4)
-- **PV da raça:** 12
+- **PV da raça:** 16
 - **MOV da raça:** 4
 - **Espaços de poder:** 4
 

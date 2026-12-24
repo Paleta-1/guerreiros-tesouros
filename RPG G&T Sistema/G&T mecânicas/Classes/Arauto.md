@@ -39,14 +39,14 @@ Você ou um aliado adjacente recupera PV. Escolha a potência ao usar, até a ma
 
 | Potência | Liberada no nível | Custo | Cura |
 | -------- | ----------------- | ----- | ---- |
-| 1 | 1 | 1 PE | 1d6 + AST ÷ 2 |
-| 2 | 6 | 3 PE | 1d10 + 2 + AST ÷ 2 |
-| 3 | 10 | 5 PE | 2d8 + 3 + AST ÷ 2 |
-| 4 | 14 | 8 PE | 2d10 + 6 + AST ÷ 2 |
+| 1 | 1 | 1 PE | 1d6 + AST |
+| 2 | 6 | 3 PE | 1d10 + 2 + AST |
+| 3 | 10 | 5 PE | 2d8 + 3 + AST |
+| 4 | 14 | 8 PE | 2d10 + 6 + AST |
 
 No lugar de recuperar PV, você pode remover a penalidade de PV do alvo (veja *Como ajudar* em [[Pontos de Vida]]).
 
-São os valores de uma magia de cura da mesma potência, com a metade da AST já incluída (veja [[Magias]]).
+São os valores de uma magia de cura da mesma potência, com a AST já incluída (veja [[Magias]]).
 
 #### Inspirar
 *Ação de movimento ou padrão · 1 PE*

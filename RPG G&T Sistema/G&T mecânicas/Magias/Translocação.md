@@ -54,7 +54,7 @@ Abre dois portais interligados em quadrados vazios. Quem entra em um sai pelo ou
 
 #### Gravidade
 *Ação padrão · Médio · Instantânea · contra RES*
-O espaço se comprime sobre o alvo, que perde uma fração dos PV atuais (mínimo 1). Não causa crítico e não soma a metade da AST.
+O espaço se comprime sobre o alvo, que perde uma fração dos PV atuais (mínimo 1). Não causa crítico e não soma a AST.
 - **I (5 PE):** o alvo perde 1/4 dos PV atuais.
 - **II (8 PE):** todas as criaturas em um diamante de tamanho 1 perdem 1/4 dos PV atuais.
 
