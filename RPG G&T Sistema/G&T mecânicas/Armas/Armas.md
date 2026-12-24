@@ -76,27 +76,29 @@ Um ferreiro, ou um personagem com a capacidade *Forja de armas finas* (veja [[Ca
 > Na revisão do sistema de itens ainda serão definidos: preço, tempo e CD da forja, o efeito do material nas magias conjuradas com focos e os acessórios de mão do [[Lutador]]. A proposta para eles é que cada golpe com o corpo role 2d4 com um acessório de aço e 3d4 com um de prata.
 
 ## Lista de armas
-> [!info] Proposta em revisão
-> Os números foram ajustados por simulação e ainda serão testados em mesa. O dado é o da arma de ferro.
+> [!info] Provisório
+> Os números foram ajustados por simulação e ainda serão testados em mesa.
+
+O dado é o da arma de ferro. Os nomes com link levam à descrição e à imagem da arma.
 
 ### Simples
 | Arma | Perfil | Destaque |
 | ---- | ------ | -------- |
 | Faca | 1d4 · PRE +1 · CRI 11 · 1 mão · Arremessável | arremesso |
 | Porrete | 1d4 · 1 mão · Impacto 1 · Não letal | contra blindados |
-| Bastão | 1d6 · PRE +1 · 2 mãos · Não letal | precisão |
+| [[Bastão de combate\|Bastão]] | 1d6 · PRE +1 · 2 mãos · Não letal | precisão |
 | Ferramenta pesada (machado de lenha, picareta) | 1d6 · PRE −1 · 1 mão | dano |
 
 ### Leves
 | Arma | Perfil | Destaque |
 | ---- | ------ | -------- |
-| Espada curta | 1d6 · PRE +2 · CRI 11 · 1 mão | precisão |
-| Florete | 1d6 · PRE +1 · CRI 10 · 1 mão | crítico |
-| Adaga | 1d4 · PRE +2 · CRI 11 · 1 mão · Impacto 2 · Arremessável | acha as frestas da armadura |
+| [[Espada curta]] | 1d6 · PRE +2 · CRI 11 · 1 mão | precisão |
+| [[Florete]] | 1d6 · PRE +1 · CRI 10 · 1 mão | crítico |
+| [[Adaga]] | 1d4 · PRE +2 · CRI 11 · 1 mão · Impacto 2 · Arremessável | acha as frestas da armadura |
 | Sabre | 1d8 · CRI 12 · 1 mão | dano |
 | Machadinha | 1d6 · PRE +1 · CRI 11 · 1 mão · Arremessável | arremesso |
-| Chicote | 1d6 · PRE +1 · CRI 12 · 1 mão · Alcance 2 | alcance |
-| Katana | 1d8 · PRE +2 · CRI 11 · 2 mãos | duas mãos com DES |
+| [[Chicote]] | 1d6 · PRE +1 · CRI 12 · 1 mão · Alcance 2 | alcance |
+| [[Katana]] | 1d8 · PRE +2 · CRI 11 · 2 mãos | duas mãos com DES |
 
 ### Balanceadas
 O dado entre parênteses é o da arma empunhada com duas mãos.
@@ -104,28 +106,28 @@ O dado entre parênteses é o da arma empunhada com duas mãos.
 | Arma | Perfil | Destaque |
 | ---- | ------ | -------- |
 | Espada longa | 1d8 (1d10) | equilíbrio |
-| Cimitarra | 1d6 (1d8) · PRE +1 · CRI 10 | crítico |
-| Maça | 1d6 (1d8) · Impacto 2 | contra blindados |
+| [[Cimitara\|Cimitarra]] | 1d6 (1d8) · PRE +1 · CRI 10 | crítico |
+| [[Maça de ferro\|Maça]] | 1d6 (1d8) · Impacto 2 | contra blindados |
 | Mangual | 1d8 (1d10) · PRE −1 · Impacto 1 | dano e impacto |
-| Machado de batalha | 1d10 (1d12) · PRE −2 | dano |
+| [[Machado de guerra\|Machado de batalha]] | 1d10 (1d12) · PRE −2 | dano |
 | Bico de corvo | 1d6 (1d8) · CRI 11 · Impacto 1 | crítico e impacto |
 | Lança curta | 1d6 (1d8) · PRE +2 · Arremessável | precisão e arremesso |
 
 ### Pesadas
 | Arma | Perfil | Destaque |
 | ---- | ------ | -------- |
-| Machado de guerra | 1d12 · PRE −1 · 2 mãos | maior dado |
-| Maça de duas mãos | 1d10 · PRE −1 · 2 mãos · Impacto 2 | contra blindados |
+| [[Machado de guerra]] | 1d12 · PRE −1 · 2 mãos | maior dado |
+| [[Maça de ferro\|Maça de duas mãos]] | 1d10 · PRE −1 · 2 mãos · Impacto 2 | contra blindados |
 | Montante | 1d10 · CRI 11 · 2 mãos | equilíbrio |
 | Foice de guerra | 1d10 · PRE −1 · CRI 10 · 2 mãos | crítico |
-| Martelo de guerra | 1d10 · PRE −2 · 2 mãos · Impacto 3 · Derruba | armaduras pesadas |
+| [[Martelo de guerra]] | 1d10 · PRE −2 · 2 mãos · Impacto 3 · Derruba | armaduras pesadas |
 
 ### Longas
 Todas têm Alcance 2 e usam duas mãos, menos onde estiver escrito.
 
 | Arma | Perfil | Destaque |
 | ---- | ------ | -------- |
-| Lança | 1d8 · PRE +1 | equilíbrio |
+| [[Lança]] | 1d8 · PRE +1 | equilíbrio |
 | Alabarda | 1d10 · PRE −2 | dano |
 | Glaive | 1d8 · PRE −1 · CRI 11 | crítico |
 | Martelo de haste | 1d8 · PRE −1 · Impacto 1 | contra blindados |

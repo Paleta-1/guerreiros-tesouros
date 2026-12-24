@@ -8,7 +8,7 @@ Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 
 
 **Acúmulo:** entre armaduras, roupas, capacetes e acessórios, bônus no mesmo valor não se somam; vale apenas o maior. A exceção é a DEF: a do corpo e a da cabeça se somam normalmente.
 
-**Acessórios nas mãos:** o [[Lutador]] também pode usar acessórios nos espaços de mão em que não empunha nada. Soqueiras, manoplas e faixas são *acessórios de mão*: só funcionam nesses espaços e melhoram os golpes dele. A lista deles será criada junto com o sistema de itens.
+**Acessórios nas mãos:** o [[Lutador]] também pode usar acessórios nos espaços de mão em que não empunha nada. Soqueiras, [[Manopla|manoplas]] e faixas são *acessórios de mão*: só funcionam nesses espaços e melhoram os golpes dele. A lista deles será criada junto com o sistema de itens.
 
 ## Níveis dos itens
 Os itens melhoram em três níveis. O nome do material indica o nível do item, mesmo quando não fizer sentido ao pé da letra: um arco pode ser de aço, e um chapéu, de couro de dragão.
