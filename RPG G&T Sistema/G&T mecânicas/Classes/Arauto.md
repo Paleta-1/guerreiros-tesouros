@@ -8,10 +8,7 @@ Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os qu
 
 **Papel:** apoio tático. O Arauto cura, fortalece e comanda os aliados. Ele é frágil e precisa ficar perto deles para ser efetivo, então o grupo precisa protegê-lo.
 
-**Proficiências:** armas Simples, Leves, Arcos e Focos (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]).
-
-> [!warning] Pendente
-> A proficiência em escudos pequenos será decidida junto com a revisão das regras de escudo (veja [[Itens]]) e do [[Defensor]].
+**Proficiências:** armas Simples, Leves, Arcos e Focos (veja [[Armas]]), armaduras leves (veja [[Armaduras]]) e escudos leves (veja [[Escudos]]).
 
 ## Habilidades
 O Arauto tem as três habilidades desde o nível 1, sem precisar escolher: vale a habilidade do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar a habilidade ativa no meio da luta custa um turno.

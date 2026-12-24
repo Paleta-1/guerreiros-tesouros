@@ -15,7 +15,7 @@ Nas fórmulas, "DES", "VIG", "AST" e "VON" são o **valor** do atributo (em PA),
 | **MOV** (movimento) | MOV da raça (normalmente 4) + DES ÷ 4 |
 | **ESQ** (esquiva) | 8 + DES ÷ 2 + itens |
 | **RES** (resistência) | 8 + VON ÷ 2 + itens |
-| **DEF** (defesa) | apenas itens (armadura, capacete, escudo) |
+| **DEF** (defesa) | apenas itens: armadura, capacete e, nos ataques bloqueados, escudo |
 
 - **PV:** veja [[Pontos de Vida]].
 - **PE:** é o único recurso do sistema, gasto por habilidades e magias.

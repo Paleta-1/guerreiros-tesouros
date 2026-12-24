@@ -31,7 +31,7 @@ O dado da tabela é o de uma arma de ferro. Com aço e prata, a arma rola mais d
 
 **Arcos** e **Pólvora** têm dois perfis, mas cada uma é uma categoria só: quem é proficiente nela sabe usar os dois.
 
-**As armas de disparo formam uma escala:** quanto menos flexível, mais dano. O **arco** atira em qualquer direção, inclusive em alvos adjacentes, e não precisa recarregar. A **besta** também, mas precisa recarregar. A **arma de fogo** precisa recarregar, só atira em linha reta e não atira em alvos adjacentes (sem treino específico, o disparo explode perto demais), mas causa o maior dano. O **morteiro** troca o alvo único por uma área: atira por cima de obstáculos e da linha de frente, mas não acerta nada perto do atirador e pode atingir aliados.
+**As armas de disparo formam uma escala:** quanto menos flexível, mais dano. O **arco** atira em qualquer direção, inclusive em alvos adjacentes, e não precisa recarregar. A **besta** também, mas precisa recarregar. A **arma de fogo** precisa recarregar, só atira em linha reta e não atira em alvos adjacentes (sem treino específico, o disparo explode perto demais), mas causa o maior dano e, como toda arma de Pólvora, não pode ser bloqueada com um escudo comum (veja [[Escudos]]). O **morteiro** troca o alvo único por uma área: atira por cima de obstáculos e da linha de frente, mas não acerta nada perto do atirador e pode atingir aliados.
 
 ## Propriedades
 - **Alcance N:** a arma ataca alvos a até N quadrados.
