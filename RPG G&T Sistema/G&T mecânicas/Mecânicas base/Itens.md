@@ -8,7 +8,7 @@ Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 
 
 **Acúmulo:** entre armaduras, roupas, capacetes e acessórios, bônus no mesmo valor não se somam; vale apenas o maior. A exceção é a DEF: a do corpo, a da cabeça e a do escudo (só nos ataques que você bloquear) se somam normalmente.
 
-**Acessórios nas mãos:** o [[Lutador]] também pode usar acessórios nos espaços de mão em que não empunha nada. Soqueiras, [[Manopla|manoplas]] e faixas são *acessórios de mão*: só funcionam nesses espaços e melhoram os golpes dele. A lista deles será criada junto com o sistema de itens.
+**Mãos do Lutador:** o [[Lutador]] também pode usar acessórios nas mãos vazias: um par de *acessórios de mão*, como soqueiras ou manoplas, ou acessórios comuns (veja [[Itens de Mão]]).
 
 ## Níveis dos itens
 Os itens melhoram em três níveis. O nome do material indica o nível do item, mesmo quando não fizer sentido ao pé da letra: um arco pode ser de aço, e um chapéu, de couro de dragão.
@@ -19,7 +19,7 @@ Os itens melhoram em três níveis. O nome do material indica o nível do item, 
 | 6 | Aço | Couro de fera |
 | 14 | Prata | Couro de dragão |
 
-- **Metal:** armas, armaduras pesadas, escudos e elmos.
+- **Metal:** armas, armaduras pesadas, escudos, elmos, instrumentos e outros itens de mão.
 - **Couro:** armaduras leves, roupas, chapéus e acessórios.
 - **Forjar** (metal) ou **reforçar** (couro) dá +1 de DAN a uma arma ou +1 de DEF a uma armadura ou escudo, uma vez por material. Itens com outros efeitos não são forjados. Veja *Forjar e reforjar* em [[Armas]].
 - Itens de invocação e montarias usam os patamares I, II e III, nos mesmos níveis (1, 6 e 14).
@@ -33,3 +33,6 @@ DEF, penalidades, proficiências, roupas e a lista de armaduras estão em [[Arma
 
 ## [[Escudos]]:
 Bloqueio, categorias, proficiências e a lista de escudos estão em [[Escudos]].
+
+## [[Itens de Mão]]:
+Instrumentos do [[Arauto]], acessórios de mão do [[Lutador]] e itens para quem luta com uma mão livre estão em [[Itens de Mão]].

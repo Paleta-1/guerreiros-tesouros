@@ -52,7 +52,7 @@ A DEF está na ordem dos materiais, sem o +1 da forja.
 | Escudo de gota | 1 / 3 / 5 | Também bloqueia ataques com bônus de flanqueamento. | quem luta cercado |
 | Escudo espelhado | 1 / 3 / 5 | Também bloqueia magias de alvo único que causam dano: o dano diminui no valor da DEF do escudo (mínimo 1). | quem teme magia |
 | Escudo de cravos | 1 / 3 / 5 | Quando você bloqueia um ataque corpo a corpo de alguém adjacente, ele sofre 1 / 2 / 3 de dano. | linha de frente |
-| Escudo consagrado | 1 / 3 / 5 | Também é um *Foco*: permite conjurar magias com ele na mão (veja [[Armas]]). | [[Arauto]] |
+| Escudo consagrado | 1 / 3 / 5 | Permite conjurar magias com ele na mão, como um foco, mas não melhora as magias (veja *Focos* em [[Armas]]). | [[Arauto]] |
 
 ### Pesados
 Todos dão a reação extra para bloquear e −1 no teste de ataque.

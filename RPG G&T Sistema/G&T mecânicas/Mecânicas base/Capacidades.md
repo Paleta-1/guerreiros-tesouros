@@ -28,6 +28,7 @@ Capacidades são conhecimentos técnicos que o personagem aprendeu ao longo da v
 
 | Classe | Capacidade |
 | ------ | ---------- |
+| [[Arauto]] | Tocar um instrumento (uma família, à escolha) |
 | [[Artífice]] | Engenhocaria |
 | [[Jóquei]] | Cavalgar |
 

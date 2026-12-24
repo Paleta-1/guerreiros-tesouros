@@ -10,9 +10,6 @@ Enquanto o [[Guerreiro]] resolve a luta com um golpe só, o lutador acerta vári
 
 **Proficiências:** armas Simples (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]). Não usa escudos.
 
-> [!warning] Pendente
-> Os acessórios de mão (soqueiras, manoplas, faixas) serão criados junto com o sistema de itens. São eles que melhoram os golpes com o corpo ao longo da campanha.
-
 ## Habilidades
 O Lutador tem estas habilidades desde o nível 1.
 
@@ -23,7 +20,7 @@ No começo, a única ação de golpe é **Atacar**: um ataque corpo a corpo, com
 
 | Golpe com | Custa | Teste de ataque | DAN |
 | --------- | ----- | --------------- | --- |
-| **O corpo** (socos, chutes, cabeçadas) | 1 ação de golpe | +1 | 1d4 + metade do atributo-chave |
+| **O corpo** (socos, chutes, cabeçadas) | 1 ação de golpe | +1 | 1d4 + metade do atributo-chave (2d4 com acessórios de mão de aço, 3d4 com os de prata) |
 | **Arma de uma mão** | 1 ação de golpe | sem o +1 | dado da arma + metade do atributo-chave |
 | **Arma de duas mãos** | 2 ações de golpe | sem o +1 | dado da arma + o atributo-chave **inteiro** |
 
@@ -51,10 +48,11 @@ O que não está na tabela continua custando a ação padrão inteira. Sem esses
 - **"O dano de um golpe":** quando um poder usa essa expressão, é o dano de um golpe com o corpo, com metade do atributo-chave.
 
 #### Acessórios nas mãos
-Cada espaço de mão em que você não empunha nada pode levar 1 acessório (veja [[Itens]]). As mãos continuam livres para golpear e agarrar.
-- Uma arma ocupa o espaço da mão que a empunha, e uma arma de duas mãos ocupa os dois.
-- As regras de acúmulo são as normais: bônus de acessórios no mesmo subatributo não se somam.
-- **Acessórios de mão**, como soqueiras, manoplas e faixas, melhoram os golpes com o corpo. Eles só funcionam nesses espaços.
+As suas mãos vazias também podem levar acessórios, e continuam livres para golpear e agarrar. Escolha entre:
+- **Um par de acessórios de mão**, como soqueiras ou manoplas (veja [[Itens de Mão]]). O par ocupa os dois espaços de mão e melhora os golpes com o corpo: o material define quantos dados eles rolam, e cada tipo de par tem um efeito.
+- **Acessórios comuns** (veja [[Itens]]), um em cada espaço de mão em que você não empunha nada. As regras de acúmulo são as normais.
+
+Uma arma ocupa o espaço da mão que a empunha, e uma arma de duas mãos ocupa os dois. Com uma arma na mão, não dá para usar um par.
 
 #### Dano não letal
 Os seus golpes deixam o inimigo derrotado com 1 PV e *Desmaiado*, em vez de *Morrendo* (veja *0 PV* em [[Pontos de Vida]]). Se quiser, você pode causar dano letal com eles.
