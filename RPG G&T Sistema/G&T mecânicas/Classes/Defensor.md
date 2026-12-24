@@ -34,8 +34,8 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 
 #### Protetor
 - **Básico:** como reação, depois que um inimigo a até 3 quadrados de você ataca um aliado, você pode gastar 1 PE para se deslocar até 2 quadrados, sem provocar ataques de oportunidade, e fazer um ataque corpo a corpo contra esse inimigo.
-- **Intermediário:** *Protetor Leal*: no começo de cada combate, escolha um aliado. Contra um inimigo que atacou esse aliado, o Protetor alcança mais longe (o inimigo pode estar a até 5 quadrados, e você se desloca até 4) e o seu ataque causa +1 dado de dano. Para os outros aliados, nada muda.
-- **Perito:** o Protetor não custa mais PE. Ele ainda gasta a sua reação.
+- **Intermediário:** *Guarda de Honra*: escolha um aliado para ser o seu **protegido**, no começo do combate ou, depois, com uma ação livre no seu turno. Só pode haver um por vez. Enquanto ele estiver adjacente a você, usa a sua DEF (armadura e capacete, sem o escudo) no lugar da dele, se a sua for maior.
+- **Perito:** *Juramento*: quando um inimigo a até 3 quadrados de você for atacar o seu protegido, com uma arma ou uma magia, você pode usar o Protetor **antes** desse ataque, gastando 4 PE no lugar de 1. Se você acertar, o ataque do inimigo não acontece, e ele perde a ação e os PE que gastaria nele. O protegido não precisa estar adjacente a você.
 
 #### Revide
 - **Básico:** depois que você bloqueia um ataque ou usa o Guarda-costas, o seu próximo ataque corpo a corpo causa +1 dado de dano. O bônus não acumula e dura até o fim do seu próximo turno.
