@@ -5,7 +5,7 @@ Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você s
 
 **Papel:** posicionamento e furtividade. O Ladino é a classe que mais se beneficia de [[Combate|flanqueamento]] e da regra de que inimigos atacam o aliado mais próximo.
 
-**Proficiências:** armas Simples e Leves (veja [[Armas]]), uso de venenos.
+**Proficiências:** armas Simples e Leves (veja [[Armas]]), armaduras leves (veja [[Armaduras]]) e uso de venenos.
 
 **PV por nível:** 3 · **PE por nível:** 2 (veja [[Status]])
 

@@ -6,7 +6,7 @@ O Jóquei não é só um cavaleiro: é um mestre de montarias. Cavalos, lobos, u
 
 **Papel:** combate montado. Mobilidade, investidas e transporte de aliados pelo campo.
 
-**Proficiências:** armas Simples, Balanceadas e Longas (veja [[Armas]]).
+**Proficiências:** armas Simples, Leves, Balanceadas e Longas (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]).
 
 > [!warning] Pendente
 > Como toda arma Longa já tem alcance 2, o básico do *Lanceiro Montado* precisa ser revisto.

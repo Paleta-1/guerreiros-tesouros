@@ -19,7 +19,7 @@ Por causa dessas características, anões muitas vezes rivalizam com *[[elfos]]*
 Anões não podem ser empurrados, puxados ou derrubados contra a própria vontade.
 
 ### Ativa (escolha 1 na criação do personagem)
-- **Golpe Pesado:** O próximo ataque com uma arma pesada (que usa VIG no teste) causa +1 dado de dano.
+- **Golpe Pesado:** O próximo ataque com uma arma corpo a corpo que use VIG causa +1 dado de dano.
 - **Pele de Pedra:** Reação. Ao ser acertado por um ataque físico, recebe metade do dano (arredondado para baixo).
 
 > [!warning] Pendente

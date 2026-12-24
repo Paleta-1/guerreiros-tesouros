@@ -8,7 +8,7 @@ Há quem pense que são sempre brutos que só querem saber de acertar os outros,
 
 **Papel:** armas corpo a corpo. O Guerreiro é quem mais bate e quem segura a linha de frente, punindo inimigos que tentam passar por ele.
 
-**Proficiências:** armas Simples, Leves, Balanceadas, Pesadas e Longas (veja [[Armas]]), armaduras médias e escudos pequenos.
+**Proficiências:** armas Simples, Leves, Balanceadas, Pesadas e Longas (veja [[Armas]]), armaduras leves e pesadas (veja [[Armaduras]]) e escudos pequenos.
 
 ## Poder inicial
 Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido depois (veja [[Poderes]]).

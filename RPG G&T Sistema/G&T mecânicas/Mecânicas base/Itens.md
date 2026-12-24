@@ -1,23 +1,40 @@
 ## Espaços de equipamento
 Todo personagem possui 4 espaços principais:
 - **Mão esquerda** e **mão direita:** armas, escudos e outros itens empunhados.
-- **Cabeça** e **corpo:** capacetes e armaduras (dão DEF) ou outros itens, como um chapéu mágico que dá PE.
+- **Cabeça:** um capacete, chapéu ou outro item de cabeça (veja [[Capacetes]]).
+- **Corpo:** uma armadura ou uma roupa (veja [[Armaduras]]).
 
 Além disso, o personagem tem **espaços de acessório**: 3 no nível 1, mais 1 no nível 7 e mais 1 no nível 15 (máximo de 5). Acessórios dão bônus em subatributos (veja [[Status]]) ou concedem uma habilidade. Eles são puramente mecânicos: não há problema em usar 3 botas ou 5 colares.
 
-**Acúmulo:** entre acessórios, bônus no mesmo subatributo não se somam; vale apenas o maior. Essa regra não se aplica a armaduras e capacetes, que somam DEF normalmente.
+**Acúmulo:** entre armaduras, roupas, capacetes e acessórios, bônus no mesmo valor não se somam; vale apenas o maior. A exceção é a DEF: a do corpo e a da cabeça se somam normalmente.
 
 **Acessórios nas mãos:** o [[Lutador]] também pode usar acessórios nos espaços de mão em que não empunha nada. Soqueiras, manoplas e faixas são *acessórios de mão*: só funcionam nesses espaços e melhoram os golpes dele. A lista deles será criada junto com o sistema de itens.
 
-## [[Armas]]:
-Categorias, perfis, propriedades, qualidade e proficiências estão em [[Armas]].
+## Níveis dos itens
+Os itens melhoram em três níveis. O nome do material indica o nível do item, mesmo quando não fizer sentido ao pé da letra: um arco pode ser de aço, e um chapéu, de couro de dragão.
 
-## [[Armaduras]]:
-Toda armadura possui:
-- Defesa: quantidade de dano reduzida quando acertado (dano mínimo = 1)
-- Penalidade de armadura: penalidade de testes de manobra e deslocamento (a cada 5 pontos de penalidade de armadura = -1 quadrado de deslocamento)
+| Aparece no nível | Metal | Couro |
+| ---------------- | ----- | ----- |
+| 1 | Ferro | Couro |
+| 6 | Aço | Couro de fera |
+| 14 | Prata | Couro de dragão |
+
+- **Metal:** armas, armaduras pesadas, escudos e elmos.
+- **Couro:** armaduras leves, roupas, chapéus e acessórios.
+- **Forjar** (metal) ou **reforçar** (couro) dá +1 de DAN a uma arma ou +1 de DEF a uma armadura, uma vez por material. Itens com outros efeitos não são forjados. Veja *Forjar e reforjar* em [[Armas]].
+- Itens de invocação e montarias usam os patamares I, II e III, nos mesmos níveis (1, 6 e 14).
+- Itens não quebram com o uso.
+
+## [[Armas]]:
+Categorias, perfis, propriedades, materiais e proficiências estão em [[Armas]].
+
+## [[Armaduras]] e [[Capacetes]]:
+DEF, penalidades, proficiências, roupas e a lista de armaduras estão em [[Armaduras]]. Os itens de cabeça estão em [[Capacetes]].
 
 ## Escudos:
+> [!warning] Regra antiga
+> As regras de escudo serão refeitas na próxima etapa da revisão dos itens.
+
 Todo escudo possui:
 - Pontos de vida (PV): quantidade de dano que o escudo pode levar antes de quebrar
 - Defesa (Def): quantidade de dano reduzida quando o escudo é acertado (dano mínimo = 1)

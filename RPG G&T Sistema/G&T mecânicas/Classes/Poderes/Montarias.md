@@ -34,7 +34,7 @@ Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indica
 Montarias têm **patamar** (I, II ou III), como os itens de invocação. Montarias de patamar mais alto são claramente melhores: isso é progressão, como trocar de arma.
 - **Patamar I:** comuns, compradas em cidades (por volta do nível 1).
 - **Patamar II:** raras (por volta do nível 6).
-- **Patamar III:** lendárias (por volta do nível 10).
+- **Patamar III:** lendárias (por volta do nível 14).
 
 O mestre decide quando elas aparecem, como qualquer tesouro. Uma montaria selvagem pode ser domada com a capacidade *Adestrar animais* (veja [[Capacidades]]).
 

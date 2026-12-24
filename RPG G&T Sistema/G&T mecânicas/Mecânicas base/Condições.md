@@ -21,7 +21,7 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 1. **Um bônus e uma penalidade por valor.** Cada valor tem no máximo um bônus e uma penalidade ao mesmo tempo, cada um com a sua duração.
 2. **Mesmo sinal: fica o maior.** Se um valor que já tem um bônus receber outro, fica o de maior valor, com a duração dele. Se os dois forem iguais, fica a maior duração: é assim que se renova um efeito. Um bônus menor é ignorado. As penalidades seguem a mesma regra. Exemplo: um personagem com +1 de DEF por 3 rodadas recebe +3 de DEF por 1 rodada e fica com +3 por 1 rodada.
 3. **Sinais opostos: se compensam.** O bônus e a penalidade de um valor se compensam enquanto os dois durarem, e cada um termina no seu tempo. Exemplo: um personagem com −1 de DEF por 3 rodadas recebe +2 de DEF por 1 rodada. Ele fica com +1 na primeira rodada e com −1 nas 2 rodadas seguintes.
-4. **Somam com o resto.** Bônus permanentes (atributos, itens, poderes passivos) e situacionais (flanqueamento, linha de visão de raspão) não entram na tabela e somam normalmente com ela.
+4. **Somam com o resto.** Bônus permanentes (atributos, itens, poderes passivos) e situacionais (flanqueamento, terreno) não entram na tabela e somam normalmente com ela.
 5. **Dados.** Para comparar um dado com um número na regra 2, use a média do dado: 1d4 vale 2,5, 1d6 vale 3,5, 1d8 vale 4,5, e assim por diante.
 6. **MOV.** Toda penalidade de MOV é ÷ 2. Se houver bônus e penalidade ao mesmo tempo, some o bônus antes de dividir.
 
