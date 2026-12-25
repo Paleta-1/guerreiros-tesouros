@@ -27,12 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Classe"
+              "title": "Artífice"
             }
           }
         ],
@@ -216,18 +219,18 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Classes/Arauto.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Defensor.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Guarda.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro Arcano.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Ladino.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Lutador.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Arauto.md",
+    "RPG G&T Sistema/G&T mecânicas/Classes/Artífice.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Guerreiro.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Invocador.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Jóquei.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Ladino.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Mago.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Classe.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Guarda.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Defensor.md",
     "RPG G&T Sistema/G&T mecânicas/Magias/Abjuração.md",
     "RPG G&T Sistema/G&T mecânicas/Magias/Evocação.md",
     "RPG G&T Sistema/G&T mecânicas/Magias/Magias.md",
