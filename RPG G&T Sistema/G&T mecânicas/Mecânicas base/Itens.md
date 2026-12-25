@@ -20,10 +20,10 @@ Os itens melhoram em três níveis. O nome do material indica o nível do item, 
 | 14 | Prata | Couro de dragão |
 
 - **Metal:** armas, armaduras pesadas, escudos, elmos, instrumentos, outros itens de mão e **joias** (anéis, colares, amuletos, broches, braceletes, brincos e pingentes).
-- **Couro:** armaduras leves, roupas, chapéus e **peças de vestir** (botas, cintos, luvas, coleiras e bolsas).
+- **Couro:** armaduras leves, roupas, chapéus e **peças de vestir** (botas, cintos, luvas, coleiras, bolsas e bandoleiras).
 - **Itens de um nível só** não dependem do material: a tabela de cada um diz em que nível ele aparece.
 - **Forjar** (metal) ou **reforçar** (couro) dá +1 de DAN a uma arma ou +1 de DEF a uma armadura ou escudo, uma vez por material. Itens com outros efeitos não são forjados. Veja *Forjar e reforjar* em [[Armas]].
-- Itens de invocação e montarias usam os patamares I, II e III, nos mesmos níveis (1, 6 e 14).
+- Itens de invocação, montarias e consumíveis usam os patamares I, II e III, nos mesmos níveis (1, 6 e 14).
 - Itens não quebram com o uso.
 
 ## [[Armas]]:
@@ -40,3 +40,6 @@ A lista de acessórios, com números, habilidades e efeitos para fora de combate
 
 ## [[Itens de Mão]]:
 Instrumentos do [[Arauto]], acessórios de mão do [[Lutador]] e itens para quem luta com uma mão livre estão em [[Itens de Mão]].
+
+## [[Consumíveis]]:
+Poções, elixires, bombas, comidas, pergaminhos, venenos e bálsamos estão em [[Consumíveis]].

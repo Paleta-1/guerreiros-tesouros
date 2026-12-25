@@ -28,7 +28,7 @@ Capacidades são conhecimentos técnicos que o personagem aprendeu ao longo da v
 
 | Classe | Capacidade |
 | ------ | ---------- |
-| [[Arauto]] | Tocar um instrumento (uma família, à escolha) |
+| [[Arauto]] | Tocar instrumentos |
 | [[Artífice]] | Engenhocaria |
 | [[Jóquei]] | Cavalgar |
 
@@ -59,13 +59,13 @@ As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mu
 - **13:** saltar um obstáculo ou participar de uma perseguição.
 - Cavalgar permite usar montarias para transporte, mas não para lutar montado: combate montado é exclusivo do [[Jóquei]] (veja [[Montarias]]).
 
-#### Tocar um instrumento
-*DES ou AST.* Cada família de instrumentos (cordas, sopro, percussão) é uma capacidade.
+#### Tocar instrumentos
+*DES ou AST.* Esta capacidade vale para todos os instrumentos.
 - **7:** tocar uma música simples.
 - **10:** fazer uma apresentação em público.
 - **13:** impressionar uma plateia exigente ou ganhar uma boa quantia em uma noite.
 - **16:** executar uma peça virtuosa ou compor uma obra memorável.
-- A *Instrumentação* do [[Arauto]] exige esta capacidade na família do instrumento, mas não pede teste em combate.
+- O [[Arauto]] começa com esta capacidade. A *Instrumentação* dele não pede teste em combate.
 
 #### Leitura de mapas
 *AST.*
@@ -76,6 +76,7 @@ As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mu
 ## Capacidades médias
 #### Cozinhar
 *AST.*
+Fora de combate, a refeição recupera PV e PE conforme o resultado do teste (veja *Comidas* em [[Consumíveis]]).
 - **7:** preparar uma refeição simples (cozinhar uma batata, assar um pão).
 - **10:** preparar uma boa refeição para o grupo com ingredientes de viagem.
 - **13:** preparar um prato sofisticado (um bife Wellington).

@@ -39,8 +39,8 @@ Um inimigo marcado por outro poder que o obrigue a atacar um personagem específ
 Os PE são gastos mesmo se o teste falhar.
 
 #### Venenos
-- **Básico:** com 1 PE e um veneno (item), envenena sua arma. O próximo ataque que acertar deixa o alvo com −1d4 de PV por rodada, por 3 rodadas (veja *Penalidade de PV* em [[Condições]]).
-- **Intermediário:** pode arremessar frascos de veneno (alcance de 3 quadrados, teste de DES contra a ESQ do alvo). Aliados nunca são afetados pelos seus venenos.
+- **Básico:** você passa um veneno na sua arma com uma ação livre, gastando 1 PE. Sem este poder, isso custa a ação padrão. O efeito é o do veneno usado (veja *Venenos e bálsamos* em [[Consumíveis]]).
+- **Intermediário:** pode arremessar frascos de veneno (alcance de 3 quadrados, teste de ataque com DES contra a ESQ do alvo). Aliados nunca são afetados pelos seus venenos.
 - **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo Imobilizado, Adormecido ou Confuso (à sua escolha) por 1 rodada. Veja [[Condições]].
 
 #### Desarmador

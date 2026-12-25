@@ -9,18 +9,18 @@ Os valores separados por barras são os de ferro / aço / prata.
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
 ## Instrumentos
-Em combate, só o [[Arauto]] usa instrumentos, com a habilidade *Instrumentação*. Ele precisa saber tocar a família do instrumento, com a capacidade *Tocar um instrumento* (veja [[Capacidades]]). Um instrumento ocupa as duas mãos, tem taxa de crítico 11 na *rolagem de apoio* e não pode ser forjado.
+Em combate, só o [[Arauto]] usa instrumentos, com a habilidade *Instrumentação*. Ele sabe tocar todos, pela capacidade *Tocar instrumentos* (veja [[Capacidades]]). Um instrumento ocupa as duas mãos, tem taxa de crítico 11 na *rolagem de apoio* e não pode ser forjado.
 
 Cada instrumento tem um **refrão**: um efeito a mais que acontece quando a sua rolagem de apoio é um crítico, seja no *Curar*, seja no *Inspirar*. O refrão só alcança quem está na área do seu Inspirar.
 
-| Instrumento | Família | Refrão |
-| ----------- | ------- | ------ |
-| Harpa | cordas | Você e cada aliado recuperam 1d4 / 2d4 / 3d4 PV. |
-| Alaúde | cordas | Um aliado à sua escolha recupera 1 / 3 / 5 PE. |
-| Flauta | sopro | Você e cada aliado se livram de 1 / 2 / 3 penalidades ou condições negativas (veja [[Condições]]). |
-| Trompa | sopro | Os inimigos ficam *Amedrontados* por 1 / 1 / 2 rodadas. Você é a origem do medo. |
-| Tambor | percussão | Cada aliado pode se deslocar até 1 / 2 / 3 quadrados na hora, sem provocar ataques de oportunidade. |
-| Sino | percussão | Até 1 / 2 / 3 inimigos à sua escolha ficam *Irresponsivos* até o início do seu próximo turno. |
+| Instrumento | Refrão |
+| ----------- | ------ |
+| Harpa | Você e cada aliado recuperam 1d4 / 2d4 / 3d4 PV. |
+| Alaúde | Um aliado à sua escolha recupera 1 / 3 / 5 PE. |
+| Flauta | Você e cada aliado se livram de 1 / 2 / 3 penalidades ou condições negativas (veja [[Condições]]). |
+| Trompa | Os inimigos ficam *Amedrontados* por 1 / 1 / 2 rodadas. Você é a origem do medo. |
+| Tambor | Cada aliado pode se deslocar até 1 / 2 / 3 quadrados na hora, sem provocar ataques de oportunidade. |
+| Sino | Até 1 / 2 / 3 inimigos à sua escolha ficam *Irresponsivos* até o início do seu próximo turno. |
 
 ## Acessórios de mão
 São do [[Lutador]] e melhoram os golpes com o corpo. Eles vêm em **pares**: um par ocupa os dois espaços de mão, então não dá para misturar dois tipos nem segurar uma arma junto. As mãos continuam livres para golpear e agarrar.

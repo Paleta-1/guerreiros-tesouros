@@ -28,6 +28,7 @@ Cada acessório tem **um efeito**. Alguns existem em um nível só. Outros melho
 | Acessório | Nível | Efeito | Combina com |
 | --------- | ----- | ------ | ----------- |
 | **Botas de trilha** | 1 | Terreno *Difícil* e *Mata* não custam movimento a mais (veja *Terrenos* em [[Combate]]). | linha de frente |
+| **Bandoleira** | 1 | O seu cinto leva 2 consumíveis a mais (veja [[Consumíveis]]). | [[Artífice]] |
 | **Cinto de chumbo** | 1 | Você não pode ser empurrado nem puxado contra a sua vontade. | [[Guerreiro]] e [[Arauto]] |
 | **Moeda da sorte** | 1 | Uma vez entre descansos, role de novo um teste seu que falhou: de ataque, de magia ou de atributo. Vale o segundo resultado. | todos |
 | **Anéis gêmeos** | 1 | São dois anéis, para dois aliados. Uma vez por cena, com a ação de movimento, um dos dois troca de lugar com o outro, a até 6 quadrados. Não provoca ataques de oportunidade. | [[Defensor]] e um aliado frágil |
