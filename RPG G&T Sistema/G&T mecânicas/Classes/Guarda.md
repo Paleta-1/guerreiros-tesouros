@@ -40,7 +40,7 @@ Mirar e recarregar disputam a mesma ação. Com uma arma sem Recarga, você pode
 
 #### Neutralizar
 O poder do derrubador de suportes. Ao fazer um ataque à distância, você pode gastar PE para somar um destes efeitos (um por ataque), que vale se o ataque acertar:
-- **Básico:** *Desconcertar* (2 PE): o alvo perde a concentração e não pode usar reações até o fim do próximo turno dele.
+- **Básico:** *Desconcertar* (2 PE): o alvo perde a concentração e fica *Irresponsivo* até o fim do próximo turno dele (veja [[Condições]]).
 - **Intermediário:** *Silenciar* (3 PE): o alvo fica *Silenciado* até o fim do próximo turno dele.
 - **Perito:** *Isolar* (4 PE): até o fim do próximo turno dele, o alvo não pode recuperar PV nem receber novos bônus.
 

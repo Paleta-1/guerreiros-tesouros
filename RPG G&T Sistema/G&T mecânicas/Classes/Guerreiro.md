@@ -32,12 +32,12 @@ Exemplo: no perito, um ataque com +1 no teste de ataque, +1 dado de dano e Ampli
 #### Ponto Fraco
 - **Básico:** gastando 2 PE, você faz um ataque corpo a corpo com −2 no teste de ataque. Se acertar, o ataque é um crítico.
 - **Intermediário:** com armas corpo a corpo, sua taxa de crítico diminui em 1 (mínimo 10).
-- **Perito:** quando você causa um crítico, recupera 2 PE e o alvo fica com −2 de ESQ por 1 rodada.
+- **Perito:** os seus críticos com armas corpo a corpo ignoram a DEF do alvo e o deixam com −2 de ESQ por 1 rodada.
 
 #### Contra-ataque
 - **Básico:** como reação, quando um inimigo adjacente acerta você com um ataque corpo a corpo, você pode gastar 2 PE para fazer um ataque corpo a corpo contra ele.
 - **Intermediário:** você também pode contra-atacar quando o ataque dele erra, e o contra-ataque recebe +1 no teste de ataque.
-- **Perito:** o contra-ataque não custa PE.
+- **Perito:** *Antecipar*: quando um inimigo adjacente for atacar você corpo a corpo, você pode contra-atacar **antes** do golpe dele, pelos mesmos 2 PE. Se acertar, ele recebe −2 no teste de ataque desse golpe. Se ele chegar a 0 PV, o golpe não acontece.
 
 #### Aparar
 - **Básico:** empunhando uma arma de duas mãos, como reação, quando é acertado por um ataque corpo a corpo, você pode gastar 2 PE para receber metade do dano (arredondado para baixo).

@@ -51,8 +51,8 @@ Uma criatura de combate equilibrada. Conta como aliado para o flanqueamento.
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
 | I | 2 PE | 12 | 1 | 1d6 |
-| II | 6 PE | 20 | 2 | 1d10 + 2 |
-| III | 10 PE | 30 | 3 | 2d8 + 3 |
+| II | 6 PE | 25 | 2 | 1d10 + 2 |
+| III | 10 PE | 40 | 3 | 2d8 + 3 |
 
 - **III:** *Interceptar*: pode fazer ataques de oportunidade (veja [[Combate]]), sem precisar de comando.
 
@@ -90,9 +90,9 @@ Uma guardiã com escudo, feita para atrair golpes.
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |
-| I | 6 PE | 20 | 3 |
-| II | 10 PE | 30 | 4 |
-| III | 16 PE | 45 | 6 |
+| I | 6 PE | 25 | 3 |
+| II | 10 PE | 40 | 4 |
+| III | 16 PE | 55 | 6 |
 
 - **III:** aliados adjacentes à Escudeira recebem +2 de DEF.
 
@@ -112,9 +112,9 @@ Carrega um cavaleiro (dois no III). Enquanto montado, o cavaleiro usa o MOV da m
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |
-| I | 6 PE | 25 | 1 |
-| II | 10 PE | 35 | 2 |
-| III | 16 PE | 50 | 3 |
+| I | 6 PE | 30 | 1 |
+| II | 10 PE | 45 | 2 |
+| III | 16 PE | 60 | 3 |
 
 - **II:** ao invocar, escolha se ela voa ou nada.
 - **III:** carrega dois cavaleiros.
@@ -130,8 +130,8 @@ Uma muralha viva.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
-| I | 10 PE | 40 | 4 | 2d6 + 1 |
-| II | 16 PE | 60 | 6 | 2d8 + 3 |
+| I | 10 PE | 50 | 4 | 2d6 + 1 |
+| II | 16 PE | 75 | 6 | 2d8 + 3 |
 
 #### Investidora
 *2 espaços · MOV 6 · ESQ 8 · RES 8 · corpo a corpo*
@@ -139,12 +139,12 @@ Uma muralha viva.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
-| I | 10 PE | 30 | 2 | 2d6 + 1 |
-| II | 16 PE | 45 | 3 | 2d8 + 3 |
+| I | 10 PE | 40 | 2 | 2d6 + 1 |
+| II | 16 PE | 55 | 3 | 2d8 + 3 |
 
 ### 4º círculo
 #### Colossal
-*4 espaços · ocupa 3x3 · MOV 4 · ESQ 6 · RES 10 · DEF 4 · 60 PV · 16 PE*
+*4 espaços · ocupa 3x3 · MOV 4 · ESQ 6 · RES 10 · DEF 4 · 75 PV · 16 PE*
 - **Esmagar:** quando comandada, ataca todas as criaturas adjacentes com um único teste: 2d8 + 3 de dano.
 - Não pode ser curada, e só pode existir uma Colossal por vez.
 
@@ -174,8 +174,8 @@ Familiares arcanos são seres mágicos que vivem em um **item de invocação**. 
 | Patamar | PV | DEF | Dano |
 | ------- | -- | --- | ---- |
 | I | 18 | 2 | 1d8 |
-| II | 30 | 3 | 1d10 + 3 |
-| III | 45 | 4 | 2d8 + 4 |
+| II | 40 | 3 | 1d10 + 3 |
+| III | 55 | 4 | 2d8 + 4 |
 
 Fora de combate: guarda, escolta, intimidação.
 
@@ -203,8 +203,8 @@ Fora de combate: guarda, escolta, intimidação.
 | Patamar | PV | DEF | Dano | Utilidade |
 | ------- | -- | --- | ---- | --------- |
 | I | 20 | 2 | 1d6 | Carrega peso; reduz pela metade o tempo de tarefas físicas (escavar, construir) |
-| II | 32 | 3 | 1d8 | Também quebra madeira, pedra e metal fino |
-| III | 45 | 4 | 1d10 + 2 | Também abre uma passagem em uma parede (1 quadrado) uma vez por cena |
+| II | 40 | 3 | 1d8 | Também quebra madeira, pedra e metal fino |
+| III | 55 | 4 | 1d10 + 2 | Também abre uma passagem em uma parede (1 quadrado) uma vez por cena |
 
 #### Familiar Curandeiro
 *1 espaço · MOV 5 · ESQ 9 · RES 9 · DEF 0 · não ataca*
@@ -223,5 +223,5 @@ Respira debaixo d'água.
 | Patamar | PV | Dano | Utilidade |
 | ------- | -- | ---- | --------- |
 | I | 12 | 1d6 | Explora debaixo d'água e recupera itens submersos |
-| II | 20 | 1d8 | Na água, um ataque que acerta deixa o alvo Imobilizado por 1 rodada |
-| III | 30 | 1d10 + 2 | Concede respiração aquática a aliados adjacentes |
+| II | 25 | 1d8 | Na água, um ataque que acerta deixa o alvo Imobilizado por 1 rodada |
+| III | 35 | 1d10 + 2 | Concede respiração aquática a aliados adjacentes |
