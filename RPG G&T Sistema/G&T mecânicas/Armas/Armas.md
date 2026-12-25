@@ -46,7 +46,7 @@ O dado da tabela é o de uma arma de ferro. Com aço e prata, a arma rola mais d
 - **Impacto N:** o ataque ignora DEF do alvo. O valor cresce com o material da arma: N com ferro, 2 × N com aço e 3 × N com prata. Uma maça (Impacto 2) ignora 2, 4 e 6 de DEF.
 - **Derruba:** em um crítico, o alvo também fica *Caído* (veja [[Condições]]).
 - **Não letal:** um inimigo derrotado com a arma fica com 1 PV e *Desmaiado*, em vez de *Morrendo* (veja *0 PV* em [[Pontos de Vida]]). Têm esta propriedade os ataques desarmados, os porretes e os bastões.
-- **Foco:** permite conjurar magias com a arma na mão. O bônus de PRE da arma também vale para os testes de magia. Veja *Focos* abaixo.
+- **Foco:** permite conjurar magias com a arma na mão. O PRE e a CRI da arma também valem nos testes de magia, e o material dela melhora as magias. Veja *Focos* abaixo.
 
 ## Materiais
 Toda arma é feita de um **material**, que define **quantos dados** ela rola.
@@ -65,15 +65,13 @@ Exemplo: uma espada longa de aço forjada, com VIG 8, tem DAN 2d8 + 9 (8 do VIG 
 - **Só no DAN:** o material nunca entra no teste de ataque.
 - **"+1 dado de dano":** quando um poder ou uma habilidade usa essa expressão, é um dado a mais do tipo da arma, não importa o material. Uma espada longa de aço passa de 2d8 para 3d8.
 - **Armas de disparo** usam o material da arma, não o da munição. Arcos, bastões e cajados usam os mesmos nomes: o metal está nos reforços.
-- **Desarmado** não tem material: rola sempre 1d4.
+- **Desarmado** não tem material: rola sempre 1d4. A exceção é o [[Lutador]] com um par de acessórios de mão (veja [[Itens de Mão]]).
+- **Focos:** o material também soma dados às magias (veja *Focos*).
 
 ### Forjar e reforjar
-Um ferreiro, ou um personagem com a capacidade *Forja de armas finas* (veja [[Capacidades]]), pode melhorar uma arma de duas formas:
+Um ferreiro, ou um personagem com a capacidade *Forja de armas finas* (veja [[Capacidades]]), pode melhorar uma arma de duas formas. O teste, o tempo e o custo estão em [[Dinheiro e Fabricação]].
 - **Forjar:** a arma recebe +1 de DAN. Cada arma só pode ser forjada uma vez em cada material.
 - **Reforjar:** a arma é refeita em um material melhor. O metal pode ser comprado ou vir de qualquer arma desse material, que é derretida no processo. A arma continua a mesma, mas perde o +1 da forja anterior e pode ser forjada de novo.
-
-> [!warning] Pendente
-> Na revisão do sistema de itens ainda serão definidos: preço, tempo e CD da forja, o efeito do material nas magias conjuradas com focos e os acessórios de mão do [[Lutador]]. A proposta para eles é que cada golpe com o corpo role 2d4 com um acessório de aço e 3d4 com um de prata.
 
 ## Lista de armas
 > [!info] Provisório
@@ -81,104 +79,122 @@ Um ferreiro, ou um personagem com a capacidade *Forja de armas finas* (veja [[Ca
 
 O dado é o da arma de ferro. Os nomes com link levam à descrição e à imagem da arma.
 
+O **peso** é 1 para armas de uma mão e 3 para armas de duas mãos (veja [[Limite de Carga]]). Os preços estão em [[Dinheiro e Fabricação]].
+
 ### Simples
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| Faca | 1d4 · PRE +1 · CRI 11 · 1 mão · Arremessável | arremesso |
-| Porrete | 1d4 · 1 mão · Impacto 1 · Não letal | contra blindados |
-| [[Bastão de combate\|Bastão]] | 1d6 · PRE +1 · 2 mãos · Não letal | precisão |
-| Ferramenta pesada (machado de lenha, picareta) | 1d6 · PRE −1 · 1 mão | dano |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| Faca | 1d4 · PRE +1 · CRI 11 · 1 mão · Arremessável | 1 | arremesso |
+| Porrete | 1d4 · 1 mão · Impacto 1 · Não letal | 1 | contra blindados |
+| [[Bastão de combate\|Bastão]] | 1d6 · PRE +1 · 2 mãos · Não letal | 3 | precisão |
+| Ferramenta pesada (machado de lenha, picareta) | 1d6 · PRE −1 · 1 mão | 1 | dano |
 
 ### Leves
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| [[Espada curta]] | 1d6 · PRE +2 · CRI 11 · 1 mão | precisão |
-| [[Florete]] | 1d6 · PRE +1 · CRI 10 · 1 mão | crítico |
-| [[Adaga]] | 1d4 · PRE +2 · CRI 11 · 1 mão · Impacto 2 · Arremessável | acha as frestas da armadura |
-| Sabre | 1d8 · CRI 12 · 1 mão | dano |
-| Machadinha | 1d6 · PRE +1 · CRI 11 · 1 mão · Arremessável | arremesso |
-| [[Chicote]] | 1d6 · PRE +1 · CRI 12 · 1 mão · Alcance 2 | alcance |
-| [[Katana]] | 1d8 · PRE +2 · CRI 11 · 2 mãos | duas mãos com DES |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| [[Espada curta]] | 1d6 · PRE +2 · CRI 11 · 1 mão | 1 | precisão |
+| [[Florete]] | 1d6 · PRE +1 · CRI 10 · 1 mão | 1 | crítico |
+| [[Adaga]] | 1d4 · PRE +2 · CRI 11 · 1 mão · Impacto 2 · Arremessável | 1 | acha as frestas da armadura |
+| Sabre | 1d8 · CRI 12 · 1 mão | 1 | dano |
+| Machadinha | 1d6 · PRE +1 · CRI 11 · 1 mão · Arremessável | 1 | arremesso |
+| [[Chicote]] | 1d6 · PRE +1 · CRI 12 · 1 mão · Alcance 2 | 1 | alcance |
+| [[Katana]] | 1d8 · PRE +2 · CRI 11 · 2 mãos | 3 | duas mãos com DES |
 
 ### Balanceadas
 O dado entre parênteses é o da arma empunhada com duas mãos.
 
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| Espada longa | 1d8 (1d10) | equilíbrio |
-| [[Cimitara\|Cimitarra]] | 1d6 (1d8) · PRE +1 · CRI 10 | crítico |
-| [[Maça de ferro\|Maça]] | 1d6 (1d8) · Impacto 2 | contra blindados |
-| Mangual | 1d8 (1d10) · PRE −1 · Impacto 1 | dano e impacto |
-| [[Machado de guerra\|Machado de batalha]] | 1d10 (1d12) · PRE −2 | dano |
-| Bico de corvo | 1d6 (1d8) · CRI 11 · Impacto 1 | crítico e impacto |
-| Lança curta | 1d6 (1d8) · PRE +2 · Arremessável | precisão e arremesso |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| Espada longa | 1d8 (1d10) | 1 | equilíbrio |
+| [[Cimitara\|Cimitarra]] | 1d6 (1d8) · PRE +1 · CRI 10 | 1 | crítico |
+| [[Maça de ferro\|Maça]] | 1d6 (1d8) · Impacto 2 | 1 | contra blindados |
+| Mangual | 1d8 (1d10) · PRE −1 · Impacto 1 | 1 | dano e impacto |
+| [[Machado de guerra\|Machado de batalha]] | 1d10 (1d12) · PRE −2 | 1 | dano |
+| Bico de corvo | 1d6 (1d8) · CRI 11 · Impacto 1 | 1 | crítico e impacto |
+| Lança curta | 1d6 (1d8) · PRE +2 · Arremessável | 1 | precisão e arremesso |
 
 ### Pesadas
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| [[Machado de guerra]] | 1d12 · PRE −1 · 2 mãos | maior dado |
-| [[Maça de ferro\|Maça de duas mãos]] | 1d10 · PRE −1 · 2 mãos · Impacto 2 | contra blindados |
-| Montante | 1d10 · CRI 11 · 2 mãos | equilíbrio |
-| Foice de guerra | 1d10 · PRE −1 · CRI 10 · 2 mãos | crítico |
-| [[Martelo de guerra]] | 1d10 · PRE −2 · 2 mãos · Impacto 3 · Derruba | armaduras pesadas |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| [[Machado de guerra]] | 1d12 · PRE −1 · 2 mãos | 3 | maior dado |
+| [[Maça de ferro\|Maça de duas mãos]] | 1d10 · PRE −1 · 2 mãos · Impacto 2 | 3 | contra blindados |
+| Montante | 1d10 · CRI 11 · 2 mãos | 3 | equilíbrio |
+| Foice de guerra | 1d10 · PRE −1 · CRI 10 · 2 mãos | 3 | crítico |
+| [[Martelo de guerra]] | 1d10 · PRE −2 · 2 mãos · Impacto 3 · Derruba | 3 | armaduras pesadas |
 
 ### Longas
 Todas têm Alcance 2 e usam duas mãos, menos onde estiver escrito.
 
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| [[Lança]] | 1d8 · PRE +1 | equilíbrio |
-| Alabarda | 1d10 · PRE −2 | dano |
-| Glaive | 1d8 · PRE −1 · CRI 11 | crítico |
-| Martelo de haste | 1d8 · PRE −1 · Impacto 1 | contra blindados |
-| Tridente | 1d6 · PRE +2 · CRI 11 · Arremessável | precisão e arremesso |
-| Lança de cavalaria | 1d8 · 1 mão enquanto você estiver montado | [[Jóquei]] com escudo |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| [[Lança]] | 1d8 · PRE +1 | 3 | equilíbrio |
+| Alabarda | 1d10 · PRE −2 | 3 | dano |
+| Glaive | 1d8 · PRE −1 · CRI 11 | 3 | crítico |
+| Martelo de haste | 1d8 · PRE −1 · Impacto 1 | 3 | contra blindados |
+| Tridente | 1d6 · PRE +2 · CRI 11 · Arremessável | 3 | precisão e arremesso |
+| Lança de cavalaria | 1d8 · 1 mão enquanto você estiver montado | 3 | [[Jóquei]] com escudo |
 
 ### Arcos
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| Arco curto | 1d6 · PRE +1 · 2 mãos · Alcance 6 | precisão |
-| Arco longo | 1d8 · PRE −1 · 2 mãos · Alcance 2 a 8 | distância |
-| Arco composto | 1d6 · 2 mãos · Alcance 6 · Impacto 1 | contra blindados |
-| Funda | 1d4 · 1 mão · Alcance 5 · Impacto 2 | uma mão |
-| Besta leve | 1d10 · 2 mãos · Alcance 8 · Recarga | dano |
-| Besta pesada | 1d10 · PRE −1 · 2 mãos · Alcance 2 a 8 · Impacto 2 · Recarga | contra blindados |
-| Besta de mão | 1d8 · 1 mão · Alcance 4 · Recarga | uma mão |
-| Besta de repetição | 1d8 · PRE −1 · 2 mãos · Alcance 6 · Recarga · Repetição | sem parar para recarregar |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| Arco curto | 1d6 · PRE +1 · 2 mãos · Alcance 6 | 3 | precisão |
+| Arco longo | 1d8 · PRE −1 · 2 mãos · Alcance 2 a 8 | 3 | distância |
+| Arco composto | 1d6 · 2 mãos · Alcance 6 · Impacto 1 | 3 | contra blindados |
+| Funda | 1d4 · 1 mão · Alcance 5 · Impacto 2 | 1 | uma mão |
+| Besta leve | 1d10 · 2 mãos · Alcance 8 · Recarga | 3 | dano |
+| Besta pesada | 1d10 · PRE −1 · 2 mãos · Alcance 2 a 8 · Impacto 2 · Recarga | 3 | contra blindados |
+| Besta de mão | 1d8 · 1 mão · Alcance 4 · Recarga | 1 | uma mão |
+| Besta de repetição | 1d8 · PRE −1 · 2 mãos · Alcance 6 · Recarga · Repetição | 3 | sem parar para recarregar |
 
 ### Pólvora
-| Arma | Perfil | Destaque |
-| ---- | ------ | -------- |
-| Mosquete | 2d6 · 2 mãos · Alcance 2 a 10 · Linha reta · Recarga | dano |
-| Fuzil de precisão | 1d10 · PRE +1 · CRI 11 · 2 mãos · Alcance 4 a 12 · Linha reta · Recarga | distância e crítico |
-| Pistola | 2d4 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga | uma mão |
-| Bacamarte | 2d4 · 2 mãos · Área (linha 3) · Recarga | vários alvos de perto |
-| Morteiro | 1d4 · 2 mãos · Alcance 4 a 10 · Área (diamante 1) · Indireto · Recarga | vários alvos de longe |
-| Lança-granadas | 1d6 · 2 mãos · Alcance 3 a 6 · Linha reta · Área (diamante 1) · Recarga | área com mais dano |
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| Mosquete | 2d6 · 2 mãos · Alcance 2 a 10 · Linha reta · Recarga | 3 | dano |
+| Fuzil de precisão | 1d10 · PRE +1 · CRI 11 · 2 mãos · Alcance 4 a 12 · Linha reta · Recarga | 3 | distância e crítico |
+| Pistola | 2d4 · 1 mão · Alcance 2 a 6 · Linha reta · Recarga | 1 | uma mão |
+| Bacamarte | 2d4 · 2 mãos · Área (linha 3) · Recarga | 3 | vários alvos de perto |
+| Morteiro | 1d4 · 2 mãos · Alcance 4 a 10 · Área (diamante 1) · Indireto · Recarga | 3 | vários alvos de longe |
+| Lança-granadas | 1d6 · 2 mãos · Alcance 3 a 6 · Linha reta · Área (diamante 1) · Recarga | 3 | área com mais dano |
 
 ### Focos
-Por enquanto, só o **Cajado** (1d4 · CRI 11 · 2 mãos). A lista de focos será criada na próxima etapa da revisão dos itens.
+As regras estão em *Focos*, abaixo.
+
+| Arma | Perfil | Peso | Destaque |
+| ---- | ------ | ---- | -------- |
+| Varinha | 1d4 · PRE +1 · 1 mão | 1 | magias de controle |
+| Orbe | 1d4 · CRI 11 · 1 mão | 1 | dano e cura |
+| Cetro | 1d6 · 1 mão | 1 | dados maiores |
+| Tomo | 1d4 · 1 mão · espaço para 2 magias gravadas, e não 1 | 1 | variedade |
+| Cajado | 1d6 · CRI 11 · 2 mãos | 3 | dano e cura |
+| Báculo | 1d6 · 2 mãos · o *Curar* do [[Arauto]] e as magias de alcance Toque chegam a 3 quadrados | 3 | cura à distância |
 
 ## Variações
 Para criar uma arma nova, parta de uma arma da lista e faça trocas de valor equivalente:
 - **−1 degrau de dado** vale **duas vantagens**, à escolha: +2 de PRE, −1 de CRI, Impacto 1 (ou +1 no Impacto que ela já tem) ou Arremessável. A mesma vantagem pode ser escolhida duas vezes. **Alcance 2** custa as duas.
 - **+1 degrau de dado** em troca de **−2 de PRE**.
 - **Usar duas mãos** vale **+1 degrau de dado**.
+- **Focos** seguem uma conta própria: um foco de uma mão tem 1d4 e **uma** vantagem (+1 de PRE, −1 de CRI, +1 degrau de dado ou mais uma magia gravada). Um de duas mãos tem 1d6 e uma vantagem.
 
 Os degraus de dado são: d4 → d6 → d8 → d10 → d12.
 
 ## Desarmado
 Todo personagem pode atacar desarmado, como uma arma **Simples** (1d4) com a propriedade *Não letal*, ou usar as *Ações de luta* (veja [[Combate]]).
 
-O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpes, desarmado ou com armas *Não letais*, e escolhe entre DES e VIG em todos eles. Soqueiras e manoplas não são armas, e sim acessórios de mão (veja [[Itens]]).
+O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpes, desarmado ou com armas *Não letais*, e escolhe entre DES e VIG em todos eles. Soqueiras e manoplas não são armas, e sim acessórios de mão (veja [[Itens de Mão]]).
 
 ## Focos
-Focos são as armas dos conjuradores. Além de permitirem conjurar com a arma na mão, focos especiais podem ter uma **magia gravada**: qualquer conjurador proficiente em Focos pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurar a magia gravada em um patamar que o personagem já tenha liberado (veja [[Magias]]).
+Focos são as armas dos conjuradores. Além de permitir conjurar com a arma na mão, um foco melhora as magias de quem é proficiente nele:
+- **PRE e CRI:** os dois valem nos testes de magia. A CRI também vale na *rolagem de apoio* do [[Arauto]].
+- **Dados a mais:** um foco de **aço** soma 1 dado dele ao dano ou à cura de uma magia, e um de **prata** soma 2. Um foco *forjado* soma +1. No crítico, esses dados também dobram.
+	- *Vale* uma vez por conjuração, em um alvo só, no dano ou na cura que a magia faz na hora. O *Curar* do Arauto em um alvo também recebe os dados.
+	- *Não vale* para magias em área, efeitos que se repetem a cada rodada, PV temporários e dano somado a um ataque com arma.
+- **Magia gravada:** cada foco tem espaço para 1 magia gravada: do 1º círculo num foco de ferro, até o 2º círculo num de aço e até o 3º num de prata. Você pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurá-la em um patamar que você já tenha liberado (veja [[Magias]]).
 
-Um foco pode ser usado com uma ou duas mãos. Com duas mãos, ele pode trocar o degrau extra de dado por uma vantagem, como a CRI 11 do cajado (veja *Variações*). A taxa de crítico do foco vale para a *rolagem de apoio* do [[Arauto]]. Nas magias, só o PRE do foco conta, no teste de magia.
+**Sem um foco,** qualquer conjurador pode conjurar com uma mão livre, mas sem esses bônus. A exceção é o Arauto, que só conjura magias empunhando um foco.
 
-> [!warning] Pendente
-> As regras de magias gravadas serão definidas na revisão do sistema de itens.
+Exemplo: um Mago com AST 6 e um cajado de aço (1d6) conjura *Disparo Elemental II*. O DAN é 1d10 + 2 da magia, mais 1d6 do cajado, mais 6 da AST.
+
+Para gravar uma magia em um foco, veja *Gravar uma magia* em [[Dinheiro e Fabricação]].
 
 ## Munição
 A munição das armas de disparo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.

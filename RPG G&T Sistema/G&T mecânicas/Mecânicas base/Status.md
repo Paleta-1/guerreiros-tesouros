@@ -53,7 +53,9 @@ Na ficha, anote em cada arma o DAN já pronto (1d8 + 6). O **dano** é o que sob
 Como +1 em um teste equivale a cerca de 2 PA, itens e acessórios devem dar no máximo **+1 ou +2** em ESQ, RES e PRE. PV e PE podem receber bônus maiores (+5, +10).
 
 ## Descanso
-8 horas de descanso em um lugar adequado recuperam todos os PV e PE. Em um dia cheio, um grupo pode enfrentar até cerca de 3 combates entre descansos; os PE das classes foram calibrados para isso.
+8 horas de descanso em um lugar adequado recuperam todos os PV e PE. Uma refeição leva 1 hora e recupera uma parte deles (veja *Comidas* em [[Consumíveis]]).
+
+A ideia do sistema é que os personagens entrem em cada combate com os PV e os PE cheios, seja descansando, seja comendo.
 
 ## Outros status
 - [[Condições]]

@@ -53,6 +53,7 @@ As escolhas de magia são separadas dos Pontos de Poder.
 
 ## Conjurando
 - **Ação:** conjurar é uma ação padrão, a menos que a magia diga outra coisa.
+- **Mãos:** para conjurar, você precisa de uma mão livre ou de um foco na mão. O foco soma o PRE e a CRI dele ao teste de magia e, a partir do aço, dados ao dano ou à cura (veja *Focos* em [[Armas]]).
 - **Teste de magia:** magias marcadas **contra RES** exigem um teste: 1d12 + dado de VON + PRE, contra a RES de cada alvo. Em magias de área, faça um único teste e compare com a RES de cada alvo. Se não alcançar, a magia não tem efeito naquele alvo. Magias em aliados ou em você mesmo não precisam de teste.
 - **Dano e cura:** aos valores escritos em cada magia, some a **AST** (o atributo-chave do DAN das magias, veja [[Status]]), uma vez por alvo. Dano mágico não é reduzido por DEF.
 - **Crítico:** em magias com teste, o crítico dobra a quantidade de dados de dano, como nos ataques (veja [[Combate]]). Magias sem teste não causam crítico.

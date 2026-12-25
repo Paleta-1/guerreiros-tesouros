@@ -6,10 +6,10 @@ Armaduras reduzem o dano físico. A **DEF** é subtraída do DAN de cada ataque 
 O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pesada ou uma roupa.
 
 ## Categorias
-| Categoria | Nível 1 | Nível 6 | Nível 14 | Penalidades |
-| --------- | ------- | ------- | -------- | ----------- |
-| **Leve** | Couro: 1 de DEF | Couro de fera: 3 de DEF | Couro de dragão: 5 de DEF | nenhuma |
-| **Pesada** | Ferro: 3 de DEF | Aço: 6 de DEF | Prata: 9 de DEF | −1 de ESQ, −1 de MOV e −2 em todos os testes de DES |
+| Categoria | Nível 1 | Nível 6 | Nível 14 | Peso | Penalidades |
+| --------- | ------- | ------- | -------- | ---- | ----------- |
+| **Leve** | Couro: 1 de DEF | Couro de fera: 3 de DEF | Couro de dragão: 5 de DEF | 3 | nenhuma |
+| **Pesada** | Ferro: 3 de DEF | Aço: 6 de DEF | Prata: 9 de DEF | 6 | −1 de ESQ, −1 de MOV e −2 em todos os testes de DES |
 
 - **Testes de DES:** a penalidade vale para todos, inclusive os testes de ataque com DES.
 - **Material:** aumenta só a DEF. As penalidades não mudam. Os níveis são uma referência de quando cada material aparece (veja *Níveis dos itens* em [[Itens]]).
@@ -31,7 +31,7 @@ O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pes
 > [!info] Provisório
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
-A DEF está na ordem dos materiais, sem o +1 da forja ou do reforço.
+A DEF está na ordem dos materiais, sem o +1 da forja ou do reforço. Toda armadura leve tem peso 3, e toda armadura pesada, peso 6.
 
 ### Leves
 | Armadura | DEF | Diferença | Combina com |
@@ -56,9 +56,19 @@ Todas têm as penalidades da categoria, menos onde estiver escrito.
 | Armadura de espinhos | 2 / 5 / 8 | quem acerta você com um ataque corpo a corpo, estando adjacente, sofre 1 / 2 / 3 de dano | [[Defensor]] |
 
 ## Roupas
-Roupas também ocupam o espaço do corpo. Qualquer personagem pode usá-las, sem penalidade.
-- Raramente dão DEF: cada roupa tem **um efeito**, parecido com o de um acessório. Exemplo: o *robe mágico* dá +2 PE máximos no nível 1, +5 no nível 6 e +10 no nível 14.
+Roupas também ocupam o espaço do corpo e têm peso 1. Qualquer personagem pode usá-las, sem penalidade.
+- Raramente dão DEF: cada roupa tem **um efeito**, parecido com o de um acessório (veja [[Acessórios]]). Roupas não são reforçadas.
 - **Não contam como armadura.** Poderes que pedem "sem armadura", como o *Monge* do [[Lutador]], funcionam com roupas.
 
-> [!warning] Pendente
-> A lista de roupas será criada junto com a dos acessórios.
+Quando há mais de um nível, a tabela mostra o valor em cada um deles.
+
+| Roupa | Nível | Efeito | Combina com |
+| ----- | ----- | ------ | ----------- |
+| Robe mágico | 1 / 6 / 14 | +2 / +5 / +10 PE máximos. | [[Mago]] e [[Invocador]] |
+| Túnica reforçada | 1 / 6 / 14 | 1 / 2 / 3 de DEF. | [[Mago]] e [[Invocador]] |
+| Quimono | 1 / 14 | +1 / +2 de ESQ. | [[Lutador]] com o poder *Monge* |
+| Vestes consagradas | 1 / 6 | +1 / +2 de RES. | quem teme magia |
+| Manto do pacto | 1 / 6 / 14 | As suas invocações e familiares recebem +2 / +4 / +6 PV máximos. | [[Invocador]] |
+| Manto do eremita | 6 | Enquanto não houver ninguém adjacente a você, +1 nos testes de ataque à distância e nos testes de magia. | [[Mago]] |
+| Traje nobre | 1 | +2 nos testes de AST para persuadir, negociar e enganar. | [[Arauto]] |
+| Traje de viajante | 1 | Qualquer lugar seguro serve como lugar adequado para o seu descanso (veja [[Status]]). | todos |

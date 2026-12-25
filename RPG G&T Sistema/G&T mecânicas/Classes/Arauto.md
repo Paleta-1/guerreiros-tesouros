@@ -1,6 +1,7 @@
 Tags: #classe
 
 **PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
+**Capacidade de classe:** Tocar instrumentos (veja [[Capacidades]])
 
 ### Arauto
 Arautos, no sentido literal, são aqueles que anunciam algo. A especialidade de um arauto não é a luta direta, e sim fortalecer os aliados, atrapalhar os inimigos e fazer manobras táticas com palavras e comandos. É ele quem carrega o estandarte de batalha (se estiver a fim desse tipo de frufru).
@@ -13,9 +14,9 @@ Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os qu
 ## Habilidades
 O Arauto tem as três habilidades desde o nível 1, sem precisar escolher: vale a habilidade do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar a habilidade ativa no meio da luta custa um turno.
 
-- **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco. *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
+- **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco, e os dados a mais de um foco de aço ou de prata também entram no seu *Curar* em um alvo (veja *Focos* em [[Armas]]). *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
 - **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica com −2 de DEF até o início do seu próximo turno.
-- **Instrumentação** (instrumento musical, que ocupa as duas mãos): a área do seu *Inspirar* aumenta em 1 (diamante de tamanho 3), e com ela as áreas da *Cura em Grupo* e da *Fonte de Ânimo*. O instrumento tem taxa de crítico 11 na rolagem de apoio.
+- **Instrumentação** (instrumento musical, que ocupa as duas mãos): funciona com qualquer instrumento, já que você tem a capacidade *Tocar instrumentos* (veja [[Capacidades]]). A área do seu *Inspirar* aumenta em 1 (diamante de tamanho 3), e com ela as áreas da *Cura em Grupo* e da *Fonte de Ânimo*. O instrumento tem taxa de crítico 11 na rolagem de apoio, e cada um tem um **refrão**: um efeito a mais que acontece quando essa rolagem é um crítico (veja *Instrumentos* em [[Itens de Mão]]).
 
 Você pode empunhar um foco em uma mão e uma arma de uma mão na outra: conjura normalmente e ataca com a arma, mas não recebe o Golpe Tático.
 

@@ -38,13 +38,15 @@ A contagem só volta a 0 no fim da cena. Quem é salvo e cai de novo continua de
 | | Penalidade de PV | *Morrendo* | *Desmaiado* |
 | - | ---------------- | ---------- | ----------- |
 | **Primeiros socorros** (qualquer personagem) | teste de AST, CD 10 | não ajuda | não ajuda |
-| **Magia ou poder de cura** | remove, no lugar de recuperar PV | remove se os PV passarem de 0 | não ajuda |
+| **Magia, poder ou poção de cura** | remove, no lugar de recuperar PV | remove se os PV passarem de 0 | não ajuda |
+| **Antídoto** (veja [[Consumíveis]]) | remove | não ajuda | não ajuda |
+| **Sais aromáticos** (veja [[Consumíveis]]) | não ajuda | não ajuda | remove, se ele não estiver *Morrendo* |
 | **Cirurgia** (veja [[Capacidades]]) | remove sem rolar | teste de AST, CD 10: remove, e o personagem fica com 1 PV | remove sem rolar |
 | **Fim da cena** | remove | remove | remove |
 
-- **Ações:** primeiros socorros e Cirurgia gastam a ação padrão e valem para um personagem adjacente. Também podem ser usados em você mesmo contra uma penalidade de PV. Cada uso resolve uma coluna.
+- **Ações:** primeiros socorros, Cirurgia e consumíveis gastam a ação padrão e valem para um personagem adjacente. Também podem ser usados em você mesmo contra uma penalidade de PV. Cada uso resolve uma coluna.
 - **Penalidade de PV:** venenos, sangramentos e queimaduras (veja [[Condições]]). Fazer o tratamento remove qualquer uma, não importa a duração.
-- **Cura e Cirurgia se completam:** a cura precisa vencer os PV negativos, mas deixa o personagem com PV de verdade. A Cirurgia ignora os PV negativos e é a única forma comum de acordar alguém no meio da luta, mas não recupera PV.
+- **Cura e Cirurgia se completam:** a cura precisa vencer os PV negativos, mas deixa o personagem com PV de verdade. A Cirurgia ignora os PV negativos e também acorda quem está *Desmaiado*, mas não recupera PV.
 - **Quem acorda no meio da cena** fica *Caído*.
 - **No fim da cena,** quem ainda estiver vivo acorda com pelo menos 1 PV.
 - **Ressurgir** (4º círculo de [[Abjuração]]) remove *Morrendo* e *Desmaiado* de uma vez.

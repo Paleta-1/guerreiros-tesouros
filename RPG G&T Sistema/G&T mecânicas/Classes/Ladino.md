@@ -39,8 +39,8 @@ Um inimigo *Provocado* (veja [[Condições]]) ignora este poder.
 Os PE são gastos mesmo se o teste falhar.
 
 #### Venenos
-- **Básico:** com 1 PE e um veneno (item), envenena sua arma. O próximo ataque que acertar deixa o alvo com −1d4 de PV por rodada, por 3 rodadas (veja *Penalidade de PV* em [[Condições]]).
-- **Intermediário:** pode arremessar frascos de veneno (alcance de 3 quadrados, teste de DES contra a ESQ do alvo). Aliados nunca são afetados pelos seus venenos.
+- **Básico:** você passa um veneno na sua arma com uma ação livre, gastando 1 PE. Sem este poder, isso custa a ação padrão. O efeito é o do veneno usado (veja *Venenos e bálsamos* em [[Consumíveis]]).
+- **Intermediário:** pode arremessar frascos de veneno (alcance de 3 quadrados, teste de ataque com DES contra a ESQ do alvo). Aliados nunca são afetados pelos seus venenos.
 - **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo Imobilizado, Adormecido ou Confuso (à sua escolha) por 1 rodada. Veja [[Condições]].
 
 #### Desarmador
@@ -57,5 +57,6 @@ Os PE são gastos mesmo se o teste falhar.
 - **Retirada:** sair do alcance corpo a corpo de inimigos não provoca ataques de oportunidade.
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
+- **Fisgar** (requisito para usar: empunhar um arpéu, veja [[Itens de Mão]]): com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano. Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
 
 Os antigos inatos do Ladino (Mãos Rápidas, Olhar Atento e Truque Mágico) agora são [[Poderes Gerais]].
