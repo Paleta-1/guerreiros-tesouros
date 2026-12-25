@@ -62,8 +62,8 @@ Explode em um diamante de tamanho 2.
 #### Corrente de Relâmpagos
 *Ação padrão · Longo · Instantânea · contra RES*
 O raio atinge um alvo e depois salta para outros, cada um a até 3 quadrados do anterior. Faça um único teste para todos.
-- **I (5 PE):** 2d8 + 3 de dano no alvo principal e 2d6 + 1 em até 2 saltos.
-- **II (8 PE):** 2d10 + 6 de dano no alvo principal e 2d8 + 3 em até 3 saltos.
+- **I (5 PE):** 2d6 + 1 de dano em até 3 alvos.
+- **II (8 PE):** 2d8 + 3 de dano em até 4 alvos.
 
 #### Muralha de Fogo
 *Ação padrão · Médio · Concentração, até 3 rodadas · contra RES*

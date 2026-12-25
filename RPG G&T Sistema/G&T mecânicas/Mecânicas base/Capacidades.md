@@ -31,6 +31,7 @@ Capacidades são conhecimentos técnicos que o personagem aprendeu ao longo da v
 | [[Arauto]] | Tocar instrumentos |
 | [[Artífice]] | Engenhocaria e mais uma de fabricação, à escolha |
 | [[Jóquei]] | Cavalgar |
+| [[Mago]] | Perceber mana |
 
 ## Aprendendo durante o jogo
 Qualquer capacidade pode ser aprendida durante o jogo, desde que alguém a ensine (um mestre de ofício, um livro adequado, uma guilda). Não há limite de capacidades. O tempo de estudo depende do nível:
@@ -168,6 +169,15 @@ Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra
 *VON.* Criação de itens mágicos.
 - **10:** identificar o encantamento de um item.
 - **10 / 12 / 14:** fabricar uma joia, ou gravar uma magia em um foco (veja *Gravar uma magia* em [[Dinheiro e Fabricação]]).
+
+#### Perceber mana
+*VON.* Sentir a energia mágica ao redor, mesmo quando não há nada para ver. Exige 1 minuto de concentração, ou a ação padrão em combate.
+- **Sem rolar:** saber se algo que você está tocando é mágico.
+- **10:** sentir se há magia a até 6 quadrados e de que direção ela vem.
+- **13:** descobrir a escola de uma magia que você sentiu, ou se uma criatura que você vê é capaz de conjurar.
+- **16:** sentir o rastro de uma magia conjurada no lugar nas últimas horas.
+- O [[Mago]] começa com esta capacidade.
+- Para *identificar* uma magia que está vendo, qualquer personagem pode fazer um teste comum de VON (veja [[Testes]]). A magia *Detectar Magia* mostra todas as auras de uma vez, sem teste (veja [[Adivinhação]]).
 
 #### Idioma antigo
 *AST.* Línguas mortas, arcanas ou de civilizações perdidas.

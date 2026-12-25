@@ -30,14 +30,14 @@ No lugar de recuperar PV, você pode remover a penalidade de PV do aliado (veja 
 - **II (3 PE):** também remove a penalidade de MOV e as condições Imobilizado, Amedrontado e Cego.
 - **III (5 PE):** remove qualquer efeito negativo, e o alvo fica imune a novos efeitos negativos até o início do seu próximo turno.
 
-## 2º círculo
 #### Dissipar Magia
 *Ação padrão · Médio · Instantânea*
-Encerra magias ativas em uma criatura, objeto ou quadrado.
-- **I (3 PE):** encerra magias de potência 2 ou menor.
-- **II (5 PE):** encerra magias de potência 3 ou menor.
-- **III (8 PE):** encerra qualquer magia.
+Encerra magias ativas em uma criatura, objeto ou quadrado. Todo [[Mago]] já conhece esta magia.
+- **I (1 PE):** encerra magias de potência 1.
+- **II (3 PE):** encerra magias de potência 2 ou menor.
+- **III (5 PE):** encerra qualquer magia.
 
+## 2º círculo
 #### Cúpula de Refração
 *Ação padrão · Pessoal · Concentração*
 Uma cúpula translúcida cobre um diamante de tamanho 1 centrado em você. Você e os aliados dentro dela recebem:

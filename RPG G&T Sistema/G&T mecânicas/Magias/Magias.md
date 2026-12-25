@@ -15,7 +15,7 @@ A magia em G&T é canalizada pelos **Pontos de Energia (PE)** do conjurador. Nã
 
 - O [[Mago]] acessa todas as escolas. Adivinhação, Ilusão e Translocação são exclusivas dele.
 - As outras classes conjuradoras acessam **uma escola**, sem restrição de círculo ou patamar.
-- **Afinidade:** magias da escola da sua classe custam **1 PE a menos** (mínimo 1 PE). Cada classe também tem uma interação própria com a sua escola, descrita na página da classe. O Mago não tem Afinidade.
+- **Afinidade:** magias da escola da sua classe custam **1 PE a menos** (mínimo 1 PE). Cada classe também tem uma interação própria com a sua escola, descrita na página da classe. O Mago não tem Afinidade: no lugar dela, ele tem a *Metamagia*, descrita na página da classe.
 - O [[Arauto]] só pode conjurar empunhando um foco (veja a página da classe).
 - Invocações não fazem parte das escolas: são exclusivas do Invocador (veja [[Familiares e Invocações]]).
 
@@ -49,7 +49,7 @@ Cada **escolha de magia** permite aprender uma magia nova (no patamar I) ou subi
 | Invocador, Artífice, Guerreiro Arcano | 1 no nível 1 e +1 a cada nível par | 11 |
 | Arauto | 1 a cada nível ímpar (1, 3, 5… 19) | 10 |
 
-As escolhas de magia são separadas dos Pontos de Poder.
+As escolhas de magia são separadas dos Pontos de Poder. Além das magias que escolhe, o Mago conhece *Dissipar Magia* desde o nível 1.
 
 ## Conjurando
 - **Ação:** conjurar é uma ação padrão, a menos que a magia diga outra coisa.
