@@ -127,3 +127,4 @@ O terreno novo substitui o que havia ali. Ele só prejudica inimigos e só ajuda
 - **Improviso**, **Engenhocas** ou **Reforço:** os poderes iniciais que você não escolheu.
 - **Implante:** você trocou uma parte do corpo por uma peça melhor e tem 1 espaço de acessório a mais (veja [[Itens]]).
 - **Cinto Aberto:** aliados adjacentes a você podem usar os consumíveis do seu cinto como se estivessem no cinto deles (veja [[Consumíveis]]).
+- **Mãos Rápidas:** trocar, consumir, entregar, forçar ou coletar um item custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).
