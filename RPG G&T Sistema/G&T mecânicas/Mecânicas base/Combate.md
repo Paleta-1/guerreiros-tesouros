@@ -31,7 +31,7 @@ Quando é um inimigo que usa um poder ou uma magia, os lados se invertem: os "al
 A primeira lei do combate do G&T é “A Grade é Sagrada”. Em todas as cenas de conflito você deve utilizar a grade e suas regras rígidas.
 Para entender a grade, é necessário saber previamente que: 1 quadrado da grade possui 1,5m de lado, portanto possui 2,25m² de área (entendeu porque é melhor contar em quadrados do que metros?)
 
-Você não precisa de muitos materiais para fazer uma grade, apenas com um lápis e papel você consegue desenhar uma grade rudimentar. Não é necessário usar cores, é possível se virar apenas com símbolos. Porém, para tornar esse guia mais didático, iremos utilizar uma planilha digital (que está disponibilizada na aba links!).
+Você não precisa de muitos materiais para fazer uma grade, apenas com um lápis e papel você consegue desenhar uma grade rudimentar. Não é necessário usar cores, é possível se virar apenas com símbolos. Porém, para tornar esse guia mais didático, iremos utilizar uma planilha digital.
 Sugestões de como incorporar a grade de forma melhor que uma simples folha de papel e lápis:
 - Papel quadriculado: seja uma grade impressa, ou um papel que já vem divido em quadrados, já ajuda bastante não ter que tomar cuidado para acidentalmente não apagar a grade. Entretanto, papel ainda é frágil, depois de algumas várias apagadas é provável que rasgue e você precise de uma folha nova.
 - Quadro branco: um quadro branco padrão, apesar de não ajudar com a questão de acidentalmente apagar a grade, é possível desenhar nele e apagar infinitas vezes, apenas um vai servir pra sempre (talvez o mesmo não sirva paras as canetas (^^” ). 
@@ -243,7 +243,7 @@ Válido, o centro da área de efeito está dentro do alcance.
 
 ![[IMG_1045.jpeg|370]]
 
-Válido, o conjurador não recebe dano da própria magia que causa dano em uma área de efeito, porém aliados que estiverem dentro, receberão. A única regra é que o conjurador não pode colocar o centro da *área de efeito* da magia em si mesmo, apenas em quadrados vazios ou em outro personagem.
+Válido, o conjurador não recebe dano da própria magia que causa dano em uma área de efeito, porém aliados que estiverem dentro, receberão. O conjurador só pode colocar o centro da *área de efeito* em si mesmo quando a magia diz que a área é ao redor dele. Nas outras magias, o centro fica em um quadrado vazio ou em outro personagem.
 
 ![[IMG_1047.jpeg|371]]
 
@@ -316,7 +316,7 @@ Lateral:
 
 ![[Pasted image 20260915211351.png|385]]
 
-É considerado *na lateral* as linhas surgindo das direções perpendiculares ao lado que o personagem está olhando, e todos os quadrados atrás (considerando a frente como o lado que o personagem está olhando). Apenas personagens com o poder *proficiente em flanquamento* recebe bônus de flanqueamento quando está *na lateral*.
+É considerado *na lateral* as linhas surgindo das direções perpendiculares ao lado que o personagem está olhando, e todos os quadrados atrás (considerando a frente como o lado que o personagem está olhando). Apenas personagens com o poder *Flanqueador*, do [[Ladino]], recebem o bônus de flanqueamento quando estão *na lateral*.
 
 Para personagens grandes, considere o seguinte:
 A linha das costas deve sair de todos os quadrados que estiverem atrás (considerando a frente como o lado que o personagem está olhando):
@@ -350,7 +350,7 @@ No fim das contas, a regra torna o jogo mais tático e justo.
 Em certas ocasiões, é necessário que algumas regras da grade sejam quebradas.
 Em particular, um dos exemplos já citados são dois personagens ocupando o mesmo quadrado.
 
-Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Mago|invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
+Isso pode acontecer por uma série de situações: Um *[[Lutador|brigão]]* arremessando um personagem no quadrado que havia outro, um *[[Invocador]]* fazendo uma invocação no quadrado de outro personagem (o mestre pode vetar ambas essas ações se quiser, mas podem ser usadas essas regras se quiser ser permissivo), ou dois personagens que decidiram se aconchegar no meio da batalha.
 Os personagens que estiverem dividindo o mesmo quadrado ganham a condição *[[Condições|espremido]]* e as penalidades por isso são as seguintes: 
 - Ataques àquele quadrado acertam todos os personagens (causam dano cheio para todos) que estiverem nele (sempre verdadeiro para ataques em área, porém nessa situação também vale para ataques de alvo único).
 + -2 em testes de ataque para cada personagem além do primeiro no quadrado, para todos os personagens naquele quadrado.
