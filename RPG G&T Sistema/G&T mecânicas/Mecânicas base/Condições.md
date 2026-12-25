@@ -61,7 +61,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 
 ### Negativas
 - **Imobilizado:** não pode se deslocar.
-- **Atordoado:** perde a ação padrão do próximo turno. Ninguém fica Atordoado de primeira (veja *Como atordoar*, abaixo).
+- **Atordoado:** perde a ação padrão do próximo turno. Só quem já está lento pode ficar Atordoado (veja *Como atordoar*, abaixo).
 - **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
 - **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
 - **Cego:** só pode atacar alvos adjacentes.
@@ -77,15 +77,19 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 - **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre (veja *0 PV* em [[Pontos de Vida]]).
 
 ### Como atordoar
-Uma criatura só fica *Atordoada* se já estiver **lenta**, ou seja, com a penalidade de MOV (MOV ÷ 2). Quando um efeito que atordoa atinge uma criatura:
-1. **Se ela não estava lenta no começo deste turno,** ela só fica lenta, por 2 rodadas.
-2. **Se ela já estava lenta no começo deste turno,** ela fica *Atordoada*. A lentidão pode ter vindo de qualquer efeito, como o gelo do [[Mago]] ou a magia *Lentidão*.
+Todo efeito que atordoa tem dois passos, e ele mesmo faz os dois. Quando ele atinge uma criatura:
+1. **Se ela não estava lenta quando este turno começou,** ela fica **lenta**: MOV ÷ 2 por 2 rodadas.
+2. **Se ela já estava lenta quando este turno começou,** ela fica *Atordoada*.
 
-Quem já está *Atordoado* não pode ser atordoado de novo. Quando o atordoamento termina, a lentidão termina junto, e é preciso recomeçar do primeiro passo.
+Ou seja, quem atordoa não depende de ninguém: basta acertar o mesmo alvo em dois turnos seguidos. Outros efeitos que dão MOV ÷ 2, como o gelo do [[Mago]] ou a magia *Lentidão*, servem de atalho. Eles contam como o primeiro passo, e o efeito que atordoa já começa no segundo.
 
-Uma lentidão de 1 rodada não serve de preparação, porque acaba assim que o turno seguinte começa.
+- **Sem acumular:** quem já está *Atordoado* não pode ser atordoado de novo.
+- **Recomeço:** quando o atordoamento termina, a lentidão termina junto, e é preciso recomeçar do primeiro passo.
+- **Lentidão curta:** uma lentidão de 1 rodada não serve de atalho, porque acaba assim que o turno seguinte começa.
 
-Exemplo: em um turno, o Mago congela um ogro, que fica com MOV ÷ 2 por 2 rodadas. No turno seguinte, o ogro ainda está lento, e o Guerreiro o acerta com *Golpe de Mestre*: o ogro fica Atordoado e perde a próxima ação padrão. Depois disso, ele está livre dos dois efeitos.
+Exemplo, sozinho: o Guerreiro acerta um ogro com *Golpe de Mestre*, e o ogro fica lento. No turno seguinte, ele acerta outro *Golpe de Mestre*, e o ogro fica Atordoado.
+
+Exemplo, em dupla: o Mago congela o ogro em um turno. No turno seguinte, um único *Golpe de Mestre* do Guerreiro já deixa o ogro Atordoado.
 
 ## Duração e remoção
 - **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.
