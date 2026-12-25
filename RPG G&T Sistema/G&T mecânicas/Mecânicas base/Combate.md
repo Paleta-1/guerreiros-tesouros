@@ -160,7 +160,7 @@ Cada quadrado do mapa pode ter um tipo de terreno. O mestre marca os tipos no ma
 
 #### Rodada e turnos
 O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em Fire Emblem:
-1. **Turno dos aliados:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada personagem faz a vez completa (movimento e ação) antes que o próximo comece. NPCs aliados agem neste turno, quando o mestre decidir.
+1. **Turno dos aliados:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada personagem faz a vez completa (a ação de movimento e a ação padrão) antes que o próximo comece. Quem fortalece os outros, como o [[Arauto]], costuma render mais agindo primeiro. NPCs aliados agem neste turno, quando o mestre decidir.
 2. **Turno dos inimigos:** todos os inimigos agem, na ordem que o mestre quiser, seguindo a regra de [[#Controlando Inimigos:|controle de inimigos]].
 
 Quando os dois turnos terminam, começa uma nova rodada.
@@ -171,7 +171,7 @@ Quando os dois turnos terminam, começa uma nova rodada.
 
 #### Ações
 Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
-- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu *MOV* (veja [[Status]]). Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*). Tudo o que custa uma ação de movimento, exceto se deslocar, também pode ser feito com a ação padrão: por exemplo, recarregar uma arma, mirar ou se levantar.
+- Ação de Movimento: utilizada para mover seu personagem até um quadrado dentro do alcance do seu *MOV* (veja [[Status]]). Poderes, magias e itens podem dar outros usos a ela, como mirar, montar uma engenhoca ou plantar um estandarte: você gasta a ação nisso no lugar de se deslocar. Certas condições podem impedir você de andar, e outras podem exigir uma ação de movimento (essencialmente, fazendo você perder a movimentação do seu turno) para se livrar delas (como *caído* e *espremido*). Tudo o que custa uma ação de movimento, exceto se deslocar, também pode ser feito com a ação padrão: por exemplo, recarregar uma arma, mirar ou se levantar.
 - Ação Padrão: basicamente qualquer ação efetiva durante o combate. Por padrão, qualquer coisa conta como uma ação padrão, desde atacar a usar um item do seu inventário. Uma lista de ações importantes que contam como ação padrão:
 	- Atacar: Fazer um golpe simples com uma arma de dano físico contra um alvo (geralmente um inimigo)
 	- Usar Especial: Fazer qualquer golpe ou ação que utiliza PE (exceto magias)
