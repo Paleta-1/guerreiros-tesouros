@@ -6,7 +6,7 @@ Tags: #classe
 Aproximar-se do inimigo é arriscado e muitas vezes desnecessário. O guarda é um atirador: com arcos ou armas de pólvora, ele se aproveita do terreno e da diferença de alcance nas batalhas. É, de certa forma, um guerreiro que luta à distância.
 Os inimigos só podem atacar o aliado mais próximo (veja *Controlando Inimigos* em [[Combate]]), mas o guarda pode escolher qualquer alvo no mapa. Enquanto os atiradores inimigos servem de apoio ao ataque, o guarda do grupo é quem derruba os suportes inimigos: curandeiros, conjuradores e invocadores escondidos atrás da linha de frente.
 
-**Papel:** dano à distância, derrubar suportes e vigiar a fase dos inimigos.
+**Papel:** dano à distância, derrubar suportes e vigiar o turno dos inimigos.
 
 **Proficiências:** armas Simples, Arcos e Pólvora (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]).
 

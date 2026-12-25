@@ -100,13 +100,13 @@ O Reflexos não vale contra ataques corpo a corpo: aparar esses golpes é papel 
 
 #### Corpo de Ferro
 - **Básico:** *Adrenalina*: quando dois golpes seus acertam no mesmo turno, você pode gastar 1 PE para receber PV temporários iguais a 2 + metade do atributo-chave dos seus golpes (veja [[Pontos de Vida]]). Com VIG 6, são 5 PV temporários.
-- **Intermediário:** *Segundo Fôlego*: uma vez por cena, no começo da fase dos jogadores, se você estiver *Desmaiado*, pode se levantar e agir normalmente, mesmo que ainda esteja *Morrendo*. Enquanto estiver de pé e *Morrendo*, você pode gastar a ação padrão para ficar com 1/4 dos seus PV máximos e deixar de estar *Morrendo*. Cuidado: de pé, você volta a ser um alvo, e cada ataque que o acertar aumenta a contagem.
+- **Intermediário:** *Segundo Fôlego*: uma vez por cena, no começo do turno dos aliados, se você estiver *Desmaiado*, pode se levantar e agir normalmente, mesmo que ainda esteja *Morrendo*. Enquanto estiver de pé e *Morrendo*, você pode gastar a ação padrão para ficar com 1/4 dos seus PV máximos e deixar de estar *Morrendo*. Cuidado: de pé, você volta a ser um alvo, e cada ataque que o acertar aumenta a contagem.
 - **Perito:** *Inabalável*: enquanto tiver PV temporários, da Adrenalina ou de qualquer outra fonte, você não pode ser empurrado nem ficar *Caído*, *Imobilizado* ou *Atordoado*.
 
 ## Poderes inatos
 - **Brigão** ou **Monge:** o poder inicial que você não escolheu.
 - **Levantar e Arremessar:** uma vez por turno, você arremessa um personagem para um quadrado a até 3 quadrados de você, por cima de obstáculos e de outros personagens. Só funciona com criaturas que ocupam um único quadrado, e ser arremessado não provoca ataques de oportunidade.
-	- *Aliado adjacente* (que aceite ou esteja *Desmaiado*): uma ação de golpe. Ele cai de pé e joga o turno dele normalmente.
+	- *Aliado adjacente* (que aceite ou esteja *Desmaiado*): uma ação de golpe. Ele cai de pé e joga a vez dele normalmente.
 	- *Agarrar e arremessar:* com a ação padrão inteira, sem ações de golpe antes ou depois, faça um teste de ataque contra a ESQ de um inimigo adjacente. Se acertar, você o agarra e o arremessa.
 	- *Inimigo agarrado desde um turno anterior:* uma ação de golpe, sem outro teste de ataque.
 	- *Consequências para o inimigo:* ele escolhe entre sofrer o dano de um golpe ou ficar *Caído*. Se o quadrado estiver ocupado, os dois ficam *Espremidos* (veja [[Combate]]).

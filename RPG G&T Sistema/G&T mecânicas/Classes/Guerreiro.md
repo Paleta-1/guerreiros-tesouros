@@ -63,7 +63,7 @@ A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Ad
 
 #### Surto de Ação
 - **Básico:** uma vez por turno, gastando 5 PE, você ganha uma ação padrão ou de movimento extra. A ação de movimento extra pode ser usada mesmo depois de uma ação padrão.
-- **Intermediário:** a ação extra também pode ser uma *reação extra*, guardada até o início do seu próximo turno. Na fase dos inimigos, ela permite mais um ataque de oportunidade, contra-ataque ou aparar.
+- **Intermediário:** a ação extra também pode ser uma *reação extra*, guardada até o início do seu próximo turno. No turno dos inimigos, ela permite mais um ataque de oportunidade, contra-ataque ou aparar.
 - **Perito:** pode ser usado duas vezes por turno (a segunda vez custa 8 PE).
 
 ## Poderes inatos

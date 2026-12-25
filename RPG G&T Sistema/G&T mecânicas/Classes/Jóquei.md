@@ -27,8 +27,8 @@ Bater e se afastar a galope.
 - **Perito:** *Passagem*: você pode fazer o ataque da Investida no meio do movimento e continuar andando com o MOV que sobrar.
 
 #### Garupa
-- **Básico:** *Resgate*: com uma ação de movimento, um aliado adjacente sobe na sua montaria. Enquanto é carregado, ele não age. Depois de se mover, você pode soltá-lo em um quadrado vazio adjacente, e ele age normalmente no turno dele.
-- **Intermediário:** *Garupa*: o passageiro pode agir no turno dele, mas apenas com ataques e magias de **alcance 2 ou mais**. Ele não se move sozinho: vai aonde você for. Para desmontar, gasta a ação de movimento dele.
+- **Básico:** *Resgate*: com uma ação de movimento, um aliado adjacente sobe na sua montaria. Enquanto é carregado, ele não age. Depois de se mover, você pode soltá-lo em um quadrado vazio adjacente, e ele age normalmente na vez dele.
+- **Intermediário:** *Garupa*: o passageiro pode agir na vez dele, mas apenas com ataques e magias de **alcance 2 ou mais**. Ele não se move sozinho: vai aonde você for. Para desmontar, gasta a ação de movimento dele.
 - **Perito:** *Escolta*: o passageiro recebe +2 de DEF enquanto estiver montado.
 
 O passageiro conta como um segundo cavaleiro para a carga da montaria (veja [[Montarias]]), e o dano que ele sofre também vai primeiro para a montaria.
