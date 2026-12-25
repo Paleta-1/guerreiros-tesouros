@@ -61,7 +61,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 
 ### Negativas
 - **Imobilizado:** não pode se deslocar.
-- **Atordoado:** perde a ação padrão do próximo turno.
+- **Atordoado:** perde a ação padrão do próximo turno. Cada criatura só pode ficar Atordoada uma vez por cena, não importa de onde venha o efeito.
 - **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
 - **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
 - **Cego:** só pode atacar alvos adjacentes.

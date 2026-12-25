@@ -69,17 +69,14 @@ Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos 
 	- *Gelo:* MOV ÷ 2.
 	- *Raio:* fica *Irresponsivo* (veja [[Condições]]).
 - **Intermediário:** o elemento pode atingir vários alvos da mesma magia, gastando 1 PE por alvo.
-- **Perito:** *Colisão*: quando você aplica um elemento em um alvo que ainda está sob outro elemento seu, pode gastar 4 PE para os dois elementos se chocarem. Os dois efeitos terminam, e o alvo fica *Atordoado*.
+- **Perito:** *Colisão*: quando um alvo fica sob dois elementos seus ao mesmo tempo, ele também fica *Atordoado*.
 
-Exemplo de Colisão: em um turno, você congela um inimigo. No turno seguinte, ele ainda está congelado, e você o acerta com fogo: o choque entre o gelo e o fogo o deixa Atordoado.
+Exemplo de Colisão: em um turno, você congela um inimigo. No turno seguinte, ele ainda está congelado, e você o acerta com fogo: ele fica Atordoado.
 
 #### Mente Dividida
 - **Básico:** *Transferir*: com a ação de movimento, você passa uma magia de concentração para outro alvo dentro do alcance, sem pagar de novo. Se ela for contra RES, faça um novo teste de magia: se ele falhar, ela continua no alvo anterior. Magias com limite de rodadas não podem ser transferidas.
 - **Intermediário:** você pode manter 2 magias de concentração ao mesmo tempo.
-- **Perito:** *Compartilhar*: ao conjurar uma magia de concentração, você pode escolher um aliado a até 6 quadrados para se concentrar nela no seu lugar. As decisões da magia continuam sendo suas.
-	- Ela não ocupa o seu limite de 2.
-	- Ela não termina se você sofrer um crítico ou ficar *Desmaiado*, só se isso acontecer com o aliado.
-	- Cada aliado mantém só 1 magia por vez.
+- **Perito:** *Permanência*: ao conjurar uma magia de concentração, você pode gastar 5 PE a mais para ela se sustentar sozinha. Ela não ocupa o seu limite e não termina se você sofrer um crítico ou ficar *Desmaiado*. Só uma magia por vez pode ficar assim.
 
 #### Escudo de Mana
 - **Básico:** como reação, quando sofrer dano, você pode gastar até 3 PE. Cada PE reduz o dano em 2.
