@@ -21,7 +21,7 @@ Marciais
 Conjuradoras
 - [[Mago]] (conjuração de magias)
 - [[Invocador]] (invocações e familiares)
-- [[Guerreiro Arcano]] (armas etéreas, criadas com magia)
+- [[Magicombatente]] (armas etéreas, criadas com magia)
 Táticas
 - [[Ladino]] (ataques furtivos)
 - [[Arauto]] (*buffs*, *debuffs*, e apoio tático)
@@ -40,8 +40,8 @@ Especial
 | [[Ladino]] | 3 | 2 |
 | [[Artífice]] | 3 | 2 |
 | [[Arauto]] | 2 | 3 |
-| [[Guerreiro Arcano]] | 3 | 3 |
+| [[Magicombatente]] | 3 | 3 |
 | [[Mago]] | 2 | 3 |
 | [[Invocador]] | 2 | 3 |
 
-Regra usada: PV pela posição no tabuleiro (frente 4, meio 3, retaguarda 2) e PE pela dependência de PE para agir (1 a 3). Quem tem mais PE tem menos PV. O [[Guerreiro Arcano]] é a exceção: ele luta na frente com os PV do meio, porque tem os PE de um conjurador.
+Regra usada: PV pela posição no tabuleiro (frente 4, meio 3, retaguarda 2) e PE pela dependência de PE para agir (1 a 3). Quem tem mais PE tem menos PV. O [[Magicombatente]] é a exceção: ele luta na frente com os PV do meio, porque tem os PE de um conjurador.

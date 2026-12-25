@@ -2,10 +2,10 @@ Tags: #classe
 
 **PV por nível:** 3 · **PE por nível:** 3 (veja [[Status]])
 
-### Guerreiro Arcano
-Guerreiros Arcanos lutam com armas que não existem. Eles as criam do nada no começo da batalha, golpeiam de perto como um [[Guerreiro]] e soltam uma magia dentro de cada golpe. Quando a luta acaba, as armas se desfazem.
+### Magicombatente
+Magicombatentes lutam com armas que não existem. Eles as criam do nada no começo da batalha, golpeiam de perto como um [[Guerreiro]] e soltam uma magia dentro de cada golpe. Quando a luta acaba, as armas se desfazem.
 
-**Papel:** dano corpo a corpo com magia. O Guerreiro Arcano é um canhão de vidro: ele vai para a linha de frente e causa muito dano, mas tem menos PV que o Guerreiro e depende dos PE para ser forte.
+**Papel:** dano corpo a corpo com magia. O Magicombatente é um canhão de vidro: ele vai para a linha de frente e causa muito dano, mas tem menos PV que o Guerreiro e depende dos PE para ser forte.
 
 **Atributos:** VON e mais um, VIG ou DES. A VON acerta os golpes e dá PE. A VIG ou a DES aumenta o dano, tanto das armas quanto das magias. A AST quase não faz falta.
 
@@ -15,7 +15,7 @@ Guerreiros Arcanos lutam com armas que não existem. Eles as criam do nada no co
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
 ## Habilidades
-O Guerreiro Arcano tem estas habilidades desde o nível 1.
+O Magicombatente tem estas habilidades desde o nível 1.
 
 #### Arsenal Arcano
 *Ação livre · 1, 3 ou 5 PE*
