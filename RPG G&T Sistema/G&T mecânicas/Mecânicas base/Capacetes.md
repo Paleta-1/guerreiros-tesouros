@@ -1,7 +1,7 @@
 Tags: #itens
 
 # Capacetes
-Capacetes, chapéus e outros itens de cabeça ocupam o espaço da **cabeça** (veja [[Itens]]). Qualquer personagem pode usar qualquer um deles, sem penalidade e sem proficiência, e eles não contam como armadura.
+Capacetes, chapéus e outros itens de cabeça ocupam o espaço da **cabeça** (veja [[Itens]]). Qualquer personagem pode usar qualquer um deles, sem penalidade e sem proficiência, e eles não contam como armadura. Todos têm peso 1.
 
 Cada um tem **um efeito**. Alguns existem em um nível só. Outros melhoram: nesses, a tabela mostra o valor nos níveis 1, 6 e 14 (veja *Níveis dos itens* em [[Itens]]). Capacetes não são forjados.
 

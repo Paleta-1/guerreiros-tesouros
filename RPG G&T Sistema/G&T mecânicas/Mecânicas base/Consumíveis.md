@@ -10,6 +10,7 @@ Consumíveis são itens que acabam depois de usados: poções, elixires, bombas,
 - **Patamares:** I, II e III, que aparecem nos níveis 1, 6 e 14 (veja *Níveis dos itens* em [[Itens]]). O patamar muda a força do item, e não quem pode usá-lo.
 - **Ação:** em combate, usar um consumível custa a ação padrão (veja *Consumir Item* e *Forçar Item* em [[Combate]]).
 - **Cinto:** cada personagem pode deixar até **3 consumíveis** prontos no cinto. Em combate, só dá para usar os que estão nele. Os outros ficam guardados até o fim da cena.
+- **Peso e preço:** os do cinto não pesam, e os guardados pesam 1 a cada 5 (veja [[Limite de Carga]]). O preço e a fabricação estão em [[Dinheiro e Fabricação]].
 
 ## Poções e remédios
 Você toma ou dá a um aliado adjacente.
@@ -53,7 +54,7 @@ Um explosivo simples. Com a ação padrão, você arremessa a bomba num quadrado
 ## Comidas
 Comidas não são usadas em combate e não dão bônus. Elas servem para o grupo se recuperar entre os combates sem precisar dormir.
 
-Uma refeição leva 1 hora em um lugar seguro e recupera uma parte dos PV e dos PE máximos de quem come (arredonde para cima). Depois de cada combate, só a primeira refeição faz efeito.
+Uma refeição leva 1 hora em um lugar seguro e recupera uma parte dos PV e dos PE máximos de quem come (arredonde para cima). Se não bastar, o grupo pode fazer outra: a ideia é que todos cheguem ao próximo combate com os PV e os PE cheios.
 
 | Refeição | Recupera | Teste de *Cozinhar* |
 | -------- | -------- | ------------------- |
@@ -93,4 +94,4 @@ São passados em uma arma, ou em um par de acessórios de mão, e agem no **pró
 | **Bálsamo ofuscante** (*Irresponsivo*, veja [[Condições]]) | 1 rodada | 2 rodadas | 3 rodadas |
 
 > [!warning] Pendente
-> O preço e a fabricação dos consumíveis serão definidos junto com os dos outros itens. Os poderes do Artífice que melhoram os bálsamos entram na revisão da classe.
+> Os poderes do Artífice que melhoram os bálsamos entram na revisão da classe.

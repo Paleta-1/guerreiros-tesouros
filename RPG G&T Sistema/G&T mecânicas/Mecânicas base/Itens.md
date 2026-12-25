@@ -43,3 +43,6 @@ Instrumentos do [[Arauto]], acessórios de mão do [[Lutador]] e itens para quem
 
 ## [[Consumíveis]]:
 Poções, elixires, bombas, comidas, pergaminhos, venenos e bálsamos estão em [[Consumíveis]].
+
+## [[Dinheiro e Fabricação]]:
+Preços, espólios, fabricação, forja e magias gravadas estão em [[Dinheiro e Fabricação]]. O peso dos itens está em [[Limite de Carga]].

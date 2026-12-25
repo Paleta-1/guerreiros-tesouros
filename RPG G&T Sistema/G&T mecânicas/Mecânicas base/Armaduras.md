@@ -6,10 +6,10 @@ Armaduras reduzem o dano físico. A **DEF** é subtraída do DAN de cada ataque 
 O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pesada ou uma roupa.
 
 ## Categorias
-| Categoria | Nível 1 | Nível 6 | Nível 14 | Penalidades |
-| --------- | ------- | ------- | -------- | ----------- |
-| **Leve** | Couro: 1 de DEF | Couro de fera: 3 de DEF | Couro de dragão: 5 de DEF | nenhuma |
-| **Pesada** | Ferro: 3 de DEF | Aço: 6 de DEF | Prata: 9 de DEF | −1 de ESQ, −1 de MOV e −2 em todos os testes de DES |
+| Categoria | Nível 1 | Nível 6 | Nível 14 | Peso | Penalidades |
+| --------- | ------- | ------- | -------- | ---- | ----------- |
+| **Leve** | Couro: 1 de DEF | Couro de fera: 3 de DEF | Couro de dragão: 5 de DEF | 3 | nenhuma |
+| **Pesada** | Ferro: 3 de DEF | Aço: 6 de DEF | Prata: 9 de DEF | 6 | −1 de ESQ, −1 de MOV e −2 em todos os testes de DES |
 
 - **Testes de DES:** a penalidade vale para todos, inclusive os testes de ataque com DES.
 - **Material:** aumenta só a DEF. As penalidades não mudam. Os níveis são uma referência de quando cada material aparece (veja *Níveis dos itens* em [[Itens]]).
@@ -31,7 +31,7 @@ O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pes
 > [!info] Provisório
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
-A DEF está na ordem dos materiais, sem o +1 da forja ou do reforço.
+A DEF está na ordem dos materiais, sem o +1 da forja ou do reforço. Toda armadura leve tem peso 3, e toda armadura pesada, peso 6.
 
 ### Leves
 | Armadura | DEF | Diferença | Combina com |
@@ -56,7 +56,7 @@ Todas têm as penalidades da categoria, menos onde estiver escrito.
 | Armadura de espinhos | 2 / 5 / 8 | quem acerta você com um ataque corpo a corpo, estando adjacente, sofre 1 / 2 / 3 de dano | [[Defensor]] |
 
 ## Roupas
-Roupas também ocupam o espaço do corpo. Qualquer personagem pode usá-las, sem penalidade.
+Roupas também ocupam o espaço do corpo e têm peso 1. Qualquer personagem pode usá-las, sem penalidade.
 - Raramente dão DEF: cada roupa tem **um efeito**, parecido com o de um acessório (veja [[Acessórios]]). Roupas não são reforçadas.
 - **Não contam como armadura.** Poderes que pedem "sem armadura", como o *Monge* do [[Lutador]], funcionam com roupas.
 

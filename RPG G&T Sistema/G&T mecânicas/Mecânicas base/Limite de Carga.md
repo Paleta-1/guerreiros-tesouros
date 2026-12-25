@@ -13,5 +13,20 @@ Segue a mesma lógica dos [[Status|subatributos]]:
 
 Como nos outros subatributos, o VIG é o valor do atributo em PA (não o dado), e não é multiplicado pelo nível. A faixa vai de 6 (VIG −2) a 26 (VIG 8).
 
-> [!warning] Pendente
-> O peso de cada item será definido junto com o sistema de itens. A carga das montarias é contada em cavaleiros (veja [[Montarias]]).
+## Peso dos itens
+| Item | Peso |
+| ---- | ---- |
+| Arma, foco ou instrumento de uma mão | 1 |
+| Arma, foco ou instrumento de duas mãos | 3 |
+| Armadura leve | 3 |
+| Armadura pesada | 6 |
+| Escudo leve | 2 |
+| Escudo pesado | 4 |
+| Capacete, roupa, item de mão livre ou par de acessórios de mão | 1 |
+| Consumíveis guardados e porções de comida | 1 a cada 5 |
+| Acessórios, moedas e os consumíveis do cinto | 0 |
+
+- **Tudo conta,** tanto o que você usa quanto o que está guardado.
+- O material não muda o peso.
+- Para outros objetos, o mestre decide usando a tabela como referência.
+- A carga das montarias é contada em cavaleiros (veja [[Montarias]]).

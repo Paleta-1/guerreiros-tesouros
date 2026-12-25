@@ -3,7 +3,7 @@ Tags: #itens
 # Acessórios
 Acessórios são os itens dos **espaços de acessório**: 3 no nível 1, 4 no nível 7 e 5 no nível 15, mais 1 para os humanos (veja [[Itens]] e [[Raça]]). Qualquer personagem pode usar qualquer um deles, sem proficiência.
 
-Cada acessório tem **um efeito**. Alguns existem em um nível só. Outros melhoram: nesses, a tabela mostra o valor em cada nível (veja *Níveis dos itens* em [[Itens]]). Acessórios não são forjados nem reforçados.
+Cada acessório tem **um efeito**. Alguns existem em um nível só. Outros melhoram: nesses, a tabela mostra o valor em cada nível (veja *Níveis dos itens* em [[Itens]]). Acessórios não são forjados nem reforçados, e não têm peso.
 
 - **Acúmulo:** bônus no mesmo valor não se somam, nem entre dois acessórios, nem com a armadura, a roupa ou o capacete. Vale o maior. Por exemplo, o *Bracelete de poder* e o *Broche do oportunista* são os dois de dano, então só o maior conta em cada ataque.
 - **Material:** depende da peça. Joias seguem os metais (ferro, aço e prata), e peças de vestir seguem o couro (couro, couro de fera e couro de dragão). O material só dá nome ao nível do item: um *Anel de esquiva* de prata é o de nível 14.

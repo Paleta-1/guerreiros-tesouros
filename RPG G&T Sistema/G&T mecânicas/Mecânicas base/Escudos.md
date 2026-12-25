@@ -21,6 +21,7 @@ Exemplo: um personagem com 10 de DEF e um escudo de prata é acertado duas vezes
 | **DEF ao bloquear** | Ferro: 2 · Aço: 4 · Prata: 6 | Ferro: 2 · Aço: 4 · Prata: 6 |
 | **Bloqueios por rodada** | 1, com a sua reação | 2: você tem uma reação extra por rodada, que só pode ser usada para *Bloquear* |
 | **Penalidade** | nenhuma | −1 no teste de ataque |
+| **Peso** | 2 | 4 |
 
 - **Material:** os níveis são uma referência de quando cada material aparece (veja *Níveis dos itens* em [[Itens]]).
 - **Forjar:** um escudo *forjado* recebe +1 de DEF, uma vez por material (veja *Forjar e reforjar* em [[Armas]]).
