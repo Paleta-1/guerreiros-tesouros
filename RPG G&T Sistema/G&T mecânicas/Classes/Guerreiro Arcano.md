@@ -7,7 +7,7 @@ Guerreiros Arcanos lutam com armas que não existem. Eles as criam do nada no co
 
 **Papel:** dano corpo a corpo com magia. O Guerreiro Arcano é um canhão de vidro: ele vai para a linha de frente e causa muito dano, mas tem menos PV que o Guerreiro e depende dos PE para ser forte.
 
-**Atributos:** VON e mais um, VIG ou DES. A VON acerta os golpes e dá PE. A VIG ou a DES, conforme a arma, aumenta o dano. A AST quase não faz falta.
+**Atributos:** VON e mais um, VIG ou DES. A VON acerta os golpes e dá PE. A VIG ou a DES aumenta o dano, tanto das armas quanto das magias. A AST quase não faz falta.
 
 **Proficiências:** todas as armas e todos os escudos etéreos (veja *Arsenal Arcano*, abaixo). Com equipamentos comuns, só armas Simples (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]).
 
@@ -41,15 +41,16 @@ Atacar com uma arma etérea é um ataque como qualquer outro, com três diferen�
 
 Ele continua sendo um teste de ataque. Tudo que dá bônus ou penalidade em testes de ataque vale nele, como o flanqueamento. Os bônus que valem só em testes de magia não entram.
 
+#### Magias de Evocação
+Você aprende magias de [[Evocação]], com 1 escolha de magia no nível 1 e mais 1 a cada nível par, 11 no total (veja [[Magias]]).
+- **Afinidade:** elas custam 1 PE a menos (mínimo 1).
+- **Atributo:** o dano delas soma VIG ou DES, à sua escolha, no lugar da AST.
+- **Mãos:** uma mão com uma arma etérea conta como mão livre para conjurar.
+
 #### Canalizar
-Você aprende magias de [[Evocação]], com 1 escolha de magia no nível 1 e mais 1 a cada nível par, 11 no total (veja [[Magias]]). Elas custam 1 PE a menos (Afinidade, mínimo 1), e uma mão com uma arma etérea conta como mão livre para conjurar.
-
-Uma vez por turno, quando um ataque corpo a corpo seu com uma arma etérea acerta, você pode **canalizar**: conjurar uma magia *Instantânea* de Evocação no mesmo alvo, sem gastar ação. A magia canalizada:
-- acerta sem teste de magia, porque o golpe já acertou;
-- atinge só esse alvo, mesmo que normalmente atinja uma área;
-- soma ao dano o mesmo atributo do golpe (VIG ou DES), no lugar da AST.
-
-Uma magia conjurada sem canalizar segue as regras de sempre, com teste de magia e AST no dano.
+Uma vez por turno, quando um ataque corpo a corpo seu com uma arma etérea acerta, você pode **canalizar**: conjurar uma magia *Instantânea* de Evocação no mesmo alvo, sem gastar ação.
+- Ela acerta sem teste de magia, porque o golpe já acertou.
+- Ela atinge só esse alvo, mesmo que normalmente atinja uma área.
 
 Exemplo: no nível 6, com VON 2 e VIG 6, você gasta 3 PE e cria um machado de guerra de aço. O teste de ataque é 1d12 + 1d8 − 1 contra a RES do alvo. Se acertar, o golpe causa 2d12 + 6 de dano. Gastando mais 2 PE, você canaliza *Disparo Elemental II*, que causa mais 1d10 + 2 + 6.
 
@@ -57,7 +58,7 @@ Exemplo: no nível 6, com VON 2 e VIG 6, você gasta 3 PE e cria um machado de g
 Escolha um. Os outros dois passam a contar como poderes inatos e podem ser adquiridos depois (veja [[Poderes]]).
 
 #### Lâmina Espectral
-A magia que você canaliza causa 1 dado de dano a mais, do mesmo tipo de dado da magia. Um *Disparo Elemental II* canalizado causa 2d10 + 2, no lugar de 1d10 + 2.
+A magia que você canaliza causa 1 dado de dano a mais, do mesmo tipo de dado da magia. Com VIG 6, um *Disparo Elemental II* canalizado causa 2d10 + 2 + 6, no lugar de 1d10 + 2 + 6.
 
 #### Arsenal Vivo
 Ao usar o *Arsenal Arcano*, você cria duas armas pelo preço de uma. Uma vai para a sua mão, e a outra flutua ao seu lado. Na sua vez, você pode trocar a que está na mão pela que está flutuando sem gastar ação. Uma das duas pode ser um escudo, que flutua ou vai para a sua outra mão.
