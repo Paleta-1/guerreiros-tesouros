@@ -45,7 +45,7 @@ Um personagem com a capacidade certa (veja [[Capacidades]]) pode fabricar um ite
 2. **Faça o teste** da capacidade, antes de começar o trabalho.
 	- **Sucesso:** o item fica pronto no fim do tempo.
 	- **Crítico:** com um 12 natural e sucesso, metade dos materiais sobra.
-	- **Falha:** os materiais são perdidos.
+	- **Falha:** os materiais são perdidos. A exceção é o [[Artífice]] (veja *Ofício* na página dele).
 
 | | Nível 1 | Nível 6 | Nível 14 |
 | - | ------- | ------- | -------- |

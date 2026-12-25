@@ -29,7 +29,7 @@ Capacidades são conhecimentos técnicos que o personagem aprendeu ao longo da v
 | Classe | Capacidade |
 | ------ | ---------- |
 | [[Arauto]] | Tocar instrumentos |
-| [[Artífice]] | Engenhocaria |
+| [[Artífice]] | Engenhocaria e mais uma de fabricação, à escolha |
 | [[Jóquei]] | Cavalgar |
 
 ## Aprendendo durante o jogo
@@ -43,9 +43,6 @@ Qualquer capacidade pode ser aprendida durante o jogo, desde que alguém a ensin
 
 ## Dificuldades
 As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Muito difícil 16 · Lendário 19.
-
-> [!warning] CDs provisórias
-> CDs marcadas com **(prov.)** dependem de regras que ainda não existem e serão revistas quando elas forem feitas.
 
 > [!info] Fabricar itens
 > **10 / 12 / 14** são as CDs para fabricar um item de nível 1, 6 ou 14. Os materiais, o tempo e a lista de quem fabrica o quê estão em [[Dinheiro e Fabricação]].
@@ -153,7 +150,7 @@ Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra
 - **10:** consertar um mecanismo ou montar uma armadilha simples.
 - **13:** construir um mecanismo complexo (uma fechadura de segredo, um elevador de carga).
 - **10 / 12 / 14:** fabricar uma besta, uma arma de fogo ou um morteiro de ferro / aço / prata, ou uma bomba de patamar I / II / III.
-- **(prov.) 13:** construir uma engenhoca de combate. Depende dos poderes do [[Artífice]].
+- As engenhocas de combate são um poder do [[Artífice]] e não pedem teste.
 
 #### Cirurgia
 *AST.* Tratamento de ferimentos graves. Primeiros socorros continuam sendo um teste comum de medicina (veja [[Testes]]). Em combate, cada uso custa a ação padrão (veja *0 PV* em [[Pontos de Vida]]).
