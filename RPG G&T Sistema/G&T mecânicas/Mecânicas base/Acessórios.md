@@ -44,6 +44,6 @@ Cada acessório tem **um efeito**. Alguns existem em um nível só. Outros melho
 | --------- | ----- | ------ |
 | **Lupa** | 1 | +2 nos testes de AST para achar pistas e na ação *Investigar* (veja [[Combate]]). |
 | **Luvas de escalada** | 1 | +2 nos testes de VIG para escalar, nadar e saltar. |
-| **Bolsa sem fundo** | 1 | +5 de Carga (veja [[Limite de Carga]]). |
+| **Bolsa grande** | 1 | +5 de Carga (veja [[Limite de Carga]]). |
 | **Brinco do tradutor** | 6 | Você entende qualquer idioma falado. Falar, ler e escrever ainda exigem a capacidade *Idioma adicional* (veja [[Capacidades]]). |
 | **Colar do mergulhador** | 6 | Você respira embaixo d'água. |
