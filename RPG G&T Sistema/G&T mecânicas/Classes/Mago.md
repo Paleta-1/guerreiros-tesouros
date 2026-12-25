@@ -94,7 +94,7 @@ Exemplo de Colisão: em um turno, você congela um inimigo, que fica lento. No t
 Enquanto *Dissipar Magia* encerra magias que já estão ativas, o duelo impede que uma magia aconteça.
 - **Básico:** como reação, quando um inimigo a até 6 quadrados conjurar uma magia, você pode gastar os mesmos PE que ela custou para disputá-la. Os dois fazem um teste de magia (se a dele já exige um, use o mesmo resultado). Se o seu for maior, a magia falha.
 - **Intermediário:** *Copiar*: se você vencer a disputa, também pode conjurar essa magia, no mesmo patamar, até o fim da cena.
-- **Perito:** *Devolver*: se você vencer a disputa, pode assumir o controle da magia, em vez de fazê-la falhar. Ela acontece, você escolhe os alvos, e o resultado da sua disputa vale como o teste de magia dela.
+- **Perito:** *Virar o Feitiço*: se você vencer a disputa, pode assumir o controle da magia, em vez de fazê-la falhar. Ela acontece, você escolhe os alvos, e o resultado da sua disputa vale como o teste de magia dela.
 
 ## Poderes inatos
 - **Sangue Mágico**, **Mau-Olhado** ou **Preparação:** os poderes iniciais que você não escolheu.

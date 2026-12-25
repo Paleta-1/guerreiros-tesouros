@@ -46,7 +46,7 @@ Usadas pelo poder *Incorporar* do [[Invocador]].
 ### 1º círculo
 #### Combatente
 *1 espaço · MOV 5 · ESQ 8 · RES 8 · corpo a corpo*
-Uma criatura de combate equilibrada. Conta como aliado para o flanqueamento.
+Uma criatura de combate equilibrada.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
@@ -54,7 +54,7 @@ Uma criatura de combate equilibrada. Conta como aliado para o flanqueamento.
 | II | 6 PE | 25 | 2 | 1d10 + 2 |
 | III | 10 PE | 40 | 3 | 2d8 + 3 |
 
-- **III:** *Interceptar*: pode fazer ataques de oportunidade (veja [[Combate]]), sem precisar de comando.
+- **III:** pode fazer ataques de oportunidade (veja [[Combate]]), sem precisar de comando.
 
 #### Enxame
 *1 espaço · MOV 6 · ESQ 10 · RES 7 · DEF 0 · não ataca*
@@ -135,7 +135,7 @@ Uma muralha viva.
 
 #### Investidora
 *2 espaços · MOV 6 · ESQ 8 · RES 8 · corpo a corpo*
-- **Atropelar:** quando comandada, pode avançar até 8 quadrados em linha reta e atacar cada criatura no caminho com um único teste. Cada criatura atingida é empurrada 1 quadrado para o lado.
+- **Arrancada:** quando comandada, pode avançar até 8 quadrados em linha reta e atacar cada criatura no caminho com um único teste. Cada criatura atingida é empurrada 1 quadrado para o lado.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
@@ -161,7 +161,7 @@ Familiares arcanos são seres mágicos que vivem em um **item de invocação**. 
 - **Sempre ativo:** um familiar com pacto está sempre presente e não custa PE. Ocupa espaços de invocação como qualquer criatura.
 - **Mais forte que uma invocação:** familiares têm cerca de 1,5 vez os PV e o dano de uma invocação do mesmo patamar, mas ocupam mais espaço e o patamar não pode ser reduzido para economizar.
 - **Patamar:** é definido pelo item. Itens de patamar I são comuns; de patamar II, raros (por volta do nível 6); de patamar III, lendários (por volta do nível 14). Um familiar melhora quando o Invocador encontra (ou cria) um item melhor.
-- **Derrota:** ao chegar a 0 PV, o familiar volta para o item e só retorna depois de um descanso (ou com o *Retorno*, do poder Familiar Arcano).
+- **Derrota:** ao chegar a 0 PV, o familiar volta para o item e só retorna depois de um descanso (ou com o *Reinvocar*, do poder *Familiar Arcano*).
 
 > [!warning] Pendente
 > Criar ou melhorar itens de invocação vai depender das regras de criação de itens (capacidade *Encantamento*).
