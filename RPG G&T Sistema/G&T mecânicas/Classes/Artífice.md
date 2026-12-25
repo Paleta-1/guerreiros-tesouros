@@ -26,7 +26,6 @@ Cada poder inicial é um caminho e cuida de um tipo de item: o **Alquimista**, d
 Nesta página, os valores separados por barras são os dos níveis 1 / 6 / 14.
 
 #### Improviso (Alquimista)
-“Tudo o que existe é composto por elementos indivisíveis chamados átomos.”
 
 *Ação padrão · 1, 3 ou 5 PE*
 Você prepara um consumível na hora e já o usa, sem gastar materiais e sem precisar tê-lo no cinto. As regras e os efeitos são os de [[Consumíveis]].
@@ -34,13 +33,11 @@ Você prepara um consumível na hora e já o usa, sem gastar materiais e sem pre
 - **Patamar:** o I custa 1 PE. O II custa 3 PE e é liberado no nível 6. O III custa 5 PE e é liberado no nível 14.
 
 #### Engenhocas (Mecânico)
-“A partir do momento que eu entendi a fraqueza da minha carne, fiquei enojado. Eu almejo a força e certeza do aço.”
 
 *Ação padrão ou de movimento, dependendo da engenhoca · 2 PE*
 Você monta uma máquina em um quadrado vazio a até 3 quadrados de você, e ela trabalha sozinha até o fim da cena. As regras e a lista estão em *Lista de engenhocas*, abaixo.
 
 #### Reforço (Forjador)
-“Malhe o ferro enquanto ele está quente.”
 
 *Ação de movimento ou padrão · 2 PE · Toque*
 Você fortalece, até o fim da cena, um item seu ou de um aliado adjacente:
