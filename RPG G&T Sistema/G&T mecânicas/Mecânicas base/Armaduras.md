@@ -57,8 +57,18 @@ Todas têm as penalidades da categoria, menos onde estiver escrito.
 
 ## Roupas
 Roupas também ocupam o espaço do corpo. Qualquer personagem pode usá-las, sem penalidade.
-- Raramente dão DEF: cada roupa tem **um efeito**, parecido com o de um acessório. Exemplo: o *robe mágico* dá +2 PE máximos no nível 1, +5 no nível 6 e +10 no nível 14.
+- Raramente dão DEF: cada roupa tem **um efeito**, parecido com o de um acessório (veja [[Acessórios]]). Roupas não são reforçadas.
 - **Não contam como armadura.** Poderes que pedem "sem armadura", como o *Monge* do [[Lutador]], funcionam com roupas.
 
-> [!warning] Pendente
-> A lista de roupas será criada junto com a dos acessórios.
+Quando há mais de um nível, a tabela mostra o valor em cada um deles.
+
+| Roupa | Nível | Efeito | Combina com |
+| ----- | ----- | ------ | ----------- |
+| Robe mágico | 1 / 6 / 14 | +2 / +5 / +10 PE máximos. | [[Mago]] e [[Invocador]] |
+| Túnica reforçada | 1 / 6 / 14 | 1 / 2 / 3 de DEF. | [[Mago]] e [[Invocador]] |
+| Quimono | 1 / 14 | +1 / +2 de ESQ. | [[Lutador]] com o poder *Monge* |
+| Vestes consagradas | 1 / 6 | +1 / +2 de RES. | quem teme magia |
+| Manto do pacto | 1 / 6 / 14 | As suas invocações e familiares recebem +2 / +4 / +6 PV máximos. | [[Invocador]] |
+| Manto do eremita | 6 | Enquanto não houver ninguém adjacente a você, +1 nos testes de ataque à distância e nos testes de magia. | [[Mago]] |
+| Traje nobre | 1 | +2 nos testes de AST para persuadir, negociar e enganar. | [[Arauto]] |
+| Traje de viajante | 1 | Qualquer lugar seguro serve como lugar adequado para o seu descanso (veja [[Status]]). | todos |

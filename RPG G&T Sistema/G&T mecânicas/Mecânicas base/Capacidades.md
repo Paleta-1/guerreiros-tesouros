@@ -65,6 +65,7 @@ As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mu
 - **10:** fazer uma apresentação em público.
 - **13:** impressionar uma plateia exigente ou ganhar uma boa quantia em uma noite.
 - **16:** executar uma peça virtuosa ou compor uma obra memorável.
+- A *Instrumentação* do [[Arauto]] exige esta capacidade na família do instrumento, mas não pede teste em combate.
 
 #### Leitura de mapas
 *AST.*

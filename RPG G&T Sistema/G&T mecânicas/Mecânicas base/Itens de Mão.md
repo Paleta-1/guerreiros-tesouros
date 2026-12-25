@@ -9,7 +9,7 @@ Os valores separados por barras são os de ferro / aço / prata.
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
 ## Instrumentos
-Em combate, só o [[Arauto]] usa instrumentos, com a habilidade *Instrumentação*. Um instrumento ocupa as duas mãos, tem taxa de crítico 11 na *rolagem de apoio* e não pode ser forjado.
+Em combate, só o [[Arauto]] usa instrumentos, com a habilidade *Instrumentação*. Ele precisa saber tocar a família do instrumento, com a capacidade *Tocar um instrumento* (veja [[Capacidades]]). Um instrumento ocupa as duas mãos, tem taxa de crítico 11 na *rolagem de apoio* e não pode ser forjado.
 
 Cada instrumento tem um **refrão**: um efeito a mais que acontece quando a sua rolagem de apoio é um crítico, seja no *Curar*, seja no *Inspirar*. O refrão só alcança quem está na área do seu Inspirar.
 
@@ -57,4 +57,4 @@ Um gancho preso a uma corda. Com a ação de movimento, no lugar de andar, você
 - **Ir até o alvo:** se for uma parede, um obstáculo ou uma criatura, inclusive um inimigo, você se puxa até o quadrado ao lado dele, por cima de buracos e terreno difícil. Isso conta como o seu deslocamento: sair do alcance de um inimigo provoca ataques de oportunidade normalmente.
 - **Trazer o alvo:** se for um item solto ou um aliado que aceite (ou esteja *Desmaiado*), você o puxa até o quadrado ao seu lado. Ser puxado não provoca ataques de oportunidade.
 
-Puxar um inimigo até você é um poder do [[Ladino]] (*Fisgar*).
+Puxar um inimigo até você é um poder inato do [[Ladino]] (*Fisgar*).

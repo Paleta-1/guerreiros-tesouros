@@ -53,17 +53,10 @@ Os PE são gastos mesmo se o teste falhar.
 - **Intermediário:** pode furtar algo fora de combate mesmo quando o objeto está sob a atenção de alguém.
 - **Perito:** se o grupo começar um combate sem ter sido detectado, antes do primeiro turno você pode se posicionar em qualquer quadrado vazio a até o dobro do seu MOV.
 
-#### Fisgar
-*Requisito para usar: empunhar um arpéu (veja [[Itens de Mão]]).*
-- **Básico:** com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano.
-- **Intermediário:** Fisgar passa a custar a ação de movimento, e não a padrão. A ação padrão fica livre para atacar.
-- **Perito:** *Pelo Colarinho*: gastando 4 PE, no lugar de 1, você escolhe para que lado o inimigo fica virado quando chega, e ele fica *Irresponsivo* até o início do seu próximo turno (veja [[Condições]]).
-
-Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
-
 ## Poderes inatos
 - **Retirada:** sair do alcance corpo a corpo de inimigos não provoca ataques de oportunidade.
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
+- **Fisgar** (requisito para usar: empunhar um arpéu, veja [[Itens de Mão]]): com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano. Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
 
 Os antigos inatos do Ladino (Mãos Rápidas, Olhar Atento e Truque Mágico) agora são [[Poderes Gerais]].
