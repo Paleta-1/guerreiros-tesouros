@@ -8,7 +8,7 @@ A magia em G&T é canalizada pelos **Pontos de Energia (PE)** do conjurador. Nã
 | [[Abjuração]] | Proteção, barreiras, cura e restauração | Mago, [[Arauto]] |
 | [[Adivinhação]] | Detecção, leitura do inimigo, previsão | Mago |
 | [[Translocação]] | Teleporte, espaço e controle de posição | Mago |
-| [[Evocação]] | Energia bruta e elementos (fogo, gelo, raio) | Mago, [[Magicombatente]] |
+| [[Evocação]] | Energia bruta e elementos (fogo, gelo, raio) | Mago, [[Magiduelista]] |
 | [[Ilusão]] | Percepção, invisibilidade, enganação e comandos | Mago |
 | [[Maldição]] | Debilitação, dreno vital, terror e dominação | Mago, [[Invocador]] |
 | [[Transmutação]] | Alteração de corpos, armas, velocidade e matéria | Mago, [[Artífice]] |
@@ -46,7 +46,7 @@ Cada **escolha de magia** permite aprender uma magia nova (no patamar I) ou subi
 | Classe | Escolhas de magia | Total no nível 20 |
 | ------ | ----------------- | ----------------- |
 | Mago | 3 no nível 1, +1 a cada nível seguinte e +1 extra nos níveis 6, 10 e 14 | 25 |
-| Invocador, Artífice, Magicombatente | 1 no nível 1 e +1 a cada nível par | 11 |
+| Invocador, Artífice, Magiduelista | 1 no nível 1 e +1 a cada nível par | 11 |
 | Arauto | 1 a cada nível ímpar (1, 3, 5… 19) | 10 |
 
 As escolhas de magia são separadas dos Pontos de Poder.

@@ -213,7 +213,7 @@ Todo personagem é proficiente em armas Simples.
 | [[Guarda]] | Simples, Arcos, Pólvora |
 | [[Jóquei]] | Simples, Leves, Balanceadas, Longas |
 | [[Lutador]] | Simples |
-| [[Magicombatente]] | Simples, e todas quando são armas etéreas (veja a página da classe) |
+| [[Magiduelista]] | Simples, e todas quando são armas etéreas (veja a página da classe) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |
 | [[Arauto]] | Simples, Leves, Focos, Arcos |
 | [[Artífice]] | Simples, Focos, Arcos, Pólvora |

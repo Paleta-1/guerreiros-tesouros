@@ -34,7 +34,7 @@ Exemplo: um personagem com 10 de DEF e um escudo de prata é acertado duas vezes
 | ------- | ------- |
 | **Leves e pesados** | [[Defensor]] |
 | **Leves** | [[Guerreiro]], [[Jóquei]], [[Arauto]] |
-| **Só escudos etéreos,** leves e pesados | [[Magicombatente]] (veja a página da classe) |
+| **Só escudos etéreos,** leves e pesados | [[Magiduelista]] (veja a página da classe) |
 | **Nenhum** | [[Lutador]], [[Ladino]], [[Guarda]], [[Artífice]], [[Mago]], [[Invocador]] |
 
 ## Lista de escudos

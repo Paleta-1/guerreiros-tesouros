@@ -2,10 +2,10 @@ Tags: #classe
 
 **PV por nível:** 3 · **PE por nível:** 3 (veja [[Status]])
 
-### Magicombatente
-Magicombatentes lutam com armas que não existem. Eles as criam do nada no começo da batalha, golpeiam de perto como um [[Guerreiro]] e soltam uma magia dentro de cada golpe. Quando a luta acaba, as armas se desfazem.
+### Magiduelista
+Magiduelistas lutam com armas que não existem. Eles as criam do nada no começo da batalha, golpeiam de perto como um [[Guerreiro]] e soltam uma magia dentro de cada golpe. Quando a luta acaba, as armas se desfazem.
 
-**Papel:** dano corpo a corpo com magia. O Magicombatente é um canhão de vidro: ele vai para a linha de frente e causa muito dano, mas tem menos PV que o Guerreiro e depende dos PE para ser forte.
+**Papel:** dano corpo a corpo com magia. O Magiduelista é um canhão de vidro: ele vai para a linha de frente e causa muito dano, mas tem menos PV que o Guerreiro e depende dos PE para ser forte.
 
 **Atributos:** VON e mais um, VIG ou DES. A VON acerta os golpes e dá PE. A VIG ou a DES aumenta o dano, tanto das armas quanto das magias. A AST quase não faz falta.
 
@@ -15,7 +15,7 @@ Magicombatentes lutam com armas que não existem. Eles as criam do nada no come�
 > Os números foram ajustados por simulação e ainda serão testados em mesa.
 
 ## Habilidades
-O Magicombatente tem estas habilidades desde o nível 1.
+O Magiduelista tem estas habilidades desde o nível 1.
 
 #### Arsenal Arcano
 *Ação livre · 1, 3 ou 5 PE*
@@ -123,5 +123,6 @@ Ao adquirir este poder, escolha um poder comum do [[Guerreiro]]. Não é possív
 
 ## Poderes inatos
 - **Lâmina Espectral**, **Arsenal Vivo** ou **Égide de Batalha:** os poderes iniciais que você não escolheu.
+- **Reserva de Energia:** +1 PE por nível.
 - **Arma Vinculada:** escolha uma arma da lista de [[Armas]]. Sempre que você cria essa arma com o *Arsenal Arcano*, ela causa +2 de dano.
 - **Dreno:** uma vez por turno, quando um ataque corpo a corpo seu derrota um inimigo, você recebe PV temporários iguais à sua VON (veja [[Pontos de Vida]]).

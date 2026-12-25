@@ -21,7 +21,7 @@ O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pes
 | Armaduras | Classes |
 | --------- | ------- |
 | **Leves e pesadas** | [[Defensor]], [[Guerreiro]] |
-| **Leves** | [[Lutador]], [[Jóquei]], [[Ladino]], [[Guarda]], [[Arauto]], [[Magicombatente]], [[Artífice]] |
+| **Leves** | [[Lutador]], [[Jóquei]], [[Ladino]], [[Guarda]], [[Arauto]], [[Magiduelista]], [[Artífice]] |
 | **Nenhuma** (só roupas) | [[Mago]], [[Invocador]] |
 
 ## Lista de armaduras

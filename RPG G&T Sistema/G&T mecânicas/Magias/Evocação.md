@@ -1,6 +1,6 @@
 Tags: #magias
 
-Energia bruta e elementos (fogo, gelo, raio, força). Escola do Mago e do [[Magicombatente]]. O elemento é apenas descritivo: todo dano de magia é dano mágico. Regras gerais em [[Magias]].
+Energia bruta e elementos (fogo, gelo, raio, força). Escola do Mago e do [[Magiduelista]]. O elemento é apenas descritivo: todo dano de magia é dano mágico. Regras gerais em [[Magias]].
 
 ## 1º círculo
 #### Disparo Elemental
