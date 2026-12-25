@@ -61,7 +61,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 
 ### Negativas
 - **Imobilizado:** não pode se deslocar.
-- **Atordoado:** perde a ação padrão do próximo turno. Cada criatura só pode ficar Atordoada uma vez por cena, não importa de onde venha o efeito.
+- **Atordoado:** perde a ação padrão do próximo turno. Ninguém fica Atordoado de primeira (veja *Como atordoar*, abaixo).
 - **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
 - **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
 - **Cego:** só pode atacar alvos adjacentes.
@@ -75,6 +75,17 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 - **Espremido:** dividindo um quadrado com outro personagem (veja [[Combate]]).
 - **Desmaiado:** não age nem reage, perde a concentração e é ignorado na regra do aliado mais próximo. Dura até o fim da cena (veja *0 PV* em [[Pontos de Vida]]).
 - **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre (veja *0 PV* em [[Pontos de Vida]]).
+
+### Como atordoar
+Uma criatura só fica *Atordoada* se já estiver **lenta**, ou seja, com a penalidade de MOV (MOV ÷ 2). Quando um efeito que atordoa atinge uma criatura:
+1. **Se ela não estava lenta no começo deste turno,** ela só fica lenta, por 2 rodadas.
+2. **Se ela já estava lenta no começo deste turno,** ela fica *Atordoada*. A lentidão pode ter vindo de qualquer efeito, como o gelo do [[Mago]] ou a magia *Lentidão*.
+
+Quem já está *Atordoado* não pode ser atordoado de novo. Quando o atordoamento termina, a lentidão termina junto, e é preciso recomeçar do primeiro passo.
+
+Uma lentidão de 1 rodada não serve de preparação, porque acaba assim que o turno seguinte começa.
+
+Exemplo: em um turno, o Mago congela um ogro, que fica com MOV ÷ 2 por 2 rodadas. No turno seguinte, o ogro ainda está lento, e o Guerreiro o acerta com *Golpe de Mestre*: o ogro fica Atordoado e perde a próxima ação padrão. Depois disso, ele está livre dos dois efeitos.
 
 ## Duração e remoção
 - **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.

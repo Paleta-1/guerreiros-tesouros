@@ -74,7 +74,7 @@ Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois 
 	- *Impacto* (1 PE): o golpe também derruba ou empurra o alvo.
 	- *Ponto de Pressão* (2 PE): o alvo fica com −2 de PRE (testes de ataque e de magia) até o fim do próximo turno dele.
 	- *Desarmar* (3 PE): um item que o alvo está segurando cai em um quadrado adjacente a ele, à sua escolha.
-- **Perito:** novo efeito, *Nocaute* (5 PE): o alvo fica *Atordoado* (veja [[Condições]]).
+- **Perito:** novo efeito, *Nocaute* (5 PE): o alvo fica *Atordoado* (veja *Como atordoar* em [[Condições]]).
 
 #### Agarrão
 - **Básico:** *Agarrar* pode ser usado como ação de golpe. Além disso, você pode se deslocar levando quem estiver segurando, com MOV ÷ 2.

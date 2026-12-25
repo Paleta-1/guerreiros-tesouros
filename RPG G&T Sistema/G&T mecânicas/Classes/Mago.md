@@ -69,9 +69,9 @@ Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos 
 	- *Gelo:* MOV ÷ 2.
 	- *Raio:* fica *Irresponsivo* (veja [[Condições]]).
 - **Intermediário:** o elemento pode atingir vários alvos da mesma magia, gastando 1 PE por alvo.
-- **Perito:** *Colisão*: quando um alvo fica sob dois elementos seus ao mesmo tempo, ele também fica *Atordoado*.
+- **Perito:** *Colisão*: quando um alvo fica sob dois elementos seus ao mesmo tempo, ele também fica *Atordoado* (veja *Como atordoar* em [[Condições]]).
 
-Exemplo de Colisão: em um turno, você congela um inimigo. No turno seguinte, ele ainda está congelado, e você o acerta com fogo: ele fica Atordoado.
+Exemplo de Colisão: em um turno, você congela um inimigo, que fica com MOV ÷ 2. No turno seguinte, ele ainda está congelado, e você o acerta com fogo: ele fica Atordoado. Se o primeiro elemento fosse raio, a Colisão só o deixaria lento, porque ele ainda não estava.
 
 #### Mente Dividida
 - **Básico:** *Transferir*: com a ação de movimento, você passa uma magia de concentração para outro alvo dentro do alcance, sem pagar de novo. Se ela for contra RES, faça um novo teste de magia: se ele falhar, ela continua no alvo anterior. Magias com limite de rodadas não podem ser transferidas.
