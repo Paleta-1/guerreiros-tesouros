@@ -25,7 +25,7 @@ O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pes
 | **Nenhuma** (só roupas) | [[Mago]], [[Invocador]] |
 
 > [!info] Provisório
-> As proficiências do Artífice e do Guerreiro Arcano serão confirmadas na revisão de cada classe.
+> As proficiências do [[Guerreiro Arcano]] serão confirmadas na revisão da classe.
 
 ## Lista de armaduras
 > [!info] Provisório

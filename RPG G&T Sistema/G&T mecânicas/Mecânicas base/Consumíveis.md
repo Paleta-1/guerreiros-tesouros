@@ -92,6 +92,3 @@ São passados em uma arma, ou em um par de acessórios de mão, e agem no **pró
 | **Bálsamo corrosivo** (DEF, por 3 rodadas) | −1 | −2 | −3 |
 | **Bálsamo gélido** (MOV ÷ 2) | 1 rodada | 2 rodadas | 3 rodadas |
 | **Bálsamo ofuscante** (*Irresponsivo*, veja [[Condições]]) | 1 rodada | 2 rodadas | 3 rodadas |
-
-> [!warning] Pendente
-> Os poderes do Artífice que melhoram os bálsamos entram na revisão da classe.
