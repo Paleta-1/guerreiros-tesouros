@@ -1,105 +1,126 @@
+Tags: #classe
+
 **PV por nível:** 3 · **PE por nível:** 3 (veja [[Status]])
 
+### Guerreiro Arcano
+Guerreiros Arcanos lutam com armas que não existem. Eles as criam do nada no começo da batalha, golpeiam de perto como um [[Guerreiro]] e soltam uma magia dentro de cada golpe. Quando a luta acaba, as armas se desfazem.
 
-- Arsenal mágico: Capazes de utilizarem armas mágicas
+**Papel:** dano corpo a corpo com magia. O Guerreiro Arcano é um canhão de vidro: ele vai para a linha de frente e causa muito dano, mas tem menos PV que o Guerreiro e depende dos PE para ser forte.
 
-#### Poderes de Subclasse: 
+**Atributos:** VON e mais um, VIG ou DES. A VON acerta os golpes e dá PE. A VIG ou a DES, conforme a arma, aumenta o dano. A AST quase não faz falta.
 
+**Proficiências:** todas as armas e todos os escudos etéreos (veja *Arsenal Arcano*, abaixo). Com equipamentos comuns, só armas Simples (veja [[Armas]]) e armaduras leves (veja [[Armaduras]]).
 
-- Poder de Guerreiro
-	- Básico: Escolha um poder da classe guerreiro, pode ser tanto geral quanto de alguma subclasse, aprimorar este poder é considerado como aprimorar o poder escolhido. Com esse patamar, você consegue o patamar básico do poder escolhido. Não é possível mudar o poder escolhido.
-	- Intermediário: patamar intermediário do poder escolhido.
-	- Perito: patamar perito do poder escolhido
-- Contra-mágica aprimorada (Poder inato, requisito: 6o nível de Guerreiro Arcano)
-	- Gastando 3 PE adicional, pode usar contra-mágica como reação.
+> [!info] Provisório
+> Os números foram ajustados por simulação e ainda serão testados em mesa.
 
-> [!note] Ideia guardada
-> *Golpe Fantasma* (era do [[Lutador]]): o ataque acerta uma vez só, mas o alvo acredita que recebeu dois golpes. Adaptar quando esta classe for revisada.
-	  
+## Habilidades
+O Guerreiro Arcano tem estas habilidades desde o nível 1.
 
----
+#### Arsenal Arcano
+*Ação livre · 1, 3 ou 5 PE*
+Você cria uma arma ou um escudo **etéreo**, feito de energia, já na sua mão. Pode ser qualquer um das listas de [[Armas]] e [[Escudos]]. O custo depende do material:
 
+| Material | Custo | A partir do nível |
+| -------- | ----- | ----------------- |
+| **Ferro** | 1 PE | 1 |
+| **Aço** | 3 PE | 6 |
+| **Prata** | 5 PE | 14 |
 
-# Guerreiro Arcano
+- **Duração:** até o fim da cena. Se outra pessoa pegar o que você criou, ele some.
+- **Quantidade:** você pode ter uma arma e um escudo etéreos ao mesmo tempo. Criar outra arma desfaz a anterior, e criar outro escudo também.
+- **Disparo e arremesso:** a arma some depois do ataque. Para atirar de novo, é preciso criar outra.
+- **Recarga:** armas com essa propriedade aparecem descarregadas.
+- **Sem melhorias:** nada etéreo pode ser forjado nem guardar uma magia gravada.
 
-Combatentes de vanguarda que recusam a divisão tradicional entre a espada e o grimório. O **Guerreiro Arcano** canaliza energia mágica diretamente através de seu armamento, transformando golpes físicos em descargas elementais, barreiras cinéticas e cortes dimensionais.
+#### Ataque etéreo
+Atacar com uma arma etérea é um ataque como qualquer outro, com três diferenças:
+- **O teste de ataque usa VON:** 1d12 + dado de VON + PRE. O PRE e a CRI da arma valem normalmente.
+- **O alvo se defende com a RES,** e não com a ESQ.
+- **O dano é mágico:** não é reduzido por DEF, e os escudos o tratam como magia (veja *Bloquear* em [[Escudos]]). Ele soma VIG ou DES, o atributo da arma.
 
-## Características da Classe
+Ele continua sendo um teste de ataque. Tudo que dá bônus ou penalidade em testes de ataque vale nele, como o flanqueamento. Os bônus que valem só em testes de magia não entram.
 
-- **Pontos de Vida (PV):** `10 + Modificador de Constituição` no 1º Nível. Ganha `+6 PV + Constituição` por nível seguinte.
-    
-- **Pontos de Energia (PE):** `4 + Modificador de Intelecto` no 1º Nível. Ganha `+3 PE` por nível seguinte.
-    
-- **Atributo-Chave de Conjuração:** Intelecto.
-    
-- **Proficiências:** Armas Simples, Armas Marciais, [[Arsenal Arcano]], Armaduras Leves, Armaduras Médias e Escudos.
-    
-- **Perícias:** Luta ou Pontaria (à escolha), Misticismo, e mais 2 perícias da lista de classe.
-    
+#### Canalizar
+Você aprende magias de [[Evocação]], com 1 escolha de magia no nível 1 e mais 1 a cada nível par, 11 no total (veja [[Magias]]). Elas custam 1 PE a menos (Afinidade, mínimo 1), e uma mão com uma arma etérea conta como mão livre para conjurar.
 
-## Conjuração Híbrida
+Uma vez por turno, quando um ataque corpo a corpo seu com uma arma etérea acerta, você pode **canalizar**: conjurar uma magia *Instantânea* de Evocação no mesmo alvo, sem gastar ação. A magia canalizada:
+- acerta sem teste de magia, porque o golpe já acertou;
+- atinge só esse alvo, mesmo que normalmente atinja uma área;
+- soma ao dano o mesmo atributo do golpe (VIG ou DES), no lugar da AST.
 
-Diferente dos estudiosos puros como o [[Mago]], você treina a magia estritamente aplicada ao campo de batalha:
+Uma magia conjurada sem canalizar segue as regras de sempre, com teste de magia e AST no dano.
 
-- **Escolas de Magia:** Escolha **2 Escolas** entre: _Abjuração, Evocação, Maldição ou Transmutação_ (veja [[Magias]]).
-    
-- **Círculos de Acesso:**
-    
-    - **Nível 1:** 1º Círculo (`1 PE`) — Conhece 2 magias.
-        
-    - **Nível 4:** 2º Círculo (`3 PE`) — Conhece 4 magias.
-        
-    - **Nível 7:** 3º Círculo (`5 PE`) — Conhece 6 magias. _(Você aprende 1 magia adicional nos níveis 2, 3, 5, 6 e 8, totalizando 11 magias conhecidas no nível 10)._
-        
+Exemplo: no nível 6, com VON 2 e VIG 6, você gasta 3 PE e cria um machado de guerra de aço. O teste de ataque é 1d12 + 1d8 − 1 contra a RES do alvo. Se acertar, o golpe causa 2d12 + 6 de dano. Gastando mais 2 PE, você canaliza *Disparo Elemental II*, que causa mais 1d10 + 2 + 6.
 
-## Habilidades de Classe
+## Poderes iniciais
+Escolha um. Os outros dois passam a contar como poderes inatos e podem ser adquiridos depois (veja [[Poderes]]).
 
-### Nível 1: Vínculo com Arsenal Arcano
+#### Lâmina Espectral
+A magia que você canaliza causa 1 dado de dano a mais, do mesmo tipo de dado da magia. Um *Disparo Elemental II* canalizado causa 2d10 + 2, no lugar de 1d10 + 2.
 
-Você realiza um ritual de 1 hora para vincular-se a uma arma do [[Arsenal Arcano]] (você inicia o jogo com uma arma básica do Arsenal de até **150 M**).
+#### Arsenal Vivo
+Ao usar o *Arsenal Arcano*, você cria duas armas pelo preço de uma. Uma vai para a sua mão, e a outra flutua ao seu lado. Na sua vez, você pode trocar a que está na mão pela que está flutuando sem gastar ação. Uma das duas pode ser um escudo, que flutua ou vai para a sua outra mão.
 
-- Você pode usar seu modificador de **Intelecto** no lugar de Força ou Agilidade para rolagens de ataque com sua arma vinculada.
-    
-- Enquanto empunhar sua arma vinculada, você recebe **+1 na Defesa** devido ao campo de força residual que envolve seu corpo.
-    
+Quando você ataca com uma arma diferente da que usou no ataque anterior, o ataque causa 1 dado de dano a mais.
 
-### Nível 2: Canalizar Golpe (Mecânica Central)
+#### Égide de Batalha
+Enquanto você empunha uma arma etérea corpo a corpo, um **campo de força** cobre o seu corpo: +2 de DEF com uma arma de ferro, +3 com uma de aço e +4 com uma de prata. Ele soma com a armadura e com magias como *Barreira*.
 
-Ao usar a **Ação Padrão** para atacar com sua arma vinculada, você pode gastar uma **Ação Bônus** para conjurar uma magia de **1º ou 2º Círculo** (com tempo de conjuração de 1 Ação Padrão ou Bônus) diretamente na lâmina. O custo total desta ação é o **Custo de Canalização da Arma + Custo em PE da Magia**:
+## Poderes comuns
+### Sem requisito
+#### Passo Arcano
+- **Básico:** gastando 2 PE, a sua ação de movimento vira um teleporte: você aparece em um quadrado vazio que consiga ver, a até 4 quadrados, sem provocar ataques de oportunidade.
+- **Intermediário:** o seu primeiro ataque corpo a corpo depois desse teleporte, no mesmo turno, causa 1 dado de dano a mais.
+- **Perito:** *Golpe Relâmpago*: com a ação padrão e 6 PE, você aparece ao lado de até 3 inimigos diferentes, um depois do outro, e faz um ataque corpo a corpo contra cada um. Todos precisam estar a até 4 quadrados de onde você começou.
 
-- Se o ataque físico acertar, o alvo sofre o dano normal da arma **mais** os efeitos imediatos da magia (se a magia exigir Teste de Resistência, o alvo rola normalmente; se exigir Ataque Mágico, ela acerta automaticamente junto com o golpe).
-    
-- Se o ataque físico errar, o dano da arma é perdido e a energia mágica se dissipa (os PE são gastos).
-    
+#### Estilhaçar
+- **Básico:** quando um ataque corpo a corpo seu acerta, você pode quebrar a arma etérea dentro do golpe. Os dados de dano dela dobram, e ela some.
+- **Intermediário:** os estilhaços também atingem os outros inimigos a até 2 quadrados do alvo. Cada um sofre 1 dado de dano da arma + VIG ou DES, sem teste de ataque.
+- **Perito:** *Estilhaços Cravados*: os estilhaços passam a causar 2 dados de dano da arma + VIG ou DES. Todos os atingidos, inclusive o alvo do golpe, ficam sangrando: −1d6 de PV por rodada, com duração *cena* (veja [[Condições]]).
 
-### Nível 3: Especialização de Combate Arcano
+Exemplo: no nível 6, com VIG 6, um machado de guerra de aço causa 2d12 + 6. Ao quebrá-lo, você causa 4d12 + 6 no alvo e 1d12 + 6 em cada inimigo por perto. Para atacar de novo com ele, você precisa criar outro.
 
-Escolha um estilo de atuação em campo:
+#### Cortar Magia
+- **Básico:** como reação, quando uma magia acerta você, você pode gastar 2 PE para cortá-la com a arma etérea. Ela causa metade do dano (arredondado para baixo).
+- **Intermediário:** gastando 4 PE, no lugar de 2, você também corta todos os outros efeitos da magia, como ficar *Imobilizado*. Além disso, você pode cortar uma magia que acertou um aliado adjacente.
+- **Perito:** *Absorver*: o dano que você cortou fica preso na arma e é somado ao seu próximo ataque corpo a corpo que acertar, até o fim da cena. Só um corte fica guardado por vez.
 
-- **Lâmina Espectral (Ofensivo):** Quando você acerta um ataque usando _Canalizar Golpe_, o dano da magia ganha um bônus igual ao seu modificador de **Intelecto**.
-    
-- **Égide de Batalha (Defensivo):** Sempre que você conjurar uma magia de _Abjuração_ ou _Transmutação_, você ganha **Pontos de Vida Temporários** iguais a `2 x Círculo da Magia + Intelecto` até o início do seu próximo turno.
-    
-- **Caçador de Conjuradores (Controle):** Inimigos atingidos pela sua arma vinculada sofrem **-2 em Testes de Resistência** contra suas magias até o final do seu próximo turno.
-    
+Exemplo de Absorver: uma *Bola de Fogo* causaria 20 de dano em você. Ao cortá-la, você sofre 10, e o seu próximo golpe causa +10 de dano.
 
-### Nível 5: Ataque Extra e Fluxo de Éter
+#### Golpe Fantasma
+O golpe acerta uma vez só, mas o alvo sente dois.
+- **Básico:** quando um ataque corpo a corpo seu acerta, você pode gastar 1 PE para o alvo sentir um segundo golpe que nunca existiu. Ocupado em se defender dele, o alvo fica *Irresponsivo* por 1 rodada (veja [[Condições]]).
+- **Intermediário:** gastando 2 PE, no lugar de 1, o alvo também fica com −2 de RES por 2 rodadas.
+- **Perito:** *Morte Imaginária*: se outro golpe igual bastasse para derrotar o alvo, você pode gastar 4 PE para ele acreditar que levou esse golpe. Ele é derrotado na hora, sem você atacar de novo, e fica *Desmaiado* com 1 PV.
 
-- **Ataque Extra:** Sempre que usar a Ação Padrão para atacar com sua arma vinculada, você pode realizar **dois ataques** em vez de um.
-    
-- **Fluxo de Éter:** Uma vez por turno, ao acertar um inimigo com um ataque físico comum (sem gastar PE), você recupera **1 PE** (não pode ultrapassar seu máximo).
-    
+Exemplo de Morte Imaginária: o alvo tem 45 PV, e o seu golpe causa 25. Sobram 20 PV. Outro golpe de 25 o derrotaria, então você gasta 4 PE, e ele desmaia.
 
-### Nível 7: Sobrecarga Rúnica
+#### Poder de Guerreiro
+Ao adquirir este poder, escolha um poder comum do [[Guerreiro]]. Não é possível trocar depois. Ele funciona com as suas armas etéreas.
+- **Básico:** você recebe a etapa básica do poder escolhido.
+- **Intermediário:** você recebe a etapa intermediária dele.
+- **Perito:** você recebe a etapa perito dele.
 
-Você pode usar _Canalizar Golpe_ com magias de **3º Círculo**. Além disso, uma vez por descanso curto, ao acertar um ataque crítico com sua arma vinculada, você pode dobrar tanto os dados de dano da arma quanto os dados de dano da magia canalizada.
+### Lâmina Espectral (exige o poder inicial)
+#### Canalização Avançada
+- **Básico:** ao canalizar uma magia em área, você escolhe entre atingir só o alvo do golpe ou a área normal dela, com o alvo dentro. Na área, o resultado do seu teste de ataque vale contra a RES de todos. Ela também atinge aliados, mas nunca você.
+- **Intermediário:** se o seu ataque errar, você ainda pode canalizar no mesmo alvo, mas com um teste de magia normal.
+- **Perito:** *Conjuração Dupla*: você pode canalizar duas magias no mesmo golpe. A segunda custa 2 PE a mais.
 
-### Nível 9: Avatar da Guerra Arcana
+### Arsenal Vivo (exige o poder inicial)
+#### Arsenal Orbital
+- **Básico:** *Interceptar*: como reação, quando um ataque acerta você, uma arma ou um escudo que está flutuando entra na frente. Você sofre metade do dano (arredondado para baixo), e o que interceptou some.
+- **Intermediário:** você cria três armas pelo preço de uma, no lugar de duas. Duas ficam flutuando.
+- **Perito:** *Dança das Lâminas*: no fim da sua vez, cada arma corpo a corpo que está flutuando ataca sozinha um inimigo adjacente a você. Faça um teste de ataque para cada uma. O dano é 1 dado da arma + VIG ou DES.
 
-Como uma **Ação Bônus** gastando **4 PE**, você entra em estado de ressonância plena por 1 minuto:
+### Égide de Batalha (exige o poder inicial)
+#### Couraça Arcana
+- **Básico:** quando um inimigo adjacente acerta você com um ataque, o campo revida: ele sofre dano mágico igual ao bônus de DEF do campo (2 / 3 / 4).
+- **Intermediário:** o bônus de DEF do campo também reduz o dano das magias que acertam você.
+- **Perito:** *Espelho*: como reação, quando um inimigo causa dano em você, você pode gastar 4 PE para o campo devolver o golpe: ele sofre o mesmo dano que você sofreu.
 
-- Sua arma vinculada ganha **+3m de alcance** (projetando cortes de energia pura) e seu **Custo de Canalização é reduzido a 0 PE**.
-    
-- Você ganha **Resistência** a todo dano mágico e elemental.
-    
-- Uma vez por turno, você pode usar _Canalizar Golpe_ sem gastar sua Ação Bônus.
+## Poderes inatos
+- **Lâmina Espectral**, **Arsenal Vivo** ou **Égide de Batalha:** os poderes iniciais que você não escolheu.
+- **Arma Vinculada:** escolha uma arma da lista de [[Armas]]. Sempre que você cria essa arma com o *Arsenal Arcano*, ela causa +2 de dano.
+- **Dreno:** uma vez por turno, quando um ataque corpo a corpo seu derrota um inimigo, você recebe PV temporários iguais à sua VON (veja [[Pontos de Vida]]).
