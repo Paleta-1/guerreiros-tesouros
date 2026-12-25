@@ -46,7 +46,7 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 *Requisito para usar: empunhar um escudo.*
 - **Básico:** uma vez por turno, quando você acerta um inimigo com um ataque corpo a corpo, pode gastar 1 PE para também *Derrubar* ou *Empurrar* esse inimigo com o escudo, sem outro teste de ataque (veja *Ações de luta* em [[Combate]]). O dano do seu ataque é causado normalmente.
 - **Intermediário:** com este poder, *Empurrar* leva o inimigo até 3 quadrados. Se ele bater em um obstáculo ou em outra criatura, para ali e sofre 2d6 de dano, que não é reduzido pela DEF. A outra criatura sofre o mesmo dano.
-- **Perito:** *Atordoar*: gastando 5 PE, no lugar de 1, o inimigo fica *Atordoado*. Só funciona uma vez por cena em cada alvo.
+- **Perito:** *Atordoar*: gastando 5 PE, no lugar de 1, o inimigo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
 
 #### Muralha
 - **Básico:** os quadrados adjacentes a você são terreno *Difícil* para os inimigos (veja [[Combate]]).

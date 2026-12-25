@@ -50,7 +50,7 @@ Cópias de você surgem no seu quadrado. Quando um ataque ou magia de alvo únic
 ## 3º círculo
 #### Padrão Hipnótico
 *Ação padrão · Médio · Concentração · contra RES*
-Luzes giratórias deixam as criaturas Atordoadas. O efeito termina se a criatura sofrer dano.
+Luzes giratórias hipnotizam as criaturas, que ficam *Adormecidas* de olhos abertos (veja [[Condições]]): não agem nem se deslocam. O efeito termina se a criatura sofrer dano.
 - **I (5 PE):** diamante de tamanho 2; até o fim do próximo turno dos alvos.
 - **II (8 PE):** diamante de tamanho 3; até 2 rodadas.
 

@@ -61,7 +61,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 
 ### Negativas
 - **Imobilizado:** não pode se deslocar.
-- **Atordoado:** perde a ação padrão do próximo turno.
+- **Atordoado:** perde a ação padrão do próximo turno. Só quem já está lento pode ficar Atordoado (veja *Como atordoar*, abaixo).
 - **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
 - **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
 - **Cego:** só pode atacar alvos adjacentes.
@@ -75,6 +75,21 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 - **Espremido:** dividindo um quadrado com outro personagem (veja [[Combate]]).
 - **Desmaiado:** não age nem reage, perde a concentração e é ignorado na regra do aliado mais próximo. Dura até o fim da cena (veja *0 PV* em [[Pontos de Vida]]).
 - **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre (veja *0 PV* em [[Pontos de Vida]]).
+
+### Como atordoar
+Todo efeito que atordoa tem dois passos, e ele mesmo faz os dois. Quando ele atinge uma criatura:
+1. **Se ela não estava lenta quando este turno começou,** ela fica **lenta**: MOV ÷ 2 por 2 rodadas.
+2. **Se ela já estava lenta quando este turno começou,** ela fica *Atordoada*.
+
+Ou seja, quem atordoa não depende de ninguém: basta acertar o mesmo alvo em dois turnos seguidos. Outros efeitos que dão MOV ÷ 2, como o gelo do [[Mago]] ou a magia *Lentidão*, servem de atalho. Eles contam como o primeiro passo, e o efeito que atordoa já começa no segundo.
+
+- **Sem acumular:** quem já está *Atordoado* não pode ser atordoado de novo.
+- **Recomeço:** quando o atordoamento termina, a lentidão termina junto, e é preciso recomeçar do primeiro passo.
+- **Lentidão curta:** uma lentidão de 1 rodada não serve de atalho, porque acaba assim que o turno seguinte começa.
+
+Exemplo, sozinho: o Guerreiro acerta um ogro com *Golpe de Mestre*, e o ogro fica lento. No turno seguinte, ele acerta outro *Golpe de Mestre*, e o ogro fica Atordoado.
+
+Exemplo, em dupla: o Mago congela o ogro em um turno. No turno seguinte, um único *Golpe de Mestre* do Guerreiro já deixa o ogro Atordoado.
 
 ## Duração e remoção
 - **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte do lado de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.

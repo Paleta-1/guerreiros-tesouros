@@ -40,8 +40,8 @@ Um feixe negro drena a força do alvo.
 #### Agonia
 *Ação padrão · Curto · Instantânea · contra RES*
 - **I (3 PE):** 1d8 de dano, e o alvo perde a ação de movimento do próximo turno.
-- **II (5 PE):** 2d6 + 1 de dano, e o alvo fica Atordoado.
-- **III (8 PE):** 2d8 + 3 de dano, e o alvo fica Atordoado.
+- **II (5 PE):** 2d6 + 1 de dano, e o alvo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **III (8 PE):** 2d8 + 3 de dano e o mesmo efeito do II.
 
 #### Cegueira
 *Ação padrão · Curto · Concentração · contra RES*
