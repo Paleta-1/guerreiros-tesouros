@@ -29,7 +29,7 @@ Ao se deslocar, qualquer personagem pode levar um aliado *Desmaiado* adjacente, 
 #### Morrendo
 Há uma contagem de 0 a 3. **Quando ela chega a 3, o personagem morre.** Ela sobe 1:
 - quando ele chega a 0 PV ou menos;
-- no fim de cada fase dos jogadores em que ele continuar *Morrendo*;
+- no fim de cada turno dos aliados em que ele continuar *Morrendo*;
 - cada vez que ele for atingido por um ataque ou efeito em área. Perder PV por uma penalidade de PV não conta.
 
 A contagem só volta a 0 no fim da cena. Quem é salvo e cai de novo continua de onde parou, então a terceira queda é sempre fatal.

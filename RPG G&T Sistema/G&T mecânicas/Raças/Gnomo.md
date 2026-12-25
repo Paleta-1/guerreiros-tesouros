@@ -14,7 +14,7 @@ Gnomos são seres baixinhos, descontraidos e que adoram construir mecanismos. A 
 Sempre que o d12 natural de um teste seu der 1, rerrole-o uma vez e fique com o novo resultado.
 
 ### Ativa (escolha 1 na criação do personagem)
-- **Engenhoca:** Ação padrão. Um alvo a até 3 quadrados recebe −2 em ESQ até o início do seu próximo turno.
+- **Bugiganga:** Ação padrão. Um alvo a até 3 quadrados recebe −2 em ESQ até o início do seu próximo turno.
 - **Pequeno e Ligeiro:** Ação livre. Move até 2 quadrados, podendo atravessar quadrados ocupados por inimigos (mas sem terminar neles).
 
 > [!warning] Pendente

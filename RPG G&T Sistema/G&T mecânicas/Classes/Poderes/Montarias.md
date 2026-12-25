@@ -7,7 +7,7 @@ Um personagem com *Cavalgar* pode usar montarias para viajar, carregar bagagem e
 
 ## Combate montado
 Estas regras valem apenas para o Jóquei.
-- **Uma unidade só:** o Jóquei montado ocupa o quadrado da montaria e usa o MOV e o tipo de movimento dela (terrestre, voo, escalada). A montaria não tem turno nem ações próprias: ela age apenas pela habilidade dela.
+- **Uma unidade só:** o Jóquei montado ocupa o quadrado da montaria e usa o MOV e o tipo de movimento dela (terrestre, voo, escalada). A montaria não tem vez nem ações próprias: ela age apenas pela habilidade dela.
 - **Ataques e defesas:** o Jóquei ataca com as armas dele e usa a própria ESQ, RES e DEF.
 - **Dano vai primeiro para a montaria:** todo dano que o Jóquei (ou um passageiro, veja *Garupa* no [[Jóquei]]) sofre enquanto montado é tirado primeiro dos PV da montaria. O dano que passar de 0 vai para quem foi atingido.
 - **Condições** afetam a unidade inteira (Jóquei e montaria juntos). Veja [[Condições]].
@@ -63,7 +63,7 @@ Habilidades marcadas com **(ação)** usam a ação padrão do Jóquei.
 | -------- | --- | -- | ---- | ---------- |
 | **Grifo** | 8, voa | 25 | — | **Mergulho:** se voar 3 quadrados ou mais antes de atacar, o ataque causa +1 dado de dano (não precisa ser em linha reta). |
 | **Wyvern** | 7, voa | 25 | — | **Cauda (ação):** teste de ataque contra a ESQ de um inimigo adjacente. Se acertar, causa 1d8 de dano e um veneno: −1d6 de PV por rodada, por 2 rodadas. |
-| **Unicórnio** | 8 | 25 | 1 | **Pureza:** no início de cada turno do Jóquei, remove uma penalidade ou uma condição negativa dele. |
+| **Unicórnio** | 8 | 25 | 1 | **Pureza:** no início de cada turno dos aliados, remove uma penalidade ou uma condição negativa do Jóquei. |
 | **Rinoceronte** | 6 | 35 | 3 | **Atropelar (ação):** avança até 6 quadrados em linha reta e faz um único teste contra a ESQ de cada criatura no caminho: 2d6 + 1 de dano, e cada uma é empurrada 1 quadrado para o lado. Carrega 2 cavaleiros. |
 
 > [!warning] Provisório

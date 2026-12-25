@@ -6,7 +6,7 @@ Regras das criaturas controladas pelo [[Invocador]]: **invocações**, criadas c
 - **Ficha mínima:** cada criatura tem apenas PV, MOV, ESQ, RES, DEF, ataque, espaços e habilidade. Elas não têm atributos.
 - **Ataque:** usa o teste de magia do Invocador (1d12 + dado de VON + PRE) contra a ESQ do alvo. O dano soma metade da AST do Invocador e é reduzido pela DEF do alvo, como um ataque físico. O crítico funciona normalmente (veja [[Combate]]).
 - **Outros testes** (abrir uma fechadura, agarrar) usam 1d12 + o dado do atributo do Invocador que o mestre indicar.
-- **Sem turno próprio:** criaturas só agem quando comandadas pelo Invocador (veja as ações em [[Invocador]]). Sem comando, ficam paradas, mas ocupam o quadrado e mantêm as habilidades passivas.
+- **Sem vez própria:** criaturas só agem quando comandadas pelo Invocador (veja as ações em [[Invocador]]). Sem comando, ficam paradas, mas ocupam o quadrado e mantêm as habilidades passivas.
 - **Espaços:** todas as criaturas ativas, invocações e familiares, somam espaços dentro do limite do Invocador.
 - **Condições:** criaturas recebem condições normalmente (veja [[Condições]]).
 

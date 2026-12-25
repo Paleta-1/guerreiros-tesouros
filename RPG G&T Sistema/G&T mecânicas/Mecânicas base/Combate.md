@@ -6,6 +6,26 @@ Tags: #ataque #defesa #combate
 
 O combate é um dos pilares mais importantes do RPG. Nós miramos em algo bem gameficado, é basicamente um RPG tático no papel. Primeiramente porque o autor aqui adora um RPG tático, e segundo porque essa é a parte onde os jogadores mais gostam de roubar, então fazê-la o mais técnica e simples é bom pra evitar isso.
 Dica: As mecânicas de combate do G&T são seu ponto único, e são quase que independentes do resto do sistema. É muito fácil, fazendo leves adaptações, que você mescle esse sistema de combate com o sistema de outros RPGs, então sinta-se livre!
+
+## Termos de combate
+Estas palavras têm sempre o mesmo sentido nas regras:
+
+| Termo | Significado |
+| ----- | ----------- |
+| **Cena** | Um momento da história. Um combate inteiro é uma cena, então "até o fim da cena" quer dizer até o combate acabar. |
+| **Rodada** | Um turno dos aliados e um turno dos inimigos. Ela termina depois do turno dos dois lados. |
+| **Turno** | A parte da rodada em que um dos lados age: o **turno dos aliados** ou o **turno dos inimigos**. "O seu turno" é o turno do seu lado. |
+| **Vez** | A parte do turno em que um personagem usa as ações dele. |
+| **Personagem** | Quem pode fazer ações no turno: os personagens dos jogadores, os NPCs e os inimigos. |
+| **Criatura** | Qualquer ser no tabuleiro: os personagens e também as invocações, os familiares e as montarias, que não têm vez própria. |
+| **Objeto** | O que está no tabuleiro e não é uma criatura, como uma engenhoca, um estandarte ou uma parede. |
+| **Aliados** | Os personagens dos jogadores e todos os que lutam junto com eles. |
+| **Inimigos** | Todos os que lutam contra os jogadores. |
+| **Alvo** | Quem recebe um ataque, uma magia ou um efeito. |
+| **Adjacente** | A 1 quadrado de distância, sem contar as diagonais. |
+
+Quando é um inimigo que usa um poder ou uma magia, os lados se invertem: os "aliados" do texto são os outros inimigos.
+
 ## Grade:
 
 A primeira lei do combate do G&T é “A Grade é Sagrada”. Em todas as cenas de conflito você deve utilizar a grade e suas regras rígidas.
@@ -127,7 +147,7 @@ Cada quadrado do mapa pode ter um tipo de terreno. O mestre marca os tipos no ma
 | **Mata** | Floresta, ruínas, vegetação alta | Conta como terreno difícil, e quem está nele recebe +1 de ESQ. |
 | **Elevação** | Colina, muralha, telhado | Ataques à distância feitos de um quadrado de elevação recebem +1 de alcance e +1 no teste de ataque contra alvos que estejam mais baixos. |
 | **Fortificação** | Forte, trincheira, barricada | Quem está nele recebe +2 de DEF. |
-| **Perigoso** | Fogo, espinhos, lava | Quem entra no quadrado ou começa o turno nele sofre 1d6 de dano (ou mais, a critério do mestre). Dano de terreno não é reduzido por DEF. |
+| **Perigoso** | Fogo, espinhos, lava | Quem entra no quadrado ou começa o próprio turno nele sofre 1d6 de dano (ou mais, a critério do mestre). Dano de terreno não é reduzido por DEF. |
 | **Intransponível** | Água funda, abismo, parede | Não pode ser atravessado. Água funda pode ser atravessada nadando, e abismos, voando. |
 
 - **Terreno não é condição:** os bônus de terreno são situacionais, como o flanqueamento, e somam normalmente com as [[Condições]].
@@ -138,16 +158,16 @@ Cada quadrado do mapa pode ter um tipo de terreno. O mestre marca os tipos no ma
 
 ## Fazendo e Sofrendo Ações:
 
-#### Fases
-O combate é dividido em **rodadas**, e cada rodada tem duas **fases**, como em Fire Emblem:
-1. **Fase dos jogadores:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada personagem faz o turno completo (movimento e ação) antes que o próximo comece. NPCs aliados agem nesta fase, quando o mestre decidir.
-2. **Fase dos inimigos:** todos os inimigos agem, na ordem que o mestre quiser, seguindo a regra de [[#Controlando Inimigos:|controle de inimigos]].
+#### Rodada e turnos
+O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em Fire Emblem:
+1. **Turno dos aliados:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada personagem faz a vez completa (movimento e ação) antes que o próximo comece. NPCs aliados agem neste turno, quando o mestre decidir.
+2. **Turno dos inimigos:** todos os inimigos agem, na ordem que o mestre quiser, seguindo a regra de [[#Controlando Inimigos:|controle de inimigos]].
 
-Quando as duas fases terminam, começa uma nova rodada.
+Quando os dois turnos terminam, começa uma nova rodada.
 
-**Quem começa:** a fase dos jogadores vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração; em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, a primeira fase é a dos inimigos. Personagens que não podem ser surpreendidos (como os que têm o poder *Alerta* ou a passiva *Sentidos Apurados*) podem fazer o turno deles antes dessa primeira fase dos inimigos.
+**Quem começa:** o turno dos aliados vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração; em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, o primeiro turno é o dos inimigos. Personagens que não podem ser surpreendidos (como os que têm o poder *Alerta* ou a passiva *Sentidos Apurados*) podem fazer a vez deles antes desse primeiro turno dos inimigos.
 
-**Durações:** efeitos que duram "até o início do seu próximo turno" ou "N rodadas" continuam contando pelos turnos de quem os aplicou (veja [[Magias]]).
+**Durações:** efeitos que duram "até o início do seu próximo turno" ou "N rodadas" contam pelos turnos do lado de quem os aplicou (veja [[Magias]]). Por isso, os que terminam na mesma rodada acabam todos juntos, assim que o turno daquele lado começa.
 
 #### Ações
 Numa *cena* de combate, todo personagem tem direito a duas ações voluntárias. Essas só poder serem feitas uma vez por turno, a não ser que específicado de outra forma por meio de um poder ou outro fator externo:
@@ -173,7 +193,7 @@ Além disso, existem outros tipos de ação que podem ser feitas, mas necessitam
 	- **Ataque de oportunidade:** quando um inimigo sai do seu alcance corpo a corpo durante a ação de movimento dele, você pode usar sua reação para fazer um ataque corpo a corpo contra ele, antes que ele saia. Isso vale mesmo que ele tenha entrado no seu alcance durante o mesmo movimento: passar pelo seu alcance sem terminar o movimento nele provoca o ataque. Entrar no seu alcance **não** provoca ataque de oportunidade, só sair dele (a menos que um poder diga o contrário, como a *Muralha de Lanças* do [[Jóquei]]). O ataque acontece enquanto o inimigo ainda está no último quadrado dentro do seu alcance. Ser empurrado, puxado ou teleportado não provoca ataques de oportunidade. Invocações e familiares só fazem ataques de oportunidade se uma habilidade permitir.
 - Ação Livre: são ações que podem ser feitas sem gastar uma ação padrão. Por padrão, nenhuma ação é considerada *livre*, porém com certos poderes é possível fazer algumas ações como ações livres. Se uma ação for considerada *livre*, ela pode ser feita no seu turno. É possível fazer apenas 1 *ação livre* por turno.
 
-Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre a fase dos jogadores: **1 minuto por personagem para a fase inteira** (4 jogadores, 4 minutos), para planejar e agir juntos. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a planejarem durante a fase dos inimigos.
+Conversar com aliados não conta como uma ação, vocês podem bolar estratégias livremente no meio do combate. Entretanto, é recomendado que o mestre cronometre o turno dos aliados: **1 minuto por personagem para o turno inteiro** (4 jogadores, 4 minutos), para planejar e agir juntos. No calor da batalha não há tempo para pensar! Isso torna as lutas mais rápidas e dinâmicas, obrigando os jogadores a planejarem durante o turno dos inimigos.
 
 #### Atacando:
 

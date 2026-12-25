@@ -15,7 +15,7 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 | **PRE** | +X nos testes de ataque e de magia | −X nos testes de ataque e de magia |
 | **DAN** | +X de dano (pode ser um dado, como +1d4) | −X de dano |
 | **MOV** | +X de MOV | MOV ÷ 2 (arredondado para baixo) |
-| **PV** | +X/rodada: recupera X PV no início de cada turno | −X/rodada: sofre X de dano no início de cada turno |
+| **PV** | +X/rodada: recupera X PV no início de cada turno dele | −X/rodada: sofre X de dano no início de cada turno dele |
 
 ### Regras
 1. **Um bônus e uma penalidade por valor.** Cada valor tem no máximo um bônus e uma penalidade ao mesmo tempo, cada um com a sua duração.
@@ -77,7 +77,7 @@ Fora o *Morrendo*, condições com nome não têm números. Se um efeito também
 - **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre (veja *0 PV* em [[Pontos de Vida]]).
 
 ## Duração e remoção
-- **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.
+- **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte do lado de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.
 - **Remoção:** um efeito termina quando a duração acaba, quando o evento indicado acontece ou quando é removido por outro efeito (como a magia *Purificar*).
 
 ## O que não é condição
