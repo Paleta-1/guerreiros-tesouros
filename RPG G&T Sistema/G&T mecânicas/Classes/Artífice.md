@@ -110,7 +110,7 @@ A *Mina* não pode ser acoplada. Com o *Trampolim* acoplado, só quem o carrega 
 | *Perfurante:* Impacto 1, ou +1 no Impacto que a arma já tem (veja [[Armas]]). | *Firme:* o dono não pode ser empurrado nem ficar *Caído* contra a vontade dele. |
 
 #### Reforja de Batalha
-- **Básico:** ao usar o *Reforço* na arma ou no foco de um aliado, você pode gastar 3 PE a mais. Até o fim da cena, o item também rola +1 dado de dano, como se fosse de um material melhor (veja *Materiais* e *Focos* em [[Armas]]). Esse dado é do próprio item, então soma com o bônus do Reforço. Só um item por vez pode estar reforjado.
+- **Básico:** ao usar o *Reforço* na arma ou no foco de um aliado, você pode gastar 3 PE a mais. Até o fim da cena, uma arma também rola +1 dado de dano, e um foco soma +2 ao dano ou à cura das magias, como se fossem de um material melhor (veja *Materiais* e *Focos* em [[Armas]]). Esse bônus é do próprio item, então soma com o do Reforço. Só um item por vez pode estar reforjado.
 - **Intermediário:** até 2 itens podem estar reforjados ao mesmo tempo, e você também pode reforjar o seu.
 - **Perito:** *Mudar a Forma*: a arma que você reforja também pode virar qualquer outra arma da lista, com o mesmo material, até o fim da cena (veja *Lista de armas* em [[Armas]]). O dono conta como proficiente nela.
 
