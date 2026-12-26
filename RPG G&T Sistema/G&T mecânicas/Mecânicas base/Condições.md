@@ -7,15 +7,15 @@ Condições são efeitos temporários, positivos ou negativos, que magias, poder
 ## Bônus e penalidades
 Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, mesmo que o texto do efeito não fale dela. Por exemplo, a magia *Barreira* dá +2 de DEF, e a ação *Defender* dá +5 de DEF, +2 de ESQ e +2 de RES.
 
-| Valor | Bônus | Penalidade |
-| ----- | ----- | ---------- |
-| **DEF** | +X de DEF | −X de DEF |
-| **ESQ** | +X de ESQ | −X de ESQ |
-| **RES** | +X de RES | −X de RES |
-| **PRE** | +X nos testes de ataque e de magia | −X nos testes de ataque e de magia |
-| **DAN** | +X de dano (pode ser um dado, como +1d4) | −X de dano |
-| **MOV** | +X de MOV | MOV ÷ 2 (arredondado para baixo) |
-| **PV** | +X/rodada: recupera X PV no início de cada turno dele | −X/rodada: sofre X de dano no início de cada turno dele |
+| Valor   | Bônus                                                 | Penalidade                                              |
+| ------- | ----------------------------------------------------- | ------------------------------------------------------- |
+| **DEF** | +X de DEF                                             | −X de DEF                                               |
+| **ESQ** | +X de ESQ                                             | −X de ESQ                                               |
+| **RES** | +X de RES                                             | −X de RES                                               |
+| **PRE** | +X nos testes de ataque e de magia                    | −X nos testes de ataque e de magia                      |
+| **DAN** | +X de dano (pode ser um dado, como +1d4)              | −X de dano                                              |
+| **MOV** | +X de MOV                                             | MOV ÷ 2 (arredondado para baixo)                        |
+| **PV**  | +X/rodada: recupera X PV no início de cada turno dele | −X/rodada: sofre X de dano no início de cada turno dele |
 
 ### Regras
 1. **Um bônus e uma penalidade por valor.** Cada valor tem no máximo um bônus e uma penalidade ao mesmo tempo, cada um com a sua duração.
