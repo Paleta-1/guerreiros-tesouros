@@ -21,11 +21,8 @@ O espaço do **corpo** (veja [[Itens]]) leva uma armadura leve, uma armadura pes
 | Armaduras | Classes |
 | --------- | ------- |
 | **Leves e pesadas** | [[Defensor]], [[Guerreiro]] |
-| **Leves** | [[Lutador]], [[Jóquei]], [[Ladino]], [[Guarda]], [[Arauto]], [[Guerreiro Arcano]], [[Artífice]] |
+| **Leves** | [[Lutador]], [[Jóquei]], [[Ladino]], [[Guarda]], [[Arauto]], [[Magiduelista]], [[Artífice]] |
 | **Nenhuma** (só roupas) | [[Mago]], [[Invocador]] |
-
-> [!info] Provisório
-> As proficiências do [[Guerreiro Arcano]] serão confirmadas na revisão da classe.
 
 ## Lista de armaduras
 > [!info] Provisório

@@ -34,10 +34,8 @@ Exemplo: um personagem com 10 de DEF e um escudo de prata é acertado duas vezes
 | ------- | ------- |
 | **Leves e pesados** | [[Defensor]] |
 | **Leves** | [[Guerreiro]], [[Jóquei]], [[Arauto]] |
+| **Só escudos etéreos,** leves e pesados | [[Magiduelista]] (veja a página da classe) |
 | **Nenhum** | [[Lutador]], [[Ladino]], [[Guarda]], [[Artífice]], [[Mago]], [[Invocador]] |
-
-> [!info] Provisório
-> A proficiência do [[Guerreiro Arcano]] será definida na revisão da classe.
 
 ## Lista de escudos
 > [!info] Provisório
