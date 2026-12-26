@@ -8,7 +8,8 @@ Ameaças são todos os inimigos que o mestre controla: monstros, animais, pessoa
 
 O que fica em cada página:
 - **Aqui:** o que é o ND, como montar uma luta, como ler a ficha e a lista de ameaças.
-- **[[Criando Ameaças]]:** os números prontos para inventar um monstro, um minichefe ou um chefe.
+- **[[Ambientes]]:** onde cada ameaça vive, com uma lista para cada ambiente e algumas lutas prontas.
+- **[[Criando Ameaças]]:** os números prontos para inventar um monstro, um minichefe ou um chefe, ou para mudar o ND de um que já existe.
 
 ## O que é o ND
 Toda ameaça tem um **ND (nível de dificuldade)**. Ele diz para qual nível de personagem ela foi feita: **uma ameaça comum para cada personagem daquele nível é uma luta justa**. Por exemplo, 4 goblins de ND 1 são uma luta justa para 4 personagens de nível 1.
@@ -19,40 +20,52 @@ O ND de um teste (veja [[Testes]]) usa o mesmo nome porque a ideia é a mesma: o
 
 ## Montando uma luta
 #### Inimigos iguais
-Esta tabela é para um grupo de **4 personagens**. Ache a linha do nível do grupo e a coluna da quantidade de inimigos: o número é o ND que deixa a luta justa.
+Quantos inimigos iguais fazem uma luta justa contra **4 personagens**? Ache a linha do ND do inimigo e a coluna do nível do grupo:
 
-| Nível do grupo | 3 inimigos | 4 inimigos | 5 inimigos | 6 inimigos | 8 inimigos | 10 inimigos |
-| -------------- | ---------- | ---------- | ---------- | ---------- | ---------- | ----------- |
-| **1** | 3 | 1 | — | — | — | — |
-| **2** | 4 | 2 | 1 | — | — | — |
-| **3** | 5 | 3 | 1 | — | — | — |
-| **4** | 5 | 4 | 2 | 1 | — | — |
-| **5** | 5 | 5 | 3 | 2 | 1 | — |
-| **6 e 7** | 13 | o do grupo | 5 | 5 | 4 | 2 |
-| **8 e 9** | 13 | o do grupo | 5 | 5 | 5 | 3 |
-| **10 a 13** | 13 | o do grupo | 6 | 5 | 5 | 4 |
-| **14 a 17** | 20 | o do grupo | 13 | 12 | 6 | 5 |
-| **18 a 20** | 20 | o do grupo | 13 | 13 | 7 | 5 |
+| ND do inimigo | Grupo do mesmo nível | 1 nível acima | 2 níveis acima | 3 níveis acima | 4 níveis acima |
+| ------------- | -------------------- | ------------- | -------------- | -------------- | -------------- |
+| **1** | 4 | 5 | 5 | 6 | 8 |
+| **2** | 4 | 5 | 5 | 7 | 10 |
+| **3** | 4 | 5 | 6 | 9 | 9 |
+| **4** | 4 | 5 | 8 | 9 | 9 |
+| **5** | 4 | 7 | 7 | 8 | 8 |
+| **6** | 4 | 4 | 4 | 4 | 5 |
+| **7** | 4 | 4 | 4 | 5 | 5 |
+| **8** | 4 | 4 | 5 | 5 | 5 |
+| **9** | 4 | 5 | 5 | 5 | 5 |
+| **10** | 4 | 5 | 5 | 5 | 7 |
+| **11** | 4 | 5 | 5 | 7 | 7 |
+| **12** | 4 | 5 | 7 | 7 | 7 |
+| **13** | 4 | 7 | 7 | 7 | 7 |
+| **14** | 4 | 4 | 4 | 5 | 5 |
+| **15** | 4 | 4 | 4 | 5 | 5 |
+| **16** | 4 | 4 | 5 | 5 | 5 |
+| **17** | 4 | 5 | 5 | 5 | — |
+| **18** | 4 | 5 | 5 | — | — |
+| **19** | 4 | 5 | — | — | — |
+| **20** | 4 | — | — | — | — |
 
-- **Humanos** seguem a mesma tabela, e o ND deles é o próprio nível. Se um grupo de nível 8 vai enfrentar 6 soldados, eles devem ser de nível 5 (veja [[Humanoides]]).
-- **O traço (—)** quer dizer que são inimigos demais para aquele nível, mesmo que sejam de ND 1.
-- **O mesmo ND em duas colunas** quer dizer que a luta com menos inimigos fica um pouco mais fácil. É que o ND seguinte já seria difícil demais.
+Exemplo: o goblin tem ND 1. Contra um grupo de nível 1, a luta justa são 4 goblins. Contra um grupo de nível 3, são 5, e contra um de nível 5, são 8.
+
+- **Minichefes e chefes:** um minichefe vale por 2 inimigos comuns do ND dele, e um chefe sozinho, por 4.
+- **Humanos** seguem a mesma tabela, e o ND deles é o próprio nível (veja [[Humanoides]]).
 - **Um ou dois inimigos** funcionam melhor como minichefes ou chefes, porque precisam de mais ações para aguentar o grupo.
 
-**Por que os números pulam?** Os níveis 6 e 14 são grandes saltos de força, para os personagens e para as ameaças. Dentro da mesma fase (1 a 5, 6 a 13 ou 14 a 20), o ND muda pouco a luta. De uma fase para outra, muda muito.
+**Por que os números pulam?** Os níveis 6 e 14 são grandes saltos de força, para os personagens e para as ameaças. Dentro da mesma fase (1 a 5, 6 a 13 ou 14 a 20), o número muda pouco. Quando o grupo passa para a fase seguinte e o inimigo não, ele sobe bastante.
 
 #### Inimigos misturados
-Quando os inimigos são diferentes, some os pontos de cada um. A luta é justa quando a soma dá **1 ponto por personagem**.
+Quando os inimigos são diferentes, some os pontos de cada um. A luta é justa quando a soma dá **1 ponto por personagem**, ou seja, 4 pontos para 4 personagens. Os pontos de um inimigo comum saem da tabela de cima:
 
-| Inimigo | Pontos |
-| ------- | ------ |
-| Comum, da mesma fase que o grupo | 1 |
-| Comum, de uma fase abaixo | 1/2 |
-| Comum, de duas fases abaixo | 1/4 |
-| Comum, de uma fase acima | 2 |
-| Minichefe | 2 |
-| Chefe sozinho | 1 para cada personagem do grupo |
-| Chefe com lacaios | 1 a menos, que fica para os lacaios (veja [[Criando Ameaças]]) |
+| Número dele na tabela | Pontos de cada um |
+| --------------------- | ----------------- |
+| 4 | 1 |
+| 5 ou 6 | 3/4 |
+| 7 a 10 | 1/2 |
+
+- **Minichefe:** o dobro dos pontos de um comum do mesmo ND.
+- **Chefe sozinho:** os pontos de um comum do mesmo ND, vezes o número de personagens. Com lacaios, ele vale 1 ponto a menos, que fica para eles (veja [[Criando Ameaças]]).
+- **ND maior do que o nível do grupo:** 1 ponto, se for da mesma fase, ou 2, se for da fase seguinte. Nos primeiros níveis, não passe de 1 acima do grupo.
+- **Mais de 4 níveis abaixo do grupo:** 3/4 se for da mesma fase, 1/2 se for da fase anterior, e 1/4 se for de duas fases antes.
 
 | Soma, para 4 personagens | Dificuldade | O que esperar |
 | ------------------------ | ----------- | ------------- |
@@ -61,7 +74,9 @@ Quando os inimigos são diferentes, some os pontos de cada um. A luta é justa q
 | 5 | **Difícil** | Uns 2 personagens caem, e o grupo perde 1 em cada 5 lutas. |
 | 6 | **Mortal** | Cara ou coroa. |
 
-Exemplos, para 4 personagens de nível 8:
+Exemplo, para 4 personagens de nível 3: 2 aranhas gigantes (ND 3) e 3 goblins (ND 1). As aranhas têm 4 na tabela e valem 1 ponto cada. Os goblins têm 5 e valem 3/4 cada. A soma é 2 + 3 × 3/4 = 4 e 1/4, um pouco mais que justa.
+
+Outros exemplos, para 4 personagens de nível 8:
 - 4 ameaças de ND 7 a 9: 4 pontos, justa.
 - 1 minichefe de ND 8 e 4 lacaios de ND 5: 2 + 4 × 1/2 = 4 pontos, justa.
 - 1 chefe de ND 8 sozinho: 4 pontos, justa.
@@ -78,6 +93,7 @@ Com mais ou menos personagens, só a soma muda: para 3 personagens, a luta justa
 - **Especial:** um golpe próprio dela, que gasta a ação padrão e PE. Uma ameaça comum tem PE para usá-lo uma vez.
 - **Fraqueza e resistência:** nem toda ameaça tem (veja abaixo).
 - **Espólio:** o que o grupo ganha ao derrotá-la.
+- **Onde vive:** os ambientes em que ela costuma aparecer (veja [[Ambientes]]).
 - **Como age:** uma dica para o mestre.
 
 As ameaças seguem as mesmas regras de turno e de ações dos personagens, e só podem atacar o aliado mais próximo (veja *Controlando Inimigos* em [[Combate]]).
@@ -121,14 +137,29 @@ Uma sugestão de quanto cada ameaça rende, em moedas, seguindo a tabela de [[Di
 O valor pode vir como dinheiro, como material (a gosma de um slime, o núcleo de um elemental) ou como o equipamento que o inimigo usava. Um item que o grupo vai usar conta pelo preço inteiro, e um que ele vai vender, por metade.
 
 ## Lista
-| Ameaça | ND | Tipo |
-| ------ | -- | ---- |
-| [[Slime]] | 1 | comum |
-| Slime Rei (em [[Slime]]) | 3 | chefe |
-| [[Goblin]] | 1 | comum |
-| Goblin Chefe (em [[Goblin]]) | 2 | minichefe |
-| [[Humanoides]] (bandido, arqueiro, soldado e feiticeiro) | 2 a 6 | comum |
-| [[Elemental]] (fogo, gelo, água e pedra) | 6 | comum |
+Todas as ameaças, por ND. Para procurar pelo lugar onde o grupo está, veja [[Ambientes]].
 
-> [!warning] Ainda na ficha antiga
-> Estas páginas vieram de raças que deixaram de ser jogáveis e ainda serão adaptadas: [[Fada]], [[Abissal Imperfeito]], [[Submerso]] e [[Licantropos]] (lobisomens e vampiros).
+| ND | Comuns | Minichefes | Chefes |
+| -- | ------ | ---------- | ------ |
+| **1** | [[Goblin]], [[Javali]], [[Kobold]], [[Rato Gigante]], [[Slime]], [[Zumbi]] |  |  |
+| **2** | [[Humanoides\|Bandido]], [[Caranguejo Gigante]], [[Cogumelo Andante]], [[Diabrete]], [[Esqueleto]], [[Lobo]], [[Morcego Gigante]], [[Sapo Gigante]], [[Slime\|Slime Venenoso]], [[Zumbi\|Zumbi Inchado]] | [[Goblin\|Goblin Chefe]], [[Lobo\|Lobo Alfa]] |  |
+| **3** | [[Aranha Gigante]], [[Humanoides\|Arqueiro]], [[Elemental\|Elemental Menor]], [[Enxame de Insetos]], [[Esqueleto\|Esqueleto Arqueiro]], [[Fogo-Fátuo]], [[Harpia]], [[Planta Carnívora]], [[Slime\|Slime de Fogo]], [[Slime\|Slime de Gelo]], [[Slime\|Slime Elétrico]], [[Submerso]] |  | [[Dragão\|Dragão filhote]], [[Slime\|Slime Rei]] |
+| **4** | [[Abissal Imperfeito]], [[Carniçal]], [[Crocodilo]], [[Humanoides\|Cultista]], [[Espantalho]], [[Fada]], [[Golem\|Golem de Barro]], [[Urso]] |  |  |
+| **5** | [[Escorpião Gigante]], [[Esqueleto\|Esqueleto Mago]], [[Ogro]], [[Onça]], [[Humanoides\|Soldado]], [[Tubarão]] | [[Mímico]] | [[Aranha Gigante\|Aranha Matriarca]], [[Esqueleto\|Rei Esqueleto]] |
+| **6** | [[Cão Infernal]], [[Elemental]], [[Fantasma]], [[Humanoides\|Feiticeiro]], [[Gárgula]], [[Dinossauros\|Raptor]], [[Yeti]] | [[Bruxa]], [[Mula sem Cabeça]], [[Submerso\|Sacerdote das Marés]] |  |
+| **7** | [[Armadura Viva]], [[Grifo]], [[Lobo\|Lobo do Inverno]], [[Múmia]], [[Serpente Gigante]], [[Troll]] | [[Humanoides\|Capitão]], [[Licantropos\|Lobisomem]] | [[Dragão\|Dragão jovem]] |
+| **8** | [[Árvore Viva]], [[Basilisco]], [[Licantropos\|Cria Vampírica]], [[Mantícora]], [[Sereia]], [[Slime\|Slime Negro]] | [[Curupira]], [[Minotauro]] |  |
+| **9** | [[Humanoides\|Assassino]], [[Fantasma\|Banshee]], [[Golem\|Golem de Pedra]], [[Demônios\|Soldado Infernal]] | [[Ciclope]] | [[Hidra]] |
+| **10** | [[Mamute]], [[Olho Errante]], [[Wyvern]] | [[Mapinguari]] | [[Licantropos\|Vampiro]] |
+| **11** | [[Humanoides\|Cavaleiro]], [[Espírito da Nevasca]] | [[Quimera]] | [[Fada\|Rainha das Fadas]] |
+| **12** | [[Gigantes\|Gigante de Pedra]], [[Salamandra]] | [[Serpente Marinha]] | [[Boitatá]] |
+| **13** | [[Demônios\|Demônio Alado]], [[Fantasma\|Espectro]] |  | [[Dragão\|Dragão adulto]], [[Dinossauros\|Tirano]] |
+| **14** | [[Humanoides\|Arquimago]], [[Elemental\|Elemental Ancião]], [[Gigantes\|Gigante do Gelo]] |  | [[Cão Infernal\|Cérbero]] |
+| **15** | [[Cavaleiro da Morte]], [[Golem\|Golem de Ferro]] |  |  |
+| **16** | [[Demônios\|Cavaleiro Infernal]], [[Ceifador]] |  | [[Verme Colossal]] |
+| **17** | [[Humanoides\|Campeão]], [[Gigantes\|Gigante de Fogo]] |  | [[Lich]] |
+| **18** | [[Demônios\|Carrasco Infernal]], [[Sentinela Astral]] | [[Behemoth]] | [[Kraken]] |
+| **19** | [[Golem\|Golem de Cristal]] |  | [[Fênix]] |
+| **20** | [[Gigantes\|Titã]] |  | [[Demônios\|Arquidemônio]], [[Dragão\|Dragão ancião]] |
+
+O *Slime Metálico* não tem ND e não entra na conta de uma luta (veja [[Slime]]).
