@@ -46,7 +46,7 @@ Esses níveis dividem a campanha em três fases de tamanho parecido (níveis 1�
 	- Perito: muda a forma de usar o poder.
 - **Escala dos números:** +1 em um teste equivale a cerca de 2 PA (veja [[Atributos]]). Nenhum poder deve passar de +2 ou +3 em testes, ESQ, RES ou PRE, mesmo no perito.
 - **Seja específico:** escreva sempre onde o bônus ou a penalidade entra: *teste de ataque*, *teste de magia* ou *dano*. Nunca só "teste".
-- **Custos de PE:** 1 a 3 PE no básico e 4 a 6 PE no perito. Um personagem de nível 1 tem entre 2 e 13 PE (veja [[Status]]).
+- **Custos de PE:** 1 a 3 PE no básico e 4 a 6 PE no perito. Um personagem de nível 1 tem entre 2 e 16 PE (veja [[Status]]).
 - **Perito não é desconto:** no nível 14, o personagem já tem PE de sobra. Um perito nunca deve só reduzir ou tirar o custo em PE de algo que o poder já faz: ele precisa trazer algo novo.
 - **Quantidade por classe:** 1 a 3 poderes iniciais, 6 a 8 poderes comuns e 2 a 4 poderes inatos.
 - **Evite sobreposição** com as habilidades raciais (veja [[Raça]]) e com o papel de outras classes.

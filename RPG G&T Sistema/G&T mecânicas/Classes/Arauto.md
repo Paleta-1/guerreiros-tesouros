@@ -96,7 +96,7 @@ Reações para quando um aliado sofre algo. Todas gastam a sua reação da rodad
 Melhora o Comandar. Este poder não move ninguém: quem age é o aliado.
 - **Básico:** *Ordem de Ataque*: durante a ação comandada, o aliado recebe +2 de dano.
 - **Intermediário:** *Ordem em Cadeia*: se o aliado comandado causar um crítico ou derrotar um inimigo com a ação comandada, você pode usar o Comandar de novo neste turno, em outro aliado, sem gastar ação (pagando o custo).
-- **Perito:** *Comando Duplo*: o Comandar pode afetar dois aliados de uma vez. Você paga o custo de cada um.
+- **Perito:** *Ordem Dupla*: o Comandar pode afetar dois aliados de uma vez. Você paga o custo de cada um.
 
 #### Manobra
 O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nada deste poder provoca ataques de oportunidade.
