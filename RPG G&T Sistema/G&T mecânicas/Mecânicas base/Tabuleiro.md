@@ -135,6 +135,14 @@ Quem voa:
 
 Algumas criaturas voam sempre. Um personagem só voa com a magia *Voo* ou enquanto monta uma criatura que voa. Na ficha, marque a bolinha **voador**, ao lado do MOV.
 
+## Empurrões e quedas
+Alguns ataques, poderes e magias empurram o alvo de 1 a 3 quadrados, em linha reta. Se o texto não disser a direção, é para longe de quem empurrou. Ser empurrado não provoca ataques de oportunidade.
+- **Colisão:** se houver um obstáculo ou outra criatura no caminho, o alvo para antes e sofre 1d6 de dano para cada quadrado que ainda faltava andar, até o máximo de 2d6. A criatura em que ele bateu sofre o mesmo dano. A DEF não reduz esse dano, e cada criatura só pode sofrê-lo uma vez por turno.
+- **Queda:** quem cai sofre 1d6 de dano para cada quadrado de altura, também sem reduzir pela DEF, e fica *Caído*.
+- **Abismo:** quem é empurrado para um abismo consegue se segurar na borda. Ele para no último quadrado firme, fica *Caído* e sofre 2d6 de dano. Se for empurrado para o abismo outra vez enquanto ainda estiver *Caído*, cai de vez e está fora da luta.
+
+Exemplo: o Defensor empurra um orc 3 quadrados, mas há uma parede depois do primeiro. O orc anda 1 quadrado, bate nela e sofre 2d6 de dano, porque ainda faltavam 2. Se houvesse outro orc no lugar da parede, os dois sofreriam 2d6.
+
 ## Direção e flanqueamento
 #### Para que lado você olha
 A direção importa para quem ataca **você**. Durante o seu turno, você pode se virar à vontade. No fim da sua vez, você fica olhando para o lado do último quadrado que atacou ou afetou:

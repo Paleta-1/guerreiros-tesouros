@@ -48,9 +48,9 @@ O passageiro conta como um segundo cavaleiro para a carga da montaria (veja [[Mo
 
 #### Vínculo
 Escolha uma montaria sua para ser sua montaria vinculada. Os bônus abaixo valem enquanto você estiver montado nela.
-- **Básico:** +1 de PRE. Montar e desmontar dela são ações livres.
-- **Intermediário:** +1 de RES. Além disso, como reação, quando você for alvo de um ataque ou magia, antes da rolagem, pode gastar 1 PE para receber +2 de ESQ ou +2 de RES contra ele.
-- **Perito:** o bônus de PRE aumenta para +2. Uma vez por cena, quando a montaria vinculada chegaria a 0 PV, ela fica com 1 PV. *Sincronia*: a habilidade dela pode ser usada como ação livre, uma vez por turno.
+- **Básico:** +1 de PRE (testes de ataque e de magia).
+- **Intermediário:** como reação, quando você for alvo de um ataque ou de uma magia, antes da rolagem, pode gastar 1 PE para receber +2 de ESQ ou +2 de RES contra ele.
+- **Perito:** *Sincronia*: uma vez por turno, depois de usar a sua ação padrão, você pode gastar 3 PE para a montaria agir junto com você. Ela ataca um inimigo adjacente, com um teste de ataque igual ao seu, e causa 3d8 + metade do seu atributo-chave de dano. Se ela tiver uma habilidade marcada com **(ação)**, pode usá-la no lugar desse ataque (veja [[Montarias]]).
 
 **Trocando o vínculo:** você pode escolher outra montaria vinculada sempre que subir a etapa deste poder. Depois do perito, trocar custa 1 PP. Se a montaria vinculada morrer por razões de história, você pode se vincular a outra, sem custo, depois de um descanso.
 

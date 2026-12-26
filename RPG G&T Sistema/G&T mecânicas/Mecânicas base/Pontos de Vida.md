@@ -34,11 +34,11 @@ A contagem só volta a 0 no fim da cena. Quem é salvo e cai de novo continua de
 #### Como ajudar
 | | Penalidade de PV | *Morrendo* | *Desmaiado* |
 | - | ---------------- | ---------- | ----------- |
-| **Primeiros socorros** (qualquer personagem) | teste de AST, CD 10 | não ajuda | não ajuda |
+| **Primeiros socorros** (qualquer personagem) | teste de AST, ND 10 | não ajuda | não ajuda |
 | **Magia, poder ou poção de cura** | remove, no lugar de recuperar PV | remove se os PV passarem de 0 | não ajuda |
 | **Antídoto** (veja [[Consumíveis]]) | remove | não ajuda | não ajuda |
 | **Sais aromáticos** (veja [[Consumíveis]]) | não ajuda | não ajuda | remove, se ele não estiver *Morrendo* |
-| **Cirurgia** (veja [[Capacidades]]) | remove sem rolar | teste de AST, CD 10: remove, e o personagem fica com 1 PV | remove sem rolar |
+| **Cirurgia** (veja [[Capacidades]]) | remove sem rolar | teste de AST, ND 10: remove, e o personagem fica com 1 PV | remove sem rolar |
 | **Fim da cena** | remove | remove | remove |
 
 - **Ações:** primeiros socorros, Cirurgia e consumíveis gastam a ação padrão e valem para um personagem adjacente. Também podem ser usados em você mesmo contra uma penalidade de PV. Cada uso resolve uma coluna.

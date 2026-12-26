@@ -112,4 +112,4 @@ O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nad
 ## Poderes inatos
 - **Curar**, **Inspirar** ou **Comandar:** os poderes iniciais que você não escolheu.
 - **Reconhecimento:** +2 em testes de AST para obter informações, seja com contatos, boatos e interrogatórios, seja com a ação *Investigar* em combate (veja [[Combate]]), inclusive para descobrir atributos de inimigos.
-- **Mãos Rápidas:** trocar, consumir, entregar, forçar ou coletar um item custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]). Assim, você muda do instrumento para o foco, ou para a arma, e ainda usa a ação padrão no mesmo turno.
+- **Mãos Rápidas:** *Mexer com um item* custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]). Assim, você muda do instrumento para o foco, ou para a arma, e ainda usa a ação padrão no mesmo turno.

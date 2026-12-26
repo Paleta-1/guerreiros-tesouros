@@ -40,10 +40,12 @@ Veja as regras de familiares em [[Familiares e Invocações]].
 - **Perito:** você pode manter pacto com 2 familiares arcanos ao mesmo tempo.
 
 #### Incorporar
-Escolha uma invocação que você conhece ou um familiar seu para ser seu *receptáculo*. Você só pode trocar o receptáculo ao aprimorar este poder. Enquanto estiver incorporado, o receptáculo não pode estar em campo (um familiar é absorvido até o efeito terminar).
-- **Básico:** com uma ação padrão e 2 PE, você recebe a condição de incorporação do receptáculo (veja a tabela em [[Familiares e Invocações]]) até o fim da cena. Ao ser acertado por um ataque, o efeito termina, mas pode ser reativado por 2 PE.
-- **Intermediário:** custa 5 PE. Você também recebe PV temporários iguais à metade dos PV do receptáculo (patamar I). O efeito só termina quando esses PV temporários acabam.
-- **Perito:** custa 8 PE. *Fusão*: você recebe PV temporários iguais aos PV do receptáculo (no maior patamar que você conhece), pode usar o ataque dele no lugar do seu e ganha a habilidade dele.
+Escolha uma invocação que você conhece ou um familiar seu para ser o seu *receptáculo*. Você só pode trocar o receptáculo ao subir a etapa deste poder. Enquanto você estiver incorporado, ele não pode estar em campo (um familiar é absorvido até o efeito terminar). A Colossal não pode ser um receptáculo.
+- **Básico:** com uma ação padrão e 2 PE, você ganha a habilidade do receptáculo até o fim da cena: a que está marcada com ★ em [[Familiares e Invocações]], no maior patamar que você conhece. Ao ser acertado por um ataque, o efeito termina, mas pode ser reativado por 2 PE.
+- **Intermediário:** custa 5 PE. Você também recebe PV temporários iguais à metade dos PV do receptáculo no patamar I. O efeito só termina quando esses PV temporários acabam.
+- **Perito:** custa 8 PE. *Fusão*: os PV temporários são iguais aos PV do receptáculo no maior patamar que você conhece, e você pode usar o ataque dele no lugar do seu.
+
+Exemplo: o seu receptáculo é a Escudeira. Incorporado, você ganha a *Provocação* dela: os inimigos que começam o turno adjacentes a você ficam *Provocados*.
 
 #### Roubo de Energia Vital
 - **Básico:** quando você derrota uma criatura, recupera 1 PE.
@@ -63,7 +65,7 @@ Vale para todas as suas invocações e familiares.
 
 #### Conversão
 - **Básico:** ação padrão, 3 PE. Faça um teste de magia contra a RES de uma invocação ou familiar inimigo a até 6 quadrados. Se passar, ela se torna sua até o fim da cena: ocupa seus espaços e precisa dos seus comandos. Só é possível converter se você tiver espaço livre. Os PE são gastos mesmo se o teste falhar.
-- **Intermediário:** 5 PE. O mesmo teste também pode mirar um conjurador ou uma criatura mágica; se passar, o alvo fica *Atordoado* (veja [[Condições]]).
+- **Intermediário:** *Transmutar*: como reação, quando um inimigo for derrotado a até 6 quadrados de você, uma invocação que você conhece surge no quadrado dele. Você paga o custo normal dela em PE, mas não gasta a sua ação padrão.
 - **Perito:** 8 PE. Você também pode converter criaturas sustentadas por magia (mortos-vivos, constructos, elementais), que ficam com você até o fim da cena, seguindo as mesmas regras.
 
 ## Poderes inatos

@@ -49,7 +49,7 @@ Um personagem com a capacidade certa (veja [[Capacidades]]) pode fabricar um ite
 
 | | Nível 1 | Nível 6 | Nível 14 |
 | - | ------- | ------- | -------- |
-| **CD** | 10 | 12 | 14 |
+| **ND** | 10 | 12 | 14 |
 | **Materiais de um equipamento** | 30 | 300 | 3.000 |
 | **Tempo de um equipamento** | 1 dia | 3 dias | 7 dias |
 | **Materiais de um consumível** | 3 | 30 | 300 |

@@ -19,10 +19,10 @@ Cria uma nuvem densa que bloqueia a linha de visão de quem está dentro dela ou
 
 #### Repulsão
 *Ação padrão · Curto · Instantânea · contra RES*
-Uma onda de força desloca o alvo em linha reta, na direção que você escolher.
-- **I (1 PE):** move o alvo até 2 quadrados.
-- **II (3 PE):** até 3 quadrados. Se o alvo bater em um obstáculo ou criatura, sofre 1d6 de dano.
-- **III (5 PE):** como o II, mas afeta todas as criaturas em um diamante de tamanho 1.
+Uma onda de força empurra o alvo na direção que você escolher. Se ele bater em alguma coisa, veja *Colisão* em [[Tabuleiro]].
+- **I (1 PE):** empurra o alvo 1 quadrado.
+- **II (3 PE):** até 2 quadrados.
+- **III (5 PE):** até 3 quadrados, e afeta todas as criaturas em um diamante de tamanho 1.
 
 ## 2º círculo
 #### Correntes Dimensionais

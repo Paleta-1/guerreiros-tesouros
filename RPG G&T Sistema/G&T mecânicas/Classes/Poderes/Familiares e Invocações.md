@@ -9,6 +9,7 @@ Regras das criaturas controladas pelo [[Invocador]]: **invocações**, criadas c
 - **Sem vez própria:** criaturas só agem quando comandadas pelo Invocador (veja as ações em [[Invocador]]). Sem comando, ficam paradas, mas ocupam o quadrado e mantêm as habilidades passivas.
 - **Espaços:** todas as criaturas ativas, invocações e familiares, somam espaços dentro do limite do Invocador.
 - **Condições:** criaturas recebem condições normalmente (veja [[Condições]]).
+- **★ Habilidade principal:** cada criatura tem uma habilidade marcada com ★. É ela que o Invocador ganha com o poder *Incorporar* (veja [[Invocador]]). Quando um personagem tem a habilidade, leia o texto como se ele fosse a criatura.
 
 # Invocações
 ## Regras
@@ -25,28 +26,13 @@ Regras das criaturas controladas pelo [[Invocador]]: **invocações**, criadas c
 - **Duração:** até o fim da cena, ou até ser dissipada ou chegar a 0 PV.
 - **Forma aquática:** qualquer invocação pode surgir em forma aquática, sem custo extra: nada com seu MOV normal e respira debaixo d'água.
 
-## Condições de incorporação
-Usadas pelo poder *Incorporar* do [[Invocador]].
-
-| Receptáculo | Condição |
-| ----------- | -------- |
-| Combatente, Familiar de Combate | +1d4 de dano |
-| Enxame, Familiar Furtivo | +1 de ESQ |
-| Batedora, Familiar Voador | +2 de MOV |
-| Escudeira, Familiar Operário | +2 de DEF |
-| Atiradora | +1 de PRE (testes de ataque e de magia) |
-| Montaria, Familiar Aquático | +3 de MOV |
-| Guardiã | +3 de DEF |
-| Investidora | +1d6 de dano |
-| Familiar Curandeiro | +1d4 de PV por rodada |
-| Colossal | não pode ser receptáculo |
-
 ## Lista de invocações
 
 ### 1º círculo
 #### Combatente
 *1 espaço · MOV 5 · ESQ 8 · RES 8 · corpo a corpo*
-Uma criatura de combate equilibrada.
+Uma criatura de combate equilibrada, que luta melhor em grupo.
+- ★ **Matilha:** +1 nos testes de ataque e de magia contra um inimigo que tenha outro aliado adjacente a ele.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
@@ -61,7 +47,7 @@ Uma criatura de combate equilibrada.
 Uma nuvem de insetos, morcegos ou espíritos menores.
 - **Revoada:** no turno em que é invocado, o Enxame pode se mover imediatamente até o MOV dele, sem precisar de comando.
 - **Infestar:** pode entrar e ficar no quadrado de um inimigo (veja *Dividindo um quadrado* em [[Tabuleiro]]).
-- **Distração:** inimigos adjacentes ou no mesmo quadrado ficam com −1 de PRE (testes de ataque e de magia), ou −2 no III.
+- ★ **Distração:** inimigos adjacentes ou no mesmo quadrado ficam com −1 de PRE (testes de ataque e de magia), ou −2 no III.
 
 | Patamar | Custo | PV |
 | ------- | ----- | -- |
@@ -72,6 +58,7 @@ Uma nuvem de insetos, morcegos ou espíritos menores.
 #### Batedora
 *1 espaço · MOV 8, voa · ESQ 10 · RES 8 · DEF 0 · corpo a corpo*
 Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir através dela (ação livre).
+- ★ **Marcar:** quando acerta um ataque, o alvo fica com −1 de ESQ por 1 rodada, ou −2 no III.
 
 | Patamar | Custo | PV | Dano |
 | ------- | ----- | -- | ---- |
@@ -79,14 +66,11 @@ Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir atrav�
 | II | 6 PE | 12 | 1d6 |
 | III | 10 PE | 18 | 1d10 + 2 |
 
-- **II:** *Marcar*: no lugar de atacar, deixa um inimigo adjacente com −1 de ESQ por 1 rodada.
-- **III:** *Marcar* aplica −2 de ESQ.
-
 ### 2º círculo
 #### Escudeira
 *2 espaços · MOV 3 · ESQ 7 · RES 9 · não ataca*
 Uma guardiã com escudo, feita para atrair golpes.
-- **Provocação:** um inimigo que **começa o turno** adjacente à Escudeira fica *Provocado* por ela até o fim do turno (veja [[Condições]]). Funciona sem comando.
+- ★ **Provocação:** um inimigo que **começa o turno** adjacente à Escudeira fica *Provocado* por ela até o fim do turno (veja [[Condições]]). Funciona sem comando.
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |
@@ -98,7 +82,7 @@ Uma guardiã com escudo, feita para atrair golpes.
 
 #### Atiradora
 *1 espaço · MOV 4 · ESQ 8 · RES 8 · à distância*
-- **Firmeza:** se não se moveu neste turno, recebe +1 de PRE no teste de ataque deste turno.
+- ★ **Firmeza:** se não se moveu neste turno, recebe +1 nos testes de ataque e de magia deste turno.
 
 | Patamar | Custo | PV | DEF | Alcance | Dano |
 | ------- | ----- | -- | --- | ------- | ---- |
@@ -109,6 +93,7 @@ Uma guardiã com escudo, feita para atrair golpes.
 #### Montaria
 *2 espaços · MOV 8 · ESQ 8 · RES 8 · não ataca*
 Carrega um cavaleiro (dois no III). Enquanto montado, o cavaleiro usa o MOV da montaria.
+- ★ **Passo Firme:** ignora o custo de movimento de terreno Difícil e de Mata.
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |
@@ -126,7 +111,7 @@ Carrega um cavaleiro (dois no III). Enquanto montado, o cavaleiro usa o MOV da m
 #### Guardiã
 *2 espaços · ocupa 2x2 · MOV 3 · ESQ 7 · RES 9 · corpo a corpo*
 Uma muralha viva.
-- **Bloqueio:** quando um inimigo entra em um quadrado adjacente à Guardiã, a ação de movimento dele termina ali. No turno seguinte, ele se move normalmente (pode sair ou contorná-la), mas para de novo se entrar em outro quadrado adjacente a ela. Funciona sem comando.
+- ★ **Bloqueio:** quando um inimigo entra em um quadrado adjacente à Guardiã, a ação de movimento dele termina ali. No turno seguinte, ele se move normalmente (pode sair ou contorná-la), mas para de novo se entrar em outro quadrado adjacente a ela. Funciona sem comando.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
@@ -135,7 +120,7 @@ Uma muralha viva.
 
 #### Investidora
 *2 espaços · MOV 6 · ESQ 8 · RES 8 · corpo a corpo*
-- **Arrancada:** quando comandada, pode avançar até 8 quadrados em linha reta e atacar cada criatura no caminho com um único teste. Cada criatura atingida é empurrada 1 quadrado para o lado.
+- ★ **Arrancada:** no lugar de um ataque comum, pode avançar até 8 quadrados em linha reta e atacar cada criatura no caminho com um único teste. Cada criatura atingida é empurrada 1 quadrado para o lado.
 
 | Patamar | Custo | PV | DEF | Dano |
 | ------- | ----- | -- | --- | ---- |
@@ -169,7 +154,7 @@ Familiares arcanos são seres mágicos que vivem em um **item de invocação**. 
 ## Lista de familiares arcanos
 #### Familiar de Combate
 *2 espaços · MOV 5 · ESQ 8 · RES 8 · corpo a corpo*
-- **Leal:** como reação, quando o Invocador é atacado estando adjacente ao familiar, o familiar se torna o alvo do ataque.
+- ★ **Leal:** como reação, quando um aliado adjacente é atacado, o familiar se torna o alvo do ataque no lugar dele.
 
 | Patamar | PV | DEF | Dano |
 | ------- | -- | --- | ---- |
@@ -181,6 +166,7 @@ Fora de combate: guarda, escolta, intimidação.
 
 #### Familiar Furtivo
 *1 espaço · MOV 8 · ESQ 11 · RES 8 · DEF 0 · corpo a corpo*
+- ★ **Esquivo:** não provoca ataques de oportunidade.
 
 | Patamar | PV | Dano | Utilidade |
 | ------- | -- | ---- | --------- |
@@ -190,15 +176,17 @@ Fora de combate: guarda, escolta, intimidação.
 
 #### Familiar Voador
 *1 espaço · MOV 10, voa · ESQ 10 · RES 8 · DEF 0 · corpo a corpo*
+- ★ **Marcar:** quando acerta um ataque, o alvo fica com −1 de ESQ por 1 rodada, ou −2 no III.
 
 | Patamar | PV | Dano | Utilidade |
 | ------- | -- | ---- | --------- |
 | I | 8 | 1d4 | Leva mensagens e objetos leves; reconhecimento aéreo |
 | II | 12 | 1d6 | O Invocador vê e ouve através dele sem gastar PE |
-| III | 18 | 1d8 | Ao atacar, deixa o alvo com −1 de ESQ por 1 rodada |
+| III | 18 | 1d8 | Carrega uma pessoa pequena ou um objeto pesado por alguns minutos |
 
 #### Familiar Operário
 *1 espaço · MOV 4 · ESQ 7 · RES 8 · corpo a corpo*
+- ★ **Pés no Chão:** não pode ser empurrado nem ficar *Caído*.
 
 | Patamar | PV | DEF | Dano | Utilidade |
 | ------- | -- | --- | ---- | --------- |
@@ -208,7 +196,8 @@ Fora de combate: guarda, escolta, intimidação.
 
 #### Familiar Curandeiro
 *1 espaço · MOV 5 · ESQ 9 · RES 9 · DEF 0 · não ataca*
-Quando comandado, cura um aliado adjacente gastando PE do Invocador, na mesma escala da magia *Cura* (veja [[Abjuração]]). Fora de combate, identifica ervas e remédios.
+Fora de combate, identifica ervas e remédios.
+- ★ **Curar:** no lugar de atacar, cura um aliado adjacente gastando PE do Invocador, na mesma escala da magia *Cura* (veja [[Abjuração]]).
 
 | Patamar | PV | Cura disponível |
 | ------- | -- | --------------- |
@@ -219,6 +208,7 @@ Quando comandado, cura um aliado adjacente gastando PE do Invocador, na mesma es
 #### Familiar Aquático
 *1 espaço · MOV 4 em terra, 8 na água · ESQ 8 · RES 8 · DEF 1 · corpo a corpo*
 Respira debaixo d'água.
+- ★ **Tentáculos:** quando acerta um ataque, o alvo fica com MOV ÷ 2 por 1 rodada.
 
 | Patamar | PV | Dano | Utilidade |
 | ------- | -- | ---- | --------- |

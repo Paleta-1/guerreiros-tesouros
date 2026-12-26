@@ -51,7 +51,7 @@ A cada descanso, você escolhe 1 / 2 / 3 magias que não conhece, de qualquer es
 - **Intermediário:** você pode usar +1 aprimoramento por magia.
 - **Perito:** *Amálgama*: ao conjurar uma magia de dano, você pode gastar 4 PE para juntar a ela uma segunda magia que conhece. Todos os que forem atingidos pela primeira também sofrem o efeito da segunda, com o mesmo teste de magia. A segunda precisa ser contra RES, ter potência 1 e não causar dano.
 
-Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos os inimigos atingidos pela explosão sofrem o dano e ainda são empurrados até 2 quadrados.
+Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos os inimigos atingidos pela explosão sofrem o dano e ainda são empurrados 1 quadrado.
 
 #### Moldar Magia
 - **Básico:** as suas magias em área não atingem aliados.

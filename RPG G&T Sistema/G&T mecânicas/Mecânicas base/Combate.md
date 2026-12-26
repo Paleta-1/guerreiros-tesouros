@@ -64,15 +64,16 @@ Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feit
 | **Conjurar Magia** | Uma magia (veja [[Magias]]). |
 | **Ação de luta** | Agarrar, derrubar ou empurrar (veja *Ações de luta*, abaixo). |
 | **Defender** | Até o início do seu próximo turno, você recebe +5 de DEF, +2 de ESQ e +2 de RES. |
-| **Mexer com um item** | Trocar, consumir, entregar, forçar ou coletar um item (veja abaixo). |
-| **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define a CD, e quanto melhor o resultado, mais detalhes ele dá. |
+| **Mexer com um item** | Trocar, usar, consumir, entregar, forçar ou coletar um item (veja abaixo). |
+| **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define o ND, e quanto melhor o resultado, mais detalhes ele dá. |
 | **Convencer** | Um teste de AST para negociar no meio da luta: uma rendição, uma trégua ou outra condição que mude a batalha. |
 
 Qualquer outra coisa que você queira fazer também custa a ação padrão, se o mestre não disser o contrário.
 
-**Mexer com um item** é uma destas cinco coisas:
-- **Trocar:** empunhar outra arma, ou trocar uma armadura ou um acessório.
-- **Consumir:** usar um item do seu cinto, como uma poção ou um pergaminho (veja [[Consumíveis]]).
+**Mexer com um item** é uma destas seis coisas:
+- **Trocar:** empunhar outra arma do seu inventário, ou trocar uma armadura ou um acessório.
+- **Usar um equipamento:** pegar no seu inventário uma ferramenta, como uma corda ou um kit de escalada, e já usá-la. Se ela servir para passar por um obstáculo, você passa por ele nessa mesma ação.
+- **Consumir:** usar um consumível do seu cinto, como uma poção ou um pergaminho (veja *Cinto* em [[Consumíveis]]).
 - **Entregar:** passar um item para um aliado adjacente que aceite.
 - **Forçar:** fazer alguém adjacente consumir um item que possa ser dado na boca, como uma poção, um remédio ou um elixir. Um aliado aceita sem teste. Contra um inimigo, faça um teste de DES ou de VIG, à sua escolha, contra a ESQ dele.
 - **Coletar:** pegar algo do cenário e guardar no seu inventário.
@@ -112,10 +113,10 @@ O golpe é um **crítico** se o d12 natural mostrar um valor igual ou maior que 
 #### Ações de luta
 Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
 - **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
-	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, CD 10.
+	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
 	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
 - **Derrubar:** o alvo fica *Caído*. Não funciona contra quem está voando.
-- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se o destino estiver ocupado ou bloqueado, ele não se move.
+- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (veja *Empurrões e quedas* em [[Tabuleiro]]).
 
 Como um inimigo só pode atacar o aliado mais próximo, um inimigo agarrado só pode atacar quem está adjacente a ele. Os inimigos também podem usar ações de luta. O [[Lutador]] tem poderes que melhoram todas elas.
 

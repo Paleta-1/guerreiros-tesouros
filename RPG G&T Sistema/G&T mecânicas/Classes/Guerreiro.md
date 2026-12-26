@@ -25,7 +25,7 @@ Antes de um ataque corpo a corpo, você pode melhorá-lo gastando PE. Há dois t
 
 - **Básico:** até 1 opção por ataque.
 - **Intermediário:** até 2 opções por ataque. Libera a técnica *Amplitude* (3 PE): o ataque atinge todas as criaturas no seu alcance (inclusive aliados), com um único teste de ataque.
-- **Perito:** até 3 opções por ataque. Libera a técnica *Golpe de Mestre* (5 PE): se o ataque acertar, o alvo fica *Atordoado* (veja [[Condições]]) e sangrando: −1d6 de PV por rodada, com duração *cena*.
+- **Perito:** até 3 opções por ataque. Libera a técnica *Golpe de Mestre* (5 PE): se o ataque acertar, o alvo começa a sangrar: −2d6 de PV por rodada, com duração *cena* (veja *Penalidade de PV* em [[Condições]]).
 
 Exemplo: no perito, um ataque com +1 no teste de ataque, +1 dado de dano e Amplitude custa 1 + 1 + 3 = 5 PE.
 

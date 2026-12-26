@@ -57,7 +57,7 @@ Os dois ficam ao lado dos PV na ficha, e não junto com as outras. As regras est
 - **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre.
 
 ### Efeitos sem nome
-Um efeito que só existe em uma magia ou em um poder não precisa de um nome aqui: o texto dele já explica tudo. É o caso das magias *Cegueira*, *Dominar*, *Enfeitiçar* e *Padrão Hipnótico*. Na ficha, use a linha em branco: "Hipnotizado, 2 rodadas".
+Um efeito que só existe em uma magia ou em um poder não precisa de um nome aqui: o texto dele já explica tudo. É o caso das magias *Cegueira*, *Dominar*, *Enfeitiçar* e *Padrão Hipnótico*. Na ficha, escreva o efeito em **Outras**: "Hipnotizado, 2 rodadas".
 
 Ao criar um poder, só dê nome a uma condição nova se ela aparecer em **3 lugares ou mais**.
 
@@ -76,14 +76,24 @@ Tudo já vem impresso. Durante o jogo, basta marcar e escrever a duração.
 | MOV | +1 | concentração | | |
 | PV | | | −1d6/rodada | cena |
 
-**Condições.** As 7 com nome e uma linha em branco.
+**Condições.** As 7 com nome. *Amedrontado* e *Provocado* têm uma linha para você escrever quem causou a condição.
 
-| | Condição | Duração | | Condição | Duração |
-| - | -------- | ------- | - | -------- | ------- |
-| ○ | Imobilizado | | ● | Provocado | 1 rodada |
-| ○ | Caído | | ○ | Silenciado | |
-| ○ | Atordoado | | ○ | Invisível | |
-| ○ | Amedrontado | | ○ | | |
+| | Condição | Por quem | Duração |
+| - | -------- | -------- | ------- |
+| ○ | Imobilizado | | |
+| ○ | Caído | | |
+| ○ | Atordoado | | |
+| ○ | Amedrontado | _________ | |
+| ● | Provocado | Escudeira | 1 rodada |
+| ○ | Silenciado | | |
+| ○ | Invisível | | |
+
+**Outras.** Linhas em branco para os efeitos sem nome, que aparecem pouco.
+
+| Efeito | Duração |
+| ------ | ------- |
+| Hipnotizado | 2 rodadas |
+| | |
 
 **Ao lado do MOV.** Uma bolinha para quem está voando, com a duração (veja *Voar* em [[Tabuleiro]]).
 

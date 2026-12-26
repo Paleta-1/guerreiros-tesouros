@@ -78,7 +78,7 @@ Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois 
 
 #### Agarrão
 - **Básico:** *Agarrar* pode ser usado como ação de golpe. Além disso, você pode se deslocar levando quem estiver segurando, com MOV ÷ 2.
-- **Intermediário:** *Escudo Humano*: como reação, quando você for alvo de um ataque ou magia de alvo único, antes da rolagem, pode gastar 2 PE para que o alvo passe a ser o inimigo que você está segurando. Além disso, a CD para se soltar de você passa a ser 13.
+- **Intermediário:** *Escudo Humano*: como reação, quando você for alvo de um ataque ou magia de alvo único, antes da rolagem, pode gastar 2 PE para que o alvo passe a ser o inimigo que você está segurando. Além disso, o ND para se soltar de você passa a ser 13.
 - **Perito:** *Estrangular*: enquanto você o segurar, o inimigo também fica *Silenciado* e, no início de cada turno seu, sofre o dano de um golpe, sem teste de ataque.
 
 #### Todos Contra Um

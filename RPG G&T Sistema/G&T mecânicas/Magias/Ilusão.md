@@ -2,7 +2,7 @@ Tags: #magias
 
 Percepção, invisibilidade, enganação e comandos. Escola exclusiva do [[Mago]]. Regras gerais em [[Magias]].
 
-Uma criatura pode descobrir uma ilusão com a ação *Investigar* (teste de AST contra uma CD igual a 10 + a potência da ilusão), ou interagindo fisicamente com ela.
+Uma criatura pode descobrir uma ilusão com a ação *Investigar* (teste de AST contra um ND igual a 10 + a potência da ilusão), ou interagindo fisicamente com ela.
 
 ## 1º círculo
 #### Enfeitiçar
@@ -35,7 +35,7 @@ O alvo fica *Invisível* (veja [[Condições]]).
 
 #### Comando
 *Ação padrão · Curto · 1 rodada · contra RES*
-Você dá uma ordem de uma palavra: *Fuja*, *Caia*, *Largue*, *Pare* ou *Aproxime-se*. No próximo turno, o alvo usa as ações dele para obedecer.
+Você dá uma ordem de uma palavra: *Fuja*, *Caia*, *Largue* ou *Aproxime-se*. No próximo turno dele, o alvo gasta a ação de movimento para obedecer, e a ação padrão continua livre.
 - **I (3 PE):** 1 alvo.
 - **II (5 PE):** até 2 alvos.
 - **III (8 PE):** até 3 alvos, alcance médio.

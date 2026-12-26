@@ -41,7 +41,7 @@ O mestre decide quando elas aparecem, como qualquer tesouro. Uma montaria selvag
 Dentro do mesmo patamar, nenhuma montaria é melhor em tudo: cada uma tem um estilo.
 
 ## Lista de montarias
-Habilidades marcadas com **(ação)** usam a ação padrão do Jóquei.
+Habilidades marcadas com **(ação)** usam a ação padrão do Jóquei, ou a ação extra que o perito de *Vínculo* dá à montaria (veja [[Jóquei]]).
 
 ### Patamar I
 | Montaria | MOV | PV | Mata | Habilidade |

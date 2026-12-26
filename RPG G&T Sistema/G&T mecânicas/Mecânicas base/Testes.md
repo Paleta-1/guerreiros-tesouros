@@ -5,7 +5,7 @@ Todo teste usa **um único atributo**. Role:
 
 **1d12 (o "d12 natural") + o dado do atributo**
 
-Se o total for igual ou maior que a dificuldade (CD), o teste é um sucesso. Use dados de cores diferentes para não confundir o d12 natural com o dado do atributo (principalmente quando o atributo também é 1d12).
+Se o total for igual ou maior que o **nível de dificuldade (ND)**, o teste é um sucesso. Use dados de cores diferentes para não confundir o d12 natural com o dado do atributo (principalmente quando o atributo também é 1d12).
 
 O mestre decide qual atributo é usado, mas os jogadores podem propor outro se a ação justificar. Abrir um baú pode ser um teste de VIG (forçar a tampa), DES ou AST (abrir a fechadura). Tudo depende do que o personagem está fazendo e do que o mestre permitir.
 
@@ -13,7 +13,7 @@ O mestre decide qual atributo é usado, mas os jogadores podem propor outro se a
 Qualquer personagem pode tentar os testes desta página. Tarefas que exigem conhecimento técnico (cozinhar, forjar, preparar poções, escrever pergaminhos) dependem de [[Capacidades]].
 
 ## Dificuldades
-| CD | Dificuldade | Chance com d6 | d8 | d10 | d12 |
+| ND | Dificuldade | Chance com d6 | d8 | d10 | d12 |
 | -- | ----------- | ------------- | -- | --- | --- |
 | 7 | Fácil | 79% | 84% | 88% | 90% |
 | 10 | Normal | 54% | 62% | 70% | 75% |

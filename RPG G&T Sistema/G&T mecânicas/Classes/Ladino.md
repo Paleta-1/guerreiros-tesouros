@@ -46,7 +46,7 @@ Roubar no meio da luta, sem perder o ataque com isso.
 - **Intermediário:** gastando 2 PE, no lugar de 1, você pega o capacete ou um acessório que o alvo está usando. Ele perde o efeito do item na hora.
 - **Perito:** gastando 4 PE, você pega o que o alvo está segurando nas mãos: a arma, o escudo ou o foco. Se quiser, você já troca a sua arma pela dele.
 
-O mestre decide o que cada inimigo carrega (veja *Espólios* em [[Dinheiro e Fabricação]]). Garras, presas e outras partes do corpo não podem ser roubadas. Fora de combate, qualquer personagem pode tentar furtar, e o mestre define a dificuldade.
+O mestre decide o que cada inimigo carrega (veja *Espólios* em [[Dinheiro e Fabricação]]). Garras, presas e outras partes do corpo não podem ser roubadas, e uma armadura também não: ninguém a tira no meio da luta. Fora de combate, qualquer personagem pode tentar furtar, e o mestre define a dificuldade.
 
 #### Venenos
 - **Básico:** você passa um veneno na sua arma com uma ação livre, gastando 1 PE. Sem este poder, isso custa a ação padrão. O efeito é o do veneno usado (veja *Venenos e bálsamos* em [[Consumíveis]]).
@@ -65,4 +65,4 @@ Fora de combate, este poder dá +2 nos testes para encontrar e desarmar armadilh
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
 - **Fisgar** (requisito para usar: empunhar um arpéu, veja [[Itens de Mão]]): com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano. Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
-- **Mãos Rápidas:** trocar, consumir, entregar, forçar ou coletar um item custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).
+- **Mãos Rápidas:** *Mexer com um item* custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).
