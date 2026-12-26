@@ -9,10 +9,7 @@ PV da [[Raça]] + PV da [[Classe]] × nível + VIG × 2 + outros bônus
 - **PV da classe:** 2 a 4 por nível (veja a tabela em [[Classe]]).
 - **VIG:** o valor do atributo em PA (veja [[Atributos]]).
 
-Faixa esperada: cerca de 14 a 26 PV no nível 1 e de 60 a 110 PV no nível 20 (até 20 a mais para um [[Lutador]] com o poder *Brigão*).
-
-> [!warning] Pendente
-> Os "modificadores de PV" atuais das raças são do sistema antigo e serão revisados junto com as raças.
+Faixa esperada: de 12 a 28 PV no nível 1 e de 50 a 114 PV no nível 20 (até 20 a mais para um [[Lutador]] com o poder *Brigão*).
 
 ## 0 PV
 O que acontece quando os PV acabam depende do que derrubou o personagem:
@@ -37,11 +34,11 @@ A contagem só volta a 0 no fim da cena. Quem é salvo e cai de novo continua de
 #### Como ajudar
 | | Penalidade de PV | *Morrendo* | *Desmaiado* |
 | - | ---------------- | ---------- | ----------- |
-| **Primeiros socorros** (qualquer personagem) | teste de AST, CD 10 | não ajuda | não ajuda |
+| **Primeiros socorros** (qualquer personagem) | teste de AST, ND 10 | não ajuda | não ajuda |
 | **Magia, poder ou poção de cura** | remove, no lugar de recuperar PV | remove se os PV passarem de 0 | não ajuda |
 | **Antídoto** (veja [[Consumíveis]]) | remove | não ajuda | não ajuda |
 | **Sais aromáticos** (veja [[Consumíveis]]) | não ajuda | não ajuda | remove, se ele não estiver *Morrendo* |
-| **Cirurgia** (veja [[Capacidades]]) | remove sem rolar | teste de AST, CD 10: remove, e o personagem fica com 1 PV | remove sem rolar |
+| **Cirurgia** (veja [[Capacidades]]) | remove sem rolar | teste de AST, ND 10: remove, e o personagem fica com 1 PV | remove sem rolar |
 | **Fim da cena** | remove | remove | remove |
 
 - **Ações:** primeiros socorros, Cirurgia e consumíveis gastam a ação padrão e valem para um personagem adjacente. Também podem ser usados em você mesmo contra uma penalidade de PV. Cada uso resolve uma coluna.

@@ -28,20 +28,20 @@ Se o Jóquei desmontar por vontade própria (para entrar em um prédio, por exem
 - **Sobrecarga:** com um cavaleiro a mais do que pode carregar, a montaria fica com MOV ÷ 2 (veja [[Condições]]).
 
 ### Terreno
-Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indicado na lista). As outras regras de [[Combate|terreno]] valem normalmente. Montarias que voam seguem as regras de *Voando*.
+Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indicado na lista). As outras regras de [[Tabuleiro|terreno]] valem normalmente. Em uma montaria que voa, o Jóquei também está voando (veja *Voar* em [[Tabuleiro]]).
 
 ## Obtendo montarias
 Montarias têm **patamar** (I, II ou III), como os itens de invocação. Montarias de patamar mais alto são claramente melhores: isso é progressão, como trocar de arma.
-- **Patamar I:** comuns, compradas em cidades (por volta do nível 1).
-- **Patamar II:** raras (por volta do nível 6).
-- **Patamar III:** lendárias (por volta do nível 14).
+- **Patamar I:** comuns, compradas em cidades (por volta do nível 1). Preço: 200 moedas.
+- **Patamar II:** raras (por volta do nível 6). Preço: 2.000 moedas.
+- **Patamar III:** lendárias (por volta do nível 14). Preço: 20.000 moedas.
 
 O mestre decide quando elas aparecem, como qualquer tesouro. Uma montaria selvagem pode ser domada com a capacidade *Adestrar animais* (veja [[Capacidades]]).
 
 Dentro do mesmo patamar, nenhuma montaria é melhor em tudo: cada uma tem um estilo.
 
 ## Lista de montarias
-Habilidades marcadas com **(ação)** usam a ação padrão do Jóquei.
+Habilidades marcadas com **(ação)** usam a ação padrão do Jóquei, ou a ação extra que o perito de *Vínculo* dá à montaria (veja [[Jóquei]]).
 
 ### Patamar I
 | Montaria | MOV | PV | Mata | Habilidade |

@@ -51,7 +51,7 @@ A cada descanso, você escolhe 1 / 2 / 3 magias que não conhece, de qualquer es
 - **Intermediário:** você pode usar +1 aprimoramento por magia.
 - **Perito:** *Amálgama*: ao conjurar uma magia de dano, você pode gastar 4 PE para juntar a ela uma segunda magia que conhece. Todos os que forem atingidos pela primeira também sofrem o efeito da segunda, com o mesmo teste de magia. A segunda precisa ser contra RES, ter potência 1 e não causar dano.
 
-Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos os inimigos atingidos pela explosão sofrem o dano e ainda são empurrados até 2 quadrados.
+Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos os inimigos atingidos pela explosão sofrem o dano e ainda são empurrados 1 quadrado.
 
 #### Moldar Magia
 - **Básico:** as suas magias em área não atingem aliados.
@@ -67,11 +67,11 @@ Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos 
 - **Básico:** quando uma magia sua causar dano, você pode gastar 1 PE para dar um elemento a ela. Um dos alvos atingidos sofre o efeito por 2 rodadas:
 	- *Fogo:* −2 / −3 / −4 de PV por rodada.
 	- *Gelo:* MOV ÷ 2.
-	- *Raio:* fica *Irresponsivo* (veja [[Condições]]).
+	- *Raio:* −1 de ESQ.
 - **Intermediário:** o elemento pode atingir vários alvos da mesma magia, gastando 1 PE por alvo.
-- **Perito:** *Colisão*: quando um alvo fica sob dois elementos seus ao mesmo tempo, ele também fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **Perito:** *Colisão*: quando um alvo que está sob um elemento seu recebe outro diferente, os dois se desfazem e ele fica *Atordoado* (veja [[Condições]]).
 
-Exemplo de Colisão: em um turno, você congela um inimigo, que fica lento. No turno seguinte, ele ainda está congelado, e você o acerta com fogo: ele fica Atordoado. Se o primeiro elemento fosse raio, a Colisão só o deixaria lento, porque ele ainda não estava.
+Exemplo de Colisão: em um turno, você congela um inimigo. No turno seguinte, ele ainda está congelado, e você o acerta com fogo: o gelo e o fogo somem, e ele fica *Atordoado*.
 
 #### Mente Dividida
 - **Básico:** *Transferir*: com a ação de movimento, você passa uma magia de concentração para outro alvo dentro do alcance, sem pagar de novo. Se ela for contra RES, faça um novo teste de magia: se ele falhar, ela continua no alvo anterior. Magias com limite de rodadas não podem ser transferidas.
@@ -94,9 +94,8 @@ Exemplo de Colisão: em um turno, você congela um inimigo, que fica lento. No t
 Enquanto *Dissipar Magia* encerra magias que já estão ativas, o duelo impede que uma magia aconteça.
 - **Básico:** como reação, quando um inimigo a até 6 quadrados conjurar uma magia, você pode gastar os mesmos PE que ela custou para disputá-la. Os dois fazem um teste de magia (se a dele já exige um, use o mesmo resultado). Se o seu for maior, a magia falha.
 - **Intermediário:** *Copiar*: se você vencer a disputa, também pode conjurar essa magia, no mesmo patamar, até o fim da cena.
-- **Perito:** *Devolver*: se você vencer a disputa, pode assumir o controle da magia, em vez de fazê-la falhar. Ela acontece, você escolhe os alvos, e o resultado da sua disputa vale como o teste de magia dela.
+- **Perito:** *Virar o Feitiço*: se você vencer a disputa, pode assumir o controle da magia, em vez de fazê-la falhar. Ela acontece, você escolhe os alvos, e o resultado da sua disputa vale como o teste de magia dela.
 
 ## Poderes inatos
 - **Sangue Mágico**, **Mau-Olhado** ou **Preparação:** os poderes iniciais que você não escolheu.
-
-O antigo *Cultivo de mana* agora é a *Reserva de Energia*, que qualquer classe pode adquirir (veja [[Poderes Gerais]]).
+- **Reserva de Energia** (o antigo *Cultivo de mana*): +1 PE por nível.

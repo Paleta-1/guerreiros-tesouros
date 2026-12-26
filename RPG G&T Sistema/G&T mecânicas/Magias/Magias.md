@@ -8,7 +8,7 @@ A magia em G&T é canalizada pelos **Pontos de Energia (PE)** do conjurador. Nã
 | [[Abjuração]] | Proteção, barreiras, cura e restauração | Mago, [[Arauto]] |
 | [[Adivinhação]] | Detecção, leitura do inimigo, previsão | Mago |
 | [[Translocação]] | Teleporte, espaço e controle de posição | Mago |
-| [[Evocação]] | Energia bruta e elementos (fogo, gelo, raio) | Mago, [[Guerreiro Arcano]] |
+| [[Evocação]] | Energia bruta e elementos (fogo, gelo, raio) | Mago, [[Magiduelista]] |
 | [[Ilusão]] | Percepção, invisibilidade, enganação e comandos | Mago |
 | [[Maldição]] | Debilitação, dreno vital, terror e dominação | Mago, [[Invocador]] |
 | [[Transmutação]] | Alteração de corpos, armas, velocidade e matéria | Mago, [[Artífice]] |
@@ -46,7 +46,7 @@ Cada **escolha de magia** permite aprender uma magia nova (no patamar I) ou subi
 | Classe | Escolhas de magia | Total no nível 20 |
 | ------ | ----------------- | ----------------- |
 | Mago | 3 no nível 1, +1 a cada nível seguinte e +1 extra nos níveis 6, 10 e 14 | 25 |
-| Invocador, Artífice, Guerreiro Arcano | 1 no nível 1 e +1 a cada nível par | 11 |
+| Invocador, Artífice, Magiduelista | 1 no nível 1 e +1 a cada nível par | 11 |
 | Arauto | 1 a cada nível ímpar (1, 3, 5… 19) | 10 |
 
 As escolhas de magia são separadas dos Pontos de Poder. Além das magias que escolhe, o Mago conhece *Dissipar Magia* desde o nível 1.
@@ -55,10 +55,10 @@ As escolhas de magia são separadas dos Pontos de Poder. Além das magias que es
 - **Ação:** conjurar é uma ação padrão, a menos que a magia diga outra coisa.
 - **Mãos:** para conjurar, você precisa de uma mão livre ou de um foco na mão. O foco soma o PRE e a CRI dele ao teste de magia e, a partir do aço, dados ao dano ou à cura (veja *Focos* em [[Armas]]).
 - **Teste de magia:** magias marcadas **contra RES** exigem um teste: 1d12 + dado de VON + PRE, contra a RES de cada alvo. Em magias de área, faça um único teste e compare com a RES de cada alvo. Se não alcançar, a magia não tem efeito naquele alvo. Magias em aliados ou em você mesmo não precisam de teste.
-- **Dano e cura:** aos valores escritos em cada magia, some a **AST** (o atributo-chave do DAN das magias, veja [[Status]]), uma vez por alvo. Dano mágico não é reduzido por DEF.
+- **Dano e cura:** aos valores escritos em cada magia, some a **AST** (o atributo-chave do DAN das magias, veja [[Status]]), uma vez por alvo. Dano mágico não é reduzido por DEF. O dano que uma magia soma a um ataque com arma, como o do *Golpe Carregado*, não recebe a AST, porque o ataque já soma o próprio atributo.
 - **Crítico:** em magias com teste, o crítico dobra a quantidade de dados de dano, como nos ataques (veja [[Combate]]). Magias sem teste não causam crítico.
 - **Alcances:** Pessoal (você), Toque (quadrado adjacente), Curto (3 quadrados), Médio (6 quadrados), Longo (10 quadrados).
-- **Áreas:** usam as formas da grade, como o *diamante* (veja [[Combate]]). *Linha N* são N quadrados em linha reta, começando em um quadrado adjacente a você. Uma área centrada em você não afeta você.
+- **Áreas:** usam as formas do tabuleiro, como o *diamante* e a *linha* (veja *Áreas de efeito* em [[Tabuleiro]]). A sua própria magia nunca atinge você.
 - **Duração:** "N rodadas" duram até o início do seu N-ésimo turno seguinte. "Cena" dura até o fim do combate ou da situação.
 - **Concentração:** você só pode manter 1 magia de concentração por vez. Ela termina se você conjurar outra magia de concentração, sofrer um crítico ou ficar *Desmaiado*.
 

@@ -74,11 +74,11 @@ Escolha um. O outro passa a contar como poder inato e pode ser adquirido depois 
 	- *Impacto* (1 PE): o golpe também derruba ou empurra o alvo.
 	- *Ponto de Pressão* (2 PE): o alvo fica com −2 de PRE (testes de ataque e de magia) até o fim do próximo turno dele.
 	- *Desarmar* (3 PE): um item que o alvo está segurando cai em um quadrado adjacente a ele, à sua escolha.
-- **Perito:** novo efeito, *Nocaute* (5 PE): o alvo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **Perito:** novo efeito, *Nocaute* (5 PE): o alvo fica *Atordoado* (veja [[Condições]]).
 
 #### Agarrão
 - **Básico:** *Agarrar* pode ser usado como ação de golpe. Além disso, você pode se deslocar levando quem estiver segurando, com MOV ÷ 2.
-- **Intermediário:** *Escudo Humano*: como reação, quando você for alvo de um ataque ou magia de alvo único, antes da rolagem, pode gastar 2 PE para que o alvo passe a ser o inimigo que você está segurando. Além disso, a CD para se soltar de você passa a ser 13.
+- **Intermediário:** *Escudo Humano*: como reação, quando você for alvo de um ataque ou magia de alvo único, antes da rolagem, pode gastar 2 PE para que o alvo passe a ser o inimigo que você está segurando. Além disso, o ND para se soltar de você passa a ser 13.
 - **Perito:** *Estrangular*: enquanto você o segurar, o inimigo também fica *Silenciado* e, no início de cada turno seu, sofre o dano de um golpe, sem teste de ataque.
 
 #### Todos Contra Um
@@ -101,7 +101,7 @@ O Reflexos não vale contra ataques corpo a corpo: aparar esses golpes é papel 
 #### Corpo de Ferro
 - **Básico:** *Adrenalina*: quando dois golpes seus acertam no mesmo turno, você pode gastar 1 PE para receber PV temporários iguais a 2 + metade do atributo-chave dos seus golpes (veja [[Pontos de Vida]]). Com VIG 6, são 5 PV temporários.
 - **Intermediário:** *Segundo Fôlego*: uma vez por cena, no começo do turno dos aliados, se você estiver *Desmaiado*, pode se levantar e agir normalmente, mesmo que ainda esteja *Morrendo*. Enquanto estiver de pé e *Morrendo*, você pode gastar a ação padrão para ficar com 1/4 dos seus PV máximos e deixar de estar *Morrendo*. Cuidado: de pé, você volta a ser um alvo, e cada ataque que o acertar aumenta a contagem.
-- **Perito:** *Inabalável*: enquanto tiver PV temporários, da Adrenalina ou de qualquer outra fonte, você não pode ser empurrado nem ficar *Caído*, *Imobilizado* ou *Atordoado*.
+- **Perito:** *Imparável*: enquanto tiver PV temporários, da Adrenalina ou de qualquer outra fonte, você não pode ser empurrado nem ficar *Caído*, *Imobilizado* ou *Atordoado*.
 
 ## Poderes inatos
 - **Brigão** ou **Monge:** o poder inicial que você não escolheu.
@@ -109,7 +109,7 @@ O Reflexos não vale contra ataques corpo a corpo: aparar esses golpes é papel 
 	- *Aliado adjacente* (que aceite ou esteja *Desmaiado*): uma ação de golpe. Ele cai de pé e joga a vez dele normalmente.
 	- *Agarrar e arremessar:* com a ação padrão inteira, sem ações de golpe antes ou depois, faça um teste de ataque contra a ESQ de um inimigo adjacente. Se acertar, você o agarra e o arremessa.
 	- *Inimigo agarrado desde um turno anterior:* uma ação de golpe, sem outro teste de ataque.
-	- *Consequências para o inimigo:* ele escolhe entre sofrer o dano de um golpe ou ficar *Caído*. Se o quadrado estiver ocupado, os dois ficam *Espremidos* (veja [[Combate]]).
+	- *Consequências para o inimigo:* ele escolhe entre sofrer o dano de um golpe ou ficar *Caído*. Se o quadrado estiver ocupado, os dois passam a dividi-lo (veja *Dividindo um quadrado* em [[Tabuleiro]]).
 - **Conhecimento Marcial:** *Investigar* pode ser usado como ação de golpe (veja [[Combate]]). Ao investigar um inimigo, você pode gastar 2 PE e escolher uma adaptação ao estilo de luta dele, mesmo que o teste de AST falhe. Ela só vale contra ele e dura a cena, ou até você se adaptar a outro inimigo:
 	- *Contra blindados:* seus golpes ignoram 2 de DEF.
 	- *Contra ágeis:* +2 no teste de ataque.

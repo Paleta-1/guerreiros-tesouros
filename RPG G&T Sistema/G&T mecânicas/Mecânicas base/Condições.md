@@ -1,8 +1,8 @@
 Tags: #base #condições
 
-Condições são efeitos temporários, positivos ou negativos, que magias, poderes, habilidades raciais e itens aplicam em uma criatura. Elas são de dois tipos, e cada tipo tem a sua tabela na ficha:
+Condições são efeitos temporários, positivos ou negativos, que magias, poderes, habilidades raciais e itens aplicam em uma criatura. Elas são de dois tipos, e os dois já vêm impressos na ficha:
 - **Bônus e penalidades:** números que somam ou subtraem de um valor, como +2 de DEF.
-- **Condições com nome:** efeitos com regras próprias, como *Imobilizado* ou *Cego*.
+- **Condições com nome:** efeitos com uma regra própria, como *Imobilizado*. São só 7.
 
 ## Bônus e penalidades
 Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, mesmo que o texto do efeito não fale dela. Por exemplo, a magia *Barreira* dá +2 de DEF, e a ação *Defender* dá +5 de DEF, +2 de ESQ e +2 de RES.
@@ -28,73 +28,87 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 ### Penalidade de PV
 Venenos, sangramentos, queimaduras e pragas são todos a mesma coisa: uma **penalidade de PV** (−X/rodada). O que muda é a duração. Um veneno costuma durar algumas rodadas. Um sangramento costuma durar a **cena** inteira, a menos que alguém cuide dele (veja *Como ajudar* em [[Pontos de Vida]]).
 
-### Na ficha
+## Condições com nome
+Cada uma é uma regra só, curta o bastante para caber na ficha:
+
+| Condição | O que faz |
+| -------- | --------- |
+| **Imobilizado** | Não pode se deslocar. |
+| **Caído** | Precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2 no teste de ataque. |
+| **Atordoado** | Perde a próxima ação padrão. |
+| **Amedrontado** | Não pode atacar quem o amedrontou. |
+| **Provocado** | Só pode atacar quem o provocou. |
+| **Silenciado** | Não pode conjurar magias. |
+| **Invisível** | Só quem está adjacente pode mirar nele. |
+
+*Invisível* é a única positiva. As outras são **condições negativas**.
+
+### Detalhes
+- **Sem números.** Se um efeito também dá um bônus ou uma penalidade, o número está escrito no próprio efeito e vai para a outra tabela. São dois efeitos separados: remover um não remove o outro.
+- **Repetir não soma.** Se a condição já está ativa, fica a maior duração.
+- **Atordoado** termina assim que a ação padrão é perdida. O personagem ainda pode se deslocar e usar reações.
+- **Amedrontado** e **Provocado** valem para armas, poderes e magias. Um ataque em área também conta: um *Provocado* pode atingir outros, desde que também atinja quem o provocou, e um *Amedrontado* não pode incluir na área quem o amedrontou. Reações, como o ataque de oportunidade, continuam valendo contra qualquer um.
+- **Invisível** não protege de ataques em área. Ele também não conta como o aliado mais próximo, a menos que esteja adjacente (veja *Controlando Inimigos* em [[Combate]]).
+- **Ninguém trava uma luta.** Nenhum efeito tira o ataque do último inimigo que ainda pode atacar, nem protege o último aliado que ainda pode ser atacado. Por isso um chefe sozinho não fica *Atordoado* (veja *A luta continua* em [[Combate]]).
+
+### Desmaiado e Morrendo
+Os dois ficam ao lado dos PV na ficha, e não junto com as outras. As regras estão em *0 PV*, em [[Pontos de Vida]].
+- **Desmaiado:** não age, não reage e não conta como o aliado mais próximo.
+- **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre.
+
+### Efeitos sem nome
+Um efeito que só existe em uma magia ou em um poder não precisa de um nome aqui: o texto dele já explica tudo. É o caso das magias *Cegueira*, *Dominar*, *Enfeitiçar* e *Padrão Hipnótico*. Na ficha, escreva o efeito em **Outras**: "Hipnotizado, 2 rodadas".
+
+Ao criar um poder, só dê nome a uma condição nova se ela aparecer em **3 lugares ou mais**.
+
+## Na ficha
+Tudo já vem impresso. Durante o jogo, basta marcar e escrever a duração.
+
+**Bônus e penalidades.** Uma linha para cada um dos 7 valores.
+
 | Valor | Bônus | Duração | Penalidade | Duração |
 | ----- | ----- | ------- | ---------- | ------- |
 | DEF | +2 | 1 rodada | −1 | 3 rodadas |
-| PRE | +1 | 1 rodada | −2 (Aura de Terror) | 2 rodadas |
-| MOV | | | ÷ 2 | 2 rodadas |
+| ESQ | | | | |
+| RES | | | | |
+| PRE | +1 | 1 rodada | | |
+| DAN | | | | |
+| MOV | +1 | concentração | | |
 | PV | | | −1d6/rodada | cena |
 
-A duração pode ser em rodadas ou um evento. ***Cena*** quer dizer até o fim da cena, e serve para qualquer bônus ou penalidade. Outros eventos: *concentração*, *até o próximo ataque*, *enquanto estiver montado* ou *Fúria*.
+**Condições.** As 7 com nome. *Amedrontado* e *Provocado* têm uma linha para você escrever quem causou a condição.
 
-## Condições com nome
-São efeitos com regras que não são números. Na ficha, ficam numa tabela própria, só com o nome e a duração:
+| | Condição | Por quem | Duração |
+| - | -------- | -------- | ------- |
+| ○ | Imobilizado | | |
+| ○ | Caído | | |
+| ○ | Atordoado | | |
+| ○ | Amedrontado | _________ | |
+| ● | Provocado | Escudeira | 1 rodada |
+| ○ | Silenciado | | |
+| ○ | Invisível | | |
 
-| Condição | Duração |
-| -------- | ------- |
-| Amedrontado | 2 rodadas |
-| Imobilizado | 1 rodada |
+**Outras.** Linhas em branco para os efeitos sem nome, que aparecem pouco.
 
-Reaplicar uma condição com nome que já está ativa não soma nada: fica a maior duração.
+| Efeito | Duração |
+| ------ | ------- |
+| Hipnotizado | 2 rodadas |
+| | |
 
-O *Morrendo* tem um espaço próprio na ficha, com duas partes:
-- **uma bolinha**, marcada enquanto ele estiver ativo e desmarcada quando o personagem é salvo;
-- **uma barra de 3 partes**, a contagem até a morte, que só zera no fim da cena.
+**Ao lado do MOV.** Uma bolinha para quem está voando, com a duração (veja *Voar* em [[Tabuleiro]]).
 
-Fora o *Morrendo*, condições com nome não têm números. Se um efeito também dá um bônus ou uma penalidade (por exemplo, a magia *Cegueira* deixa o alvo *Cego* e com −2 de PRE), o número está escrito no próprio efeito e vai para a tabela de bônus e penalidades. Os dois contam como efeitos separados: remover um não remove o outro.
+| MOV | Voador | Duração |
+| --- | ------ | ------- |
+| 4 | ● | concentração |
 
-### Positivas
-- **Invisível:** não pode ser alvo de ataques nem de magias de alvo único, exceto de criaturas adjacentes, e é ignorado na regra do aliado mais próximo (veja [[Combate]]).
-- **Voando:** ignora terreno difícil, buracos e obstáculos baixos.
-- **Purificado:** não pode receber novas penalidades nem novas condições negativas.
-
-### Negativas
-- **Imobilizado:** não pode se deslocar.
-- **Atordoado:** perde a ação padrão do próximo turno. Só quem já está lento pode ficar Atordoado (veja *Como atordoar*, abaixo).
-- **Adormecido:** não age e não pode se deslocar. Termina se sofrer dano.
-- **Amedrontado:** não pode terminar o movimento mais perto da origem do medo.
-- **Cego:** só pode atacar alvos adjacentes.
-- **Silenciado:** não pode conjurar magias.
-- **Irresponsivo:** não pode usar reações, nem mesmo o ataque de oportunidade.
-- **Confuso:** no turno dele, o mestre escolhe o alvo dos ataques dele, que pode ser um aliado.
-- **Enfeitiçado:** vê quem o enfeitiçou como um amigo e não o ataca. Termina se for atacado por ele ou pelos aliados dele.
-- **Dominado:** quem o dominou decide as ações dele. Termina se sofrer dano.
-- **Provocado:** no turno dele, só pode atacar quem o provocou, com armas ou magias. Se não conseguir, não ataca ninguém. Um ataque em área pode atingir outros, desde que também atinja quem o provocou. Reações, como o ataque de oportunidade, continuam valendo contra qualquer um.
-- **Caído:** precisa gastar a ação de movimento para se levantar. Ataques corpo a corpo contra ele recebem +2 no teste de ataque.
-- **Espremido:** dividindo um quadrado com outro personagem (veja [[Combate]]).
-- **Desmaiado:** não age nem reage, perde a concentração e é ignorado na regra do aliado mais próximo. Dura até o fim da cena (veja *0 PV* em [[Pontos de Vida]]).
-- **Morrendo:** está com 0 PV ou menos. Quando a contagem chega a 3, morre (veja *0 PV* em [[Pontos de Vida]]).
-
-### Como atordoar
-Todo efeito que atordoa tem dois passos, e ele mesmo faz os dois. Quando ele atinge uma criatura:
-1. **Se ela não estava lenta quando este turno começou,** ela fica **lenta**: MOV ÷ 2 por 2 rodadas.
-2. **Se ela já estava lenta quando este turno começou,** ela fica *Atordoada*.
-
-Ou seja, quem atordoa não depende de ninguém: basta acertar o mesmo alvo em dois turnos seguidos. Outros efeitos que dão MOV ÷ 2, como o gelo do [[Mago]] ou a magia *Lentidão*, servem de atalho. Eles contam como o primeiro passo, e o efeito que atordoa já começa no segundo.
-
-- **Sem acumular:** quem já está *Atordoado* não pode ser atordoado de novo.
-- **Recomeço:** quando o atordoamento termina, a lentidão termina junto, e é preciso recomeçar do primeiro passo.
-- **Lentidão curta:** uma lentidão de 1 rodada não serve de atalho, porque acaba assim que o turno seguinte começa.
-
-Exemplo, sozinho: o Guerreiro acerta um ogro com *Golpe de Mestre*, e o ogro fica lento. No turno seguinte, ele acerta outro *Golpe de Mestre*, e o ogro fica Atordoado.
-
-Exemplo, em dupla: o Mago congela o ogro em um turno. No turno seguinte, um único *Golpe de Mestre* do Guerreiro já deixa o ogro Atordoado.
+**Ao lado dos PV.** Uma bolinha para *Desmaiado*, uma para *Morrendo* e a contagem de 3 partes do *Morrendo*, que só zera no fim da cena.
 
 ## Duração e remoção
-- **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte do lado de quem aplicou o efeito. Algumas durações são um evento (como "até o próximo ataque") e acabam quando ele acontece. Os efeitos de uma magia de concentração acabam junto com a concentração.
+- **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte do lado de quem aplicou o efeito. Algumas durações são um evento e acabam quando ele acontece: *concentração*, *até o próximo ataque*, *enquanto estiver montado*, *Fúria*. ***Cena*** quer dizer até o fim da cena.
 - **Remoção:** um efeito termina quando a duração acaba, quando o evento indicado acontece ou quando é removido por outro efeito (como a magia *Purificar*).
 
 ## O que não é condição
 - **PV temporários:** são um recurso. Também não se somam: fica o maior valor (veja [[Pontos de Vida]]).
-- **Concentração:** é um estado do conjurador, não uma condição.
+- **Concentração:** é um estado do conjurador.
+- **Voar:** é um tipo de movimento (veja [[Tabuleiro]]).
+- **Terreno e flanqueamento:** dependem de onde o personagem está, e não duram.

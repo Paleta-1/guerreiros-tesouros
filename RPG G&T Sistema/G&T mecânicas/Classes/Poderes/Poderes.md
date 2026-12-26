@@ -1,6 +1,6 @@
 Tags: #base #poderes
 
-Poderes são habilidades que seu personagem pode adquirir conforme sobe de nível. Os poderes que você pode adquirir são definidos pela sua *[[classe]]*, além dos *poderes gerais*, que qualquer classe pode adquirir.
+Poderes são habilidades que seu personagem pode adquirir conforme sobe de nível. Os poderes que você pode adquirir são definidos pela sua *[[classe]]*.
 
 Todo personagem possui **4 espaços de poder**. Apenas os *poderes comuns* ocupam espaços.
 
@@ -36,9 +36,6 @@ Requisitos obrigatórios das etapas (podem existir outros):
 
 Esses níveis dividem a campanha em três fases de tamanho parecido (níveis 1–5, 6–13 e 14–20), e caem em níveis pares, quando o personagem recebe PP.
 
-#### Gerais
-*Poderes gerais* podem ser adquiridos por qualquer classe. Funcionam como poderes inatos (1 PP, sem espaço, sem etapas). Veja a lista em [[Poderes Gerais]].
-
 ## Guia para escrever poderes
 - **Cada etapa deve mudar como o poder é usado, não só somar números:**
 	- Básico: uma ação ou opção nova.
@@ -46,7 +43,8 @@ Esses níveis dividem a campanha em três fases de tamanho parecido (níveis 1�
 	- Perito: muda a forma de usar o poder.
 - **Escala dos números:** +1 em um teste equivale a cerca de 2 PA (veja [[Atributos]]). Nenhum poder deve passar de +2 ou +3 em testes, ESQ, RES ou PRE, mesmo no perito.
 - **Seja específico:** escreva sempre onde o bônus ou a penalidade entra: *teste de ataque*, *teste de magia* ou *dano*. Nunca só "teste".
-- **Custos de PE:** 1 a 3 PE no básico e 4 a 6 PE no perito. Um personagem de nível 1 tem entre 2 e 13 PE (veja [[Status]]).
+- **Condições com nome:** use só as 7 de [[Condições]]. Um efeito que só existe em um poder é explicado no próprio texto. Um nome novo precisa aparecer em 3 lugares ou mais.
+- **Custos de PE:** 1 a 3 PE no básico e 4 a 6 PE no perito. Um personagem de nível 1 tem entre 2 e 16 PE (veja [[Status]]).
 - **Perito não é desconto:** no nível 14, o personagem já tem PE de sobra. Um perito nunca deve só reduzir ou tirar o custo em PE de algo que o poder já faz: ele precisa trazer algo novo.
 - **Quantidade por classe:** 1 a 3 poderes iniciais, 6 a 8 poderes comuns e 2 a 4 poderes inatos.
 - **Evite sobreposição** com as habilidades raciais (veja [[Raça]]) e com o papel de outras classes.

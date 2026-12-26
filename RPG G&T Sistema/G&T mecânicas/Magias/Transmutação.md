@@ -10,7 +10,7 @@ A arma de um aliado brilha com energia. Ataques com ela causam dano mágico extr
 - **II (3 PE):** +1d6.
 - **III (5 PE):** +1d6, e a taxa de crítico da arma diminui em 1 (mínimo 10).
 
-#### Pele de Pedra
+#### Casca de Pedra
 *Ação padrão · Toque · Cena*
 O alvo recebe PV temporários:
 - **I (1 PE):** 1d6.
@@ -60,7 +60,7 @@ Transforma o terreno: abre uma passagem em uma parede ou cria um obstáculo (que
 ## 3º círculo
 #### Voo
 *Ação padrão · Toque · Concentração*
-O alvo voa: ignora terreno difícil, buracos e obstáculos baixos, e recebe +1 de MOV.
+O alvo voa (veja *Voar* em [[Tabuleiro]]) e recebe +1 de MOV.
 - **I (5 PE):** 1 alvo.
 - **II (8 PE):** até 2 alvos.
 
@@ -77,7 +77,7 @@ O alvo recebe uma ação padrão extra em cada turno. Quando o efeito termina, e
 
 #### Carne em Pedra
 *Ação padrão · Curto · Concentração, até 3 rodadas · 8 PE · contra RES*
-O alvo fica Imobilizado. Se a concentração durar as 3 rodadas, ele se torna uma estátua de pedra.
+O alvo fica *Imobilizado*. Se a concentração durar as 3 rodadas, ele se torna uma estátua de pedra.
 
 #### Telecinese
 *Ação padrão · Médio · Concentração, até 3 rodadas · 8 PE*

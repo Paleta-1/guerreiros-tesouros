@@ -1,6 +1,6 @@
 Tags: #magias
 
-Energia bruta e elementos (fogo, gelo, raio, força). Escola do Mago e do [[Guerreiro Arcano]]. O elemento é apenas descritivo: todo dano de magia é dano mágico. Regras gerais em [[Magias]].
+Energia bruta e elementos (fogo, gelo, raio, força). Escola do Mago e do [[Magiduelista]]. Todo dano de magia é dano mágico. O elemento só faz diferença contra uma ameaça que tenha fraqueza ou resistência a ele (veja [[Ameaças]]). O nome da magia já diz qual é: *Bola de Fogo* é de fogo, *Lança de Gelo* é de gelo e *Relâmpago* é de raio. Em *Disparo Elemental* e *Golpe Carregado*, você escolhe ao conjurar. Regras gerais em [[Magias]].
 
 ## 1º círculo
 #### Disparo Elemental
@@ -49,8 +49,8 @@ Cria uma esfera de fogo em um quadrado vazio. Com sua ação de movimento, você
 #### Lança de Gelo
 *Ação padrão · Longo · Instantânea · contra RES*
 - **I (3 PE):** 1d8 de dano, e o alvo fica com MOV ÷ 2 por 1 rodada.
-- **II (5 PE):** 2d6 + 1 de dano, e o alvo fica Imobilizado por 1 rodada.
-- **III (8 PE):** 2d8 + 3 de dano, e o alvo fica Imobilizado por 1 rodada.
+- **II (5 PE):** 2d6 + 1 de dano, e o alvo fica *Imobilizado* por 1 rodada.
+- **III (8 PE):** 2d8 + 3 de dano, e o alvo fica *Imobilizado* por 1 rodada.
 
 ## 3º círculo
 #### Bola de Fogo
