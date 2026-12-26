@@ -200,9 +200,6 @@ Para gravar uma magia em um foco, veja *Gravar uma magia* em [[Dinheiro e Fabric
 A munição das armas de disparo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
 
 ## Proficiências por classe
-> [!info] Provisório
-> As proficiências serão confirmadas na revisão de cada classe.
-
 Todo personagem é proficiente em armas Simples.
 
 | Classe | Categorias |
@@ -213,7 +210,7 @@ Todo personagem é proficiente em armas Simples.
 | [[Guarda]] | Simples, Arcos, Pólvora |
 | [[Jóquei]] | Simples, Leves, Balanceadas, Longas |
 | [[Lutador]] | Simples |
-| [[Guerreiro Arcano]] | Simples, Leves, Balanceadas (e armas com a propriedade Foco) |
+| [[Magiduelista]] | Simples, e todas quando são armas etéreas (veja a página da classe) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |
 | [[Arauto]] | Simples, Leves, Focos, Arcos |
 | [[Artífice]] | Simples, Focos, Arcos, Pólvora |

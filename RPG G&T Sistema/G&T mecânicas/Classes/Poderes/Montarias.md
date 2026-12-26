@@ -28,7 +28,7 @@ Se o Jóquei desmontar por vontade própria (para entrar em um prédio, por exem
 - **Sobrecarga:** com um cavaleiro a mais do que pode carregar, a montaria fica com MOV ÷ 2 (veja [[Condições]]).
 
 ### Terreno
-Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indicado na lista). As outras regras de [[Combate|terreno]] valem normalmente. Montarias que voam seguem as regras de *Voando*.
+Cada montaria tem um custo próprio para entrar em quadrados de **Mata** (indicado na lista). As outras regras de [[Tabuleiro|terreno]] valem normalmente. Em uma montaria que voa, o Jóquei também está voando (veja *Voar* em [[Tabuleiro]]).
 
 ## Obtendo montarias
 Montarias têm **patamar** (I, II ou III), como os itens de invocação. Montarias de patamar mais alto são claramente melhores: isso é progressão, como trocar de arma.

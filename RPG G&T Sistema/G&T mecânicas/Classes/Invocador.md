@@ -1,3 +1,5 @@
+Tags: #classe
+
 **PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
 
 ### Invocador
@@ -34,7 +36,7 @@ Invocações e familiares ocupam espaços. A soma dos espaços ocupados nunca po
 #### Familiar Arcano
 Veja as regras de familiares em [[Familiares e Invocações]].
 - **Básico:** você pode manter pacto com 1 familiar arcano.
-- **Intermediário:** *Retorno*: quando um familiar seu cair a 0 PV, você pode reinvocá-lo na mesma cena (ação padrão), pagando o custo de uma invocação do mesmo patamar dele (2, 6 ou 10 PE).
+- **Intermediário:** *Reinvocar*: quando um familiar seu cair a 0 PV, você pode reinvocá-lo na mesma cena (ação padrão), pagando o custo de uma invocação do mesmo patamar dele (2, 6 ou 10 PE).
 - **Perito:** você pode manter pacto com 2 familiares arcanos ao mesmo tempo.
 
 #### Incorporar
@@ -61,7 +63,7 @@ Vale para todas as suas invocações e familiares.
 
 #### Conversão
 - **Básico:** ação padrão, 3 PE. Faça um teste de magia contra a RES de uma invocação ou familiar inimigo a até 6 quadrados. Se passar, ela se torna sua até o fim da cena: ocupa seus espaços e precisa dos seus comandos. Só é possível converter se você tiver espaço livre. Os PE são gastos mesmo se o teste falhar.
-- **Intermediário:** 5 PE. O mesmo teste também pode mirar um conjurador ou uma criatura mágica; se passar, o alvo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **Intermediário:** 5 PE. O mesmo teste também pode mirar um conjurador ou uma criatura mágica; se passar, o alvo fica *Atordoado* (veja [[Condições]]).
 - **Perito:** 8 PE. Você também pode converter criaturas sustentadas por magia (mortos-vivos, constructos, elementais), que ficam com você até o fim da cena, seguindo as mesmas regras.
 
 ## Poderes inatos
@@ -69,3 +71,4 @@ Vale para todas as suas invocações e familiares.
 - **Vínculo Místico** (requisito: Familiar Arcano): gastando 1 PE por cena, você vê e ouve através de um familiar.
 - **Invocação Rápida:** pagando 50% a mais de PE (arredondado para cima), você invoca usando a ação de movimento.
 - **Dissipação Controlada:** ao dissipar uma invocação que esteja com os PV cheios, você recupera os PE gastos nela.
+- **Reserva de Energia:** +1 PE por nível.

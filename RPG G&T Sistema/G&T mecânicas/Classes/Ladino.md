@@ -3,19 +3,19 @@ Tags: #classe
 ### Ladino
 Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade.
 
-**Papel:** posicionamento e furtividade. O Ladino é a classe que mais se beneficia de [[Combate|flanqueamento]] e da regra de que inimigos atacam o aliado mais próximo.
+**Papel:** posicionamento e furtividade. O Ladino é a classe que mais se beneficia de [[Tabuleiro|flanqueamento]] e da regra de que inimigos atacam o aliado mais próximo.
 
 **Proficiências:** armas Simples e Leves (veja [[Armas]]), armaduras leves (veja [[Armaduras]]) e uso de venenos.
 
 **PV por nível:** 3 · **PE por nível:** 2 (veja [[Status]])
 
 ## Poder inicial
-- **Flanqueador:** você recebe o bônus de flanqueamento também quando estiver *na lateral* do alvo (não apenas nas costas e na retaguarda).
+- **Flanqueador:** você recebe o bônus de flanqueamento também quando estiver na *lateral* do alvo, e não só nas costas.
 
 ## Poderes comuns
 #### Ataque pelas Costas
 - **Básico:** ataques feitos *nas costas* do alvo causam +1 dado de dano.
-- **Intermediário:** o dado extra também vale para ataques feitos *na retaguarda*.
+- **Intermediário:** o dado extra também vale para ataques feitos na *lateral*.
 - **Perito:** gastando 2 PE, um ataque feito *nas costas* ignora a DEF do alvo.
 
 #### Despercebido
@@ -41,7 +41,7 @@ Os PE são gastos mesmo se o teste falhar.
 #### Venenos
 - **Básico:** você passa um veneno na sua arma com uma ação livre, gastando 1 PE. Sem este poder, isso custa a ação padrão. O efeito é o do veneno usado (veja *Venenos e bálsamos* em [[Consumíveis]]).
 - **Intermediário:** pode arremessar frascos de veneno (alcance de 3 quadrados, teste de ataque com DES contra a ESQ do alvo). Aliados nunca são afetados pelos seus venenos.
-- **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo Imobilizado, Adormecido ou Confuso (à sua escolha) por 1 rodada. Veja [[Condições]].
+- **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo *Imobilizado* ou *Silenciado* (à sua escolha) por 1 rodada (veja [[Condições]]).
 
 #### Desarmador
 - **Básico:** recebe +2 em testes para encontrar e desarmar armadilhas.
@@ -58,5 +58,4 @@ Os PE são gastos mesmo se o teste falhar.
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
 - **Fisgar** (requisito para usar: empunhar um arpéu, veja [[Itens de Mão]]): com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano. Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
-
-Os antigos inatos do Ladino (Mãos Rápidas, Olhar Atento e Truque Mágico) agora são [[Poderes Gerais]].
+- **Mãos Rápidas:** trocar, consumir, entregar, forçar ou coletar um item custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).

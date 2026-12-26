@@ -21,13 +21,11 @@ Marciais
 Conjuradoras
 - [[Mago]] (conjuração de magias)
 - [[Invocador]] (invocações e familiares)
-- [[Guerreiro Arcano]] (armas mágicas)
+- [[Magiduelista]] (armas etéreas, criadas com magia)
 Táticas
 - [[Ladino]] (ataques furtivos)
 - [[Arauto]] (*buffs*, *debuffs*, e apoio tático)
 - [[Artífice]] (produção e aprimoramento de itens)
-Especial
-- [[Miserável]]
 
 ## PV e PE por classe
 | Classe | PV por nível | PE por nível |
@@ -40,8 +38,8 @@ Especial
 | [[Ladino]] | 3 | 2 |
 | [[Artífice]] | 3 | 2 |
 | [[Arauto]] | 2 | 3 |
-| [[Guerreiro Arcano]] | 3 | 3 |
+| [[Magiduelista]] | 3 | 3 |
 | [[Mago]] | 2 | 3 |
 | [[Invocador]] | 2 | 3 |
 
-Regra usada: PV pela posição no tabuleiro (frente 4, meio 3, retaguarda 2) e PE pela dependência de PE para agir (1 a 3). Quem tem mais PE tem menos PV.
+Regra usada: PV pela posição no tabuleiro (frente 4, meio 3, retaguarda 2) e PE pela dependência de PE para agir (1 a 3). Quem tem mais PE tem menos PV. O [[Magiduelista]] é a exceção: ele luta na frente com os PV do meio, porque tem os PE de um conjurador.

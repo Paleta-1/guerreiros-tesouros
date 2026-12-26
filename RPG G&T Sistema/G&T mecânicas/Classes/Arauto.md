@@ -65,7 +65,7 @@ Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele 
 ## Poderes comuns
 ### Cura (exigem Curar)
 #### Cura de Campo
-- **Básico:** o Curar também remove 1 efeito à sua escolha entre a penalidade de PV, a de MOV, a de PRE e as condições *Imobilizado* e *Cego*. Cada efeito extra removido custa +1 PE, sem limite. Por exemplo, para remover o *Cego* e a penalidade de PRE da magia *Cegueira*, você paga +1 PE.
+- **Básico:** o Curar também remove 1 efeito à sua escolha: a penalidade de PV, a de MOV, a de PRE ou a condição *Imobilizado*. Cada efeito extra removido custa +1 PE, sem limite. Remover a penalidade de PRE também acaba com a *Cegueira* (veja [[Maldição]]).
 - **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção do básico vale para cada um.
 - **Perito:** *Sobrecura*: a cura que passar do máximo de PV vira PV temporários (veja [[Pontos de Vida]]).
 
@@ -96,7 +96,7 @@ Reações para quando um aliado sofre algo. Todas gastam a sua reação da rodad
 Melhora o Comandar. Este poder não move ninguém: quem age é o aliado.
 - **Básico:** *Ordem de Ataque*: durante a ação comandada, o aliado recebe +2 de dano.
 - **Intermediário:** *Ordem em Cadeia*: se o aliado comandado causar um crítico ou derrotar um inimigo com a ação comandada, você pode usar o Comandar de novo neste turno, em outro aliado, sem gastar ação (pagando o custo).
-- **Perito:** *Comando Duplo*: o Comandar pode afetar dois aliados de uma vez. Você paga o custo de cada um.
+- **Perito:** *Ordem Dupla*: o Comandar pode afetar dois aliados de uma vez. Você paga o custo de cada um.
 
 #### Manobra
 O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nada deste poder provoca ataques de oportunidade.
@@ -113,3 +113,4 @@ O Arauto move as peças: reposiciona os aliados sem gastar as ações deles. Nad
 ## Poderes inatos
 - **Curar**, **Inspirar** ou **Comandar:** os poderes iniciais que você não escolheu.
 - **Reconhecimento:** +2 em testes de AST para obter informações, seja com contatos, boatos e interrogatórios, seja com a ação *Investigar* em combate (veja [[Combate]]), inclusive para descobrir atributos de inimigos.
+- **Mãos Rápidas:** trocar, consumir, entregar, forçar ou coletar um item custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]). Assim, você muda do instrumento para o foco, ou para a arma, e ainda usa a ação padrão no mesmo turno.
