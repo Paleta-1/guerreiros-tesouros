@@ -101,7 +101,7 @@ Tudo já vem impresso. Durante o jogo, basta marcar e escrever a duração.
 | --- | ------ | ------- |
 | 4 | ● | concentração |
 
-**Ao lado dos PV.** Uma bolinha para *Desmaiado*, uma para *Morrendo* e a contagem de 3 partes do *Morrendo*, que só zera no fim da cena.
+**Ao lado dos PV.** Uma bolinha para *Desmaiado* e três para a contagem do *Morrendo*, que só zera no fim da cena. Não é preciso marcar o *Morrendo* em si, porque ele é ter 0 PV ou menos.
 
 ## Duração e remoção
 - **Duração:** as durações contam como nas [[Magias]]: "N rodadas" vão até o início do N-ésimo turno seguinte do lado de quem aplicou o efeito. Algumas durações são um evento e acabam quando ele acontece: *concentração*, *até o próximo ataque*, *enquanto estiver montado*, *Fúria*. ***Cena*** quer dizer até o fim da cena.
