@@ -65,7 +65,7 @@ Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feit
 | **Ação de luta** | Agarrar, derrubar ou empurrar (veja *Ações de luta*, abaixo). |
 | **Defender** | Até o início do seu próximo turno, você recebe +5 de DEF, +2 de ESQ e +2 de RES. |
 | **Mexer com um item** | Trocar, usar, consumir, entregar, forçar ou coletar um item (veja abaixo). |
-| **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define o ND, e quanto melhor o resultado, mais detalhes ele dá. |
+| **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define o ND, e quanto melhor o resultado, mais detalhes ele dá. Contra inimigos, veja *Investigando uma ameaça* em [[Ameaças]]. |
 | **Convencer** | Um teste de AST para negociar no meio da luta: uma rendição, uma trégua ou outra condição que mude a batalha. |
 
 Qualquer outra coisa que você queira fazer também custa a ação padrão, se o mestre não disser o contrário.
@@ -102,6 +102,7 @@ Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se d
 - **Escudo:** o alvo pode usar a reação *Bloquear* depois do acerto e antes da rolagem de dano (veja [[Escudos]]).
 - **Alvos imóveis** (dormindo, amarrados, objetos) são acertados sem teste, e sem chance de crítico.
 - **Áreas:** faça um teste só e compare com cada alvo (veja *Áreas de efeito* em [[Tabuleiro]]).
+- **Fraqueza e resistência:** algumas ameaças sofrem o dobro ou a metade de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
 - **0 PV:** se os PV do alvo chegarem a 0 ou menos, veja [[Pontos de Vida]].
 
 #### Crítico
