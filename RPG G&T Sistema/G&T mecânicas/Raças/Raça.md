@@ -22,5 +22,11 @@ A raça, como o próprio nome sugere, são as diferentes espécies de seres que 
 
 As habilidades raciais não ocupam espaços de poder e não custam PE.
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida.
+## Usando a habilidade ativa
+Ela funciona como uma carga só, que você gasta e recupera durante a luta:
+- **Começa carregada.** No início de cada cena, a sua habilidade ativa está pronta.
+- **Usar gasta a carga.** Você precisa recarregar para usar de novo.
+- **Um crítico recarrega.** Sempre que sai um crítico no dado de um teste seu, a habilidade fica pronta outra vez. Vale um teste de ataque, um teste de magia, a *rolagem de apoio* do [[Arauto]] ou, fora de combate, qualquer outro teste. Os ataques das invocações contam, porque usam o teste de magia do [[Invocador]].
+- **Não acumula.** Um crítico com a habilidade já carregada não dá um uso a mais.
+
+Na ficha, marque uma bolinha ao lado da habilidade enquanto ela estiver carregada.

@@ -18,5 +18,4 @@ Humanos têm **+1 espaço de acessório** (veja [[Itens]]).
 - **Esforço:** em qualquer teste, exceto testes de ataque, de magia e de resistência (aguentar veneno, resistir a medo, etc.), rerrole o dado de atributo e fique com o maior resultado. É uma habilidade para fora do combate: representa o esforço humano.
 - **Adaptação:** ação livre. Recebe +2 em ESQ **ou** em RES (à escolha) até o início do seu próximo turno.
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].

@@ -166,7 +166,7 @@ As regras estão em *Focos*, abaixo.
 | Cetro | 1d6 · 1 mão | 1 | dados maiores |
 | Tomo | 1d4 · 1 mão · espaço para 2 magias gravadas, e não 1 | 1 | variedade |
 | Cajado | 1d6 · CRI 11 · 2 mãos | 3 | dano e cura |
-| Báculo | 1d6 · 2 mãos · o *Curar* do [[Arauto]] e as magias de alcance Toque chegam a 3 quadrados | 3 | cura à distância |
+| Báculo | 1d6 · 2 mãos · as magias de alcance Toque e a *Cura* pela voz do [[Arauto]] chegam a 3 quadrados | 3 | cura à distância |
 
 ## Variações
 Para criar uma arma nova, parta de uma arma da lista e faça trocas de valor equivalente:
@@ -186,7 +186,7 @@ O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpe
 Focos são as armas dos conjuradores. Além de permitir conjurar com a arma na mão, um foco melhora as magias de quem é proficiente nele:
 - **PRE e CRI:** os dois valem nos testes de magia. A CRI também vale na *rolagem de apoio* do [[Arauto]].
 - **Dados a mais:** um foco de **aço** soma 1 dado dele ao dano ou à cura de uma magia, e um de **prata** soma 2. Um foco *forjado* soma +1. No crítico, esses dados também dobram.
-	- *Vale* uma vez por conjuração, em um alvo só, no dano ou na cura que a magia faz na hora. O *Curar* do Arauto em um alvo também recebe os dados.
+	- *Vale* uma vez por conjuração, em um alvo só, no dano ou na cura que a magia faz na hora. A *Cura* do [[Arauto]] pela voz, em um alvo, também recebe os dados.
 	- *Não vale* para magias em área, efeitos que se repetem a cada rodada, PV temporários e dano somado a um ataque com arma.
 - **Magia gravada:** cada foco tem espaço para 1 magia gravada: do 1º círculo num foco de ferro, até o 2º círculo num de aço e até o 3º num de prata. Você pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurá-la em um patamar que você já tenha liberado (veja [[Magias]]).
 
@@ -200,9 +200,6 @@ Para gravar uma magia em um foco, veja *Gravar uma magia* em [[Dinheiro e Fabric
 A munição das armas de disparo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
 
 ## Proficiências por classe
-> [!info] Provisório
-> As proficiências serão confirmadas na revisão de cada classe.
-
 Todo personagem é proficiente em armas Simples.
 
 | Classe | Categorias |
@@ -213,7 +210,7 @@ Todo personagem é proficiente em armas Simples.
 | [[Guarda]] | Simples, Arcos, Pólvora |
 | [[Jóquei]] | Simples, Leves, Balanceadas, Longas |
 | [[Lutador]] | Simples |
-| [[Guerreiro Arcano]] | Simples, Leves, Balanceadas (e armas com a propriedade Foco) |
+| [[Magiduelista]] | Simples, e todas quando são armas etéreas (veja a página da classe) |
 | [[Mago]] e [[Invocador]] | Simples, Focos |
 | [[Arauto]] | Simples, Leves, Focos, Arcos |
 | [[Artífice]] | Simples, Focos, Arcos, Pólvora |

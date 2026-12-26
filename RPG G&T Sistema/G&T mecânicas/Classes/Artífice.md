@@ -67,7 +67,7 @@ Engenhocas são objetos, e não criaturas: cada uma fica parada no lugar e faz u
 | **Destilador** | padrão | No fim do turno dos aliados, você ou um aliado a até 3 quadrados dele recupera 1d6 / 2d6 / 3d6 PV. Você escolhe quem. | Purifica água. |
 | **Anteparo** | padrão | Você e os aliados a até 3 quadrados dele recebem +2 / +3 / +4 de DEF. | Segura uma porta fechada. |
 | **Trampolim** | movimento | Uma vez por turno, quem entra no quadrado dele pode saltar até 4 quadrados em linha reta, por cima de tudo, e cair em um quadrado vazio. O salto não conta no MOV nem provoca ataques de oportunidade, mas encerra o movimento de quem saltou. | Alcança lugares altos. |
-| **Sitiadora** | movimento | Pode ser montada a até 6 quadrados de você. Os quadrados a até 3 quadrados dela são terreno *Difícil* para os inimigos (veja *Terrenos* em [[Combate]]). | Atrasa perseguidores. |
+| **Sitiadora** | movimento | Pode ser montada a até 6 quadrados de você. Os quadrados a até 3 quadrados dela são terreno *Difícil* para os inimigos (veja *Terrenos* em [[Tabuleiro]]). | Atrasa perseguidores. |
 | **Mina** | movimento | Quando um inimigo entra em um quadrado adjacente a ela, explode e se desfaz: todos os inimigos adjacentes sofrem 2d4 / 3d6 / 4d8 de dano. Sempre acerta, e o dano ignora a DEF. | Derruba portas e paredes fracas. |
 
 ## Poderes comuns
@@ -116,7 +116,7 @@ A *Mina* não pode ser acoplada. Com o *Trampolim* acoplado, só quem o carrega 
 
 ### Sem requisito
 #### Terraplanagem
-Com a ação de movimento e 1 PE, você muda para sempre o terreno de 1 quadrado a até 3 quadrados de você, vazio ou ocupado (veja *Terrenos* em [[Combate]]). Não há duração nem PV: basta trocar a marca do quadrado no mapa.
+Com a ação de movimento e 1 PE, você muda para sempre o terreno de 1 quadrado a até 3 quadrados de você, vazio ou ocupado (veja *Terrenos* em [[Tabuleiro]]). Não há duração nem PV: basta trocar a marca do quadrado no mapa.
 - **Básico:** o quadrado vira *Normal*, *Difícil* ou *Perigoso*.
 - **Intermediário:** também pode virar *Fortificação* ou *Elevação*.
 - **Perito:** você muda até 3 quadrados vizinhos de uma vez.
@@ -127,3 +127,4 @@ O terreno novo substitui o que havia ali. Ele só prejudica inimigos e só ajuda
 - **Improviso**, **Engenhocas** ou **Reforço:** os poderes iniciais que você não escolheu.
 - **Implante:** você trocou uma parte do corpo por uma peça melhor e tem 1 espaço de acessório a mais (veja [[Itens]]).
 - **Cinto Aberto:** aliados adjacentes a você podem usar os consumíveis do seu cinto como se estivessem no cinto deles (veja [[Consumíveis]]).
+- **Mãos Rápidas:** *Mexer com um item* custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).

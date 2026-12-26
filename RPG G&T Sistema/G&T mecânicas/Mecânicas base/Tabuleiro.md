@@ -1,0 +1,180 @@
+Tags: #base #combate #tabuleiro
+
+# Tabuleiro
+A primeira lei do combate do G&T é: **o Tabuleiro é Sagrado**. Toda cena de combate usa o tabuleiro e as regras rígidas desta página: onde cada um fica, até onde alcança, o que o terreno faz e para que lado cada um olha. Os turnos, as ações e os ataques estão em [[Combate]].
+
+## Montando o tabuleiro
+O tabuleiro é uma área dividida em quadrados. Cada quadrado tem 1,5 m de lado, ou 2,25 m² (entendeu por que é melhor contar em quadrados do que em metros?).
+
+Com um lápis e um papel você já faz um, e não precisa de cores: dá para se virar só com símbolos. Algumas formas melhores:
+- **Papel quadriculado:** você não precisa tomar cuidado para não apagar as linhas. Mas papel é frágil: depois de apagar várias vezes, é provável que rasgue.
+- **Quadro branco:** dá para desenhar e apagar infinitas vezes. Um só vai servir para sempre (talvez não dê para dizer o mesmo das canetas (^^” ).
+- **Tabuleiro próprio de RPG:** o mais caro, porém o melhor. Você desenha nele como no quadro branco, as linhas não somem, e alguns têm a imagem de um campo ou de um piso. É o que mais recomendamos, mas não é preciso gastar um tostão se não quiser.
+- **Planilha digital:** a mais fácil em uma sessão on-line, no computador. Permite mudanças rápidas, com símbolos e cores.
+
+Os desenhos desta página foram feitos em uma planilha, com estas cores:
+
+| Cor | Significado |
+| --- | ----------- |
+| Branco | dentro do tabuleiro |
+| Cinza | fora do tabuleiro, ou um obstáculo |
+| Verde | jogador |
+| Vermelho | inimigo |
+| Azul | alcance |
+| Amarelo | área de efeito |
+
+#### Dentro e fora
+Só valem os quadrados de dentro do tabuleiro. Como quase sempre sobram quadrados, pinte ou risque os que ficam de fora. Para paredes, marque um X.
+
+![[IMG_1036.jpeg|412]]
+
+O mestre avisa antes da batalha o que acontece com quem tenta sair: em uma arena fechada é impossível, e em um campo aberto pode contar como fugir. Dá até para misturar os dois, como em um corredor.
+
+#### Quem está no tabuleiro
+- **Dois lados:** os aliados e os inimigos (veja *Termos de combate* em [[Combate]]). Quem está na cena, mas não participa, não aparece no tabuleiro. A exceção é alguém que precisa ser protegido, como em uma missão de escolta.
+- **Um por quadrado:** cada criatura ocupa um quadrado. As grandes ocupam mais: 2x2, 3x3 ou até mais do que isso. Para dois no mesmo quadrado, veja *Dividindo um quadrado*.
+- **Direção:** todo personagem olha para um dos quatro lados, e uma seta mostra qual (veja *Direção e flanqueamento*).
+- **Quem é quem:** seja criativo! Uma letra, um número ou uma forma em cada quadrado já resolve. Para uma criatura grande, repita o símbolo em cada quadrado ou faça uma seta grande.
+
+![[IMG_1038.jpeg|380]]
+
+Se quiser regras diferentes, como olhar na diagonal ou ter olhos nas costas, veja os [[Expansões|suplementos]]. Para um jogo mais simples e fluido, siga as regras base.
+
+## Distância
+Tudo se mede em quadrados, andando de 1 em 1 e **sem diagonais**.
+
+![[IMG_1039.jpeg|360]]
+
+Os números são a distância até o ponto (4, d). Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e quase todas as áreas.
+
+Os quadrados a 1 de distância são os **adjacentes**, um diamante de tamanho 1:
+
+![[IMG_1040.jpeg|360]]
+
+Para quem gosta de matemática, essa é a distância de Manhattan: some as diferenças entre as coordenadas. De (4, d) até (7, e), são 3 + 1 = 4.
+
+#### Andando
+O MOV é quantos quadrados você anda em um deslocamento. Se algo estiver no caminho, você precisa contornar, e o diamante fica torto. Com MOV 4, este jogador não alcança (4, g) nem (5, g):
+
+![[Pasted image 20260914181150.png|409]]
+
+- **Aliados** não atrapalham: você passa pelo quadrado deles.
+- **Inimigos** precisam ser contornados.
+- **Para parar,** o quadrado precisa estar vazio.
+
+#### Linha de visão
+Um buraco ou um problema no chão impede você de andar, mas não de atacar:
+
+![[Pasted image 20260914221538.png|406]]
+
+Já uma parede, ou outro obstáculo que tape a visão, bloqueia o ataque. Para saber se ela atrapalha, trace uma linha do centro do seu quadrado até o centro do quadrado do alvo, no olho ou com uma régua. Aqui, a linha não toca o obstáculo, e o ataque é possível:
+
+![[Pasted image 20260915001851.png|364]]
+
+Aqui, ela acerta o obstáculo, e o ataque não é possível:
+
+![[Pasted image 20260915002045.png|370]]
+
+Se a linha pegar só de raspão, ou só encostar em uma ponta, **o ataque é permitido normalmente**, sem penalidade e sem rolar nada. Vale para os dois lados:
+
+![[Pasted image 20260914231651.png|406]]
+
+![[Pasted image 20260915010059.png|327]]
+
+Raramente um obstáculo ocupa o quadrado inteiro, então considere que o personagem se inclinou um pouco. Na dúvida, o mestre decide, de preferência a favor de quem ataca.
+
+- **Magias em área** podem ser conjuradas mesmo através de paredes. As de alvo único precisam da linha de visão.
+- **Quem está escondido atrás de uma parede** não é visto. A ação *Investigar* pode descobrir se há alguém lá.
+
+## Áreas de efeito
+Alguns ataques e magias atingem uma área, e não um alvo só. O texto deles diz qual:
+- **Diamante de tamanho N:** todos os quadrados a até N de distância do centro.
+- **Linha N:** N quadrados em linha reta, começando em um quadrado adjacente a você.
+
+Este é um diamante de tamanho 1. O ponto marca o centro:
+
+![[IMG_1043.jpeg|184]]
+
+**Você escolhe onde fica o centro, dentro do seu alcance.** Por exemplo, este jogador vai conjurar uma magia de alcance 2, com um diamante de tamanho 1. O centro pode ficar em qualquer quadrado azul:
+
+![[IMG_1044.jpeg|362]]
+
+O resto da área pode passar do alcance. Aqui, o centro está a 2 quadrados, e a área atinge o inimigo:
+
+![[IMG_1047.jpeg|371]]
+
+- **Você** nunca é atingido pela sua própria magia, mas os seus aliados são.
+- **O centro** fica em um quadrado vazio ou em outro personagem. Ele só fica em você quando a magia diz que a área é ao seu redor.
+- **Obstáculos:** um obstáculo baixo ou um defeito no chão não impede o centro de ficar ali. Uma parede ou um buraco, normalmente sim. O mestre decide.
+- **Um teste só:** role uma vez e compare com a ESQ ou a RES de cada um que estiver na área. Role o dano uma vez e aplique a todos os que foram acertados, descontando a DEF de cada um se o dano for físico.
+
+## Terrenos
+Cada quadrado do mapa pode ter um tipo de terreno. O mestre marca os tipos (com cores ou símbolos) antes do combate.
+
+| Terreno | Exemplos | Efeito |
+| ------- | -------- | ------ |
+| **Normal** | Chão, estrada, piso | Nenhum. |
+| **Difícil** | Lama, neve, escombros, água rasa, gelo | Entrar no quadrado custa **2 quadrados** de movimento. |
+| **Mata** | Floresta, ruínas, vegetação alta | Conta como terreno difícil, e quem está nele recebe +1 de ESQ. |
+| **Elevação** | Colina, muralha, telhado | Ataques à distância feitos de um quadrado de elevação recebem +1 de alcance e +1 no teste de ataque contra alvos que estejam mais baixos. |
+| **Fortificação** | Forte, trincheira, barricada | Quem está nele recebe +2 de DEF. |
+| **Perigoso** | Fogo, espinhos, lava | Quem entra no quadrado ou começa o próprio turno nele sofre 1d6 de dano (ou mais, a critério do mestre). Dano de terreno não é reduzido por DEF. |
+| **Intransponível** | Água funda, abismo, parede | Não pode ser atravessado. Água funda pode ser atravessada nadando, e abismos, voando. |
+
+- **Bônus de terreno** são situacionais, como o flanqueamento, e somam normalmente com os da ficha (veja [[Condições]]).
+- **Terrenos combinados:** um quadrado pode ter dois tipos, como mata sobre uma colina. Os dois efeitos se aplicam.
+- **Ataques e visão:** Difícil, Mata e Perigoso não bloqueiam ataques nem linha de visão.
+- **Terreno homogêneo:** quando um terreno cobre o mapa inteiro (uma batalha no meio de uma floresta, no alto de um monte, dentro de um forte), ele conta como **Normal**, porque valeria igualmente para todos. Só recebem um tipo os quadrados que se destacam: uma clareira, um rochedo, uma trincheira.
+
+#### Voar
+Quem voa:
+- ignora o custo de movimento de Difícil e Mata, mas não recebe o +1 de ESQ da Mata;
+- ignora o dano do chão Perigoso;
+- passa por cima de buracos, abismos e obstáculos baixos;
+- não pode ficar *Caído*.
+
+Algumas criaturas voam sempre. Um personagem só voa com a magia *Voo* ou enquanto monta uma criatura que voa. Na ficha, marque a bolinha **voador**, ao lado do MOV.
+
+## Empurrões e quedas
+Alguns ataques, poderes e magias empurram o alvo de 1 a 3 quadrados, em linha reta. Se o texto não disser a direção, é para longe de quem empurrou. Ser empurrado não provoca ataques de oportunidade.
+- **Colisão:** se houver um obstáculo ou outra criatura no caminho, o alvo para antes e sofre 1d6 de dano para cada quadrado que ainda faltava andar, até o máximo de 2d6. A criatura em que ele bateu sofre o mesmo dano. A DEF não reduz esse dano, e cada criatura só pode sofrê-lo uma vez por turno.
+- **Queda:** quem cai sofre 1d6 de dano para cada quadrado de altura, também sem reduzir pela DEF, e fica *Caído*.
+- **Abismo:** quem é empurrado para um abismo consegue se segurar na borda. Ele para no último quadrado firme, fica *Caído* e sofre 2d6 de dano. Se for empurrado para o abismo outra vez enquanto ainda estiver *Caído*, cai de vez e está fora da luta.
+
+Exemplo: o Defensor empurra um orc 3 quadrados, mas há uma parede depois do primeiro. O orc anda 1 quadrado, bate nela e sofre 2d6 de dano, porque ainda faltavam 2. Se houvesse outro orc no lugar da parede, os dois sofreriam 2d6.
+
+## Direção e flanqueamento
+#### Para que lado você olha
+A direção importa para quem ataca **você**. Durante o seu turno, você pode se virar à vontade. No fim da sua vez, você fica olhando para o lado do último quadrado que atacou ou afetou:
+
+![[IMG_1056.jpeg|378]]
+
+- **1:** para cima · **2:** para a direita · **3:** para baixo · **4:** para a esquerda.
+- **Ponto (diagonal perfeita):** escolha um dos dois lados. Se você atacou o quadrado (2, f), pode terminar olhando para cima ou para a direita.
+- **Se não atacou nem afetou ninguém,** você escolhe para que lado olhar.
+
+#### Costas
+Quem ataca pelas **costas** do alvo recebe **+2 no teste de ataque**: é o bônus de **flanqueamento**. As costas são o cone que se abre atrás dele:
+
+![[Pasted image 20260915211551.png|375]]
+
+Uma criatura grande tem um cone para cada quadrado de trás:
+
+![[Pasted image 20260915212332.png|435]]
+
+#### Lateral
+A **lateral** é tudo o que não está à frente do alvo. Só o [[Ladino]] recebe o bônus de flanqueamento na lateral:
+
+![[Pasted image 20260915211351.png|385]]
+
+Em uma criatura grande, ela começa na fileira da frente:
+
+![[Pasted image 20260915212541.png|440]]
+
+## Dividindo um quadrado
+O Tabuleiro é Sagrado, mas às vezes duas criaturas acabam no mesmo quadrado: um [[Lutador]] arremessou alguém em cima de outro, um *Enxame* do [[Invocador]] entrou no quadrado de um inimigo, ou dois personagens decidiram se aconchegar no meio da batalha. Enquanto dividirem o quadrado:
+- **Todos sofrem juntos:** um ataque naquele quadrado, mesmo de alvo único, acerta todos os que estiverem nele, e cada um sofre o dano inteiro.
+- **Sem espaço:** todos no quadrado sofrem −2 no teste de ataque para cada criatura além da primeira.
+- **Para sair:** com a ação de movimento, você anda para fora normalmente ou *dispersa* os outros, que vão para quadrados vazios adjacentes, à sua escolha. Se não houver quadrado vazio adjacente, eles vão para o mais próximo.
+
+O mestre pode proibir ações que ponham duas criaturas no mesmo quadrado, se achar que atrapalha.

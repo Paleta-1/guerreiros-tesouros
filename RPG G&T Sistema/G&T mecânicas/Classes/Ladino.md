@@ -3,28 +3,37 @@ Tags: #classe
 ### Ladino
 Um gatuno, um ladrão, um bandido, um larápio? Esses são adjetivos que você só recebe se não souber convencer os outros a lhe darem as coisas (ou se for visto tomando-as deles). Um ladino consegue se apossar de (quase) qualquer coisa sem ser percebido, seja por sua lábia ou furtividade.
 
-**Papel:** posicionamento e furtividade. O Ladino é a classe que mais se beneficia de [[Combate|flanqueamento]] e da regra de que inimigos atacam o aliado mais próximo.
+**Papel:** posicionamento e furtividade. O Ladino dá a volta no inimigo, acerta onde dói e some antes da resposta. De frente ele é fraco: tem menos PV e menos DEF que os outros lutadores. Pelo lado ou pelas costas, é um dos que mais causam dano (veja *Direção e flanqueamento* em [[Tabuleiro]]).
 
 **Proficiências:** armas Simples e Leves (veja [[Armas]]), armaduras leves (veja [[Armaduras]]) e uso de venenos.
 
 **PV por nível:** 3 · **PE por nível:** 2 (veja [[Status]])
 
-## Poder inicial
-- **Flanqueador:** você recebe o bônus de flanqueamento também quando estiver *na lateral* do alvo (não apenas nas costas e na retaguarda).
+> [!info] Provisório
+> Os números foram ajustados por simulação e ainda serão testados em mesa.
+
+## Habilidades
+O Ladino tem estas habilidades desde o nível 1.
+- **Flanqueador:** você recebe o bônus de flanqueamento (+2 no teste de ataque) também na *lateral* do alvo, e não só nas costas.
+- **Ataque Furtivo:** os seus ataques com o bônus de flanqueamento causam +1 dado de dano.
+- **Retirada:** sair do alcance de um inimigo não provoca ataques de oportunidade. É assim que você dá a volta nele.
+
+Nesta página, os valores separados por barras são os dos níveis 1 / 6 / 14.
 
 ## Poderes comuns
 #### Ataque pelas Costas
-- **Básico:** ataques feitos *nas costas* do alvo causam +1 dado de dano.
-- **Intermediário:** o dado extra também vale para ataques feitos *na retaguarda*.
-- **Perito:** gastando 2 PE, um ataque feito *nas costas* ignora a DEF do alvo.
+- **Básico:** os seus ataques feitos nas *costas* do alvo causam +2 dados de dano, além do dado do *Ataque Furtivo*.
+- **Intermediário:** isso também vale na *lateral*.
+- **Perito:** gastando 2 PE, um ataque com o bônus de flanqueamento ignora a DEF do alvo.
 
-#### Despercebido
-Quando o Ladino é o alvo mais próximo de um inimigo (ou está empatado e o mestre escolheria atacá-lo), mas o inimigo também alcança outro alvo, o mestre rola 1d4 antes do ataque.
-- **Básico:** se o resultado for 1, o inimigo deve escolher outro alvo que não seja o Ladino.
-- **Intermediário:** o inimigo escolhe outro alvo com resultado 1 ou 2.
-- **Perito:** além do intermediário, quando um inimigo é obrigado a escolher outro alvo, você recebe +2 no próximo teste de ataque contra ele até o fim do seu próximo turno.
+Exemplo: no nível 6, com DES 6 e uma katana de aço (2d8), um ataque pelas costas causa 5d8 + 6: 2 dados da arma, 1 do *Ataque Furtivo* e 2 deste poder.
 
-Um inimigo *Provocado* (veja [[Condições]]) ignora este poder.
+#### Esconder-se
+- **Básico:** uma vez por turno, com uma ação livre e 2 PE, você some de vista e fica *Invisível* (veja [[Condições]]). Dura até você atacar ou conjurar uma magia, ou até o fim do seu próximo turno. O ataque que você faz *Invisível* conta como feito nas *costas* do alvo, não importa onde você esteja.
+- **Intermediário:** *Cortina de Fumaça*: ao se esconder, você também pode esconder os aliados adjacentes, gastando 2 PE por aliado. Eles ficam *Invisíveis* até o início do seu próximo turno ou até atacar.
+- **Perito:** *Golpe e Fuga*: depois de fazer um ataque corpo a corpo, você pode se deslocar até 2 quadrados.
+
+Exemplo: você acerta um inimigo e, com a ação livre, se esconde. No turno dos inimigos, só quem estiver adjacente pode mirar em você. No turno seguinte, você ataca de novo, como se estivesse nas costas do alvo. No perito, você também sai de perto antes de se esconder.
 
 #### Evasão
 - **Básico:** se você terminar sua ação de movimento a pelo menos 2 quadrados de onde começou, recebe +1 de ESQ até o início do seu próximo turno.
@@ -32,31 +41,28 @@ Um inimigo *Provocado* (veja [[Condições]]) ignora este poder.
 - **Perito:** quando um ataque físico erra você, pode se mover 1 quadrado como reação.
 
 #### Truque de Mãos
-- **Básico:** com uma ação padrão e 1 PE, faça um teste de DES contra a ESQ de um alvo adjacente. Se passar, rouba um item do inventário dele (não pode ser um item equipado ou nas mãos).
-- **Intermediário:** também pode roubar acessórios equipados. Custo: 2 PE.
-- **Perito:** também pode roubar o que o alvo está segurando nas mãos, desarmando-o. Custo: 3 PE. Requisito: VIG 2.
+Roubar no meio da luta, sem perder o ataque com isso.
+- **Básico:** uma vez por turno, quando um ataque corpo a corpo seu acerta, você pode gastar 1 PE para também pegar um item do cinto ou da bolsa do alvo, sem outro teste. Se for um consumível, você pode usá-lo na hora, sem gastar ação.
+- **Intermediário:** gastando 2 PE, no lugar de 1, você pega o capacete ou um acessório que o alvo está usando. Ele perde o efeito do item na hora.
+- **Perito:** gastando 4 PE, você pega o que o alvo está segurando nas mãos: a arma, o escudo ou o foco. Se quiser, você já troca a sua arma pela dele.
 
-Os PE são gastos mesmo se o teste falhar.
+O mestre decide o que cada inimigo carrega (veja *Espólios* em [[Dinheiro e Fabricação]]). Garras, presas e outras partes do corpo não podem ser roubadas, e uma armadura também não: ninguém a tira no meio da luta. Fora de combate, qualquer personagem pode tentar furtar, e o mestre define a dificuldade.
 
 #### Venenos
 - **Básico:** você passa um veneno na sua arma com uma ação livre, gastando 1 PE. Sem este poder, isso custa a ação padrão. O efeito é o do veneno usado (veja *Venenos e bálsamos* em [[Consumíveis]]).
 - **Intermediário:** pode arremessar frascos de veneno (alcance de 3 quadrados, teste de ataque com DES contra a ESQ do alvo). Aliados nunca são afetados pelos seus venenos.
-- **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo Imobilizado, Adormecido ou Confuso (à sua escolha) por 1 rodada. Veja [[Condições]].
+- **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo *Imobilizado* ou *Silenciado* (à sua escolha) por 1 rodada (veja [[Condições]]).
 
-#### Desarmador
-- **Básico:** recebe +2 em testes para encontrar e desarmar armadilhas.
-- **Intermediário:** falhar no teste de desarmar por 3 ou menos não dispara a armadilha.
-- **Perito:** ao desarmar uma armadilha, pode recolhê-la como um item e usá-la em combate.
+#### Armadilheiro
+- **Básico:** uma vez por turno, com uma ação livre e 2 PE, você arma uma armadilha em um quadrado vazio a até 2 quadrados de você. O primeiro inimigo que entrar nele sofre 2d4 / 3d6 / 4d8 de dano, que ignora a DEF, e a armadilha se desfaz. Só uma pode estar armada por vez. Os inimigos não sabem onde ela está: o mestre os move como se ela não existisse.
+- **Intermediário:** *Laço*: o inimigo também para ali, e a ação de movimento dele termina. Além disso, você pode ter 2 armadilhas armadas ao mesmo tempo.
+- **Perito:** *Gatilho*: como reação, quando um inimigo terminar o movimento adjacente a uma armadilha sua, e antes de ele atacar, você pode dispará-la. Ele é puxado para o quadrado dela e sofre o efeito.
 
-#### Sorrateiro
-- **Básico:** você caminha em silêncio sem precisar de teste, desde que não esteja usando armadura pesada.
-- **Intermediário:** pode furtar algo fora de combate mesmo quando o objeto está sob a atenção de alguém.
-- **Perito:** se o grupo começar um combate sem ter sido detectado, antes do primeiro turno você pode se posicionar em qualquer quadrado vazio a até o dobro do seu MOV.
+Fora de combate, este poder dá +2 nos testes para encontrar e desarmar armadilhas. Se você desarmar uma, pode guardá-la e armá-la depois, em combate, sem gastar PE.
 
 ## Poderes inatos
-- **Retirada:** sair do alcance corpo a corpo de inimigos não provoca ataques de oportunidade.
+- **Sorrateiro:** você caminha em silêncio sem precisar de teste, desde que não esteja usando armadura pesada. Se o grupo começar um combate sem ter sido visto, antes do primeiro turno você pode se posicionar em qualquer quadrado vazio a até o dobro do seu MOV.
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
 - **Fisgar** (requisito para usar: empunhar um arpéu, veja [[Itens de Mão]]): com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano. Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
-
-Os antigos inatos do Ladino (Mãos Rápidas, Olhar Atento e Truque Mágico) agora são [[Poderes Gerais]].
+- **Mãos Rápidas:** *Mexer com um item* custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).

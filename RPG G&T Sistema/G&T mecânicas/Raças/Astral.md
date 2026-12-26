@@ -17,5 +17,4 @@ Astrais enxergam no escuro e percebem auras mágicas ao seu redor.
 - **Passo Astral:** Ação de movimento. Teleporta-se para um quadrado vazio a até MOV quadrados, ignorando obstáculos e linha de visão.
 - **Elo Astral:** Ação livre. Troca de lugar com um aliado a até MOV quadrados.
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].
