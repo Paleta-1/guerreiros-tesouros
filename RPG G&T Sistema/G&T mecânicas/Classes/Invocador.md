@@ -71,3 +71,4 @@ Vale para todas as suas invocações e familiares.
 - **Vínculo Místico** (requisito: Familiar Arcano): gastando 1 PE por cena, você vê e ouve através de um familiar.
 - **Invocação Rápida:** pagando 50% a mais de PE (arredondado para cima), você invoca usando a ação de movimento.
 - **Dissipação Controlada:** ao dissipar uma invocação que esteja com os PV cheios, você recupera os PE gastos nela.
+- **Reserva de Energia:** +1 PE por nível.

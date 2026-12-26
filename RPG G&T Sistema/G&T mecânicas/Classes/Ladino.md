@@ -58,5 +58,4 @@ Os PE são gastos mesmo se o teste falhar.
 - **Arremesso Rápido:** sacar e arremessar uma arma de arremesso fazem parte da mesma ação de ataque.
 - **Olho para Fraquezas:** ao usar a ação *Investigar* em um inimigo, você descobre a ESQ e a DEF dele sem precisar de teste.
 - **Fisgar** (requisito para usar: empunhar um arpéu, veja [[Itens de Mão]]): com uma ação padrão e 1 PE, faça um teste de ataque com DES contra a ESQ de um inimigo a até 5 quadrados, na mesma linha ou coluna que você e sem ninguém no caminho. Se acertar, ele é puxado até o quadrado ao seu lado, sem sofrer dano. Só funciona com criaturas que ocupam um único quadrado e que podem ser empurradas.
-
-Os antigos inatos do Ladino (Mãos Rápidas, Olhar Atento e Truque Mágico) agora são [[Poderes Gerais]].
+- **Mãos Rápidas:** trocar, consumir, entregar, forçar ou coletar um item custa a ação de movimento para você, e não a ação padrão (veja *Ações* em [[Combate]]).
