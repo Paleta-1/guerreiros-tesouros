@@ -67,12 +67,16 @@ A passiva é o que faz os jogadores lutarem de um jeito diferente contra aquela 
 - **Quebrar uma regra do tabuleiro:** voa, atravessa paredes, não provoca ataques de oportunidade, não pode ser empurrada.
 - **Ter um jeito certo de ser vencida:** é muito dura, até alguém usar a fraqueza dela.
 
+Uma passiva que causa dano (espinhos, veneno, uma explosão) já deixa a ameaça mais perigosa. Se ela também tiver um especial com o dobro de dados, tire uns 15% dos PV.
+
 ## 4. Dê um especial
 O especial é o golpe mais marcante da ameaça. Ele gasta a ação padrão e PE, e deve ter mais ou menos a força de **um ataque comum com o dobro de dados de dano**. Também pode ser um ataque comum com **um** destes extras:
 - atinge todas as criaturas adjacentes, uma linha de 3 quadrados ou um diamante de tamanho 1;
 - deixa o alvo com uma condição por 1 rodada (veja [[Condições]]);
 - causa −1d6 de PV por rodada, até alguém fazer alguma coisa;
 - empurra o alvo 2 quadrados (veja *Empurrões e quedas* em [[Tabuleiro]]).
+
+Esses extras são um pouco mais fracos do que o dobro de dados. Compense com uma passiva que cause dano ou com uns 20% de PV a mais.
 
 **PE:** o especial custa 2 / 3 / 5 PE. Uma ameaça comum tem PE para usá-lo uma vez, e um minichefe ou um chefe, para duas ou três.
 
@@ -94,16 +98,25 @@ Exemplo: um chefe bruto de ND 8, contra 4 personagens, tem 64 × 4 = 256 PV e 3 
 
 - **Com lacaios:** faça o chefe como se o grupo tivesse 1 personagem a menos, e use o ponto que sobrou nos lacaios. Contra 4 personagens, o chefe do exemplo teria 64 × 3 = 192 PV e 2 ações padrão, e viria com 1 ameaça comum de ND 8 ou com 2 de ND 5.
 - **Alcance e MOV:** dê ao chefe +2 de MOV e alcance 2, ou um especial que chegue longe. Sem isso, quem luta à distância só precisa fugir dele.
-- **Mais de um alvo:** um inimigo só pode atacar o aliado mais próximo, então vários ataques simples caem todos na mesma pessoa. Um dos especiais deve atingir uma área ou mexer com as posições.
+- **Mais de um alvo:** um inimigo só pode atacar o aliado mais próximo, então vários ataques simples caem todos na mesma pessoa. Um dos especiais deve atingir uma área ou mexer com as posições. Outra saída é fazer cada ataque ser contra um alvo diferente, como os da [[Hidra]].
 - **Uma virada:** faça alguma coisa mudar quando o chefe chegar à metade dos PV: ele se divide, voa, chama ajuda, muda de fraqueza.
 - **Sozinho, ele não pode ser travado.** O último inimigo capaz de atacar nunca fica *Atordoado* (veja *A luta continua* em [[Combate]]).
+
+## Mudando o ND de uma ameaça pronta
+Gostou de um monstro, mas ele é de outro nível? Troque os números e mantenha o resto:
+1. Copie da seção 2 os números do ND novo, para o papel dele. Se ele fugia um pouco da tabela (mais PV, menos DEF), fuja do mesmo jeito.
+2. Troque o custo do especial e os PE.
+3. A passiva e o especial continuam iguais.
+4. Refaça o espólio (veja a tabela em [[Ameaças]]).
+
+Exemplo: um [[Lobo]] de ND 10, em vez de 2, tem 56 PV, 3 PE, DEF 3, ESQ 12 e RES 9. O teste de ataque é 1d12 + 1d12 + 1, o dano é 2d8 + 8, e *Derrubar a Presa* custa 3 PE. Ele continua sendo um lobo.
 
 ## Exemplo: um lobo de ND 2
 1. **Papel:** ágil.
 2. **Números:** pelo ND, DES 4 (1d10) e 24 PV. Pelo papel, DEF 1, ESQ 10, RES 8 e MOV 6.
 3. **Ataque:** *Mordida*, com um teste de 1d12 + 1d10 + 1 e 1d8 + 4 de dano. É um crítico com 11 ou 12.
-4. **Passiva:** *Faro*, ele não pode ser surpreendido e percebe quem está *Invisível* a até 3 quadrados.
+4. **Passiva:** *Matilha*, ele causa +3 de dano se outro lobo estiver adjacente ao alvo.
 5. **Especial:** *Derrubar a Presa* (2 PE), um ataque que, se acertar, também deixa o alvo *Caído*. Ele tem 2 PE.
 6. **Fraqueza:** nenhuma.
 
-Para fazer um *Lobo Alfa*, um minichefe: 48 PV, 4 PE e 2 ações padrão por turno.
+Para fazer um *Lobo Alfa*, um minichefe: 48 PV, 4 PE e 2 ações padrão por turno. Os dois estão em [[Lobo]].

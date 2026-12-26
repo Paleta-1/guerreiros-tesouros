@@ -76,7 +76,7 @@ Exemplo de Colisão: em um turno, você congela um inimigo. No turno seguinte, e
 #### Mente Dividida
 - **Básico:** *Transferir*: com a ação de movimento, você passa uma magia de concentração para outro alvo dentro do alcance, sem pagar de novo. Se ela for contra RES, faça um novo teste de magia: se ele falhar, ela continua no alvo anterior. Magias com limite de rodadas não podem ser transferidas.
 - **Intermediário:** você pode manter 2 magias de concentração ao mesmo tempo.
-- **Perito:** *Permanência*: ao conjurar uma magia de concentração, você pode gastar 5 PE a mais para ela se sustentar sozinha. Ela não ocupa o seu limite e não termina se você sofrer um crítico ou ficar *Desmaiado*. Só uma magia por vez pode ficar assim.
+- **Perito:** *Permanência*: ao conjurar uma magia de concentração, você pode gastar 5 PE a mais para ela se sustentar sozinha por 3 rodadas. Enquanto isso, ela não ocupa o seu limite e não termina se você sofrer um crítico ou ficar *Desmaiado*. Só uma magia por vez pode ficar assim.
 
 #### Escudo de Mana
 - **Básico:** como reação, quando sofrer dano, você pode gastar até 3 PE. Cada PE reduz o dano em 2.

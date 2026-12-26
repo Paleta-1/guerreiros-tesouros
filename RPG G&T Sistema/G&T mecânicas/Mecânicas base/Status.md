@@ -36,7 +36,7 @@ Estes valores dependem da arma ou da magia usada, então cada arma tem os seus.
 O **atributo-chave** é o que soma no DAN:
 - **Ataques físicos:** é o da arma (veja [[Armas]]), e vale para o teste de ataque **e** para o DAN. As armas Leves aceitam DES ou VIG: escolha um dos dois para as duas coisas.
 - **Magias:** usam dois atributos. A VON acerta, e a AST é o atributo-chave do DAN.
-- **Vários ataques por turno:** quem ataca muitas vezes no mesmo turno soma só metade do atributo-chave (arredondada para baixo) em cada ataque. É o caso dos golpes do [[Lutador]] e das criaturas do [[Invocador]]. A página de cada um explica como.
+- **Vários ataques por turno:** quem ataca muitas vezes no mesmo turno soma só metade do atributo-chave (arredondada para baixo) em cada ataque. É o caso dos golpes do [[Lutador]], e a página dele explica como.
 
 O **dado** é o da arma ou da magia. O material da arma define quantos ela rola (veja *Materiais* em [[Armas]]). Na ficha, anote em cada arma o DAN já pronto, como 1d8 + 6. O **dano** é o que sobra depois de rolar o DAN e descontar a DEF do alvo.
 

@@ -14,7 +14,7 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 | **RES** | +X de RES                                             | −X de RES                                               |
 | **PRE** | +X nos testes de ataque e de magia                    | −X nos testes de ataque e de magia                      |
 | **DAN** | +X de dano (pode ser um dado, como +1d4)              | −X de dano                                              |
-| **MOV** | +X de MOV                                             | MOV ÷ 2 (arredondado para baixo)                        |
+| **MOV** | +X de MOV                                             | MOV ÷ 2 (arredondado para baixo) ou −X de MOV           |
 | **PV**  | +X/rodada: recupera X PV no início de cada turno dele | −X/rodada: sofre X de dano no início de cada turno dele |
 
 ### Regras
@@ -23,7 +23,7 @@ Todo bônus ou penalidade temporário em um destes valores entra nesta tabela, m
 3. **Sinais opostos: se compensam.** O bônus e a penalidade de um valor se compensam enquanto os dois durarem, e cada um termina no seu tempo. Exemplo: um personagem com −1 de DEF por 3 rodadas recebe +2 de DEF por 1 rodada. Ele fica com +1 na primeira rodada e com −1 nas 2 rodadas seguintes.
 4. **Somam com o resto.** Bônus permanentes (atributos, itens, poderes passivos) e situacionais (flanqueamento, terreno) não entram na tabela e somam normalmente com ela.
 5. **Dados.** Para comparar um dado com um número na regra 2, use a média do dado: 1d4 vale 2,5, 1d6 vale 3,5, 1d8 vale 4,5, e assim por diante.
-6. **MOV.** Toda penalidade de MOV é ÷ 2. Se houver bônus e penalidade ao mesmo tempo, some o bônus antes de dividir.
+6. **MOV.** Quase toda penalidade de MOV é ÷ 2. A única fixa é a do *Elixir da tartaruga* (−1 de MOV, veja [[Consumíveis]]), e se as duas valerem ao mesmo tempo, fica só a ÷ 2. Se também houver um bônus, some o bônus antes de dividir.
 
 ### Penalidade de PV
 Venenos, sangramentos, queimaduras e pragas são todos a mesma coisa: uma **penalidade de PV** (−X/rodada). O que muda é a duração. Um veneno costuma durar algumas rodadas. Um sangramento costuma durar a **cena** inteira, a menos que alguém cuide dele (veja *Como ajudar* em [[Pontos de Vida]]).
@@ -100,6 +100,8 @@ Tudo já vem impresso. Durante o jogo, basta marcar e escrever a duração.
 | MOV | Voador | Duração |
 | --- | ------ | ------- |
 | 4 | ● | concentração |
+
+**Ao lado dos PE.** Três linhas para as magias de concentração: a primeira, a segunda (com o poder *Mente Dividida*, veja [[Mago]]) e a que se sustenta sozinha. Cada linha tem um espaço para escrever quantas rodadas restam.
 
 **Ao lado dos PV.** Uma bolinha para *Desmaiado* e três para a contagem do *Morrendo*, que só zera no fim da cena. Não é preciso marcar o *Morrendo* em si, porque ele é ter 0 PV ou menos.
 

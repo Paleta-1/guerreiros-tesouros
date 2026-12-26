@@ -1,4 +1,4 @@
-Tags: #ameaça
+Tags: #ameaça #floresta #montanhas #subterrâneo
 
 Pequenos, rápidos e covardes. Um goblin sozinho foge, mas um bando inteiro é outra história. Como ler a ficha: [[Ameaças]].
 
@@ -17,6 +17,7 @@ Pequenos, rápidos e covardes. Um goblin sozinho foge, mas um bando inteiro é o
 - **Passiva, *Bando*:** +1 no teste de ataque para cada outro goblin adjacente ao alvo, até o máximo de +2.
 - **Especial, *Golpe Baixo* (2 PE):** um ataque que, se acertar, também deixa o alvo *Caído* (veja [[Condições]]).
 - **Espólio:** 50 moedas em bugigangas roubadas.
+- **Onde vive:** floresta, montanhas e subterrâneo.
 - **Como age:** todos cercam o mesmo alvo. Quando sobra só um, ele tenta fugir.
 
 ### Goblin Chefe
@@ -34,6 +35,7 @@ Pequenos, rápidos e covardes. Um goblin sozinho foge, mas um bando inteiro é o
 - **Passiva, *Escudo de Goblin*:** como reação, quando ele é o alvo de um ataque, um goblin adjacente a ele se torna o alvo no lugar dele.
 - **Especial, *Grito de Guerra* (2 PE):** cada outro goblin anda até 3 quadrados e, se puder, faz um ataque na hora.
 - **Espólio:** 100 moedas.
+- **Onde vive:** floresta, montanhas e subterrâneo.
 - **Como age:** fica cercado de goblins e grita assim que dois deles puderem atacar.
 
 **Lutas prontas,** para 4 personagens:

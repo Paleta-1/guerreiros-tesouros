@@ -27,6 +27,9 @@ Invocações e familiares ocupam espaços. A soma dos espaços ocupados nunca po
 | 10 | 4 |
 | 14 | 5 |
 
+## Primeira invocação
+No começo de todo combate, antes do primeiro turno, você pode pôr em campo uma invocação que conhece, em um quadrado vazio adjacente a você. Ela não gasta nenhuma ação, mas você paga os PE dela, e ela ocupa os espaços de sempre. É como se ela já estivesse andando ao seu lado.
+
 ## Ações do Invocador
 - **Invocar (ação padrão):** paga o custo em PE e cria uma invocação em um quadrado vazio adjacente a você. Cada ação cria apenas uma invocação.
 - **Comandar (ação de movimento):** uma invocação ou familiar se move até o MOV dela e faz a ação dela (atacar ou usar uma habilidade). Você também pode usar sua ação padrão para comandar uma segunda criatura. Criaturas que não são comandadas ficam paradas, mas continuam ocupando o quadrado e mantêm suas habilidades passivas.
