@@ -1,3 +1,5 @@
+Tags: #classe
+
 **PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
 
 ### Invocador
@@ -34,7 +36,7 @@ Invocações e familiares ocupam espaços. A soma dos espaços ocupados nunca po
 #### Familiar Arcano
 Veja as regras de familiares em [[Familiares e Invocações]].
 - **Básico:** você pode manter pacto com 1 familiar arcano.
-- **Intermediário:** *Retorno*: quando um familiar seu cair a 0 PV, você pode reinvocá-lo na mesma cena (ação padrão), pagando o custo de uma invocação do mesmo patamar dele (2, 6 ou 10 PE).
+- **Intermediário:** *Reinvocar*: quando um familiar seu cair a 0 PV, você pode reinvocá-lo na mesma cena (ação padrão), pagando o custo de uma invocação do mesmo patamar dele (2, 6 ou 10 PE).
 - **Perito:** você pode manter pacto com 2 familiares arcanos ao mesmo tempo.
 
 #### Incorporar

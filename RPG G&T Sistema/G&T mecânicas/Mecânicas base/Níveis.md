@@ -9,7 +9,7 @@ quero escrever sobre XP nem fudendo
 Subir de nível te dá uma série de benefícios:
 - A cada nível: +1 PA (veja [[Atributos]])
 - A cada nível: + PV da classe e + PE da classe (veja [[Status]])
-- A cada nível par: +1 [[Poderes|poder]] de [[Classe]]
+- A cada nível par: +1 PP, para adquirir ou aprimorar um poder da sua [[Classe]] (veja [[Poderes]])
 - Nível 7 e nível 15: +1 espaço de acessório (veja [[Itens]])
 
 As etapas intermediária e perito dos poderes são liberadas nos níveis 6 e 14 (veja [[Poderes]]).

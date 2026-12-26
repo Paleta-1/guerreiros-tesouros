@@ -1,3 +1,5 @@
+Tags: #classe
+
 **PV por nível:** 3 · **PE por nível:** 2 (veja [[Status]])
 **Capacidade de classe:** Cavalgar (veja [[Capacidades]])
 

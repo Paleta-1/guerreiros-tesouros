@@ -10,7 +10,7 @@ A arma de um aliado brilha com energia. Ataques com ela causam dano mágico extr
 - **II (3 PE):** +1d6.
 - **III (5 PE):** +1d6, e a taxa de crítico da arma diminui em 1 (mínimo 10).
 
-#### Pele de Pedra
+#### Casca de Pedra
 *Ação padrão · Toque · Cena*
 O alvo recebe PV temporários:
 - **I (1 PE):** 1d6.

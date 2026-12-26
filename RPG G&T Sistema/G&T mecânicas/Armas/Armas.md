@@ -200,9 +200,6 @@ Para gravar uma magia em um foco, veja *Gravar uma magia* em [[Dinheiro e Fabric
 A munição das armas de disparo não é contada em combate. Considere que os atiradores repõem a munição entre as aventuras.
 
 ## Proficiências por classe
-> [!info] Provisório
-> As proficiências serão confirmadas na revisão de cada classe.
-
 Todo personagem é proficiente em armas Simples.
 
 | Classe | Categorias |

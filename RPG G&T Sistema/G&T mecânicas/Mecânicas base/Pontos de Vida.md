@@ -9,10 +9,7 @@ PV da [[Raça]] + PV da [[Classe]] × nível + VIG × 2 + outros bônus
 - **PV da classe:** 2 a 4 por nível (veja a tabela em [[Classe]]).
 - **VIG:** o valor do atributo em PA (veja [[Atributos]]).
 
-Faixa esperada: cerca de 14 a 26 PV no nível 1 e de 60 a 110 PV no nível 20 (até 20 a mais para um [[Lutador]] com o poder *Brigão*).
-
-> [!warning] Pendente
-> Os "modificadores de PV" atuais das raças são do sistema antigo e serão revisados junto com as raças.
+Faixa esperada: de 12 a 28 PV no nível 1 e de 50 a 114 PV no nível 20 (até 20 a mais para um [[Lutador]] com o poder *Brigão*).
 
 ## 0 PV
 O que acontece quando os PV acabam depende do que derrubou o personagem:
