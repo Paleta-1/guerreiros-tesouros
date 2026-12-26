@@ -58,7 +58,7 @@ As escolhas de magia são separadas dos Pontos de Poder. Além das magias que es
 - **Dano e cura:** aos valores escritos em cada magia, some a **AST** (o atributo-chave do DAN das magias, veja [[Status]]), uma vez por alvo. Dano mágico não é reduzido por DEF. O dano que uma magia soma a um ataque com arma, como o do *Golpe Carregado*, não recebe a AST, porque o ataque já soma o próprio atributo.
 - **Crítico:** em magias com teste, o crítico dobra a quantidade de dados de dano, como nos ataques (veja [[Combate]]). Magias sem teste não causam crítico.
 - **Alcances:** Pessoal (você), Toque (quadrado adjacente), Curto (3 quadrados), Médio (6 quadrados), Longo (10 quadrados).
-- **Áreas:** usam as formas da grade, como o *diamante* (veja [[Combate]]). *Linha N* são N quadrados em linha reta, começando em um quadrado adjacente a você. Uma área centrada em você não afeta você.
+- **Áreas:** usam as formas do tabuleiro, como o *diamante* e a *linha* (veja *Áreas de efeito* em [[Tabuleiro]]). A sua própria magia nunca atinge você.
 - **Duração:** "N rodadas" duram até o início do seu N-ésimo turno seguinte. "Cena" dura até o fim do combate ou da situação.
 - **Concentração:** você só pode manter 1 magia de concentração por vez. Ela termina se você conjurar outra magia de concentração, sofrer um crítico ou ficar *Desmaiado*.
 

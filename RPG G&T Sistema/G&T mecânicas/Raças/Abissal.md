@@ -21,7 +21,7 @@ Quando não tiver PE suficiente para pagar um custo, o abissal pode pagar a dife
 
 ### Ativa (escolha 1 na criação do personagem)
 - **Marca Abissal:** Ação livre. Marca um inimigo a até 6 quadrados. Até o fim do combate, você sabe onde ele está e recebe +1 no teste de ataque contra ele. Só é possível ter uma marca por vez.
-- **Espreita Sombria:** Ação livre. Até o início do seu próximo turno, você não pode ser alvo de ataques à distância nem de magias de alvo único. Essa proteção não vale contra um atacante que esteja adjacente a você.
+- **Espreita Sombria:** Ação livre. Você fica *Invisível* até o início do seu próximo turno (veja [[Condições]]).
 
 > [!warning] Pendente
 > A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].

@@ -28,7 +28,7 @@ Cria uma ilusão parada (um objeto, uma parede, uma pessoa). Uma ilusão que ocu
 ## 2º círculo
 #### Invisibilidade
 *Ação padrão · Toque · Concentração*
-O alvo fica Invisível.
+O alvo fica *Invisível* (veja [[Condições]]).
 - **I (3 PE):** o efeito termina quando o alvo ataca ou conjura uma magia.
 - **II (5 PE):** o efeito termina no fim do turno em que o alvo atacar ou conjurar.
 - **III (8 PE):** o efeito não termina ao atacar ou conjurar.
@@ -50,7 +50,7 @@ Cópias de você surgem no seu quadrado. Quando um ataque ou magia de alvo únic
 ## 3º círculo
 #### Padrão Hipnótico
 *Ação padrão · Médio · Concentração · contra RES*
-Luzes giratórias hipnotizam as criaturas, que ficam *Adormecidas* de olhos abertos (veja [[Condições]]): não agem nem se deslocam. O efeito termina se a criatura sofrer dano.
+Luzes giratórias hipnotizam as criaturas na área. Uma criatura hipnotizada não age nem se desloca, e o efeito nela termina se ela sofrer dano.
 - **I (5 PE):** diamante de tamanho 2; até o fim do próximo turno dos alvos.
 - **II (8 PE):** diamante de tamanho 3; até 2 rodadas.
 
@@ -69,7 +69,7 @@ Cria uma cópia de você em um quadrado vazio. Você pode conjurar magias como s
 ## 4º círculo
 #### Assassino Fantasmagórico
 *Ação padrão · Médio · Concentração, até 3 rodadas · 8 PE · contra RES*
-Uma ilusão aterrorizante, visível apenas para o alvo: ele fica Amedrontado e com −2 de PRE (testes de ataque e de magia), e sofre 2d8 + 3 de dano no início de cada turno dele.
+Uma ilusão aterrorizante, visível apenas para o alvo: ele fica *Amedrontado* por você (veja [[Condições]]) e sofre 2d8 + 3 de dano no início de cada turno dele.
 
 #### Sugestão em Massa
 *Ação padrão · Médio · Cena · 8 PE · contra RES*

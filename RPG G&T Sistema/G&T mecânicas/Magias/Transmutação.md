@@ -60,7 +60,7 @@ Transforma o terreno: abre uma passagem em uma parede ou cria um obstáculo (que
 ## 3º círculo
 #### Voo
 *Ação padrão · Toque · Concentração*
-O alvo voa: ignora terreno difícil, buracos e obstáculos baixos, e recebe +1 de MOV.
+O alvo voa (veja *Voar* em [[Tabuleiro]]) e recebe +1 de MOV.
 - **I (5 PE):** 1 alvo.
 - **II (8 PE):** até 2 alvos.
 
@@ -77,7 +77,7 @@ O alvo recebe uma ação padrão extra em cada turno. Quando o efeito termina, e
 
 #### Carne em Pedra
 *Ação padrão · Curto · Concentração, até 3 rodadas · 8 PE · contra RES*
-O alvo fica Imobilizado. Se a concentração durar as 3 rodadas, ele se torna uma estátua de pedra.
+O alvo fica *Imobilizado*. Se a concentração durar as 3 rodadas, ele se torna uma estátua de pedra.
 
 #### Telecinese
 *Ação padrão · Médio · Concentração, até 3 rodadas · 8 PE*

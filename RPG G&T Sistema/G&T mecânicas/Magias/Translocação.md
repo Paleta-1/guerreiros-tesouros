@@ -28,9 +28,9 @@ Uma onda de força desloca o alvo em linha reta, na direção que você escolher
 #### Correntes Dimensionais
 *Ação padrão · Médio · Concentração · contra RES*
 Grilhões etéreos prendem o alvo.
-- **I (3 PE):** o alvo fica Imobilizado por 1 rodada.
-- **II (5 PE):** Imobilizado por 2 rodadas.
-- **III (8 PE):** Imobilizado por 2 rodadas e com −2 de ESQ.
+- **I (3 PE):** o alvo fica *Imobilizado* por 1 rodada.
+- **II (5 PE):** *Imobilizado* por 2 rodadas.
+- **III (8 PE):** *Imobilizado* por 2 rodadas e com −2 de ESQ.
 
 #### Terreno Distorcido
 *Ação padrão · Médio · Concentração*

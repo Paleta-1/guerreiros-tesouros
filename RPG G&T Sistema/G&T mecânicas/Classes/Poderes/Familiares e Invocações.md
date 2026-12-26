@@ -60,7 +60,7 @@ Uma criatura de combate equilibrada.
 *1 espaço · MOV 6 · ESQ 10 · RES 7 · DEF 0 · não ataca*
 Uma nuvem de insetos, morcegos ou espíritos menores.
 - **Revoada:** no turno em que é invocado, o Enxame pode se mover imediatamente até o MOV dele, sem precisar de comando.
-- **Infestar:** pode entrar e ficar no quadrado de um inimigo, que fica Espremido (veja [[Combate]]).
+- **Infestar:** pode entrar e ficar no quadrado de um inimigo (veja *Dividindo um quadrado* em [[Tabuleiro]]).
 - **Distração:** inimigos adjacentes ou no mesmo quadrado ficam com −1 de PRE (testes de ataque e de magia), ou −2 no III.
 
 | Patamar | Custo | PV |
@@ -86,7 +86,7 @@ Um olho alado que explora e expõe inimigos. O Invocador pode ver e ouvir atrav�
 #### Escudeira
 *2 espaços · MOV 3 · ESQ 7 · RES 9 · não ataca*
 Uma guardiã com escudo, feita para atrair golpes.
-- **Provocação:** um inimigo que **começa o turno** adjacente à Escudeira só pode atacar a Escudeira naquele turno. Ele ainda pode se mover, mas, se se afastar dela, não ataca ninguém. Funciona sem comando.
+- **Provocação:** um inimigo que **começa o turno** adjacente à Escudeira fica *Provocado* por ela até o fim do turno (veja [[Condições]]). Funciona sem comando.
 
 | Patamar | Custo | PV | DEF |
 | ------- | ----- | -- | --- |
@@ -186,7 +186,7 @@ Fora de combate: guarda, escolta, intimidação.
 | ------- | -- | ---- | --------- |
 | I | 8 | 1d4 | Explora e espiona sem ser notado; passa por frestas |
 | II | 12 | 1d6 | Também abre fechaduras simples e desarma armadilhas simples |
-| III | 18 | 1d8 | Também pode ficar Invisível uma vez por cena |
+| III | 18 | 1d8 | Também pode ficar *Invisível* uma vez por cena, até atacar |
 
 #### Familiar Voador
 *1 espaço · MOV 10, voa · ESQ 10 · RES 8 · DEF 0 · corpo a corpo*

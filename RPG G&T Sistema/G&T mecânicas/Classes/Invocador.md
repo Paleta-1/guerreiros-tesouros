@@ -63,7 +63,7 @@ Vale para todas as suas invocações e familiares.
 
 #### Conversão
 - **Básico:** ação padrão, 3 PE. Faça um teste de magia contra a RES de uma invocação ou familiar inimigo a até 6 quadrados. Se passar, ela se torna sua até o fim da cena: ocupa seus espaços e precisa dos seus comandos. Só é possível converter se você tiver espaço livre. Os PE são gastos mesmo se o teste falhar.
-- **Intermediário:** 5 PE. O mesmo teste também pode mirar um conjurador ou uma criatura mágica; se passar, o alvo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **Intermediário:** 5 PE. O mesmo teste também pode mirar um conjurador ou uma criatura mágica; se passar, o alvo fica *Atordoado* (veja [[Condições]]).
 - **Perito:** 8 PE. Você também pode converter criaturas sustentadas por magia (mortos-vivos, constructos, elementais), que ficam com você até o fim da cena, seguindo as mesmas regras.
 
 ## Poderes inatos

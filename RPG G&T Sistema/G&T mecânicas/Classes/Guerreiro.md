@@ -25,7 +25,7 @@ Antes de um ataque corpo a corpo, você pode melhorá-lo gastando PE. Há dois t
 
 - **Básico:** até 1 opção por ataque.
 - **Intermediário:** até 2 opções por ataque. Libera a técnica *Amplitude* (3 PE): o ataque atinge todas as criaturas no seu alcance (inclusive aliados), com um único teste de ataque.
-- **Perito:** até 3 opções por ataque. Libera a técnica *Golpe de Mestre* (5 PE): se o ataque acertar, o alvo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]). Ele também fica sangrando: −1d6 de PV por rodada, com duração *cena*.
+- **Perito:** até 3 opções por ataque. Libera a técnica *Golpe de Mestre* (5 PE): se o ataque acertar, o alvo fica *Atordoado* (veja [[Condições]]) e sangrando: −1d6 de PV por rodada, com duração *cena*.
 
 Exemplo: no perito, um ataque com +1 no teste de ataque, +1 dado de dano e Amplitude custa 1 + 1 + 3 = 5 PE.
 
@@ -51,7 +51,7 @@ O Guerreiro segura a linha: inimigos que tentam passar por ele para alcançar al
 - **Perito:** *Sentinela*: quando um ataque de oportunidade seu acerta, o alvo para: a ação de movimento dele termina no quadrado em que ele estava, ainda dentro do seu alcance.
 
 #### Fúria
-A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado*, *Adormecido*, *Dominado* ou *Desmaiado*. Os bônus dela seguem as regras de bônus e penalidades (veja [[Condições]]): na ficha, anote-os com a duração "Fúria", e todos acabam juntos quando ela termina. Um bônus maior de outra fonte substitui o da Fúria naquele valor.
+A Fúria dura até o fim da cena e termina antes se você ficar *Atordoado* ou *Desmaiado*. Os bônus dela seguem as regras de bônus e penalidades (veja [[Condições]]): na ficha, anote-os com a duração "Fúria", e todos acabam juntos quando ela termina. Um bônus maior de outra fonte substitui o da Fúria naquele valor.
 - **Básico:** com uma ação livre e 2 PE, você entra em Fúria: +2 de dano em ataques corpo a corpo.
 - **Intermediário:** custa 3 PE, e a Fúria também dá +2 de DEF.
 - **Perito:** custa 5 PE. O bônus de dano passa a ser +1 dado de dano da arma (no lugar do +2) e o de DEF passa a ser +3. Uma vez por cena, durante a Fúria, você pode rerrolar um teste de ataque que errou.

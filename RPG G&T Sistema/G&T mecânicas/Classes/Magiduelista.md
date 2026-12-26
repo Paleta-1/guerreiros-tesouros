@@ -91,7 +91,7 @@ Exemplo de Absorver: uma *Bola de Fogo* causaria 20 de dano em você. Ao cortá-
 
 #### Golpe Fantasma
 O golpe acerta uma vez só, mas o alvo sente dois.
-- **Básico:** quando um ataque corpo a corpo seu acerta, você pode gastar 1 PE para o alvo sentir um segundo golpe que nunca existiu. Ocupado em se defender dele, o alvo fica *Irresponsivo* por 1 rodada (veja [[Condições]]).
+- **Básico:** quando um ataque corpo a corpo seu acerta, você pode gastar 1 PE para o alvo sentir um segundo golpe que nunca existiu. Ocupado em se defender dele, o alvo não pode usar reações por 1 rodada.
 - **Intermediário:** gastando 2 PE, no lugar de 1, o alvo também fica com −2 de RES por 2 rodadas.
 - **Perito:** *Morte Imaginária*: se outro golpe igual bastasse para derrotar o alvo, você pode gastar 4 PE para ele acreditar que levou esse golpe. Ele é derrotado na hora, sem você atacar de novo, e fica *Desmaiado* com 1 PV.
 

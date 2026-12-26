@@ -27,7 +27,7 @@ No lugar de recuperar PV, você pode remover a penalidade de PV do aliado (veja 
 #### Purificar
 *Ação padrão · Curto · Instantânea*
 - **I (1 PE):** remove a penalidade de PV (venenos, sangramentos, queimaduras) de um aliado.
-- **II (3 PE):** também remove a penalidade de MOV e as condições Imobilizado, Amedrontado e Cego.
+- **II (3 PE):** também remove as penalidades de MOV e de PRE e as condições *Imobilizado* e *Amedrontado*.
 - **III (5 PE):** remove qualquer efeito negativo, e o alvo fica imune a novos efeitos negativos até o início do seu próximo turno.
 
 #### Dissipar Magia
