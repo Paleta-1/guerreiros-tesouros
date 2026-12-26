@@ -13,7 +13,7 @@ Bandidos, soldados, cultistas, mercenários: nem todo inimigo é um monstro. Hum
 1. **Papel:** escolha pela arma. Um machado grande é um bruto, um escudo é um guardião, facas são um ágil, um arco é um atirador e um cajado é um conjurador. Os números estão em [[Criando Ameaças]].
 2. **Passiva:** use a habilidade passiva da raça dele (veja [[Raça]]) ou algo parecido com um poder inicial de uma classe.
 3. **Especial:** use uma técnica ou uma magia de alguma classe, da etapa que ele teria naquele ND.
-4. **Espólio:** o equipamento que ele carrega. O Ladino pode roubá-lo no meio da luta com *Truque de Mãos*.
+4. **Espólio:** o equipamento que ele carrega. O [[Ladino]] pode roubá-lo no meio da luta com *Truque de Mãos*. Um humanoide que perde a arma ataca desarmado: 1d4 + o atributo principal de dano.
 
 ## Humanoides prontos
 | | Bandido | Arqueiro | Soldado | Feiticeiro |

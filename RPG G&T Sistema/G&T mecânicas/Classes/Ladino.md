@@ -41,10 +41,10 @@ Exemplo: você acerta um inimigo e, com a ação livre, se esconde. No turno dos
 - **Perito:** quando um ataque físico erra você, pode se mover 1 quadrado como reação.
 
 #### Truque de Mãos
-Roubar no meio da luta, sem perder o ataque com isso.
-- **Básico:** uma vez por turno, quando um ataque corpo a corpo seu acerta, você pode gastar 1 PE para também pegar um item do cinto ou da bolsa do alvo, sem outro teste. Se for um consumível, você pode usá-lo na hora, sem gastar ação.
-- **Intermediário:** gastando 2 PE, no lugar de 1, você pega o capacete ou um acessório que o alvo está usando. Ele perde o efeito do item na hora.
-- **Perito:** gastando 4 PE, você pega o que o alvo está segurando nas mãos: a arma, o escudo ou o foco. Se quiser, você já troca a sua arma pela dele.
+Roubar no meio da luta, sem perder o ataque com isso. Uma vez por turno, quando um ataque corpo a corpo seu acerta, você pode gastar PE e fazer um teste de DES para pegar um item do alvo. Quanto mais bem guardado o item, maior o ND. Se o teste falhar, os PE são gastos mesmo assim.
+- **Básico:** 1 PE, **ND 10**. Você pega um item do cinto ou do inventário dele. Se for um consumível, você pode usá-lo na hora, sem gastar ação.
+- **Intermediário:** 2 PE, **ND 13**. Você pega o capacete ou um acessório que ele está usando, e ele perde o efeito do item na hora.
+- **Perito:** 4 PE, **ND 16**. Você pega o que ele está segurando nas mãos: a arma, o escudo ou o foco. Se quiser, você já troca a sua arma pela dele.
 
 O mestre decide o que cada inimigo carrega (veja *Espólios* em [[Dinheiro e Fabricação]]). Garras, presas e outras partes do corpo não podem ser roubadas, e uma armadura também não: ninguém a tira no meio da luta. Fora de combate, qualquer personagem pode tentar furtar, e o mestre define a dificuldade.
 
@@ -54,11 +54,14 @@ O mestre decide o que cada inimigo carrega (veja *Espólios* em [[Dinheiro e Fab
 - **Perito:** gastando 3 PE adicionais, o veneno também deixa o alvo *Imobilizado* ou *Silenciado* (à sua escolha) por 1 rodada (veja [[Condições]]).
 
 #### Armadilheiro
-- **Básico:** uma vez por turno, com uma ação livre e 2 PE, você arma uma armadilha em um quadrado vazio a até 2 quadrados de você. O primeiro inimigo que entrar nele sofre 2d4 / 3d6 / 4d8 de dano, que ignora a DEF, e a armadilha se desfaz. Só uma pode estar armada por vez. Os inimigos não sabem onde ela está: o mestre os move como se ela não existisse.
-- **Intermediário:** *Laço*: o inimigo também para ali, e a ação de movimento dele termina. Além disso, você pode ter 2 armadilhas armadas ao mesmo tempo.
-- **Perito:** *Gatilho*: como reação, quando um inimigo terminar o movimento adjacente a uma armadilha sua, e antes de ele atacar, você pode dispará-la. Ele é puxado para o quadrado dela e sofre o efeito.
+A sua armadilha é uma mandíbula de ferro, como as de caçar urso. Ela ocupa um quadrado e fica à vista de todos, inclusive dos inimigos: coloque um marcador no tabuleiro. Como ninguém pisa nela de propósito, o jeito é jogar o inimigo lá dentro.
+- **Básico:** uma vez por turno, com uma ação livre e 2 PE, você arma uma armadilha em um quadrado vazio a até 2 quadrados de você. Quando um ataque corpo a corpo seu acerta um inimigo adjacente a ela, você pode empurrá-lo para dentro. Um inimigo que entre nesse quadrado de qualquer jeito, como em um empurrão do Defensor, sofre 2d4 / 2d6 / 2d8 de dano, que ignora a DEF, e a armadilha se desfaz. Só uma pode estar armada por vez.
+- **Intermediário:** os seus aliados também podem usá-la: quando um ataque corpo a corpo deles acerta um inimigo adjacente a uma armadilha sua, eles podem empurrá-lo para dentro. Além disso, você pode ter 2 armadas ao mesmo tempo.
+- **Perito:** *Passo em Falso*: como reação, quando um inimigo adjacente a uma armadilha sua erra um ataque contra você, ele tropeça para dentro dela e também fica *Caído* (veja [[Condições]]).
 
-Fora de combate, este poder dá +2 nos testes para encontrar e desarmar armadilhas. Se você desarmar uma, pode guardá-la e armá-la depois, em combate, sem gastar PE.
+Só cai na armadilha quem ocupa um único quadrado e pode ser empurrado. Fora de combate, este poder dá +2 nos testes para encontrar e desarmar armadilhas. Se você desarmar uma, pode guardá-la e armá-la depois, em combate, sem gastar PE.
+
+Exemplo: no nível 6, você arma a armadilha atrás de um bandido e o ataca. O ataque acerta, causa o dano dele, e o empurrão joga o bandido na armadilha: mais 2d6 de dano.
 
 ## Poderes inatos
 - **Sorrateiro:** você caminha em silêncio sem precisar de teste, desde que não esteja usando armadura pesada. Se o grupo começar um combate sem ter sido visto, antes do primeiro turno você pode se posicionar em qualquer quadrado vazio a até o dobro do seu MOV.
