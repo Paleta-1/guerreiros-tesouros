@@ -4,10 +4,10 @@ Capacidades são conhecimentos técnicos que o personagem aprendeu ao longo da v
 
 ## Teste ou capacidade?
 - **Teste:** qualquer pessoa pode tentar (escalar, convencer, achar pistas, primeiros socorros). Funciona como descrito em [[Testes]].
-- **Capacidade:** exige conhecimento técnico para sequer tentar. Quem tem a capacidade faz um teste normal (1d12 + dado do atributo) contra a CD da tarefa. O atributo indicado em cada capacidade é uma sugestão: o mestre pode pedir outro, dependendo de como o personagem faz a tarefa.
+- **Capacidade:** exige conhecimento técnico para sequer tentar. Quem tem a capacidade faz um teste normal (1d12 + dado do atributo) contra o ND da tarefa. O atributo indicado em cada capacidade é uma sugestão: o mestre pode pedir outro, dependendo de como o personagem faz a tarefa.
 
 **Sem a capacidade:**
-- **Simples e médias:** o personagem pode tentar com **CD +3**, e mesmo um sucesso tem resultado grosseiro (a comida é comestível, mas sem graça; o remendo segura, mas aparece).
+- **Simples e médias:** o personagem pode tentar com **ND +3**, e mesmo um sucesso tem resultado grosseiro (a comida é comestível, mas sem graça; o remendo segura, mas aparece).
 - **Complexas:** o personagem não pode tentar.
 
 **Falha:** o tempo e os materiais são perdidos. Falhar por 3 ou menos pode render um resultado inferior, a critério do mestre. Ao fabricar itens, o teste vem antes do trabalho, então só os materiais se perdem (veja [[Dinheiro e Fabricação]]).
@@ -43,10 +43,10 @@ Qualquer capacidade pode ser aprendida durante o jogo, desde que alguém a ensin
 | Complexa | alguns meses |
 
 ## Dificuldades
-As CDs seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Muito difícil 16 · Lendário 19.
+Os ND seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Muito difícil 16 · Lendário 19.
 
 > [!info] Fabricar itens
-> **10 / 12 / 14** são as CDs para fabricar um item de nível 1, 6 ou 14. Os materiais, o tempo e a lista de quem fabrica o quê estão em [[Dinheiro e Fabricação]].
+> **10 / 12 / 14** são os ND para fabricar um item de nível 1, 6 ou 14. Os materiais, o tempo e a lista de quem fabrica o quê estão em [[Dinheiro e Fabricação]].
 
 ## Capacidades simples
 #### Idioma adicional
@@ -133,7 +133,7 @@ Fora de combate, a refeição recupera PV e PE conforme o resultado do teste (ve
 - **13:** falsificar uma assinatura.
 - **16:** falsificar um documento oficial, com selo.
 
-Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra uma CD igual ao resultado do teste de quem a fez.
+Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra um ND igual ao resultado do teste de quem a fez.
 
 ## Capacidades complexas
 #### Alquimia
@@ -163,7 +163,7 @@ Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra
 *VIG.* Requisito: Ferraria.
 - **10 / 12 / 14:** *forjar* um item de ferro / aço / prata (veja *Forjar e reforjar* em [[Armas]]).
 - **12 / 14:** fabricar ou *reforjar* um item de aço / prata, da mesma lista da Ferraria.
-- **+2 na CD:** fabricar uma arma com um perfil novo, pelas regras de *Variações* em [[Armas]].
+- **+2 no ND:** fabricar uma arma com um perfil novo, pelas regras de *Variações* em [[Armas]].
 
 #### Encantamento
 *VON.* Criação de itens mágicos.

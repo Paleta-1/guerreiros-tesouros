@@ -19,5 +19,4 @@ Elfos ignoram terreno difícil. Seu MOV da raça já é 5.
 - **Olhos de Águia:** +2 no teste de ataque e +1 quadrado de alcance no próximo ataque à distância.
 - **Passo do Vento:** Depois da sua ação padrão, pode se mover até 2 quadrados (atirar e recuar).
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].

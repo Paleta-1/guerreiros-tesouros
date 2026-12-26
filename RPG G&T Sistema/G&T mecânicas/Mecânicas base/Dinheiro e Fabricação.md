@@ -15,7 +15,7 @@ O preço depende do **nível** do item (veja *Níveis dos itens* em [[Itens]]), 
 | **Consumível** (veja [[Consumíveis]]) | 10 | 100 | 1.000 |
 
 - **Metade do preço de um equipamento:** armas Simples, e o serviço de *forjar* ou *reforçar* um item.
-- **O dobro do preço de um equipamento:** grimórios.
+- **O dobro do preço de um equipamento:** grimórios, montarias (veja [[Montarias]]) e itens de invocação (veja [[Familiares e Invocações]]). O patamar I conta como nível 1, o II como nível 6 e o III como nível 14.
 - **Comida:** 5 moedas por ração de viagem e 2 por porção de ingredientes, em qualquer nível.
 - **Vender:** um item usado vale metade do preço.
 - **Pares** de acessórios de mão e de *Anéis gêmeos* contam como um item só.
@@ -49,7 +49,7 @@ Um personagem com a capacidade certa (veja [[Capacidades]]) pode fabricar um ite
 
 | | Nível 1 | Nível 6 | Nível 14 |
 | - | ------- | ------- | -------- |
-| **CD** | 10 | 12 | 14 |
+| **ND** | 10 | 12 | 14 |
 | **Materiais de um equipamento** | 30 | 300 | 3.000 |
 | **Tempo de um equipamento** | 1 dia | 3 dias | 7 dias |
 | **Materiais de um consumível** | 3 | 30 | 300 |
@@ -65,7 +65,7 @@ Itens que custam metade ou o dobro do preço também gastam metade ou o dobro do
 | Costurar | armaduras leves, roupas, chapéus e peças de vestir; reforçar |
 | Carpintaria | arcos, focos e instrumentos |
 | Engenhocaria | bestas, armas de fogo, morteiros e bombas |
-| Encantamento | joias; gravar magias em focos |
+| Encantamento | joias e itens de invocação; gravar magias em focos |
 | Alquimia | poções, remédios, elixires, venenos e bálsamos |
 | Transcrição | pergaminhos e grimórios de magias que você conhece |
 

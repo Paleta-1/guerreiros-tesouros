@@ -24,10 +24,10 @@ Ao fazer um ataque à distância, você pode gastar PE em opções. Um ataque co
 - **Técnicas:** são liberadas nas etapas mais altas, não contam no limite de opções e podem ser combinadas com elas.
 - **Básico:** até 1 opção por ataque.
 - **Intermediário:** até 2 opções por ataque. Libera a técnica *Tiro Perfurante* (3 PE): o ataque atinge todas as criaturas numa linha reta a partir de você até o alcance máximo da arma (inclusive aliados), com um único teste de ataque. Com Arcos, a linha pode ser diagonal (cada quadrado na diagonal conta 2 de distância). Com Pólvora, só na mesma linha ou coluna. Não funciona com armas de ataque em área.
-- **Perito:** até 3 opções por ataque. Libera a técnica *Prender* (5 PE): se o ataque acertar, o alvo fica *Imobilizado* por 3 rodadas e sangrando: −1d6 de PV por rodada, com duração *cena* (veja [[Condições]]).
+- **Perito:** até 3 opções por ataque. Libera a técnica *Prender* (5 PE): se o ataque acertar, o alvo fica *Imobilizado* por 3 rodadas (veja [[Condições]]).
 
 #### Mira
-- **Básico:** *Mirar* (ação de movimento ou padrão): o seu próximo ataque à distância, até o fim do seu próximo turno, recebe +1 no teste de ataque e ignora os bônus de terreno do alvo: o +1 de ESQ da Mata e o +2 de DEF da Fortificação (veja *Terrenos* em [[Combate]]). A mira se perde se você se deslocar antes de atacar. Ela também vale para o ataque da Vigilância.
+- **Básico:** *Mirar* (ação de movimento ou padrão): o seu próximo ataque à distância, até o fim do seu próximo turno, recebe +1 no teste de ataque e ignora os bônus de terreno do alvo: o +1 de ESQ da Mata e o +2 de DEF da Fortificação (veja *Terrenos* em [[Tabuleiro]]). A mira se perde se você se deslocar antes de atacar. Ela também vale para o ataque da Vigilância.
 - **Intermediário:** o ataque mirado também tem −1 de CRI (mínimo 10).
 - **Perito:** o ataque mirado também causa +1 dado de dano.
 
@@ -40,7 +40,7 @@ Mirar e recarregar disputam a mesma ação. Com uma arma sem Recarga, você pode
 
 #### Neutralizar
 O poder do derrubador de suportes. Ao fazer um ataque à distância, você pode gastar PE para somar um destes efeitos (um por ataque), que vale se o ataque acertar:
-- **Básico:** *Desconcertar* (2 PE): o alvo perde a concentração e fica *Irresponsivo* até o fim do próximo turno dele (veja [[Condições]]).
+- **Básico:** *Desconcertar* (2 PE): o alvo perde a concentração e se vira para você, à procura do atirador. Os aliados que ficarem nas costas dele recebem o bônus de flanqueamento (veja *Direção e flanqueamento* em [[Tabuleiro]]).
 - **Intermediário:** *Silenciar* (3 PE): o alvo fica *Silenciado* até o fim do próximo turno dele.
 - **Perito:** *Isolar* (4 PE): até o fim do próximo turno dele, o alvo não pode recuperar PV nem receber novos bônus.
 
@@ -63,11 +63,11 @@ Regras da Cadência:
 #### Artilharia
 Vale para ataques em área, como os do morteiro e o *Tiro Perfurante*.
 - **Básico:** os seus ataques em área não atingem aliados.
-- **Intermediário:** *Barragem*: os quadrados atingidos por um ataque em área seu viram terreno Perigoso até o início do seu próximo turno (veja *Terrenos* em [[Combate]]).
+- **Intermediário:** *Barragem*: os quadrados atingidos por um ataque em área seu viram terreno Perigoso até o início do seu próximo turno (veja *Terrenos* em [[Tabuleiro]]).
 - **Perito:** os seus ataques em área causam +1 dado de dano.
 
 ## Poderes inatos
 - O poder inicial que você não escolheu.
 - **Olho de Águia:** +1 de alcance máximo com armas de alcance máximo até 6, e +2 com armas de alcance maior.
-- **Abater Voadores:** contra criaturas *Voando*, os seus ataques à distância causam +1 dado de dano. Se acertarem, a criatura cai e perde o *Voando* até o fim do próximo turno dela.
+- **Abater Voadores:** contra criaturas que estão voando, os seus ataques à distância causam +1 dado de dano. Se acertarem, a criatura cai e não pode voar até o fim do próximo turno dela.
 - **Recarga Rápida:** gastando 1 PE, recarregar é uma ação livre, uma vez por turno.

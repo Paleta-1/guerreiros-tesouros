@@ -26,8 +26,6 @@ Táticas
 - [[Ladino]] (ataques furtivos)
 - [[Arauto]] (*buffs*, *debuffs*, e apoio tático)
 - [[Artífice]] (produção e aprimoramento de itens)
-Especial
-- [[Miserável]]
 
 ## PV e PE por classe
 | Classe | PV por nível | PE por nível |

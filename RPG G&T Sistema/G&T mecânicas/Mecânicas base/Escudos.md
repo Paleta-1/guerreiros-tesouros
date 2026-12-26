@@ -8,7 +8,7 @@ Um escudo ocupa um espaço de **mão** (veja [[Itens]]). A DEF dele não vale o 
 
 Você não pode bloquear:
 - magias;
-- ataques com bônus de flanqueamento (veja [[Combate]]);
+- ataques com bônus de flanqueamento (veja [[Tabuleiro]]);
 - ataques com armas de **Pólvora** (veja [[Armas]]).
 
 Alguns escudos mudam essas regras (veja *Lista de escudos*).

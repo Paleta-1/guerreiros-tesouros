@@ -22,5 +22,4 @@ Anões não podem ser empurrados, puxados ou derrubados contra a própria vontad
 - **Golpe Pesado:** O próximo ataque com uma arma corpo a corpo que use VIG causa +1 dado de dano.
 - **Pele de Pedra:** Reação. Ao ser acertado por um ataque físico, recebe metade do dano (arredondado para baixo).
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].

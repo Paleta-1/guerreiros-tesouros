@@ -18,5 +18,4 @@ Quando um inimigo adjacente acerta você, você recebe +2 no teste de ataque con
 - **Brado de Guerra:** Ação livre. Inimigos a até 2 quadrados recebem −2 no teste de ataque até o início do seu próximo turno.
 - **Empurrão Brutal:** Depois de acertar um ataque corpo a corpo, empurra o alvo 1 quadrado para longe de você.
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].

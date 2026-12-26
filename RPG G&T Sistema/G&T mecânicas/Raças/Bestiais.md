@@ -30,14 +30,13 @@ Bestiais arcanos são aqueles cuja parte animal é de algum animal com conhecida
 - **Espaços de poder:** 4
 
 ### Passiva: Sentidos Apurados
-Bestiais não podem ser surpreendidos e só sofrem bônus de flanqueamento de atacantes que estejam **nas costas** (ataques da retaguarda não recebem o bônus). Veja [[Combate]].
+Bestiais não podem ser surpreendidos (veja *Rodada e turnos* em [[Combate]]), e só quem está **adjacente** recebe o bônus de flanqueamento contra eles. Um atirador nas costas de um bestial não recebe (veja [[Tabuleiro]]).
 
 ### Ativa (definida pela linhagem)
 - **Fera — Garras:** ação livre. Faz um ataque desarmado extra contra um inimigo adjacente, com dado 1d6 (veja *Perfil de ataque* em [[Status]]).
 - **Caçador — Bote:** +2 de MOV neste turno, e o próximo ataque recebe +2 no teste de ataque.
 - **Arcano — Ressonância:** a próxima magia causa +1 dado de dano.
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].
 
 Submersos, licantropos e vampiros não são jogáveis. Veja [[Ameaças]].

@@ -24,7 +24,7 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 *Requisito: Provocador.*
 - **Básico:** uma vez por turno, com uma ação livre e 2 PE, escolha quantos inimigos quiser a até 3 quadrados de você. Eles ficam *Provocados* até o início do seu próximo turno.
 - **Intermediário:** bloquear o ataque de um inimigo *Provocado* por você não gasta reação (veja [[Escudos]]). Não importa com qual poder ele foi provocado.
-- **Perito:** *Cegos de Raiva*: enquanto estiverem *Provocados* por você, os inimigos também ficam *Irresponsivos* e com −2 de ESQ (veja [[Condições]]).
+- **Perito:** *Cegos de Raiva*: enquanto estiverem *Provocados* por você, os inimigos também ficam com −2 de ESQ.
 
 #### Sacrifício
 *Requisito: Guarda-costas.*
@@ -45,11 +45,11 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 #### Golpe de Escudo
 *Requisito para usar: empunhar um escudo.*
 - **Básico:** uma vez por turno, quando você acerta um inimigo com um ataque corpo a corpo, pode gastar 1 PE para também *Derrubar* ou *Empurrar* esse inimigo com o escudo, sem outro teste de ataque (veja *Ações de luta* em [[Combate]]). O dano do seu ataque é causado normalmente.
-- **Intermediário:** com este poder, *Empurrar* leva o inimigo até 3 quadrados. Se ele bater em um obstáculo ou em outra criatura, para ali e sofre 2d6 de dano, que não é reduzido pela DEF. A outra criatura sofre o mesmo dano.
-- **Perito:** *Atordoar*: gastando 5 PE, no lugar de 1, o inimigo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **Intermediário:** com este poder, *Empurrar* leva o inimigo até 3 quadrados, e não só 1. Se ele bater em alguma coisa, veja *Colisão* em [[Tabuleiro]].
+- **Perito:** *Aríete*: gastando 5 PE, no lugar de 1, você empurra o inimigo até 3 quadrados e ele fica *Caído* (veja [[Condições]]). Se ele bater em outro inimigo, os dois ficam *Caídos*.
 
 #### Muralha
-- **Básico:** os quadrados adjacentes a você são terreno *Difícil* para os inimigos (veja [[Combate]]).
+- **Básico:** os quadrados adjacentes a você são terreno *Difícil* para os inimigos (veja *Terrenos* em [[Tabuleiro]]).
 - **Intermediário:** isso vale para todos os quadrados a até 2 de distância.
 - **Perito:** *Ninguém Passa*: quando um inimigo entra em um quadrado adjacente a você, a ação de movimento dele termina ali.
 

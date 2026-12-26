@@ -18,16 +18,16 @@ Você causa dano e recupera metade dele (arredondado para baixo) em PV.
 
 #### Aura de Terror
 *Ação padrão · Pessoal · Instantânea · contra RES*
-As criaturas em um diamante ao seu redor ficam Amedrontadas e com −2 de PRE (testes de ataque e de magia).
+As criaturas em um diamante ao seu redor ficam *Amedrontadas* por você (veja [[Condições]]).
 - **I (1 PE):** diamante de tamanho 1; 1 rodada.
 - **II (3 PE):** diamante de tamanho 1; 2 rodadas.
 - **III (5 PE):** diamante de tamanho 2; 2 rodadas.
 
 #### Silêncio
 *Ação padrão · Médio · Instantânea · contra RES*
-- **I (1 PE):** o alvo fica Silenciado por 1 rodada.
-- **II (3 PE):** Silenciado por 2 rodadas.
-- **III (5 PE):** todas as criaturas em um diamante de tamanho 1 ficam Silenciadas por 2 rodadas.
+- **I (1 PE):** o alvo fica *Silenciado* por 1 rodada.
+- **II (3 PE):** *Silenciado* por 2 rodadas.
+- **III (5 PE):** todas as criaturas em um diamante de tamanho 1 ficam *Silenciadas* por 2 rodadas.
 
 ## 2º círculo
 #### Enfraquecimento
@@ -40,12 +40,12 @@ Um feixe negro drena a força do alvo.
 #### Agonia
 *Ação padrão · Curto · Instantânea · contra RES*
 - **I (3 PE):** 1d8 de dano, e o alvo perde a ação de movimento do próximo turno.
-- **II (5 PE):** 2d6 + 1 de dano, e o alvo fica lento (MOV ÷ 2) ou, se já estava lento, *Atordoado* (veja *Como atordoar* em [[Condições]]).
+- **II (5 PE):** 2d6 + 1 de dano, e o alvo fica *Atordoado* (veja [[Condições]]).
 - **III (8 PE):** 2d8 + 3 de dano e o mesmo efeito do II.
 
 #### Cegueira
 *Ação padrão · Curto · Concentração · contra RES*
-O alvo fica Cego e com −2 de PRE (testes de ataque e de magia).
+O alvo fica cego: só pode atacar alvos adjacentes e recebe −2 de PRE (testes de ataque e de magia). Se essa penalidade for removida, ele volta a enxergar.
 - **I (3 PE):** 1 rodada.
 - **II (5 PE):** 2 rodadas.
 - **III (8 PE):** até 2 alvos; 2 rodadas.
@@ -76,7 +76,7 @@ Você drena todas as criaturas em um diamante de tamanho 1 ao seu redor e recupe
 
 #### Palavra de Pavor
 *Ação padrão · Médio · 1 rodada · 8 PE · contra RES*
-Até 4 inimigos ficam Caídos, largam o que estão segurando e ficam Amedrontados e com −2 de PRE (testes de ataque e de magia). Eles não podem se levantar até o fim do próximo turno deles.
+Até 4 inimigos largam o que estão segurando e ficam *Caídos* e *Amedrontados* por você (veja [[Condições]]). Eles não podem se levantar até o fim do próximo turno deles.
 
 #### Vínculo de Sofrimento
 *Ação padrão · Curto · Concentração, até 3 rodadas · 8 PE · contra RES*

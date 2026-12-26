@@ -8,8 +8,9 @@ Consumíveis são itens que acabam depois de usados: poções, elixires, bombas,
 
 ## Regras gerais
 - **Patamares:** I, II e III, que aparecem nos níveis 1, 6 e 14 (veja *Níveis dos itens* em [[Itens]]). O patamar muda a força do item, e não quem pode usá-lo.
-- **Ação:** em combate, usar um consumível custa a ação padrão (veja *Consumir Item* e *Forçar Item* em [[Combate]]).
-- **Cinto:** cada personagem pode deixar até **3 consumíveis** prontos no cinto. Em combate, só dá para usar os que estão nele. Os outros ficam guardados até o fim da cena.
+- **Ação:** em combate, usar um consumível custa a ação padrão (veja *Mexer com um item* em [[Combate]]).
+- **Cinto:** antes do combate, cada personagem deixa até **3 consumíveis** prontos no cinto. Em combate, só dá para usar os que estão nele. Os outros ficam guardados até o fim da cena.
+- **O resto do inventário** não segue a regra do cinto. No meio da luta, você ainda pode pegar outra arma, uma corda ou um kit de escalada (veja *Mexer com um item* em [[Combate]]).
 - **Peso e preço:** os do cinto não pesam, e os guardados pesam 1 a cada 5 (veja [[Limite de Carga]]). O preço e a fabricação estão em [[Dinheiro e Fabricação]].
 
 ## Poções e remédios
@@ -91,4 +92,4 @@ São passados em uma arma, ou em um par de acessórios de mão, e agem no **pró
 | **Bálsamo flamejante** (dano a mais no ataque) | +1d6 | +2d6 | +3d6 |
 | **Bálsamo corrosivo** (DEF, por 3 rodadas) | −1 | −2 | −3 |
 | **Bálsamo gélido** (MOV ÷ 2) | 1 rodada | 2 rodadas | 3 rodadas |
-| **Bálsamo ofuscante** (*Irresponsivo*, veja [[Condições]]) | 1 rodada | 2 rodadas | 3 rodadas |
+| **Bálsamo ofuscante** (−2 nos testes de ataque e de magia) | 1 rodada | 2 rodadas | 3 rodadas |
