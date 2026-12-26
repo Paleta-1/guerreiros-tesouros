@@ -23,8 +23,7 @@ Quando não tiver PE suficiente para pagar um custo, o abissal pode pagar a dife
 - **Marca Abissal:** Ação livre. Marca um inimigo a até 6 quadrados. Até o fim do combate, você sabe onde ele está e recebe +1 no teste de ataque contra ele. Só é possível ter uma marca por vez.
 - **Espreita Sombria:** Ação livre. Você fica *Invisível* até o início do seu próximo turno (veja [[Condições]]).
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].
 
 ## Expansão: Contratos Obscuros
 Regra opcional (veja [[Expansões]]). Eles podem propor um contrato para alguem (teste de diplomacia/enganação a depender da situação), você pode oferecer o que ele quiser, mas ele terá que pagar com algo a mesma altura, lembrando que isso é uma negociação, logo obrigatoriamente os dois lados devem chegar a um acordo. Cabe também ao mestre decidir se o contrato pode ser valido ou não, então use com moderação. Seu limite é de até 3 contratos ativos simultaneamente. Para mais informações vá para a sessão [[Contratos]].

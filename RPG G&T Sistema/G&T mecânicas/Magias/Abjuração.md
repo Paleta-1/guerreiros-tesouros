@@ -23,6 +23,7 @@ No lugar de recuperar PV, você pode remover a penalidade de PV do aliado (veja 
 - **I (1 PE):** um aliado recupera 1d6 PV.
 - **II (3 PE):** recupera 1d10 + 2 PV. Alcance médio.
 - **III (5 PE):** recupera 2d8 + 3 PV. Alcance médio.
+- **IV (8 PE, só o [[Arauto]] com o poder *Curar*):** recupera 2d10 + 6 PV. Alcance médio.
 
 #### Purificar
 *Ação padrão · Curto · Instantânea*

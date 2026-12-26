@@ -17,5 +17,4 @@ Sempre que o d12 natural de um teste seu der 1, rerrole-o uma vez e fique com o 
 - **Bugiganga:** Ação padrão. Um alvo a até 3 quadrados recebe −2 em ESQ até o início do seu próximo turno.
 - **Pequeno e Ligeiro:** Ação livre. Move até 2 quadrados, podendo atravessar quadrados ocupados por inimigos (mas sem terminar neles).
 
-> [!warning] Pendente
-> A condição de uso das habilidades ativas ainda será definida. Veja [[Raça]].
+A habilidade começa a cena carregada e recarrega com um crítico seu. Veja *Usando a habilidade ativa* em [[Raça]].

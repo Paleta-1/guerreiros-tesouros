@@ -14,7 +14,7 @@ Arautos podem apoiar os companheiros um a um, mas os melhores apoiam todos os qu
 ## Habilidades
 O Arauto tem as três habilidades desde o nível 1, sem precisar escolher: vale a habilidade do item que ele está empunhando. Trocar de item gasta a ação padrão (veja [[Combate]]), então mudar a habilidade ativa no meio da luta custa um turno.
 
-- **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco, e os dados a mais de um foco de aço ou de prata também entram no seu *Curar* em um alvo (veja *Focos* em [[Armas]]). *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
+- **Abjuração** (foco): você aprende magias de [[Abjuração]] (regras em [[Magias]]), com 1 escolha de magia a cada nível ímpar (1, 3, 5… 19), 10 no total. Você só pode conjurar empunhando um foco, e os dados a mais de um foco de aço ou de prata também entram na sua *Cura* em um alvo só, mesmo pela voz (veja *Focos* em [[Armas]]). *Afinidade:* as magias de Abjuração custam 1 PE a menos (mínimo 1 PE) e, uma vez por turno, você pode conjurar uma magia do 1º círculo com a ação de movimento.
 - **Golpe Tático** (arma de duas mãos): empunhando uma arma de duas mãos que não seja um foco, quando você acerta um ataque com ela, depois do dano, o alvo fica com −2 de DEF até o início do seu próximo turno.
 - **Instrumentação** (instrumento musical, que ocupa as duas mãos): funciona com qualquer instrumento, já que você tem a capacidade *Tocar instrumentos* (veja [[Capacidades]]). A área do seu *Inspirar* aumenta em 1 (diamante de tamanho 3), e com ela as áreas da *Cura em Grupo* e da *Fonte de Ânimo*. O instrumento tem taxa de crítico 11 na rolagem de apoio, e cada um tem um **refrão**: um efeito a mais que acontece quando essa rolagem é um crítico (veja *Instrumentos* em [[Itens de Mão]]).
 
@@ -26,28 +26,27 @@ Alguns efeitos dependem de o item continuar nas suas mãos:
 
 ## Regras dos poderes
 - **Voz, não magia:** os poderes do Arauto vêm da voz e da presença, e não são magias. *Dissipar Magia* e *Contramágica* não os afetam, e a condição *Silenciado* não impede o uso.
-- **Uma vez por turno:** cada poder do Arauto pode ser usado uma vez por turno, a menos que o poder diga o contrário. Poderes diferentes podem ser usados no mesmo turno (por exemplo, o Inspirar com a ação de movimento e o Curar com a ação padrão). Reações seguem a regra normal: uma por rodada.
-- **Ação de movimento ou padrão:** os poderes marcados assim podem usar qualquer uma das duas ações. Depois da ação padrão não é possível fazer a ação de movimento: para se mover e curar, mova-se primeiro e use o Curar com a ação padrão.
-- **Rolagem de apoio:** ao usar o Curar ou o Inspirar, role o d12 natural. Essa rolagem nunca falha: ela só decide se o efeito é crítico. A taxa de crítico é a do foco ou do instrumento que você empunha (12 se não empunhar nenhum dos dois, e nunca abaixo de 10). No crítico, o Curar dobra a quantidade de dados de cura, e o Inspirar dá +1 a mais.
+- **Uma vez por turno:** cada poder do Arauto pode ser usado uma vez por turno, a menos que o poder diga o contrário. Poderes diferentes podem ser usados no mesmo turno (por exemplo, o Inspirar com a ação de movimento e a *Cura* com a ação padrão). Reações seguem a regra normal: uma por rodada.
+- **Ação de movimento ou padrão:** os poderes marcados assim podem usar qualquer uma das duas ações. Depois da ação padrão não é possível fazer a ação de movimento: para se mover e curar, mova-se primeiro e use a *Cura* com a ação padrão.
+- **Rolagem de apoio:** ao usar a *Cura* ou o Inspirar, role o d12 natural. Essa rolagem nunca falha: ela só decide se o efeito é crítico. A taxa de crítico é a do foco ou do instrumento que você empunha (12 se não empunhar nenhum dos dois, e nunca abaixo de 10). No crítico, a *Cura* dobra a quantidade de dados, e o Inspirar dá +1 a mais.
 - **Área do Inspirar:** diamante de tamanho 2 centrado em você (3 com a Instrumentação). Alguns poderes usam essa área mesmo que você não tenha o Inspirar.
 
 ## Poderes iniciais
 Escolha um. Os outros dois passam a contar como poderes inatos e podem ser adquiridos depois (veja [[Poderes]]). Cada linha de poderes comuns exige o poder inicial correspondente.
 
 #### Curar
-*Ação de movimento ou padrão · Toque*
-Você ou um aliado adjacente recupera PV. Escolha a potência ao usar, até a maior que você já liberou:
+Você aprende a magia *Cura* (veja [[Abjuração]]) sem gastar uma escolha de magia, e ela é melhor nas suas mãos:
+- **Cresce sozinha:** o patamar sobe para II no nível 6 e para III no nível 10. No nível 14, ela ganha um patamar que só o Arauto tem, o **IV (8 PE)**: 2d10 + 6 PV, com alcance médio.
+- **Pela voz:** além de conjurá-la com o foco, do jeito normal, você pode curar só com palavras. Ela recupera os mesmos PV (com a AST somada), mas não é uma magia: não precisa de foco nem de mão livre e funciona mesmo se você estiver *Silenciado*. Em troca, o alcance é Toque, e não há o desconto da *Afinidade*.
+- **Pode ser um crítico:** dos dois jeitos, faça a *rolagem de apoio*.
 
-| Potência | Liberada no nível | Custo | Cura |
-| -------- | ----------------- | ----- | ---- |
-| 1 | 1 | 1 PE | 1d6 + AST |
-| 2 | 6 | 3 PE | 1d10 + 2 + AST |
-| 3 | 10 | 5 PE | 2d8 + 3 + AST |
-| 4 | 14 | 8 PE | 2d10 + 6 + AST |
+| | Com o foco | Pela voz |
+| - | ---------- | -------- |
+| **Ação** | padrão, ou de movimento uma vez por turno (*Afinidade*) | de movimento ou padrão |
+| **Alcance** | Curto no patamar I, Médio nos outros | Toque |
+| **Custo** (I / II / III / IV) | 1 / 2 / 4 / 7 PE | 1 / 3 / 5 / 8 PE |
 
-No lugar de recuperar PV, você pode remover a penalidade de PV do alvo (veja *Como ajudar* em [[Pontos de Vida]]).
-
-São os valores de uma magia de cura da mesma potência, com a AST já incluída (veja [[Magias]]).
+Os poderes abaixo que falam da sua *Cura* valem para os dois jeitos. Como todo poder do Arauto, ela pode ser usada uma vez por turno.
 
 #### Inspirar
 *Ação de movimento ou padrão · 1 PE*
@@ -65,8 +64,8 @@ Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele 
 ## Poderes comuns
 ### Cura (exigem Curar)
 #### Cura de Campo
-- **Básico:** o Curar também remove 1 efeito à sua escolha: a penalidade de PV, a de MOV, a de PRE ou a condição *Imobilizado*. Cada efeito extra removido custa +1 PE, sem limite. Remover a penalidade de PRE também acaba com a *Cegueira* (veja [[Maldição]]).
-- **Intermediário:** *Cura em Grupo*: por +3 PE, o Curar afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção do básico vale para cada um.
+- **Básico:** a sua *Cura* também remove 1 efeito à sua escolha: a penalidade de PV, a de MOV, a de PRE ou a condição *Imobilizado*. Cada efeito extra removido custa +1 PE, sem limite. Remover a penalidade de PRE também acaba com a *Cegueira* (veja [[Maldição]]).
+- **Intermediário:** *Cura em Grupo*: por +3 PE, a sua *Cura* afeta você e todos os aliados na área do Inspirar ou na área do Estandarte. Todos recebem a mesma cura, e a remoção do básico vale para cada um.
 - **Perito:** *Sobrecura*: a cura que passar do máximo de PV vira PV temporários (veja [[Pontos de Vida]]).
 
 #### Ânimo
@@ -76,9 +75,9 @@ Você cede uma ação sua a um aliado a até 6 quadrados que possa ouvi-lo. Ele 
 
 #### Amparo
 Reações para quando um aliado sofre algo. Todas gastam a sua reação da rodada.
-- **Básico:** *Socorro*: quando um aliado a até 6 quadrados sofrer dano, você usa o Curar nele, à distância, pagando o custo normal.
+- **Básico:** *Socorro*: quando um aliado a até 6 quadrados sofrer dano, você usa a sua *Cura* nele, à distância, pagando o custo dela.
 - **Intermediário:** *Cuidado!*: 3 PE. Quando um inimigo tirar um crítico contra você ou um aliado a até 6 quadrados, o ataque deixa de ser crítico: ele só acerta se o teste de ataque ou de magia alcançar a ESQ ou a RES do alvo.
-- **Perito:** *Último Recurso*: 5 PE. Quando um aliado a até 6 quadrados chegaria a 0 PV, ele fica com 1 PV e você usa o Curar nele, pagando o custo do Curar. Uma vez por cena para cada aliado.
+- **Perito:** *Último Recurso*: 5 PE. Quando um aliado a até 6 quadrados chegaria a 0 PV, ele fica com 1 PV e você usa a sua *Cura* nele, pagando o custo dela. Uma vez por cena para cada aliado.
 
 ### Inspiração (exigem Inspirar)
 #### Estandarte

@@ -11,7 +11,7 @@ Os valores separados por barras são os de ferro / aço / prata.
 ## Instrumentos
 Em combate, só o [[Arauto]] usa instrumentos, com a habilidade *Instrumentação*. Ele sabe tocar todos, pela capacidade *Tocar instrumentos* (veja [[Capacidades]]). Um instrumento ocupa as duas mãos, tem taxa de crítico 11 na *rolagem de apoio*, não pode ser forjado e tem peso 3.
 
-Cada instrumento tem um **refrão**: um efeito a mais que acontece quando a sua rolagem de apoio é um crítico, seja no *Curar*, seja no *Inspirar*. O refrão só alcança quem está na área do seu Inspirar.
+Cada instrumento tem um **refrão**: um efeito a mais que acontece quando a sua rolagem de apoio é um crítico, seja na *Cura*, seja no *Inspirar*. O refrão só alcança quem está na área do seu Inspirar.
 
 | Instrumento | Refrão |
 | ----------- | ------ |

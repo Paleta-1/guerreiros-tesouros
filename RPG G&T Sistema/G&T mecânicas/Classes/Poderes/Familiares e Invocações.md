@@ -162,9 +162,9 @@ Familiares arcanos são seres mágicos que vivem em um **item de invocação**. 
 - **Mais forte que uma invocação:** familiares têm cerca de 1,5 vez os PV e o dano de uma invocação do mesmo patamar, mas ocupam mais espaço e o patamar não pode ser reduzido para economizar.
 - **Patamar:** é definido pelo item. Itens de patamar I são comuns; de patamar II, raros (por volta do nível 6); de patamar III, lendários (por volta do nível 14). Um familiar melhora quando o Invocador encontra (ou cria) um item melhor.
 - **Derrota:** ao chegar a 0 PV, o familiar volta para o item e só retorna depois de um descanso (ou com o *Reinvocar*, do poder *Familiar Arcano*).
-
-> [!warning] Pendente
-> Criar ou melhorar itens de invocação vai depender das regras de criação de itens (capacidade *Encantamento*).
+- **Comprar:** um item de invocação de patamar I / II / III custa 200 / 2.000 / 20.000 moedas (veja [[Dinheiro e Fabricação]]).
+- **Criar:** um personagem com a capacidade *Encantamento* pode fabricar um, como uma joia que gasta o dobro dos materiais.
+- **Melhorar:** passar o item do seu familiar para o patamar seguinte conta como fabricar o item novo. O familiar continua o mesmo.
 
 ## Lista de familiares arcanos
 #### Familiar de Combate
