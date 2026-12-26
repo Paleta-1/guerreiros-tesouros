@@ -1,6 +1,6 @@
 Tags: #base #poderes
 
-Poderes são habilidades que seu personagem pode adquirir conforme sobe de nível. Os poderes que você pode adquirir são definidos pela sua *[[classe]]*, além dos *poderes gerais*, que qualquer classe pode adquirir.
+Poderes são habilidades que seu personagem pode adquirir conforme sobe de nível. Os poderes que você pode adquirir são definidos pela sua *[[classe]]*.
 
 Todo personagem possui **4 espaços de poder**. Apenas os *poderes comuns* ocupam espaços.
 
@@ -35,9 +35,6 @@ Requisitos obrigatórios das etapas (podem existir outros):
 - **Perito:** nível 14
 
 Esses níveis dividem a campanha em três fases de tamanho parecido (níveis 1–5, 6–13 e 14–20), e caem em níveis pares, quando o personagem recebe PP.
-
-#### Gerais
-*Poderes gerais* podem ser adquiridos por qualquer classe. Funcionam como poderes inatos (1 PP, sem espaço, sem etapas). Veja a lista em [[Poderes Gerais]].
 
 ## Guia para escrever poderes
 - **Cada etapa deve mudar como o poder é usado, não só somar números:**

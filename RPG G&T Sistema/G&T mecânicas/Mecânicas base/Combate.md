@@ -165,7 +165,7 @@ O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em
 
 Quando os dois turnos terminam, começa uma nova rodada.
 
-**Quem começa:** o turno dos aliados vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração; em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, o primeiro turno é o dos inimigos. Personagens que não podem ser surpreendidos (como os que têm o poder *Alerta* ou a passiva *Sentidos Apurados*) podem fazer a vez deles antes desse primeiro turno dos inimigos.
+**Quem começa:** o turno dos aliados vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração; em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, o primeiro turno é o dos inimigos. Personagens que não podem ser surpreendidos (como os [[Bestiais]], pela passiva *Sentidos Apurados*) podem fazer a vez deles antes desse primeiro turno dos inimigos.
 
 **Durações:** efeitos que duram "até o início do seu próximo turno" ou "N rodadas" contam pelos turnos do lado de quem os aplicou (veja [[Magias]]). Por isso, os que terminam na mesma rodada acabam todos juntos, assim que o turno daquele lado começa.
 

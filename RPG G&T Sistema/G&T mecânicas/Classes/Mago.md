@@ -98,5 +98,4 @@ Enquanto *Dissipar Magia* encerra magias que já estão ativas, o duelo impede q
 
 ## Poderes inatos
 - **Sangue Mágico**, **Mau-Olhado** ou **Preparação:** os poderes iniciais que você não escolheu.
-
-O antigo *Cultivo de mana* agora é a *Reserva de Energia*, que qualquer classe pode adquirir (veja [[Poderes Gerais]]).
+- **Reserva de Energia** (o antigo *Cultivo de mana*): +1 PE por nível.
