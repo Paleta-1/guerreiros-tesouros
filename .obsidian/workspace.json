@@ -65,12 +65,12 @@
             }
           },
           {
-            "id": "46ae3e1265d2c158",
+            "id": "430c9f545cd3dd0f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Capacidades.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -78,11 +78,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Testes"
+              "title": "Capacidades"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -261,8 +261,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "11ee31164733a590",
+  "active": "50783a62d04a9e40",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Capacidades.md",
     "RPG G&T Sistema/Livro.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
     "RPG G&T Sistema/Estrutura do livro.md",
@@ -288,7 +289,6 @@
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Dinossauros.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Cogumelo Andante.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Ciclope.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Ceifador.md",
     "Anexos/513VKblvdTL.jpg",
     "Anexos/Pasted image 20260914181023.png",
     "Sem título 1.base",

@@ -28,15 +28,42 @@ Primeiramente, para se precisar de um teste, é necessário tenha algo em jogo n
 Nessas situações, o mestre pede um teste do atributo que achar mais condizente, mas uma mesma ação pode levar diferentes atributos, dependendo da forma com que é feita: abrir um báu pode ser com um teste de VIG (abri-lo à força), ou então, para tentar fazer um lockpicking na fechadura, pode se usar DES (uso com maestria de ferramentas improvisadas pra manipular a fechadura) ou AST (conhecimento do mecanismo da fechadura).
 Para referência, aqui está uma tabela de testes comuns e quais atributos eles levam:
 
-| Atributo | Em combate | Exploração e social |
-| -------- | ---------- | ------------------- |
-| **DES** | Ataque à distância e com armas Leves (veja [[Armas]]) | Furtividade, acrobacia e equilíbrio, furtar e truques de mão, abrir fechaduras, desarmar armadilhas |
-| **VIG** | Ataque com qualquer arma corpo a corpo, ações de luta | Forçar, quebrar e erguer, escalar, nadar e saltar, aguentar veneno, doença, frio, fome e cansaço |
-| **AST** | Investigar (descobrir os atributos de um inimigo), primeiros socorros | Deduzir e achar pistas, conhecimento (história, nobreza, geografia, criaturas), decifrar, persuadir e negociar, enganar e disfarçar, etiqueta, criar e consertar itens, medicina |
-| **VON** | Conjurar magias | Perceber (emboscadas, sons, detalhes), perceber mentiras e intenções, sobrevivência, rastrear e orientar-se, conhecimento arcano e oculto, identificar magia, lidar com animais, concentração |
+| Atributo | Em combate                                                            | Exploração e social                                                                                                                                                                           |
+| -------- | --------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **DES**  | Ataque à distância e com armas Leves (veja [[Armas]])                 | Furtividade, acrobacia e equilíbrio, furtar e truques de mão, abrir fechaduras, desarmar armadilhas                                                                                           |
+| **VIG**  | Ataque com qualquer arma corpo a corpo, ações de luta                 | Forçar, quebrar e erguer, escalar, nadar e saltar, aguentar veneno, doença, frio, fome e cansaço                                                                                              |
+| **AST**  | Investigar (descobrir os atributos de um inimigo), primeiros socorros | Deduzir e achar pistas, conhecimento (história, nobreza, geografia, criaturas), decifrar, persuadir e negociar, enganar e disfarçar, etiqueta, criar e consertar itens, medicina              |
+| **VON**  | Conjurar magias                                                       | Perceber (emboscadas, sons, detalhes), perceber mentiras e intenções, sobrevivência, rastrear e orientar-se, conhecimento arcano e oculto, identificar magia, lidar com animais, concentração |
+Ações que são completamente naturais, e não há realmente como falhar, não necessitam de teste: comer algo, escrever (para personagens alfabetizados), achar a guilda dos aventureiros quando se tem uma construção com uma placa enorme "GUILDA DOS AVENTUREIROS".
+Ações completamente impossíveis também devem ser barradas pelo mestre: tentar dar um salto de 100m de altura, convencer o rei a dar a posse do reino para o seu grupo. O mestre deve avisar que a ação é impossível e que se o jogador ainda quiser tentar mesmo assim, o melhor resultado apenas pouparia o personagem de sofrer as consequências.
 
-O mestre também decide qual é a dificuldade do teste. Para testes que aceitam muitiplos atributos, a dificuldade pode ser diferente para cada atributo.
+**Dificuldade:**
+O mestre também decide qual é o *nível de dificuldade* (ND) do teste, isto é, o número mínimo que o jogador precisa tirar para ter sucesso. Para testes que aceitam muitiplos atributos, a dificuldade pode ser diferente para cada atributo.
+A dificuldade do teste não depende da habilidade do personagem, o teste tem a mesma ND para qualquer um. O que vai diferenciar é o dado que o personagem tem no atributo do teste.
+Abaixo há duas tabelas de referência, a primeira, o valor de cada dificuldade e o que ela representa. A segunda, a chance de sucesso de cada teste dependendo do dado do atributo:
 
+| ND  | Dificuldade       | O que significa                                                                   |
+| --- | ----------------- | --------------------------------------------------------------------------------- |
+| 7   | **Fácil**         | Algo que qualquer pessoa consegue fazer.                                          |
+| 10  | **Normal**        | Algo que uma pessoa comum consegue, mas não sempre.                               |
+| 13  | **Difícil**       | Algo que uma pessoa comum raramente consegue, e que desafia até quem tem talento. |
+| 16  | **Muito difícil** | Algo que só quem é muito bom consegue, e mesmo assim falha na maioria das vezes.  |
+| 19  | **Lendário**      | Algo que quase ninguém no mundo consegue fazer.                                   |
+
+| ND | d6 | d8 | d10 | d12 |
+| -- | -- | -- | --- | --- |
+| 7 | 79% | 84% | 88% | 90% |
+| 10 | 54% | 62% | 70% | 75% |
+| 13 | 29% | 37% | 46% | 54% |
+| 16 | 8% | 16% | 23% | 31% |
+| 19 | 0% | 3% | 8% | 15% |
+Esses são apenas valores de referência, se o mestre achar que a ND de algo deveria ser um meio termo entre duas dificuldades, então ele pode escolher outro valor.
+**Crítico:**
+Quando o resultado do *d12 natural* for igual a 12 o teste é considerado um *crítico*:
+- Se o teste passar, é um sucesso com algo a mais: a ação é mais rápida, mais silenciosa, revela uma informação extra, etc. Ex: um personagem rola um teste de VON para verificar se na sala que está há armadilhas, ele passa com um crítico, além de perceber se há ou não armadilhas, ele também nota e pega uma joia num dos cantos dá sala, que vale 100 moedas.
+- Se o teste ainda assim falhar, ele vira um *sucesso parcial*: o personagem consegue o que queria, mas com um custo ou complicação escolhida pelo mestre. Ex: o personagem faz um teste.ou uma *falha reduzida*: o pesonagem faz um teste de AST para barganhar com um vendedor pavio curto, falha, mas com um crítico, o vendedor não dá desconto, mas também não cobra mais caro.
+**Capacidades:** 
+Algumas ações requerem que o personagem tenha algum conhecimento prévio para sequer tentá-las; para essas ações, existem as *capacidades*.
 
 ## Distribuindo os pontos
 1. **Comece com 0** (1d6) em todos os atributos.
