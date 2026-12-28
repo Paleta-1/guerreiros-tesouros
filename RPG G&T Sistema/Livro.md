@@ -61,9 +61,9 @@ Esses são apenas valores de referência, se o mestre achar que a ND de algo dev
 **Crítico:**
 Quando o resultado do *d12 natural* for igual a 12 o teste é considerado um *crítico*:
 - Se o teste passar, é um sucesso com algo a mais: a ação é mais rápida, mais silenciosa, revela uma informação extra, etc. Ex: um personagem rola um teste de VON para verificar se na sala que está há armadilhas, ele passa com um crítico, além de perceber se há ou não armadilhas, ele também nota e pega uma joia num dos cantos dá sala, que vale 100 moedas.
-- Se o teste ainda assim falhar, ele vira um *sucesso parcial*: o personagem consegue o que queria, mas com um custo ou complicação escolhida pelo mestre. Ex: o personagem faz um teste.ou uma *falha reduzida*: o pesonagem faz um teste de AST para barganhar com um vendedor pavio curto, falha, mas com um crítico, o vendedor não dá desconto, mas também não cobra mais caro.
+- Se o teste ainda assim falhar, ele vira um *sucesso parcial*: o personagem consegue o que queria, mas com um custo ou complicação escolhida pelo mestre. Ex: o personagem faz um teste. Ou uma *falha reduzida*: o pesonagem faz um teste de AST para barganhar com um vendedor pavio curto, falha, mas com um crítico, o vendedor não dá desconto, mas também não cobra mais caro.
 **Capacidades:** 
-Algumas ações requerem que o personagem tenha algum conhecimento prévio para sequer tentá-las; para essas ações, existem as *capacidades*.
+Algumas ações requerem que o personagem tenha algum conhecimento prévio para sequer tentá-las; essas são as ações que vem de*capacidades*. *Capacidades* são conhecimentos que seu personagem adquiriu ao longo da vida
 
 ## Distribuindo os pontos
 1. **Comece com 0** (1d6) em todos os atributos.
