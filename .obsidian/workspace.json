@@ -27,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Magias/Abjuração.md",
+                "file": "RPG G&T Sistema/G&T mecânicas/Ameaças/Goblin.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -35,7 +35,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Abjuração"
+              "title": "Goblin"
             }
           }
         ],
@@ -219,8 +219,22 @@
   },
   "active": "5bde95de953c7cbe",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Slime.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Licantropos.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Elemental.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Fada.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Martelo de guerra.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Maça de ferro.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Machado de guerra.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Lança.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Katana.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Florete.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Cimitara.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Chicote.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Armas.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Adaga.md",
+    "RPG G&T Sistema/G&T mecânicas/Magias/Abjuração.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Humanoides.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Criando Ameaças.md",
     "RPG G&T Sistema/G&T mecânicas/Classes/Magiduelista.md",
@@ -231,20 +245,6 @@
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Acessórios.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Sorte.md",
     "RPG G&T Sistema/G&T mecânicas/Expansões/Expansões.md",
-    "RPG G&T Sistema/G&T mecânicas/Expansões/Contratos.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Poderes Gerais.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Montarias.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Poderes.md",
-    "RPG G&T Sistema/G&T mecânicas/Classes/Poderes/Familiares e Invocações.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Espada curta.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Cimitara.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Chicote.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Armas.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Arsenal Arcano.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Adaga.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Gnomo.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Humanos.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Orcs.md",
     "RPG G&T Sistema/G&T mecânicas/Magias",
     "RPG G&T Sistema/G&T mecânicas/Ameaças",
     "Anexos/Diamante - range.png",
