@@ -1,7 +1,7 @@
 Tags: #classe
 
 **PV por nível:** 2 · **PE por nível:** 3 (veja [[Status]])
-**Capacidade de classe:** Perceber mana (veja [[Capacidades]])
+**Capacidade de classe:** Misticismo (veja [[Capacidades]])
 
 ### Mago
 Magos são usuários de magia capacitados em batalhas mágicas e em diversas outras habilidades úteis. Uns nasceram com a magia no sangue, outros a conseguiram em um pacto, e outros passaram a vida entre livros. Nenhuma outra classe domina todas as escolas.
