@@ -13,13 +13,25 @@ O mestre decide qual atributo é usado, mas os jogadores podem propor outro se a
 Qualquer personagem pode tentar os testes desta página. Tarefas que exigem conhecimento técnico (cozinhar, forjar, preparar poções, escrever pergaminhos) dependem de [[Capacidades]].
 
 ## Dificuldades
-| ND | Dificuldade | Chance com d6 | d8 | d10 | d12 |
-| -- | ----------- | ------------- | -- | --- | --- |
-| 7 | Fácil | 79% | 84% | 88% | 90% |
-| 10 | Normal | 54% | 62% | 70% | 75% |
-| 13 | Difícil | 29% | 37% | 46% | 54% |
-| 16 | Muito difícil | 8% | 16% | 23% | 31% |
-| 19 | Lendário | 0% | 3% | 8% | 15% |
+A dificuldade depende da tarefa, e não de quem vai tentar: a habilidade do personagem já está no dado dele.
+
+| ND | Dificuldade | O que significa |
+| -- | ----------- | --------------- |
+| 7 | **Fácil** | Algo que qualquer pessoa consegue fazer. |
+| 10 | **Normal** | Algo que uma pessoa comum consegue, mas não sempre. |
+| 13 | **Difícil** | Algo que uma pessoa comum raramente consegue, e que desafia até quem tem talento. |
+| 16 | **Muito difícil** | Algo que só quem é muito bom consegue, e mesmo assim falha na maioria das vezes. |
+| 19 | **Lendário** | Algo que quase ninguém no mundo consegue fazer. |
+
+A chance de sucesso com cada dado:
+
+| ND | d6 | d8 | d10 | d12 |
+| -- | -- | -- | --- | --- |
+| 7 | 79% | 84% | 88% | 90% |
+| 10 | 54% | 62% | 70% | 75% |
+| 13 | 29% | 37% | 46% | 54% |
+| 16 | 8% | 16% | 23% | 31% |
+| 19 | 0% | 3% | 8% | 15% |
 
 ## Crítico
 Se o d12 natural mostrar **12**, o teste é um crítico:
