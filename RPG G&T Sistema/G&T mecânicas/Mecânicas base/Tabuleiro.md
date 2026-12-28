@@ -133,7 +133,7 @@ Quem voa:
 - passa por cima de buracos, abismos e obstáculos baixos;
 - não pode ficar *Caído*.
 
-Algumas criaturas voam sempre. Um personagem só voa com a magia *Voo* ou enquanto monta uma criatura que voa. Na ficha, marque a bolinha **voador**, ao lado do MOV.
+Algumas criaturas voam sempre. Um personagem só voa com a magia *Voo* ou enquanto monta uma criatura que voa. Na ficha, marque a bolinha **voador**, ao lado do MOV, e escreva a duração.
 
 ## Empurrões e quedas
 Alguns ataques, poderes e magias empurram o alvo de 1 a 3 quadrados, em linha reta. Se o texto não disser a direção, é para longe de quem empurrou. Ser empurrado não provoca ataques de oportunidade.

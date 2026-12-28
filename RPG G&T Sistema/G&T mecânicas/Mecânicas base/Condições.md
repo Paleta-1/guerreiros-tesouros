@@ -101,7 +101,7 @@ Tudo já vem impresso. Durante o jogo, basta marcar e escrever a duração.
 | --- | ------ | ------- |
 | 4 | ● | concentração |
 
-**Ao lado dos PE.** Três linhas para as magias de concentração: a primeira, a segunda (com o poder *Mente Dividida*, veja [[Mago]]) e a que se sustenta sozinha. Cada linha tem um espaço para escrever quantas rodadas restam.
+**Ao lado dos PE.** Duas linhas para as magias de concentração e uma linha **livre**. A segunda concentração só serve para quem tem o poder *Mente Dividida* (veja [[Mago]]). A linha livre é da magia que se sustenta sozinha, com *Permanência*, e é a única com um espaço para escrever quantas rodadas restam.
 
 **Ao lado dos PV.** Uma bolinha para *Desmaiado* e três para a contagem do *Morrendo*, que só zera no fim da cena. Não é preciso marcar o *Morrendo* em si, porque ele é ter 0 PV ou menos.
 

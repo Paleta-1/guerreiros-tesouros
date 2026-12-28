@@ -66,7 +66,7 @@ Exemplo: uma espada longa de aço forjada, com VIG 8, tem DAN 2d8 + 9 (8 do VIG 
 - **"+1 dado de dano":** quando um poder ou uma habilidade usa essa expressão, é um dado a mais do tipo da arma, não importa o material. Uma espada longa de aço passa de 2d8 para 3d8.
 - **Armas de disparo** usam o material da arma, não o da munição. Arcos, bastões e cajados usam os mesmos nomes: o metal está nos reforços.
 - **Desarmado** não tem material: rola sempre 1d4. A exceção é o [[Lutador]] com um par de acessórios de mão (veja [[Itens de Mão]]).
-- **Focos:** o material também soma dados às magias (veja *Focos*).
+- **Focos:** nas magias, o material soma um bônus fixo, e não dados (veja *Focos*).
 
 ### Forjar e reforjar
 Um ferreiro, ou um personagem com a capacidade *Forja de armas finas* (veja [[Capacidades]]), pode melhorar uma arma de duas formas. O teste, o tempo e o custo estão em [[Dinheiro e Fabricação]].
@@ -157,23 +157,23 @@ Todas têm Alcance 2 e usam duas mãos, menos onde estiver escrito.
 | Lança-granadas | 1d6 · 2 mãos · Alcance 3 a 6 · Linha reta · Área (diamante 1) · Recarga | 3 | área com mais dano |
 
 ### Focos
-As regras estão em *Focos*, abaixo.
+O dado é o de um golpe corpo a corpo com o foco e não entra nas magias. O que cada foco soma às magias está em *Focos*, abaixo.
 
 | Arma | Perfil | Peso | Destaque |
 | ---- | ------ | ---- | -------- |
 | Varinha | 1d4 · PRE +1 · 1 mão | 1 | magias de controle |
-| Orbe | 1d4 · CRI 11 · 1 mão | 1 | dano e cura |
-| Cetro | 1d6 · 1 mão | 1 | dados maiores |
+| Orbe | 1d4 · CRI 11 · 1 mão | 1 | críticos |
+| Cetro | 1d4 · 1 mão · +1 no dano e na cura das magias | 1 | dano e cura |
 | Tomo | 1d4 · 1 mão · espaço para 2 magias gravadas, e não 1 | 1 | variedade |
-| Cajado | 1d6 · CRI 11 · 2 mãos | 3 | dano e cura |
-| Báculo | 1d6 · 2 mãos · as magias de alcance Toque e a *Cura* pela voz do [[Arauto]] chegam a 3 quadrados | 3 | cura à distância |
+| Cajado | 1d6 · CRI 11 · 2 mãos · +1 no dano e na cura das magias | 3 | dano e cura |
+| Báculo | 1d6 · 2 mãos · +1 no dano e na cura das magias · as magias de alcance Toque e a *Cura* pela voz do [[Arauto]] chegam a 3 quadrados | 3 | cura à distância |
 
 ## Variações
 Para criar uma arma nova, parta de uma arma da lista e faça trocas de valor equivalente:
 - **−1 degrau de dado** vale **duas vantagens**, à escolha: +2 de PRE, −1 de CRI, Impacto 1 (ou +1 no Impacto que ela já tem) ou Arremessável. A mesma vantagem pode ser escolhida duas vezes. **Alcance 2** custa as duas.
 - **+1 degrau de dado** em troca de **−2 de PRE**.
 - **Usar duas mãos** vale **+1 degrau de dado**.
-- **Focos** seguem uma conta própria: um foco de uma mão tem 1d4 e **uma** vantagem (+1 de PRE, −1 de CRI, +1 degrau de dado ou mais uma magia gravada). Um de duas mãos tem 1d6 e uma vantagem.
+- **Focos** seguem uma conta própria: um foco de uma mão tem 1d4 e **uma** vantagem (+1 de PRE, −1 de CRI, +1 no dano e na cura das magias ou mais uma magia gravada). Um de duas mãos tem 1d6, o +1 no dano e na cura das magias e mais uma vantagem.
 
 Os degraus de dado são: d4 → d6 → d8 → d10 → d12.
 
@@ -185,14 +185,19 @@ O [[Lutador]] tem regras próprias: ele troca a ação padrão por vários golpe
 ## Focos
 Focos são as armas dos conjuradores. Além de permitir conjurar com a arma na mão, um foco melhora as magias de quem é proficiente nele:
 - **PRE e CRI:** os dois valem nos testes de magia. A CRI também vale na *rolagem de apoio* do [[Arauto]].
-- **Dados a mais:** um foco de **aço** soma 1 dado dele ao dano ou à cura de uma magia, e um de **prata** soma 2. Um foco *forjado* soma +1. No crítico, esses dados também dobram.
-	- *Vale* uma vez por conjuração, em um alvo só, no dano ou na cura que a magia faz na hora. A *Cura* do [[Arauto]] pela voz, em um alvo, também recebe os dados.
+- **Dano e cura:** o foco soma um bônus fixo ao dano ou à cura de uma magia. O valor depende do material e está na tabela abaixo. Um foco *forjado* soma mais +1. No crítico, esse bônus não dobra.
+	- *Vale* uma vez por conjuração, em um alvo só, no dano ou na cura que a magia faz na hora. A *Cura* do [[Arauto]] pela voz, em um alvo, também recebe o bônus.
 	- *Não vale* para magias em área, efeitos que se repetem a cada rodada, PV temporários e dano somado a um ataque com arma.
 - **Magia gravada:** cada foco tem espaço para 1 magia gravada: do 1º círculo num foco de ferro, até o 2º círculo num de aço e até o 3º num de prata. Você pode conjurá-la pagando o custo normal em PE, mesmo sem conhecê-la e mesmo que ela seja de outra escola. Só é possível conjurá-la em um patamar que você já tenha liberado (veja [[Magias]]).
 
+| Bônus no dano e na cura | Ferro | Aço | Prata |
+| ----------------------- | ----- | --- | ----- |
+| Varinha, Orbe e Tomo | 0 | +2 | +4 |
+| Cetro, Cajado e Báculo | +1 | +3 | +5 |
+
 **Sem um foco,** qualquer conjurador pode conjurar com uma mão livre, mas sem esses bônus. A exceção é o Arauto, que só conjura magias empunhando um foco.
 
-Exemplo: um Mago com AST 6 e um cajado de aço (1d6) conjura *Disparo Elemental II*. O DAN é 1d10 + 2 da magia, mais 1d6 do cajado, mais 6 da AST.
+Exemplo: um Mago com AST 6 e um cajado de aço conjura *Disparo Elemental II*. O DAN é 1d10 + 2 da magia, mais 3 do cajado e mais 6 da AST: 1d10 + 11 no total.
 
 Para gravar uma magia em um foco, veja *Gravar uma magia* em [[Dinheiro e Fabricação]].
 

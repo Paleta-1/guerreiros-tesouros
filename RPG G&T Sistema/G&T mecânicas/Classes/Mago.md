@@ -21,7 +21,7 @@ O Mago tem estas habilidades desde o nível 1.
 
 | Aprimoramento | Efeito |
 | ------------- | ------ |
-| *Potente* | +1 dado de dano ou de cura em um alvo, do mesmo tipo de dado da magia. |
+| *Potente* | +3 de dano ou de cura em um alvo. |
 | *Precisa* | +1 no teste de magia. |
 | *Distante* | O alcance sobe um grau: Toque → Curto → Médio → Longo. |
 
@@ -33,7 +33,7 @@ Nesta página, os valores separados por barras são os dos níveis 1 / 6 / 14.
 #### Sangue Mágico (Feiticeiro)
 Você pode usar 2 aprimoramentos por magia, no lugar de 1. Eles podem ser o mesmo.
 
-Exemplo: gastando 2 PE em um *Disparo Elemental*, você pode escolher *Potente* e *Precisa*, ou *Potente* duas vezes (+2 dados de dano).
+Exemplo: gastando 2 PE em um *Disparo Elemental*, você pode escolher *Potente* e *Precisa*, ou *Potente* duas vezes (+6 de dano).
 
 #### Mau-Olhado (Bruxo)
 *Ação livre · 1 PE · Médio*
@@ -85,7 +85,7 @@ Exemplo de Colisão: em um turno, você congela um inimigo. No turno seguinte, e
 
 ### Bruxo (exige Mau-Olhado)
 #### Quebranto
-- **Básico:** o inimigo marcado pelo *Mau-Olhado* também fica com −1 de RES e −1 de PRE (testes de ataque e de magia).
+- **Básico:** o inimigo marcado pelo *Mau-Olhado* também fica com −1 de RES.
 - **Intermediário:** você pode manter 2 inimigos marcados ao mesmo tempo. Cada marca custa 1 PE.
 - **Perito:** *Destinos Ligados*: quando uma magia sua causa dano em um dos marcados, o outro perde metade desse valor em PV, a qualquer distância.
 
