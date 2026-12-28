@@ -18,19 +18,25 @@ Diferentes ações requerem habilidades diferentes para serem feitas; por isso, 
 | **Astúcia (AST)**  | inteligência, carisma e raciocínio                             |
 | **Vontade (VON)**  | sabedoria, percepção, conhecimentos ocultos e força de vontade |
 **Valor e dado:**
-Cada atributo tem um *valor*, medido em *pontos de atributo* (PA), e um *dado*, que depende do valor. Para os testes, o que importa é o dado
+Cada atributo tem um *valor*, medido em *pontos de atributo* (PA), e um *dado*, que depende do valor. Para os testes, o que importa é o dado. Todo teste usa um único atributo, e rola dois dados:
 
-Use esta tabela para não fazer contas na mesa. As divisões já estão arredondadas para baixo, inclusive nos valores negativos.
+1d12 (esse é chamado de *d12 natural*) + *dado do atributo*
 
-| Valor (PA) | −2 | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| ---------- | -- | -- | - | - | - | - | - | - | - | - | - |
-| **Dado** | d4 | d4 | d6 | d6 | d8 | d8 | d10 | d10 | d10 | d12 | d12 |
-| **÷ 2** (ESQ e RES) | −1 | −1 | 0 | 0 | +1 | +1 | +2 | +2 | +3 | +3 | +4 |
-| **÷ 3** (PRE) | −1 | −1 | 0 | 0 | 0 | +1 | +1 | +1 | +2 | +2 | +2 |
-| **÷ 4** (MOV) | −1 | −1 | 0 | 0 | 0 | 0 | +1 | +1 | +1 | +1 | +2 |
+O valor total é o resultado do teste. Se o total for igual ou maior ao *nível de dificuldade* (ND) do teste, ele é um sucesso. Lembre-se de diferenciar o *d12 natural* do *dado do atributo*, especialmente quando ambos foram d12s, pois o resultado do *d12 natural* é que define se o teste foi um crítico ou não (explicação de críticos mais abaixo).
+**Rolando testes:**
+Primeiramente, para se precisar de um teste, é necessário tenha algo em jogo na ação: se falhar, algo dá errado e se tiver sucesso, a ação dá certo. Exemplos são: escalar uma parede (se falhar o personagem cai e se machuca), persuadir uma pessoa (se falhar a pessoa fica desconfiada do personagem)
+Nessas situações, o mestre pede um teste do atributo que achar mais condizente, mas uma mesma ação pode levar diferentes atributos, dependendo da forma com que é feita: abrir um báu pode ser com um teste de VIG (abri-lo à força), ou então, para tentar fazer um lockpicking na fechadura, pode se usar DES (uso com maestria de ferramentas improvisadas pra manipular a fechadura) ou AST (conhecimento do mecanismo da fechadura).
+Para referência, aqui está uma tabela de testes comuns e quais atributos eles levam:
 
-- **O máximo é 8.** O maior dado (1d12) chega no 7. O 8º ponto não muda o dado, só os subatributos.
-- **Subir no topo é mais caro de propósito:** os degraus do dado custam 2, 2 e 3 PA. Assim, um personagem otimizado não fica muito acima de um comum.
+| Atributo | Em combate | Exploração e social |
+| -------- | ---------- | ------------------- |
+| **DES** | Ataque à distância e com armas Leves (veja [[Armas]]) | Furtividade, acrobacia e equilíbrio, furtar e truques de mão, abrir fechaduras, desarmar armadilhas |
+| **VIG** | Ataque com qualquer arma corpo a corpo, ações de luta | Forçar, quebrar e erguer, escalar, nadar e saltar, aguentar veneno, doença, frio, fome e cansaço |
+| **AST** | Investigar (descobrir os atributos de um inimigo), primeiros socorros | Deduzir e achar pistas, conhecimento (história, nobreza, geografia, criaturas), decifrar, persuadir e negociar, enganar e disfarçar, etiqueta, criar e consertar itens, medicina |
+| **VON** | Conjurar magias | Perceber (emboscadas, sons, detalhes), perceber mentiras e intenções, sobrevivência, rastrear e orientar-se, conhecimento arcano e oculto, identificar magia, lidar com animais, concentração |
+
+O mestre também decide qual é a dificuldade do teste. Para testes que aceitam muitiplos atributos, a dificuldade pode ser diferente para cada atributo.
+
 
 ## Distribuindo os pontos
 1. **Comece com 0** (1d6) em todos os atributos.
