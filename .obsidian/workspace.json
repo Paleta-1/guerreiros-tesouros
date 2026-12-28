@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/G&T mecânicas/Classes/Magiduelista.md",
+                "file": "RPG G&T Sistema/Livro.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,51 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Magiduelista"
+              "title": "Livro"
             }
           }
         ]
+      },
+      {
+        "id": "7300833a02a63221",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "567673d74bcbd37c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RPG G&T Sistema/Estrutura do livro.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Estrutura do livro"
+            }
+          },
+          {
+            "id": "46ae3e1265d2c158",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Testes"
+            }
+          }
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,7 +229,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 311.03125
+    "width": 311.03125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -204,49 +246,49 @@
   },
   "active": "50783a62d04a9e40",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Cão Infernal.md",
-    "RPG G&T Sistema/G&T mecânicas/Planilha.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Goblin.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Árvore Viva.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Zumbi.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
+    "RPG G&T Sistema/Estrutura do livro.md",
+    "RPG G&T Sistema/Livro.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Armaduras.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Armas.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Machado de guerra.md",
+    "RPG G&T Sistema/G&T mecânicas/Armas/Adaga.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Criando Ameaças.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Ameaças.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Ambientes.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Yeti.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Wyvern.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Verme Colossal.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Urso.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Zumbi.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Tubarão.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Troll.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Submerso.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Troll.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Slime.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Serpente Marinha.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Serpente Gigante.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Sereia.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Sentinela Astral.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Sapo Gigante.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Salamandra.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Rato Gigante.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Quimera.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Planta Carnívora.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Onça.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Olho Errante.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Ogro.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Múmia.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Mamute.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Lobo.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Enxame de Insetos.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Dragão.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Dinossauros.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Cogumelo Andante.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Ciclope.md",
+    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Ceifador.md",
+    "Anexos/513VKblvdTL.jpg",
+    "Anexos/Pasted image 20260914181023.png",
+    "Sem título 1.base",
+    "Sem título.base",
+    "Sem título.canvas",
+    "Anexos/Pasted image 20260915212541.png",
+    "Anexos/Pasted image 20260915212617.png",
+    "Anexos/Pasted image 20260915212332.png",
+    "Anexos/Pasted image 20260915211351.png",
+    "Anexos/Pasted image 20260915002045.png",
+    "Anexos/Pasted image 20260914231651.png",
+    "Anexos/Pasted image 20260915001848.png",
+    "Anexos/Pasted image 20260915001851.png",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário",
     "RPG G&T Sistema/G&T mecânicas/Magias",
     "RPG G&T Sistema/G&T mecânicas/Ameaças",
-    "Anexos/Diamante - range.png",
-    "Pasted image 20260915212617.png",
-    "Pasted image 20260915212541.png",
-    "Pasted image 20260915212347.png",
-    "Pasted image 20260915212332.png",
-    "Pasted image 20260915211551.png",
-    "Pasted image 20260915211351.png",
-    "Anexos/IMG_1058.jpeg",
-    "Anexos/IMG_1057.jpeg",
-    "Anexos/IMG_1056.jpeg",
     "RPG G&T Sistema/G&T mecânicas/Classes/Poderes",
-    "Sem título.canvas",
-    "Sem título.base",
-    "Sem título 1.base",
     "Anexos",
     "Sem título 2.base",
     "G&T cópia/Anexos",
