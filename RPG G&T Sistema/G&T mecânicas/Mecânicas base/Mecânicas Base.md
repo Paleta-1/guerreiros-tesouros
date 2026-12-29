@@ -1,7 +1,7 @@
 Tags: #base 
 
 ## O personagem
-- [[Atributos]]: DES, VIG, AST e VON
+- [[Atributos]]: AST, DES, VIG e VON
 - [[Status]]: PV, PE, MOV, ESQ, RES, DEF e uma personagem de exemplo
 - [[Raça]]
 - [[Classe]] e [[Poderes]]
@@ -9,7 +9,7 @@ Tags: #base
 - [[Níveis]]: o que cada nível libera
 
 ## O jogo
-- [[Testes]]: como rolar, dificuldades e crítico
+- [[Testes]]: como rolar, dificuldades, disputas e crítico
 - [[Combate]]: turnos, ações, ataques e controle dos inimigos
 - [[Tabuleiro]]: distâncias, linha de visão, áreas, terrenos e flanqueamento
 - [[Condições]]: bônus, penalidades e efeitos temporários
