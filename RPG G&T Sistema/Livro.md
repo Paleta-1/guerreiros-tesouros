@@ -9,7 +9,7 @@
 **Introdução:**
 Testes são um dos aspectos mais fundamentais dos RPGs de mesa; com uma rolagem de dados, é definido se seu personagem consegue ou não fazer alguma ação que tentou.
 **Atributos:**
-Diferentes ações requerem habilidades diferentes para serem feitas; por isso, em G&T, todo personagem tem 4 *atributos* principais: *Astúcia* (AST), *Destreza* (DES), *Vigor* (VIG) e *Vontade* (VON), e cada um representa diferentes competências:
+Diferentes ações requerem habilidades diferentes para serem feitas; por isso, em G&T, todo personagem tem 4 *atributos* principais: *Astúcia* (AST), *Destreza* (DES), *Vigor*  (VIG) e *Vontade* (VON), e cada um representa diferentes competências:
 
 | Atributo           | O que é                                                        |
 | ------------------ | -------------------------------------------------------------- |
