@@ -5,9 +5,9 @@ Atributos são as características básicas do seu personagem. São 4:
 
 | Atributo | O que é | Em combate |
 | -------- | ------- | ---------- |
+| **Astúcia (AST)** | inteligência, carisma e raciocínio | Aumenta o PRE, que entra em todo teste de ataque e de magia, e o dano das magias. |
 | **Destreza (DES)** | agilidade, precisão e reflexos | Acerta e causa dano à distância e com armas Leves. Aumenta a ESQ e o MOV. |
 | **Vigor (VIG)** | força, resistência e vitalidade | Acerta e causa dano com qualquer arma corpo a corpo. Aumenta os PV e a [[Limite de Carga\|Carga]]. |
-| **Astúcia (AST)** | inteligência, carisma e raciocínio | Aumenta o PRE, que entra em todo teste de ataque e de magia, e o dano das magias. |
 | **Vontade (VON)** | sabedoria, percepção, conhecimentos ocultos e força de vontade | Acerta com magias: toda magia é conjurada com VON. Aumenta a RES e os PE. |
 
 Fora de combate, eles são usados nos [[Testes]].

@@ -6,7 +6,7 @@ Tags:
 # Status
 Os status (ou subatributos) são os números que definem o personagem em combate. Cada um vem de um [[Atributos|atributo]], do nível, da raça, da classe e dos itens. Você calcula uma vez, anota na ficha e só muda quando algum deles mudar.
 
-Nas fórmulas, "DES", "VIG", "AST" e "VON" são o **valor** do atributo (em PA), não o dado. As divisões são arredondadas para baixo: use a tabela de [[Atributos]].
+Nas fórmulas, "AST", "DES", "VIG" e "VON" são o **valor** do atributo (em PA), não o dado. As divisões são arredondadas para baixo: use a tabela de [[Atributos]].
 
 ## Subatributos do personagem
 | Subatributo | Fórmula | Para que serve |
@@ -45,9 +45,9 @@ Dalva é uma orc [[Guerreiro|guerreira]] com o poder inicial *Esgrimista*.
 
 **Atributos.** Orcs têm VIG forte e AST fraca. O resto começa com 0.
 
-| DES | VIG | AST | VON |
+| AST | DES | VIG | VON |
 | --- | --- | --- | --- |
-| 0 (1d6) | 3 (1d8) | −2 (1d4) | 0 (1d6) |
+| −2 (1d4) | 0 (1d6) | 3 (1d8) | 0 (1d6) |
 
 **Equipamento.** Com as 300 moedas iniciais, ela compra um machado de guerra, uma cota de malha e um elmo, todos de ferro.
 

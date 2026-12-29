@@ -62,8 +62,8 @@ Um resumo de todas. Os detalhes e os ND de cada uma estão nas seções abaixo.
 | **Carpintaria**          | Média    | VIG ou DES | Construir em madeira, de um móvel a um barco. Fabricar arcos, focos e instrumentos.               |
 | **Ferraria**             | Média    | VIG        | Consertar ferramentas, armas e armaduras. Fabricar itens de ferro, como espadas, escudos e elmos. |
 | **Adestrar animais**     | Média    | VON        | Treinar animais e domar montarias selvagens.                                                      |
-| **Herbalismo**           | Média    | VON        | Reconhecer plantas e colher ervas para a *Alquimia*.                                              |
-| **Navegação**            | Média    | VON ou AST | Conduzir um barco e manter a rota no mar.                                                         |
+| **Herbalismo**           | Média    | AST        | Reconhecer plantas e colher ervas para a *Alquimia*.                                              |
+| **Navegação**            | Média    | AST        | Conduzir um barco e manter a rota no mar.                                                         |
 | **Pintura e caligrafia** | Média    | DES        | Pintar, escrever com letra ornamentada e falsificar documentos.                                   |
 | **Alquimia**             | Complexa | AST        | Preparar poções, remédios, elixires, venenos e bálsamos.                                          |
 | **Transcrição**          | Complexa | VON        | Copiar textos mágicos e escrever pergaminhos e grimórios.                                         |
@@ -140,14 +140,14 @@ Fora de combate, a refeição recupera PV e PE conforme o resultado do teste (ve
 - **13 / 16 / 19:** domar uma montaria selvagem de patamar I / II / III (veja [[Montarias]]).
 
 #### Herbalismo
-*VON.*
+*AST.*
 - **7:** identificar uma planta comum.
 - **10:** encontrar ervas úteis na natureza.
 - **13:** identificar uma planta rara ou venenosa.
 - **10 / 12 / 14:** uma vez por dia, colher em 1 hora ervas que servem como os materiais de um consumível de *Alquimia* de patamar I / II / III.
 
 #### Navegação
-*VON ou AST.*
+*AST.*
 - **7:** velejar em águas calmas.
 - **10:** manter a rota em mar aberto.
 - **13:** atravessar uma tempestade.
