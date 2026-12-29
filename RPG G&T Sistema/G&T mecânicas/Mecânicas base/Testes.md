@@ -17,7 +17,9 @@ Peça um teste só quando houver algo em jogo: se o personagem falhar, algo dá 
 ## Falhar em um teste
 Fora de combate, um teste que falhou não pode ser tentado de novo pelo mesmo personagem na mesma cena. Do contrário, bastaria rolar várias vezes até passar.
 - **Quando falhar já custa caro,** como cair de uma parede e sofrer dano, o mestre pode deixar tentar de novo.
-- **Outro personagem** pode fazer o mesmo teste, mas o mestre pode barrar isso se achar mais justo. Se ele tentar de uma forma diferente, sempre pode: um não conseguiu quebrar a caixa (VIG), e o outro tenta desmontá-la (AST).
+- **Quando basta que um personagem consiga,** como ao abrir uma caixa, os outros também não podem refazer o teste. Eles só podem tentar de uma forma diferente: um não conseguiu quebrar a caixa (VIG), e o outro tenta desmontá-la (AST). O mestre pode abrir exceções.
+- **Se mais de um quiser tentar da mesma forma,** façam um *teste assistido* desde o começo (veja abaixo).
+- **Nos testes que cada um faz por si,** como escalar uma parede ou aguentar um veneno, cada personagem rola o seu normalmente.
 
 ## Testes e capacidades
 Qualquer personagem pode tentar os testes desta página. Tarefas que exigem conhecimento técnico (cozinhar, forjar, preparar poções, escrever pergaminhos) dependem de [[Capacidades]].
