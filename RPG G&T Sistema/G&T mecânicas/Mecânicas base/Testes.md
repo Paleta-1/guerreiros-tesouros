@@ -45,6 +45,13 @@ A chance de sucesso com cada dado:
 | 16 | 2% | 8% | 16% | 23% | 31% |
 | 19 | 0% | 0% | 3% | 8% | 15% |
 
+## Testes assistidos
+Fora de combate, um personagem pode receber a ajuda de outros. Um deles faz o teste principal, e cada ajudante rola um teste do mesmo atributo, sempre com **ND 10**:
+- **Se passar:** +1 no resultado do teste principal.
+- **Se tirar 12 no d12 natural:** +2 no resultado do teste principal, no lugar do +1.
+
+O mestre decide quantos podem ajudar: em uma fechadura só cabe um, mas quatro podem erguer um portão.
+
 ## Disputas
 Quando um personagem age contra outro, como em uma queda de braço, o mestre tem dois caminhos:
 - **ND fixo:** um teste comum. O mestre define o atributo e o ND.

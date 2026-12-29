@@ -9,7 +9,7 @@ Tags: #base
 - [[Níveis]]: o que cada nível libera
 
 ## O jogo
-- [[Testes]]: como rolar, dificuldades, disputas e crítico
+- [[Testes]]: como rolar, dificuldades, testes assistidos, disputas e crítico
 - [[Combate]]: turnos, ações, ataques e controle dos inimigos
 - [[Tabuleiro]]: distâncias, linha de visão, áreas, terrenos e flanqueamento
 - [[Condições]]: bônus, penalidades e efeitos temporários
