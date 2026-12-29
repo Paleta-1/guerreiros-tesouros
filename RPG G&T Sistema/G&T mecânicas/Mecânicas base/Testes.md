@@ -16,6 +16,8 @@ Peça um teste só quando houver algo em jogo: se o personagem falhar, algo dá 
 
 ## Falhar em um teste
 Fora de combate, um teste que falhou não pode ser tentado de novo pelo mesmo personagem na mesma cena. Do contrário, bastaria rolar várias vezes até passar.
+- **Quando falhar já custa caro,** como cair de uma parede e sofrer dano, o mestre pode deixar tentar de novo.
+- **Outro personagem** pode fazer o mesmo teste, mas o mestre pode barrar isso se achar mais justo. Se ele tentar de uma forma diferente, sempre pode: um não conseguiu quebrar a caixa (VIG), e o outro tenta desmontá-la (AST).
 
 ## Testes e capacidades
 Qualquer personagem pode tentar os testes desta página. Tarefas que exigem conhecimento técnico (cozinhar, forjar, preparar poções, escrever pergaminhos) dependem de [[Capacidades]].
@@ -46,7 +48,7 @@ A chance de sucesso com cada dado:
 ## Disputas
 Quando um personagem age contra outro, como em uma queda de braço, o mestre tem dois caminhos:
 - **ND fixo:** um teste comum. O mestre define o atributo e o ND.
-- **Teste oposto (recomendado):** os dois rolam um teste do mesmo atributo, e ganha quem tiver o maior total. Se os totais forem iguais, ganha quem tirou o maior valor no *dado do atributo*. Se esse também for igual, os dois rolam de novo.
+- **Teste oposto (recomendado):** cada um rola um teste, do mesmo atributo ou de atributos diferentes, dependendo da situação (quem se esconde rola DES, e quem vigia rola VON). Ganha quem tiver o maior total. Se os totais forem iguais, ganha quem tirou o maior valor no *dado do atributo*. Se esse também for igual, os dois rolam de novo.
 
 ## Crítico
 Se o d12 natural mostrar **12**, o teste é um crítico:

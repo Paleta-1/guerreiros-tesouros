@@ -65,6 +65,7 @@ Uma refeição leva 1 hora em um lugar seguro e recupera uma parte dos PV e dos 
 | **Banquete** | todos os PV e PE | 16 |
 
 - **Ingredientes:** um personagem com a capacidade *Cozinhar* (veja [[Capacidades]]) prepara a refeição do grupo inteiro com 1 porção de ingredientes por pessoa. Ele faz um teste só, e o resultado define a refeição. Com menos de 7, a comida estraga.
+- **Sem a capacidade *Cozinhar*:** o personagem pode tentar com ND 13. Se passar, a refeição é simples. Se falhar, a comida estraga.
 - **Ração de viagem:** comida pronta para uma pessoa. Vale como uma refeição simples, sem teste.
 
 ## Pergaminhos e grimórios
