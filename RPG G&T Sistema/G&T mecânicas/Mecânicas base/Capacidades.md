@@ -51,28 +51,28 @@ Os ND seguem a escala de [[Testes]]: Fácil 7 · Normal 10 · Difícil 13 · Mui
 ## Lista de capacidades
 Um resumo de todas. Os detalhes e os ND de cada uma estão nas seções abaixo.
 
-| Capacidade | Nível | Atributo | O que permite fazer |
-| ---------- | ----- | -------- | ------------------- |
-| **Idioma adicional** | Simples | AST | Falar mais um idioma. Cada idioma é uma capacidade separada. |
-| **Cavalgar** | Simples | DES | Viajar montado. Lutar montado é só para o [[Jóquei]]. |
-| **Tocar instrumentos** | Simples | DES ou AST | Tocar qualquer instrumento, sozinho ou para uma plateia. |
-| **Leitura de mapas** | Simples | AST | Usar mapas, até os antigos, danificados ou em código. |
-| **Cozinhar** | Média | AST | Preparar refeições, que recuperam PV e PE fora de combate. |
-| **Costurar** | Média | DES | Fazer roupas e disfarces. Fabricar e reforçar armaduras leves, chapéus e peças de vestir. |
-| **Carpintaria** | Média | VIG ou DES | Construir em madeira, de um móvel a um barco. Fabricar arcos, focos e instrumentos. |
-| **Ferraria** | Média | VIG | Consertar ferramentas, armas e armaduras. Fabricar itens de ferro, como espadas, escudos e elmos. |
-| **Adestrar animais** | Média | VON | Treinar animais e domar montarias selvagens. |
-| **Herbalismo** | Média | VON | Reconhecer plantas e colher ervas para a *Alquimia*. |
-| **Navegação** | Média | VON ou AST | Conduzir um barco e manter a rota no mar. |
-| **Pintura e caligrafia** | Média | DES | Pintar, escrever com letra ornamentada e falsificar documentos. |
-| **Alquimia** | Complexa | AST | Preparar poções, remédios, elixires, venenos e bálsamos. |
-| **Transcrição** | Complexa | VON | Copiar textos mágicos e escrever pergaminhos e grimórios. |
-| **Engenhocaria** | Complexa | AST ou DES | Montar mecanismos e armadilhas. Fabricar bestas, armas de fogo, morteiros e bombas. |
-| **Cirurgia** | Complexa | AST | Tratar ferimentos graves e salvar quem está *Morrendo*. |
-| **Forja de armas finas** | Complexa | VIG | Fabricar itens de aço e de prata, e *forjar* ou *reforjar* itens de metal. Exige *Ferraria*. |
-| **Encantamento** | Complexa | VON | Fabricar joias e itens de invocação, e gravar magias em focos. |
-| **Perceber mana** | Complexa | VON | Sentir a magia por perto e o rastro que ela deixou. |
-| **Idioma antigo** | Complexa | AST | Ler línguas mortas, arcanas ou de civilizações perdidas. |
+| Capacidade               | Nível    | Atributo   | O que permite fazer                                                                               |
+| ------------------------ | -------- | ---------- | ------------------------------------------------------------------------------------------------- |
+| **Idioma adicional**     | Simples  | AST        | Falar mais um idioma. Cada idioma é uma capacidade separada.                                      |
+| **Cavalgar**             | Simples  | DES        | Viajar montado. Lutar montado é só para o [[Jóquei]].                                             |
+| **Tocar instrumentos**   | Simples  | DES ou AST | Tocar qualquer instrumento, sozinho ou para uma plateia.                                          |
+| **Leitura de mapas**     | Simples  | AST        | Usar mapas, até os antigos, danificados ou em código.                                             |
+| **Cozinhar**             | Média    | AST        | Preparar refeições, que recuperam PV e PE fora de combate.                                        |
+| **Costurar**             | Média    | DES        | Fazer roupas e disfarces. Fabricar e reforçar armaduras leves, chapéus e peças de vestir.         |
+| **Carpintaria**          | Média    | VIG ou DES | Construir em madeira, de um móvel a um barco. Fabricar arcos, focos e instrumentos.               |
+| **Ferraria**             | Média    | VIG        | Consertar ferramentas, armas e armaduras. Fabricar itens de ferro, como espadas, escudos e elmos. |
+| **Adestrar animais**     | Média    | VON        | Treinar animais e domar montarias selvagens.                                                      |
+| **Herbalismo**           | Média    | VON        | Reconhecer plantas e colher ervas para a *Alquimia*.                                              |
+| **Navegação**            | Média    | VON ou AST | Conduzir um barco e manter a rota no mar.                                                         |
+| **Pintura e caligrafia** | Média    | DES        | Pintar, escrever com letra ornamentada e falsificar documentos.                                   |
+| **Alquimia**             | Complexa | AST        | Preparar poções, remédios, elixires, venenos e bálsamos.                                          |
+| **Transcrição**          | Complexa | VON        | Copiar textos mágicos e escrever pergaminhos e grimórios.                                         |
+| **Engenhocaria**         | Complexa | AST ou DES | Montar mecanismos e armadilhas. Fabricar bestas, armas de fogo, morteiros e bombas.               |
+| **Cirurgia**             | Complexa | AST        | Tratar ferimentos graves e salvar quem está *Morrendo*.                                           |
+| **Forja de armas finas** | Complexa | VIG        | Fabricar itens de aço e de prata, e *forjar* ou *reforjar* itens de metal. Exige *Ferraria*.      |
+| **Encantamento**         | Complexa | VON        | Fabricar joias e itens de invocação, e gravar magias em focos.                                    |
+| **Perceber mana**        | Complexa | VON        | Sentir a magia por perto e o rastro que ela deixou.                                               |
+| **Idioma antigo**        | Complexa | AST        | Ler línguas mortas, arcanas ou de civilizações perdidas.                                          |
 
 ## Capacidades simples
 #### Idioma adicional
