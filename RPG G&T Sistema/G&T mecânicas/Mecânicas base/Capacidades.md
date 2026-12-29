@@ -31,7 +31,7 @@ Capacidades são conhecimentos técnicos que o personagem aprendeu ao longo da v
 | [[Arauto]] | Tocar instrumentos |
 | [[Artífice]] | Engenhocaria e mais uma de fabricação, à escolha |
 | [[Jóquei]] | Cavalgar |
-| [[Mago]] | Perceber mana |
+| [[Mago]] | Misticismo |
 
 ## Aprendendo durante o jogo
 Qualquer capacidade pode ser aprendida durante o jogo, desde que alguém a ensine (um mestre de ofício, um livro adequado, uma guilda). Não há limite de capacidades. O tempo de estudo depende do nível:
@@ -71,7 +71,7 @@ Um resumo de todas. Os detalhes e os ND de cada uma estão nas seções abaixo.
 | **Cirurgia**             | Complexa | AST        | Tratar ferimentos graves e salvar quem está *Morrendo*.                                           |
 | **Forja de armas finas** | Complexa | VIG        | Fabricar itens de aço e de prata, e *forjar* ou *reforjar* itens de metal. Exige *Ferraria*.      |
 | **Encantamento**         | Complexa | VON        | Fabricar joias e itens de invocação, e gravar magias em focos.                                    |
-| **Perceber mana**        | Complexa | VON        | Sentir a magia por perto e o rastro que ela deixou.                                               |
+| **Misticismo**           | Complexa | VON        | Sentir a magia por perto e compreender textos, rituais e maldições.                               |
 | **Idioma antigo**        | Complexa | AST        | Ler línguas mortas, arcanas ou de civilizações perdidas.                                          |
 
 ## Capacidades simples
@@ -196,14 +196,26 @@ Uma falsificação pode ser descoberta com um teste de AST (*Investigar*) contra
 - **10:** identificar o encantamento de um item.
 - **10 / 12 / 14:** fabricar uma joia, ou gravar uma magia em um foco (veja *Gravar uma magia* em [[Dinheiro e Fabricação]]).
 
-#### Perceber mana
-*VON.* Sentir a energia mágica ao redor, mesmo quando não há nada para ver. Exige 1 minuto de concentração, ou a ação padrão em combate.
+#### Misticismo
+*VON.* Sentir a energia mágica e compreender o oculto: textos, símbolos, rituais, maldições e pactos.
+
+**Sentir a magia,** mesmo quando não há nada para ver. Exige 1 minuto de concentração, ou a ação padrão em combate.
 - **Sem rolar:** saber se algo que você está tocando é mágico.
 - **10:** sentir se há magia a até 6 quadrados e de que direção ela vem.
 - **13:** descobrir a escola de uma magia que você sentiu, ou se uma criatura que você vê é capaz de conjurar.
 - **16:** sentir o rastro de uma magia conjurada no lugar nas últimas horas.
+
+**Compreender o oculto:**
+- **7:** reconhecer um símbolo mágico comum, como uma runa de proteção.
+- **10:** compreender um texto mágico ou um ritual simples: o que ele faz e do que precisa.
+- **13:** compreender um ritual complexo, ou descobrir a origem de uma maldição, de um pacto ou de uma assombração.
+- **16:** descobrir como desfazer uma maldição ou um pacto, reconstituir um ritual incompleto ou interromper em segurança um que já começou.
+
+**Outras regras:**
 - O [[Mago]] começa com esta capacidade.
-- Para *identificar* uma magia que está vendo, qualquer personagem pode fazer um teste comum de VON (veja [[Testes]]). A magia *Detectar Magia* mostra todas as auras de uma vez, sem teste (veja [[Adivinhação]]).
+- **Sem ela,** qualquer personagem ainda pode usar um pergaminho ou um grimório (veja [[Consumíveis]]). Lembrar uma lenda ou identificar uma magia que está vendo é um teste comum de VON (veja [[Testes]]).
+- **Outras capacidades** cuidam do resto: *Idioma antigo* traduz uma língua morta, *Transcrição* copia um texto mágico e *Encantamento* descobre o que um item encantado faz.
+- A magia *Detectar Magia* mostra todas as auras de uma vez, sem teste (veja [[Adivinhação]]).
 
 #### Idioma antigo
 *AST.* Línguas mortas, arcanas ou de civilizações perdidas.

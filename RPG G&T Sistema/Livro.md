@@ -64,52 +64,27 @@ Quando o resultado do *d12 natural* for igual a 12 o teste é considerado um *cr
 - Se o teste ainda assim falhar, ele vira um *sucesso parcial*: o personagem consegue o que queria, mas com um custo ou complicação escolhida pelo mestre. Ex: o personagem faz um teste. Ou uma *falha reduzida*: o pesonagem faz um teste de AST para barganhar com um vendedor pavio curto, falha, mas com um crítico, o vendedor não dá desconto, mas também não cobra mais caro.
 **Capacidades:** 
 Algumas ações requerem que o personagem tenha algum conhecimento prévio para sequer tentá-las; essas são as ações que vem de*capacidades*. *Capacidades* são conhecimentos que seu personagem adquiriu ao longo da vida. Ao criar um personagem você já escolhe algumas *capacidades* para ele, e pode aprender mais ao longo do jogo.
-Abaixo está uma lista de cada *capacidade* e quais testes um personagem que a possui pode realizar:
+Abaixo está uma lista de cada *capacidade*, seu nível (dificuldade de aprendê-la), atributo usado para seus testes e quais testes um personagem que a possui pode realizar:
 
-## Distribuindo os pontos
-1. **Comece com 0** (1d6) em todos os atributos.
-2. **Aplique a raça.** Cada raça tem um atributo forte, que começa com **+3** (1d8), e um fraco, que começa com **−2** (1d4). Os [[Humanos]] não têm nenhum dos dois: eles recebem **4 PA** para distribuir como quiserem. Veja [[Raça]].
-3. **A cada nível depois do 1º,** some **+1 PA** em um atributo à sua escolha. Veja [[Níveis]].
-
-No nível 20, são 19 PA ganhos por nível, o que não basta para levar tudo ao máximo. Um exemplo de personagem de nível 20: 1d12, 1d12, 1d10 e 1d8.
-
-
-
-
-**Como rolar um teste**
-Todo teste usa **um único atributo**. Role:
-
-**1d12 (o "d12 natural") + o dado do atributo**
-
-Se o total for igual ou maior que o **nível de dificuldade (ND)**, o teste é um sucesso. Use dados de cores diferentes para não confundir o d12 natural com o dado do atributo (principalmente quando o atributo também é 1d12).
-
-O mestre decide qual atributo é usado, mas os jogadores podem propor outro se a ação justificar. Abrir um baú pode ser um teste de VIG (forçar a tampa), DES ou AST (abrir a fechadura). Tudo depende do que o personagem está fazendo e do que o mestre permitir.
-
-## Testes e capacidades
-Qualquer personagem pode tentar os testes desta página. Tarefas que exigem conhecimento técnico (cozinhar, forjar, preparar poções, escrever pergaminhos) dependem de [[Capacidades]].
-
-## Dificuldades
-| ND | Dificuldade | Chance com d6 | d8 | d10 | d12 |
-| -- | ----------- | ------------- | -- | --- | --- |
-| 7 | Fácil | 79% | 84% | 88% | 90% |
-| 10 | Normal | 54% | 62% | 70% | 75% |
-| 13 | Difícil | 29% | 37% | 46% | 54% |
-| 16 | Muito difícil | 8% | 16% | 23% | 31% |
-| 19 | Lendário | 0% | 3% | 8% | 15% |
-
-## Crítico
-Se o d12 natural mostrar **12**, o teste é um crítico:
-- Se o teste passar, é um **sucesso com algo a mais**: a ação é mais rápida, mais silenciosa, revela uma informação extra, etc.
-- Se o teste ainda assim falhar, ele vira um **sucesso parcial**: o personagem consegue o que queria, mas com um custo ou complicação escolhida pelo mestre.
-
-O crítico não dá bônus numérico. Em combate, o crítico funciona de forma diferente (veja [[Combate]]).
-
-## Testes comuns
-Esta lista é uma referência, não uma regra fechada.
-
-| Atributo | Em combate | Exploração e social |
-| -------- | ---------- | ------------------- |
-| **DES** | Ataque à distância e com armas Leves (veja [[Armas]]) | Furtividade, acrobacia e equilíbrio, furtar e truques de mão, abrir fechaduras, desarmar armadilhas |
-| **VIG** | Ataque com qualquer arma corpo a corpo, ações de luta | Forçar, quebrar e erguer, escalar, nadar e saltar, aguentar veneno, doença, frio, fome e cansaço |
-| **AST** | Investigar (descobrir os atributos de um inimigo), primeiros socorros | Deduzir e achar pistas, conhecimento (história, nobreza, geografia, criaturas), decifrar, persuadir e negociar, enganar e disfarçar, etiqueta, criar e consertar itens, medicina |
-| **VON** | Conjurar magias | Perceber (emboscadas, sons, detalhes), perceber mentiras e intenções, sobrevivência, rastrear e orientar-se, conhecimento arcano e oculto, identificar magia, lidar com animais, concentração |
+| Capacidade | Nível | Atributo | O que permite fazer |
+| ---------- | ----- | -------- | ------------------- |
+| **Idioma adicional** | Simples | AST | Falar mais um idioma. Cada idioma é uma capacidade separada. |
+| **Cavalgar** | Simples | DES | Viajar montado. Lutar montado é só para o [[Jóquei]]. |
+| **Tocar instrumentos** | Simples | DES ou AST | Tocar qualquer instrumento, sozinho ou para uma plateia. |
+| **Leitura de mapas** | Simples | AST | Usar mapas, até os antigos, danificados ou em código. |
+| **Cozinhar** | Média | AST | Preparar refeições, que recuperam PV e PE fora de combate. |
+| **Costurar** | Média | DES | Fazer roupas e disfarces. Fabricar e reforçar armaduras leves, chapéus e peças de vestir. |
+| **Carpintaria** | Média | VIG ou DES | Construir em madeira, de um móvel a um barco. Fabricar arcos, focos e instrumentos. |
+| **Ferraria** | Média | VIG | Consertar ferramentas, armas e armaduras. Fabricar itens de ferro, como espadas, escudos e elmos. |
+| **Adestrar animais** | Média | VON | Treinar animais e domar montarias selvagens. |
+| **Herbalismo** | Média | VON | Reconhecer plantas e colher ervas para a *Alquimia*. |
+| **Navegação** | Média | VON ou AST | Conduzir um barco e manter a rota no mar. |
+| **Pintura e caligrafia** | Média | DES | Pintar, escrever com letra ornamentada e falsificar documentos. |
+| **Alquimia** | Complexa | AST | Preparar poções, remédios, elixires, venenos e bálsamos. |
+| **Transcrição** | Complexa | VON | Copiar textos mágicos e escrever pergaminhos e grimórios. |
+| **Engenhocaria** | Complexa | AST ou DES | Montar mecanismos e armadilhas. Fabricar bestas, armas de fogo, morteiros e bombas. |
+| **Cirurgia** | Complexa | AST | Tratar ferimentos graves e salvar quem está *Morrendo*. |
+| **Forja de armas finas** | Complexa | VIG | Fabricar itens de aço e de prata, e *forjar* ou *reforjar* itens de metal. Exige *Ferraria*. |
+| **Encantamento** | Complexa | VON | Fabricar joias e itens de invocação, e gravar magias em focos. |
+| **Misticismo** | Complexa | VON | Sentir a magia por perto e compreender textos, rituais e maldições. |
+| **Idioma antigo** | Complexa | AST | Ler línguas mortas, arcanas ou de civilizações perdidas. |
