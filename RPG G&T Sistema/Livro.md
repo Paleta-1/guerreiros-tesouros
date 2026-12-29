@@ -41,7 +41,7 @@ Para referência, aqui está uma tabela de testes comuns e quais atributos eles 
 No geral, um teste que falhou não pode ser tentado novamente por um personagem na mesma cena, uma vez que seria possível forçar o sucesso do teste com múltiplas rolagens. Ex: quebrar um objeto, tentar abrir uma fechadura, 
 **Dificuldade:**
 O mestre também decide qual é o *nível de dificuldade* (ND) do teste, isto é, o número mínimo que o jogador precisa tirar para ter sucesso. Para testes que aceitam muitiplos atributos, a dificuldade pode ser diferente para cada atributo.
-A dificuldade do teste não depende da habilidade do personagem, o teste tem a mesma ND para qualquer um. O que vai diferenciar é o dado que o personagem tem no atributo do teste.
+A dificuldade do teste não depende da habilidade do personagem, o teste tem o mesmo ND para qualquer um. O que vai diferenciar é o dado que o personagem tem no atributo do teste.
 Abaixo há duas tabelas de referência, a primeira, o valor de cada dificuldade e o que ela representa. A segunda, a chance de sucesso de cada teste dependendo do dado do atributo:
 
 | ND  | Dificuldade       | O que significa                                                                   |
@@ -59,10 +59,10 @@ Abaixo há duas tabelas de referência, a primeira, o valor de cada dificuldade 
 | 13 | 29% | 37% | 46% | 54% |
 | 16 | 8% | 16% | 23% | 31% |
 | 19 | 0% | 3% | 8% | 15% |
-Esses são apenas valores de referência, se o mestre achar que a ND de algo deveria ser um meio termo entre duas dificuldades, então ele pode escolher outro valor.
+Esses são apenas valores de referência, se o mestre achar que o ND de algo deveria ser um meio termo entre duas dificuldades, então ele pode escolher outro valor.
 **Disputas:**
 Algumas vezes, personagens fazem ações contrárias a de outro, como numa queda de braço. Para rolar o teste nessas situações, o mestre tem dois caminhos
-- ND fixa: assim como qualquer outro teste, o mestre define uma ND e um atributo para o teste e o personagem deve conseguir um valor no dado maior ou igual para passar.
+- ND fixo: assim como qualquer outro teste, o mestre define um ND e um atributo para o teste e o personagem deve conseguir um valor no dado maior ou igual para passar.
 - Teste oposto (recomendado): ambos os personagens rolam um teste do mesmo atributo, quem tiver o resultado final maior, ganha. Se o valor for igual, ganha quem tirar o maior valor no *dado do atributo*, se esse também for o mesmo, os dois rolam de novo. Ex 1: dois personagens estão apostando e rolam VON para descobrir quem tem a carta vencedora, personagem A tira 6 em seu *d12 natural* e 4 em seu dado de VON, para um valor total de 10, personagem B tira 5 em seu *d12 natural* e 6 em seu dado de VON, para um valor total de 11; personagem B ganha a aposta. Ex 2: na mesma situação, personagem A tira 2 em seu *d12 natural* e 7 em seu dado de VON,  para um valor total de 9, personagem B tira 5 em seu *d12 natural* e 4 em seu dado de VON, para um valor total de 9; personagem A ganha a aposta.
 **Crítico:**
 Quando o resultado do *d12 natural* for igual a 12 o teste é considerado um *crítico*:
