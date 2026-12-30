@@ -9,14 +9,14 @@
 **Introdução:**
 Testes são um dos aspectos mais fundamentais dos RPGs de mesa; com uma rolagem de dados, é definido se seu personagem consegue ou não fazer alguma ação que tentou.
 **Atributos:**
-Diferentes ações requerem habilidades diferentes para serem feitas; por isso, em G&T, todo personagem tem 4 *atributos* principais: *Astúcia* (AST), *Destreza* (DES), *Vigor*  (VIG) e *Vontade* (VON), e cada um representa diferentes competências:
+Diferentes ações requerem habilidades diferentes para serem feitas; por isso, em G&T, todo personagem tem 4 *atributos* principais: *Astúcia* (AST), *Destreza* (DES), *Vigor* (VIG) e *Vontade* (VON), e cada um representa diferentes competências:
 
 | Atributo           | O que é                                                        |
 | ------------------ | -------------------------------------------------------------- |
-| **Astúcia (AST)**  | inteligência, carisma e raciocínio                             |
+| **Astúcia (AST)**  | inteligência, conhecimento, carisma e raciocínio               |
 | **Destreza (DES)** | agilidade, precisão e reflexos                                 |
 | **Vigor (VIG)**    | força, resistência e vitalidade                                |
-| **Vontade (VON)**  | sabedoria, percepção, conhecimentos ocultos e força de vontade |
+| **Vontade (VON)**  | intuição, percepção, conhecimentos ocultos e força de vontade  |
 
 **Valor e dado:**
 Cada atributo tem um *valor*, medido em *pontos de atributo* (PA), e um *dado*, que depende do valor:
@@ -48,7 +48,8 @@ Para referência, aqui está uma tabela de testes comuns e quais atributos eles 
 **Falhando em testes:**
 No geral, fora de combate, um teste que falhou não pode ser tentado novamente pelo mesmo personagem na mesma cena, uma vez que seria possível forçar o sucesso do teste com múltiplas rolagens. Ex.: quebrar um objeto, tentar abrir uma fechadura.
 No entanto, falhar em alguns testes tem penalidades notáveis (ex.: tentar escalar uma parede, cair e tomar dano), e naturalmente os jogadores vão querer evitar falhar múltiplas vezes. Nesses casos, se o mestre achar justo, pode permitir que o teste seja tentado mais de uma vez.
-No geral, outro personagem do grupo pode fazer um teste em que alguém já falhou, mas o mestre pode barrar isso se achar mais justo, a não ser que esse segundo personagem tente de uma forma diferente. Ex.: o personagem A faz um teste de VIG para tentar quebrar uma caixa e abri-la, e falha. O personagem B pode então fazer um teste de AST para tentar desmontá-la.
+Quando basta que um personagem consiga, como ao abrir uma caixa, os outros também não podem refazer o teste depois que alguém falhou, a não ser que tentem de uma forma diferente. Ex.: o personagem A faz um teste de VIG para tentar quebrar a caixa, e falha. O personagem B pode então fazer um teste de AST para tentar desmontá-la. Se mais de um personagem quiser tentar da mesma forma, eles devem fazer um *teste assistido* desde o começo (explicado mais abaixo). O mestre pode abrir exceções, se achar justo.
+Já nos testes que cada um faz por si, como escalar uma parede ou aguentar um veneno, cada personagem rola o seu normalmente.
 **Dificuldade:**
 O mestre também decide qual é o *nível de dificuldade* (ND) do teste, isto é, o número mínimo que o jogador precisa tirar para ter sucesso. Para testes que aceitam múltiplos atributos, a dificuldade pode ser diferente para cada atributo.
 A dificuldade do teste não depende da habilidade do personagem: o teste tem o mesmo ND para qualquer um. O que vai diferenciar é o dado que o personagem tem no atributo do teste.
