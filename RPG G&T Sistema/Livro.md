@@ -92,7 +92,7 @@ Nos combates, o crítico funciona de forma diferente, explicada no próximo cap�
 Algumas ações requerem que o personagem tenha algum conhecimento prévio para poder tentá-las; essas são as ações que vêm de *capacidades*. *Capacidades* são conhecimentos que seu personagem adquiriu ao longo da vida. Ao criar um personagem, você já escolhe algumas *capacidades* para ele, e pode aprender mais ao longo do jogo.
 Alguns exemplos de *capacidades* são: Cozinhar, Ferraria e Alquimia.
 Diferentes *capacidades* possuem diferentes níveis (a dificuldade de aprendê-las), e isso se reflete em seus testes: testes que requerem *capacidades simples* e *médias* podem ser tentados por personagens que não as possuem, com ND +3, e o resultado sempre será grosseiro. Ex.: um personagem sem a *capacidade* Cozinhar que tenta preparar uma refeição deve fazer um teste de ND 13 (normalmente seria 10) e, mesmo se tiver sucesso, a refeição não passa de *simples*. Ações que requerem *capacidades complexas* não podem nem ser tentadas por personagens que não as possuem.
-A lista completa de capacidades está na Parte 3: O personagem, no Capítulo 11.
+A lista completa de capacidades está na Parte 3: O personagem, Capítulo 11.
 ### Capítulo 5. ~ Combate
 **Introdução**
 O combate é outro dos pilares mais importantes em RPGs. Em G&T o combate tenta ser o mais parecido possível com um RPG tático digital. Em termos práticos, o combate é um cena de batalha entre personagens e possui suas próprias regras.
@@ -162,34 +162,18 @@ Em termos matemáticos, esse valor é a *distância de Manhattan*, calculada som
 - Início: Após declarar o início da cena de combate, o mestre posiciona os inimigos no tabuleiro e define a área onde os jogadores podem começar. Os jogadores então decidem onde vão posicionar seus personagens.
 - Fim: O combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende.
 **Rodada e turnos:**
-
-
-O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em Fire Emblem:
-1. **Turno dos aliados:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada um faz a vez completa antes que o próximo comece. Quem fortalece os outros, como o [[Arauto]], costuma render mais agindo primeiro. NPCs aliados agem neste turno, quando o mestre decidir.
-2. **Turno dos inimigos:** todos os inimigos agem, na ordem que o mestre quiser, seguindo as regras de *Controlando Inimigos*, abaixo.
-
+O combate é dividido em *rodadas*, e cada rodada tem dois *turnos*:
+1. Turno dos aliados: todos os personagens dos jogadores agem, na ordem que eles decidiram. Cada um faz a vez completa antes que o próximo comece. NPCs aliados agem neste turno, o mestre que os contro-la e decide onde que eles entram na ordem de agir.
+2. Turno dos inimigos: todos os inimigos agem, na ordem que o mestre quiser, seguindo as regras de *Controlando Inimigos*, abaixo.
 Quando os dois turnos terminam, começa uma nova rodada.
+Por padrão, o primeiro turno é dos *aliados*, a não que sejam surpreendidos (uma emboscada, por exemplo. Se o mestre quiser dar a chance dos jogadores perceberem e poderem começar, ele pode permitir que seja rolado um teste assistido de VON, pelo grupo todo, com ND de sua escolha. Se os *aliados* não perceberem, o primeiro turno é dos *inimigos*. Quem não pode ser surpreendido, como personagens da raça *bestial* (explicação mais detalhada das raças na Parte 3: O personagem, Capítulo 9), faz a vez dele antes desse primeiro turno dos *inimigos*.
+**Ações:**
+Após decidirem a ordem de agir, em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: *ação de movimento* e *ação padrão*, porém, com certos poderes também é possível fazer *ação livre* e *ação de reação*. Conversar entre os jogadores não conta como ação
+Um personagem não pode usar sua *ação de movimento* depois de sua *ação padrão*, *ações livres* não tem restrições de ordem e *ações de reação* são feitas no turno dos *inimigos*.
+O personagem não é obrigado a usar todas as suas ações, e pode pular alguma se preferir.
+**Ação de movimento:** Serve para se movimentar no tabuleiro, ou para se livrar de condições como *caído* e *agarrado* (explicação mais detalhada sobre condições na Parte 2, capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca. Nesses casos, você a gasta a *ação* nisso ao invés de se movimentar.
+**Ação padrão:** A ação principal da *vez* de um personagem. Há uma extensa gamas de opções que uma *ação padrão* pode fazer, a lista está abaixo:
 
-- **Quem começa:** o turno dos aliados vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração. Em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, o primeiro turno é o dos inimigos. Quem não pode ser surpreendido, como os [[Bestiais]], faz a vez dele antes desse primeiro turno dos inimigos.
-- **Durações:** "até o início do seu próximo turno" e "N rodadas" contam pelos turnos do lado de quem aplicou o efeito (veja [[Magias]]). Por isso, os efeitos que terminam na mesma rodada acabam todos juntos, assim que o turno daquele lado começa.
-- **Conversar é livre:** vocês podem bolar estratégias no meio do combate. Mas recomendamos que o mestre cronometre o turno dos aliados: **1 minuto por personagem para o turno inteiro** (4 jogadores, 4 minutos), para planejar e agir juntos. No calor da batalha não há tempo para pensar! Isso deixa as lutas mais rápidas e faz os jogadores planejarem durante o turno dos inimigos.
-
-## Ações
-| Ação | Quantas | Para que serve |
-| ---- | ------- | -------------- |
-| **Movimento** | 1 por turno | Se deslocar até o seu MOV, ou outro uso que uma regra permita. |
-| **Padrão** | 1 por turno | Atacar, conjurar e quase todo o resto. |
-| **Livre** | 1 por turno | Só com um poder, magia ou item que diga "ação livre". |
-| **Reação** | 1 por rodada | Ataque de oportunidade, ou outra reação que um poder, magia ou item permita. |
-
-**A ordem importa:** depois da ação padrão, você não pode mais fazer a ação de movimento, mesmo que tenha sobrado MOV. A exceção é o [[Jóquei]] montado, que pode mover o resto do MOV depois de uma ação padrão que não cause dano (veja [[Montarias]]).
-
-#### Ação de movimento
-Serve para se deslocar (veja *Distância* em [[Tabuleiro]]). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca ou se levantar quando você está *Caído*. Nesse caso, você a gasta nisso no lugar de se deslocar.
-
-Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feito com a ação padrão.
-
-#### Ação padrão
 | Ação | O que você faz |
 | ---- | -------------- |
 | **Atacar** | Um ataque simples com uma arma. |
@@ -204,12 +188,25 @@ Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feit
 Qualquer outra coisa que você queira fazer também custa a ação padrão, se o mestre não disser o contrário.
 
 **Mexer com um item** é uma destas seis coisas:
-- **Trocar:** empunhar outra arma do seu inventário, ou trocar uma armadura ou um acessório.
-- **Usar um equipamento:** pegar no seu inventário uma ferramenta, como uma corda ou um kit de escalada, e já usá-la. Se ela servir para passar por um obstáculo, você passa por ele nessa mesma ação.
-- **Consumir:** usar um consumível do seu cinto, como uma poção ou um pergaminho (veja *Cinto* em [[Consumíveis]]).
+- **Trocar:** trocar um objeto que você está empunhando, ou uma armadura ou um acessório por outro que está em seu inventário.
+- **Usar um equipamento:** pegar uma ferramenta no seu inventário, como uma corda ou um kit de escalada, e já usá-la. Se ela servir para passar por um obstáculo, você passa por ele nessa mesma ação.
+- **Consumir:** usar um consumível do seu cinto, como uma poção ou um pergaminho.
 - **Entregar:** passar um item para um aliado adjacente que aceite.
 - **Forçar:** fazer alguém adjacente consumir um item que possa ser dado na boca, como uma poção, um remédio ou um elixir. Um aliado aceita sem teste. Contra um inimigo, faça um teste de DES ou de VIG, à sua escolha, contra a ESQ dele.
 - **Coletar:** pegar algo do cenário e guardar no seu inventário.
+Explicação detalhada sobre equipamentos na Parte 3: O personagem, Capítulo 12.
+
+| Ação | Quantas | Para que serve |
+| ---- | ------- | -------------- |
+| **Movimento** | 1 por turno | Se deslocar até o seu MOV, ou outro uso que uma regra permita. |
+| **Padrão** | 1 por turno | Atacar, conjurar e quase todo o resto. |
+| **Livre** | 1 por turno | Só com um poder, magia ou item que diga "ação livre". |
+| **Reação** | 1 por rodada | Ataque de oportunidade, ou outra reação que um poder, magia ou item permita. |
+
+
+
+
+
 
 #### Ataque de oportunidade
 *Reação que todo personagem tem.* Quando um inimigo **sai do seu alcance corpo a corpo** durante a ação de movimento dele, você pode fazer um ataque corpo a corpo contra ele, no último quadrado em que ele ainda está ao seu alcance.
