@@ -22,6 +22,7 @@ Os desenhos desta página foram feitos em uma planilha, com estas cores:
 | Vermelho | inimigo |
 | Azul | alcance |
 | Amarelo | área de efeito |
+| Laranja | inimigo dentro de uma área de efeito |
 
 #### Dentro e fora
 Só valem os quadrados de dentro do tabuleiro. Como quase sempre sobram quadrados, pinte ou risque os que ficam de fora. Para paredes, marque um X.
@@ -45,7 +46,7 @@ Tudo se mede em quadrados, andando de 1 em 1 e **sem diagonais**.
 
 ![[IMG_1039.jpeg|360]]
 
-Os números são a distância até o ponto (4, d). Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e quase todas as áreas.
+Os números são a distância até o ponto (4, d), ou seja, linha 4 e coluna D. Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e quase todas as áreas.
 
 Os quadrados a 1 de distância são os **adjacentes**, um diamante de tamanho 1:
 
@@ -147,7 +148,7 @@ Exemplo: o Defensor empurra um orc 3 quadrados, mas há uma parede depois do pri
 
 ## Direção e flanqueamento
 #### Para que lado você olha
-A direção importa para quem ataca **você**. Durante o seu turno, você pode se virar à vontade. No fim da sua vez, você fica olhando para o lado do último quadrado que atacou ou afetou:
+A direção importa para quem ataca **você**. Durante a sua vez, você pode se virar à vontade. No fim da sua vez, você fica olhando para o lado do último quadrado que atacou ou afetou:
 
 ![[IMG_1056.jpeg|378]]
 

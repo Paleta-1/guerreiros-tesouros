@@ -65,6 +65,7 @@ Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feit
 | **Ação de luta** | Agarrar, derrubar ou empurrar (veja *Ações de luta*, abaixo). |
 | **Defender** | Até o início do seu próximo turno, você recebe +5 de DEF, +2 de ESQ e +2 de RES. |
 | **Mexer com um item** | Trocar, usar, consumir, entregar, forçar ou coletar um item (veja abaixo). |
+| **Primeiros socorros** | Um teste de AST, ND 10, para remover uma penalidade de PV, como um veneno, de você ou de alguém adjacente (veja *Como ajudar* em [[Pontos de Vida]]). |
 | **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define o ND, e quanto melhor o resultado, mais detalhes ele dá. Contra inimigos, veja *Investigando uma ameaça* em [[Ameaças]]. |
 | **Convencer** | Um teste de AST para negociar no meio da luta: uma rendição, uma trégua ou outra condição que mude a batalha. |
 
