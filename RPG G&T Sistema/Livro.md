@@ -92,4 +92,5 @@ Algumas ações requerem que o personagem tenha algum conhecimento prévio para 
 Alguns exemplos de *capacidades* são: Cozinhar, Ferraria e Alquimia.
 Diferentes *capacidades* possuem diferentes níveis (a dificuldade de aprendê-las), e isso se reflete em seus testes: testes que requerem *capacidades simples* e *médias* podem ser tentados por personagens que não as possuem, com ND +3, e o resultado sempre será grosseiro. Ex.: um personagem sem a *capacidade* Cozinhar que tenta preparar uma refeição deve fazer um teste de ND 13 (normalmente seria 10) e, mesmo se tiver sucesso, a refeição não passa de *simples*. Ações que requerem *capacidades complexas* não podem nem ser tentadas por personagens que não as possuem.
 A lista completa de capacidades está na Parte 3: O personagem, no Capítulo 11.
+### Capítulo 5. ~ Testes
 
