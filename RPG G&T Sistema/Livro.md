@@ -112,11 +112,58 @@ Alguns termos são recorrentes na explicação do combate e, nesse contexto, sem
 | **Inimigos**   | Todos os que lutam contra os jogadores.                                                                                              |
 | **Alvo**       | Quem recebe um ataque, uma magia ou um efeito.                                                                                       |
 | **Adjacente**  | A 1 quadrado de distância, sem contar as diagonais.                                                                                  |
-**Iniciando um Combate:**
-A cena de combate se inicia quando os *aliados* e os *inimigos* vão se enfrentar. Nesse momento, o cenário do jogo vira um *tabuleiro*
+**Tabuleiro:**
+Quando a cena de combate se inicia, o cenário do jogo vira um *tabuleiro:* uma grade de quadrados cujo tamanho e formato são definidos pelo mestre. Os lados dos quadrados equivalem a 1,5m.
+Para desenhar um tabuleiro na prática, é possível usar: 
+- Papel quadriculado: você não precisa tomar cuidado para não apagar as linhas. Mas papel é frágil: depois de apagar várias vezes, é provável que rasgue.
+- Quadro branco: dá para desenhar e apagar infinitas vezes. Um só vai servir para sempre (talvez não dê para dizer o mesmo das canetas (^^” ).
+- Tabuleiro próprio de RPG: o mais caro, porém o melhor. Você desenha nele como no quadro branco, as linhas não somem, e alguns têm a imagem de um campo ou de um piso. É o que mais recomendamos, mas não é preciso gastar um tostão se não quiser.
+- Planilha digital: a mais fácil em uma sessão on-line, no computador. Permite mudanças rápidas, com símbolos e cores.
+
+Os desenhos usados para ilustrar o tabuleiro nesse livro foram feitos em uma planilha.
+Legenda das cores:
+
+| Cor | Significado |
+| --- | ----------- |
+| Branco | dentro do tabuleiro |
+| Cinza | fora do tabuleiro, ou um obstáculo |
+| Verde | jogador |
+| Vermelho | inimigo |
+| Azul | alcance |
+| Amarelo | área de efeito |
+| Laranja | inimigo dentro de uma área de efeito |
+**Dentro e fora do tabuleiro:**
+Na cena de combate, só valem os quadrados de dentro do tabuleiro. A forma mais fácil de representar o quadrados de dentro do tabuleiro é simplesmente deixando-os em branco. Para os quadrados de fora, pinte-os ou risque-os, e para paredes e obstáculos faça alguma outra marcação, como um X.
+
+![[Pasted image 20261230000317.png|375]]
+
+O mestre avisa antes da batalha o que acontece com quem tenta sair: em uma arena fechada é impossível, e em um campo aberto pode contar como fugir. Dá até para misturar os dois, como em um corredor.
+Nas ilustrações do livro, eles foram sempre considerados como paredes.
+**Quem está no tabuleiro:**
+Todos os *aliados* e *inimigos* aparecem no tabuleiro. Quem está na cena, mas não participa do combate, não aparece. Personagens que não atacam, mas tem relevância no combate, também aparecem. Ex: alguém que precisa ser protegido, como em uma missão de escolta.
+No geral, cada criatura ocupa um quadrado. As grandes podem ocupar mais: 2x2, 3x3 ou até mais do que isso.
+Toda criatura no tabuleiro olha para uma das quatro direções cardeais (cima, baixo, esquerda e direita, se olhar o tabuleiro com uma visão de cima). A direção que ela olha é indicada com uma seta.
+Para diferenciar quem é quem, basta ser criativo: uma letra, um número ou uma forma geométrica desenhada no quadrado já resolve. Para uma criatura grande, repita o símbolo em cada quadrado ou faça uma seta grande.
+Exemplo de uma grade com um aliado e dois inimigos:
+
+![[IMG_1038.jpeg|380]]
+
+**Distância:**
+A distância sempre é medida em quadrados, contando de 1 em 1 e **sem diagonais**
+Abaixo há um exemplo de grade com o ponto de referência no quadrado \[4, D] (indicação de linha e coluna, respectivamente). Os quadrados ao seu redor estão indicados com números que representam suas distâncias ao quadrado \[4, D]:
+
+![[Pasted image 20261230004104.png|341]]
+
+Esse formato é chamado de *diamante*. Representado na imagem na está um "diamante de tamanho 3". Para chegar nessa forma, basta pensar: "A partir do ponto de referêcia, se eu me movimentar apenas um quadrado por vez, sem diagonais, quantos movimentos eu preciso para chegar em outro quadrado". Seguindo essa lógica, o tamanho do diamente é o mesmo que a quantidade máxima de movimentos e dessa forma, um quadrado na diagonal é como se fosse 2 de distância.
+Em termos matemáticos, esse valor é a *distância de Manhattan*, calculada somando as diferenças absolutas entre as coordenadas dos quadrados, Ex.: distância entre o quadrado \[4, D] (D = 4), e o quadrado \[6, E] (E =  5) -> |4 - 6| + |4 - 5| = 2 + 1 = 3, assim como indicado na imagem.
+É importante compreender o *diamante* pois, no combate é com ele que se calcula a distância de movimento, alcance de ataques e a maioria das áreas de efeito.
+
+**Início e fim do combate:**
+- Início: Após declarar o início da cena de combate, o mestre posiciona os inimigos no tabuleiro e define a área onde os jogadores podem começar. Os jogadores então decidem onde vão posicionar seus personagens.
+- Fim: O combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende.
+**Rodada e turnos:**
 
 
-## Rodada e turnos
 O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em Fire Emblem:
 1. **Turno dos aliados:** todos os personagens dos jogadores agem, na ordem que eles quiserem. Cada um faz a vez completa antes que o próximo comece. Quem fortalece os outros, como o [[Arauto]], costuma render mais agindo primeiro. NPCs aliados agem neste turno, quando o mestre decidir.
 2. **Turno dos inimigos:** todos os inimigos agem, na ordem que o mestre quiser, seguindo as regras de *Controlando Inimigos*, abaixo.
