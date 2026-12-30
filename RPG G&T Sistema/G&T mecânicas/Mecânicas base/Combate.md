@@ -37,7 +37,7 @@ O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em
 
 Quando os dois turnos terminam, começa uma nova rodada.
 
-- **Quem começa:** o turno dos aliados vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração. Em caso de dúvida, pode pedir um teste de VON (perceber). Se os jogadores forem surpreendidos, o primeiro turno é o dos inimigos. Quem não pode ser surpreendido, como os [[Bestiais]], faz a vez dele antes desse primeiro turno dos inimigos.
+- **Quem começa:** o turno dos aliados vem primeiro, a menos que eles sejam **surpreendidos** (uma emboscada, por exemplo). O mestre decide pela narração. Em caso de dúvida, pode pedir um teste de VON para perceber: um personagem rola, e os outros podem ajudar, como em um *teste assistido* (veja [[Testes]]). Se o teste falhar, o grupo todo é surpreendido, e o primeiro turno é o dos inimigos. Quem não pode ser surpreendido, como os [[Bestiais]], faz a vez dele antes desse primeiro turno dos inimigos.
 - **Durações:** "até o início do seu próximo turno" e "N rodadas" contam pelos turnos do lado de quem aplicou o efeito (veja [[Magias]]). Por isso, os efeitos que terminam na mesma rodada acabam todos juntos, assim que o turno daquele lado começa.
 - **Conversar é livre:** vocês podem bolar estratégias no meio do combate. Mas recomendamos que o mestre cronometre o turno dos aliados: **1 minuto por personagem para o turno inteiro** (4 jogadores, 4 minutos), para planejar e agir juntos. No calor da batalha não há tempo para pensar! Isso deixa as lutas mais rápidas e faz os jogadores planejarem durante o turno dos inimigos.
 
@@ -65,6 +65,7 @@ Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feit
 | **Ação de luta** | Agarrar, derrubar ou empurrar (veja *Ações de luta*, abaixo). |
 | **Defender** | Até o início do seu próximo turno, você recebe +5 de DEF, +2 de ESQ e +2 de RES. |
 | **Mexer com um item** | Trocar, usar, consumir, entregar, forçar ou coletar um item (veja abaixo). |
+| **Primeiros socorros** | Um teste de AST, ND 10, para remover uma penalidade de PV, como um veneno, de você ou de alguém adjacente (veja *Como ajudar* em [[Pontos de Vida]]). |
 | **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define o ND, e quanto melhor o resultado, mais detalhes ele dá. Contra inimigos, veja *Investigando uma ameaça* em [[Ameaças]]. |
 | **Convencer** | Um teste de AST para negociar no meio da luta: uma rendição, uma trégua ou outra condição que mude a batalha. |
 
