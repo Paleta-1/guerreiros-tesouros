@@ -48,6 +48,23 @@
             }
           },
           {
+            "id": "58ee040a1fad2ea1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Tabuleiro"
+            }
+          },
+          {
             "id": "27d7e2d86b6c91d1",
             "type": "leaf",
             "state": {
@@ -157,7 +174,8 @@
               "title": "Marcadores"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -278,11 +296,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "27d7e2d86b6c91d1",
+  "active": "50783a62d04a9e40",
   "lastOpenFiles": [
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
+    "RPG G&T Sistema/Livro.md",
     "RPG G&T Sistema/Estrutura do livro.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
-    "RPG G&T Sistema/Livro.md",
+    "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Capacidades.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
     "conflict-files-obsidian-git.md",
@@ -304,8 +324,6 @@
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Mamute.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Lobo.md",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Enxame de Insetos.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Dragão.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Dinossauros.md",
     "Anexos/513VKblvdTL.jpg",
     "Anexos/Pasted image 20260914181023.png",
     "Sem título 1.base",
