@@ -112,6 +112,25 @@ Alguns termos são recorrentes na explicação do combate e, nesse contexto, sem
 | **Inimigos**   | Todos os que lutam contra os jogadores.                                                                                              |
 | **Alvo**       | Quem recebe um ataque, uma magia ou um efeito.                                                                                       |
 | **Adjacente**  | A 1 quadrado de distância, sem contar as diagonais.                                                                                  |
+
+**Subatributos:**
+Além dos 4 *atributos*, toda criatura tem *subatributos*, os números usados no combate. Eles são baseados nos *atributos*, no nível, na raça, na classe e em itens (explicação de como calcular os*subatributos* no Capítulo 8.).
+Eles são:
+
+| Subatributo                | De onde vem                       | Para que serve                                                                     |
+| -------------------------- | --------------------------------- | ---------------------------------------------------------------------------------- |
+| **PV** (pontos de vida)    | VIG, raça, classe e nível         | Quanto dano você aguenta.                                                          |
+| **PE** (pontos de energia) | VON, classe e nível               | O que você gasta para usar poderes e magias.                                       |
+| **MOV** (movimento)        | DES e raça                        | Quantos quadrados você anda com uma *ação de movimento*.                           |
+| **ESQ** (esquiva)          | DES e itens                       | O número que um ataque físico precisa alcançar para acertar você.                  |
+| **RES** (resistência)      | VON e itens                       | O número que uma magia precisa alcançar para acertar você.                         |
+| **DEF** (defesa)           | armadura, capacete e escudo       | Quanto dano físico você desconta de cada golpe que recebe. Não vale contra magias. |
+| **PRE** (precisão)         | AST e arma                        | O bônus no teste de ataque e no teste de magia.                                    |
+| **DAN** (dano)             | arma ou magia, e *atributo-chave* | O que você rola para saber o dano, quando acerta.                                  |
+| **CRI** (taxa de crítico)  | arma e itens                      | O menor valor do *d12 natural* que faz um crítico.                                 |
+
+PRE, DAN e CRI mudam de acordo com a arma ou a magia que você usa. O *atributo-chave* é o atributo da arma (DES ou VIG) e vale para o teste de ataque e para o DAN. Nas magias, o teste usa VON, e o DAN usa AST.
+
 **Tabuleiro:**
 Quando a cena de combate se inicia, o cenário do jogo vira um *tabuleiro:* uma grade de quadrados cujo tamanho e formato são definidos pelo mestre. Os lados dos quadrados equivalem a 1,5m.
 Para desenhar um tabuleiro na prática, é possível usar: 
@@ -138,7 +157,7 @@ Na cena de combate, só valem os quadrados de dentro do tabuleiro. A forma mais 
 ![[Pasted image 20261230000317.png|375]]
 
 O mestre avisa antes da batalha o que acontece com quem tenta sair: em uma arena fechada é impossível, e em um campo aberto pode contar como fugir. Dá até para misturar os dois, como em um corredor.
-Nas ilustrações do livro, eles foram sempre considerados como paredes.
+Nas ilustrações do livro, eles foram sempre considerados como obstáculos que impedem a passagem.
 **Quem está no tabuleiro:**
 Todos os *aliados* e *inimigos* aparecem no tabuleiro. Quem está na cena, mas não participa do combate, não aparece. Personagens que não atacam, mas tem relevância no combate, também aparecem. Ex: alguém que precisa ser protegido, como em uma missão de escolta.
 No geral, cada criatura ocupa um quadrado. As grandes podem ocupar mais: 2x2, 3x3 ou até mais do que isso.
@@ -228,68 +247,62 @@ A *ação de reação* que todo personagem pode fazer por padrão é o *ataque d
 | **Padrão** | 1 por turno | Atacar, conjurar e quase todo o resto. |
 | **Livre** | 1 por turno | Só com um poder, magia ou item que diga "ação livre". |
 | **Reação** | 1 por rodada | Ataque de oportunidade, ou outra reação que um poder, magia ou item permita. |
+**Linha de Visão:**
+Algumas ações, especialmente ataques, requerem que a *linha de visão* de um personagem até o quadrado do alvo não esteja bloqueada.
+Um buraco ou um obstáculo no chão impede você de andar, mas não bloqueia sua *linha de visão*.
+Como mostrado na imagem abaixo, um personagem com 2 de alcance ainda pode atacar os quadrados válidos através desse tipo de obstáculo:
+
+![[Pasted image 20260914221538.png|337]]
+
+Já uma parede, ou outro obstáculo grande, bloqueia a *linha de visão*. Para saber se ela está bloqueada, trace uma linha do centro do quadrado do personagem que está vendo até o centro do quadrado que ele quer verificar se tem *linha de visão*. Se a linha passar pelo obstáculo, a *linha de visão* está obstruída.
+Na situação da imagem abaixo, a parede não bloqueia a *linha de visão* do *aliado* até o *inimigo*:
+
+![[Pasted image 20260915001851.png|332]]
+
+Já aqui, a linha passa no meio da parede, então a *linha de visão* está bloqueada:
+
+![[Pasted image 20260915002045.png|327]]
+
+Se a linha pegar só de raspão, ou só encostar em uma ponta, a *linha de visão* não conta como bloqueada. Vale para os dois lados: 
+
+![[Pasted image 20260914231651.png|328]]
+
+![[Pasted image 20260915010059.png|327]]
+
+Raramente um obstáculo ocupa o quadrado inteiro, então considere que o personagem se inclinou um pouco. Na dúvida, o mestre decide, de preferência a favor de quem está olhando.
+Magias em área podem ser conjuradas mesmo através de paredes. As de alvo único precisam da linha de visão.
+Quem está escondido atrás de uma parede não é visto. A ação *Investigar* pode descobrir se há alguém lá.
 
 **Atacando:**
 Para atacar, o alvo precisa estar no seu alcance e na sua linha de visão (explicação mais detalhada sobre linha de visão no Capítulo 6).
 Em G&T, quem ataca é sempre quem rola os dados. O alvo nunca rola para se defender: ele usa os valores fixos dele (explicação mais detalhada sobre subatributos no Capítulo 8). 
 O procedimento de um ataque é:
+1. Role o *teste de ataque:* 1d12 + atributo-chave + PRE. Para ataques físicos, o atributo-chave varia de cada arma, para magias é sempre VON.
+2. Verifique se acertou: se o resultado do *teste de ataque* for maior ou igual a ESQ (para ataques físicos) ou a RES (para magias) do alvo, o ataque acertou, siga para o próximo passo. Se for menor, o ataque errou e o alvo não toma nenhum dano.
+3. Role o dano: Role os dados do DAN da arma ou da magia e some com os bônus fixos, se for um ataque físico, subtraia do total a DEF do alvo e assim você terá o dano final.
+4. Desconte o dano: o alvo subtrai dos seus PV o dano final.
+Alvos imóveis (dormindo, amarrados, objetos) são acertados sem teste, e sem chance de crítico.
+Para ataques com áreas de feito: faça um único *teste de ataque* e compare com a ESQ ou RES de cada alvo. Para os alvos que forem acertados, também role os dados de dano apenas uma vez, para ataques físicos, cada alvo subtrai sua própria DEF. (Explicação mais detalhada sobre *áreas de efeito* no Capítulo 6.)
+Fraqueza e resistência: algumas ameaças sofrem o dobro (fraqueza) ou a metade (resistência) de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
 
-|                                 | Ataque físico                               | Magia                      |
-| ------------------------------- | ------------------------------------------- | -------------------------- |
-| **1. Role o teste**             | 1d12 + dado do atributo-chave da arma + PRE | 1d12 + dado de VON + PRE   |
-| **2. Compare com**              | ESQ do alvo                                 | RES do alvo                |
-| **3. Se alcançar, role o dano** | DAN da arma                                 | DAN da magia               |
-| **4. Desconte do dano**         | a DEF do alvo (mínimo de 1 de dano)         | nada: magias ignoram a DEF |
-**5. Quem sofreu o ataque subtrai o dano em seus PV**
-- Alvos imóveis (dormindo, amarrados, objetos) são acertados sem teste, e sem chance de crítico.
-- Áreas de feito: faça um único teste e compare com cada alvo (veja *Áreas de efeito* em [[Tabuleiro]]).
-- Fraqueza e resistência: algumas ameaças sofrem o dobro ou a metade de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
+**Crítico:** O golpe é um *crítico* se o resultado do *d12 natural* for igual ou maior que a taxa de crítico (CRI). A taxa padrão é 12, e nunca fica abaixo de 10. Quando isso acontece, o ataque tem os dados do DAN dobrados. Apenas a quantidade de dados dobra: 1d8 + 6 vira 2d8 + 6. Se o resultado for 12, o ataque sempre acerta, mesmo que o total não alcance a ESQ ou a RES. Num crítico de 10 ou 11 com uma CRI menor, o ataque ainda precisa alcançar a ESQ ou a RES para acertar.
 
-#### Crítico
-O golpe é um **crítico** se o d12 natural mostrar um valor igual ou maior que a taxa de crítico (CRI). A taxa padrão é 12, e nunca fica abaixo de 10.
-- **Efeito:** dobre a quantidade de dados de dano. Só os dados dobram: 1d8 + 6 vira 2d8 + 6.
-- **12 natural:** sempre acerta, mesmo que o total não alcance a ESQ ou a RES.
-- **10 ou 11:** com uma CRI menor, só é crítico se o ataque acertar.
+**Controlando Inimigos:**
+O mestre controla os inimigos e os NPCs *aliados*. Os *inimigos* seguem as mesmas regras dos jogadores, com uma diferença: um *inimigo* deve obrigatoriamente atacar o *aliado* mais próximo a ele, no final de sua ação de movimento.
+Se dois *aliados* estiverem na mesma distância, o mestre pode escolher qual atacar.
+Quem não pode ser atacado não conta: personagens *Desmaiados*, *Invisíveis* que não estejam adjacentes ao inimigo e, para um inimigo *Amedrontado*, quem o amedrontou.
+Ataques em área podem atingir outros *aliados* além do mais próximo.
+O propósito dessa regra é fazer o posicionamento importar. Com ela, dá para proteger um personagem mais frágil deixando-o recuado. Mas, se houver uma brecha, o inimigo ainda pode andar até ele, e cabe aos jogadores fecharem o caminho ou punir a passagem com ataques de oportunidade. Um monstro sem inteligência vai simplesmente atacar quem estiver na frente. Já um inimigo inteligente usa o movimento para escolher o alvo. A regra é uma vantagem para os jogadores, que não têm essa limitação, e os inimigos são balanceados contando com isso.
 
-um inimigo sai do seu alcance corpo a corpo durante a ação de movimento dele, você pode fazer um ataque corpo a corpo contra ele (necessário teste de ataque). Ele para no último quadrado em que ainda está em seu alcance, recebe o ataque e então continua sua movimentação.
-- Vale mesmo que ele só esteja passando: entrar e sair do seu alcance no mesmo movimento provoca o ataque.
-- Só entrar no seu alcance não provoca.
-- Ser empurrado, puxado ou teleportado também não provoca.
-- Invocações e familiares só fazem ataques de oportunidade se uma habilidade permitir.
-
-
-Como um inimigo só pode atacar o aliado mais próximo, um inimigo agarrado só pode atacar quem está adjacente a ele. Os inimigos também podem usar ações de luta. O [[Lutador]] tem poderes que melhoram todas elas.
-
-## Controlando Inimigos
-O mestre controla os inimigos e os NPCs aliados. Os inimigos seguem as mesmas regras dos jogadores, com uma diferença: **um inimigo só pode atacar o aliado mais próximo dele**.
-
-- **Conta depois do movimento.** O inimigo se move para onde quiser, inclusive em direção a um alvo frágil. De onde ele parar, só pode atacar o aliado mais próximo.
-- **Empate:** o mestre escolhe.
-- **Quem conta como aliado:** todas as criaturas do lado dos jogadores, inclusive NPCs, invocações, familiares e montarias sem cavaleiro (um Jóquei montado conta como uma criatura só). Ilusões só contam quando a magia disser.
-- **Quem não pode ser atacado não conta:** personagens *Desmaiados*, *Invisíveis* que não estejam adjacentes ao inimigo e, para um inimigo *Amedrontado*, quem o amedrontou.
-- **Ataques em área** podem atingir outros aliados, além do mais próximo. Não se aglomerem!
-- **Provocado:** ele só pode atacar quem o provocou, mesmo que outro aliado esteja mais perto (veja [[Condições]]).
-
-**Por que essa regra existe:** ela faz o posicionamento importar. Com ela, dá para proteger um conjurador deixando-o recuado. Mas, se houver uma brecha, o inimigo ainda pode andar até ele, e cabe aos jogadores fechar o caminho ou punir a passagem com ataques de oportunidade. Um monstro sem inteligência vai mesmo atacar quem estiver na frente. Já um inimigo inteligente usa o movimento para escolher o alvo. A regra é uma vantagem para os jogadores, que não têm essa limitação, e os inimigos são balanceados contando com isso.
-
-#### A luta continua
-Sempre precisa haver no tabuleiro pelo menos **1 inimigo capaz de atacar** e pelo menos **1 aliado que possa ser atacado**. Nenhum poder, magia ou item passa por cima desta regra.
-- **O último inimigo capaz de atacar** não perde o ataque dele. Um efeito que faria isso, como deixá-lo *Atordoado*, hipnotizado ou dominado, não funciona nele e não gasta PE. O dano do ataque ou da magia acontece normalmente.
-- **O último aliado que pode ser atacado** continua sendo um alvo, mesmo que esteja *Invisível* ou que os inimigos estejam *Amedrontados* por ele.
-- **Capaz de atacar** é quem ainda pode usar a ação padrão em um ataque. Estar longe, *Imobilizado* ou *Silenciado* não muda isso.
-- **Se o último capaz for derrotado,** um dos que não podiam atacar se recupera na hora. O mestre escolhe qual.
+**Luta continua:**
+Sempre precisa haver no tabuleiro pelo menos 1 *inimigo* e 1 *aliado* capaz de atacar e pelo menos 1 *aliado* e 1 *inimigo* que possa ser atacado. Nenhum poder, magia ou item passa por cima desta regra.
+- O último *inimigo* ou *aliado* capaz de atacar não pode perder seu ataque. Um efeito que faria isso, como deixá-lo *atordoado*, *hipnotizado* ou *dominado* (explicação mais detalhada sobre condições no Capítulo 7.), não funciona e não gasta PE. O dano do ataque ou da magia acontece normalmente.
+- O último *aliado* ou *inimigo* que pode ser atacado continua sendo um alvo, mesmo que esteja *Invisível* ou que seus oponentes estejam *Amedrontados* por ele.
+- Capaz de atacar é quem ainda pode usar a ação padrão em um ataque. Estar longe, *Imobilizado* ou *Silenciado* não muda isso.
+- Se o último capaz for derrotado, um dos que não podiam atacar se recupera na hora. O mestre escolhe qual.
 
 Exemplos:
 - Um chefe sozinho não fica *Atordoado*. Com 2 lacaios ao lado dele, pode ficar, desde que um dos lacaios ainda possa atacar.
 - O grupo enfrenta 3 orcs, e 2 deles estão *Atordoados*. O terceiro não pode ser atordoado agora.
 - O Mago deixou todos os inimigos *Amedrontados*, e depois os companheiros dele desmaiaram. Os inimigos podem atacar o Mago.
-
-A regra vale para os dois lados: os inimigos também não podem tirar a ação do último personagem dos jogadores que ainda pode agir.
-
-## Briga generalizada
-Em uma batalha muito caótica, como uma briga dentro de uma taverna, o mestre pode ignorar o tabuleiro. Nesse caso, qualquer um pode atacar qualquer um, e não existe flanqueamento.
-- **Confusão:** o mestre pode dar uma penalidade de −2 a −4 no teste de ataque de todos.
-- **Áreas:** efeitos em área atingem todos os envolvidos, inclusive o próprio conjurador.
-
-Não recomendamos rolar dados para ver se o golpe acerta outra pessoa. Nesse tipo de cena, às vezes nem se sabe quantas pessoas estão ali, e numerá-las deixa tudo muito menos fluido.
 
