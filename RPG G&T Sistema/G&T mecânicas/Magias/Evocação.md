@@ -74,8 +74,8 @@ Cria uma linha de fogo de até 5 quadrados. Uma criatura que entra nela ou come�
 ## 4º círculo
 #### Coluna Solar
 *Ação padrão · Longo · Instantânea · 8 PE · contra RES*
-Um pilar de fogo desce sobre um diamante de tamanho 1: 2d10 + 6 de dano.
+Um pilar de fogo desce sobre um quadrado 2x2: 2d10 + 6 de dano.
 
 #### Tempestade Glacial
 *Ação padrão · Longo · Instantânea · 8 PE · contra RES*
-Granizo cai sobre um diamante de tamanho 3: 2d8 + 3 de dano, e os alvos atingidos ficam com MOV ÷ 2 por 1 rodada. A área vira terreno difícil por 2 rodadas.
+Granizo cai sobre um quadrado 5x5: 2d8 + 3 de dano, e os alvos atingidos ficam com MOV ÷ 2 por 1 rodada. A área vira terreno difícil por 2 rodadas.

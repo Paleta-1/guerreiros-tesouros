@@ -35,9 +35,9 @@ Grilhões etéreos prendem o alvo.
 #### Terreno Distorcido
 *Ação padrão · Médio · Concentração*
 O espaço se dobra em uma área: ela vira terreno difícil, e criaturas que começam o turno dentro dela sofrem dano.
-- **I (3 PE):** diamante de tamanho 1; 1d8 de dano.
-- **II (5 PE):** diamante de tamanho 2; 2d6 + 1 de dano.
-- **III (8 PE):** diamante de tamanho 2; 2d8 + 3 de dano.
+- **I (3 PE):** quadrado 2x2; 1d8 de dano.
+- **II (5 PE):** quadrado 3x3; 2d6 + 1 de dano.
+- **III (8 PE):** quadrado 4x4; 2d8 + 3 de dano.
 
 #### Troca Espacial
 *Ação livre · Médio · Instantânea*

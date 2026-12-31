@@ -46,7 +46,7 @@ Tudo se mede em quadrados, andando de 1 em 1 e **sem diagonais**.
 
 ![[IMG_1039.jpeg|360]]
 
-Os números são a distância até o ponto (4, d), ou seja, linha 4 e coluna D. Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e quase todas as áreas.
+Os números são a distância até o ponto (4, d), ou seja, linha 4 e coluna D. Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e a maioria das áreas.
 
 Os quadrados a 1 de distância são os **adjacentes**, um diamante de tamanho 1:
 
@@ -90,11 +90,28 @@ Raramente um obstáculo ocupa o quadrado inteiro, então considere que o persona
 ## Áreas de efeito
 Alguns ataques e magias atingem uma área, e não um alvo só. O texto deles diz qual:
 - **Diamante de tamanho N:** todos os quadrados a até N de distância do centro.
+- **Quadrado NxN:** um bloco de N quadrados de largura por N de comprimento.
 - **Linha N:** N quadrados em linha reta, começando em um quadrado adjacente a você.
 
 Este é um diamante de tamanho 1. O ponto marca o centro:
 
 ![[IMG_1043.jpeg|184]]
+
+Este é um quadrado 3x3. O centro dele também é o quadrado do meio:
+
+![[area_quadrado_3x3.png|184]]
+
+Uma área 2x2 não tem um quadrado bem no meio. Por isso, você escolhe qual dos quatro é o centro:
+
+![[IMG_1048.jpeg|140]]![[IMG_1049.jpeg|140]]![[IMG_1050.jpeg|140]]![[IMG_1051.jpeg|140]]
+
+Em uma área 4x4 é parecido: o centro é um dos quatro quadrados do meio, à sua escolha:
+
+![[IMG_1053.jpeg|140]]![[IMG_1054.jpeg|140]]![[IMG_1055.jpeg|140]]![[IMG_1052.jpeg|140]]
+
+Já a linha não tem centro. Ela sai de você para um dos quatro lados, sem diagonais. Esta é uma linha de 6 quadrados, que atinge os dois inimigos do caminho, mas não o que está fora dela:
+
+![[area_linha_6.png|362]]
 
 **Você escolhe onde fica o centro, dentro do seu alcance.** Por exemplo, este jogador vai conjurar uma magia de alcance 2, com um diamante de tamanho 1. O centro pode ficar em qualquer quadrado azul:
 

@@ -41,7 +41,7 @@ Encerra magias ativas em uma criatura, objeto ou quadrado. Todo [[Mago]] já con
 ## 2º círculo
 #### Cúpula de Refração
 *Ação padrão · Pessoal · Concentração*
-Uma cúpula translúcida cobre um diamante de tamanho 1 centrado em você. Você e os aliados dentro dela recebem:
+Uma cúpula translúcida cobre um quadrado 3x3 centrado em você. Você e os aliados dentro dela recebem:
 - **I (3 PE):** +1 de RES.
 - **II (5 PE):** +2 de RES.
 - **III (8 PE):** +2 de RES e +2 de ESQ contra ataques à distância.

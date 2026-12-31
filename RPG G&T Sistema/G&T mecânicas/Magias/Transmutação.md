@@ -41,7 +41,7 @@ Corrói a armadura do alvo.
 *Ação padrão · Médio · 2 rodadas · contra RES*
 - **I (3 PE):** o alvo fica com MOV ÷ 2.
 - **II (5 PE):** o alvo fica com MOV ÷ 2 e −1 de ESQ.
-- **III (8 PE):** todas as criaturas em um diamante de tamanho 1 ficam com MOV ÷ 2 e −1 de ESQ.
+- **III (8 PE):** todas as criaturas em um quadrado 3x3 ficam com MOV ÷ 2 e −1 de ESQ.
 
 #### Aumentar ou Reduzir
 *Ação padrão · Curto · Concentração*
