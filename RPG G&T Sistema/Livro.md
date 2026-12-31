@@ -334,7 +334,7 @@ A imagem abaixo tem um *aliado* e os quadrados envolta estão numerados baseado 
 - Ponto (diagonal perfeita): o personagem escolhe um dos dois lados. Ex: o *aliado* atacou o quadrado \[2, F], ele escolhe se termina olhando para cima ou para a direita.
 - Se não atacou nem afetou nenhum quadrado ele escolhe para que lado olhar.
 
-**Flanqueame
+**Flanqueamento:**
 Quem ataca pelas *costas* do alvo recebe +2 no teste de ataque: é o bônus de *flanqueamento*. As costas são o cone que se abre atrás dele:
 
 ![[Pasted image 20260915211551.png|375]]
@@ -343,8 +343,8 @@ Uma criatura grande tem um cone para cada quadrado de trás:
 
 ![[Pasted image 20260915212332.png|435]]
 
-**Lateral:**
-A *lateral* é tudo o que não está à frente do alvo. Só personagens da classe ladino (explicação mais detalhada das classes no capítulo 10.recebe o bônus de flanqueamento na lateral:
+Já *lateral* é tudo o que não está à frente do alvo. Só personagens da classe ladino (explicação mais detalhada das classes no Capítulo 10.) recebe o bônus de flanqueamento na lateral:
+Seu formato é uma linha nos lados do personagem e todos os quadrados atrás dela (contando como a frente como a direção que o personagem está olhando):
 
 ![[Pasted image 20260915211351.png|385]]
 
@@ -352,4 +352,25 @@ Em uma criatura grande, ela começa na fileira da frente:
 
 ![[Pasted image 20260915212541.png|440]]
 
+**Áreas de efeito**
+Alguns ataques e magias atingem uma área, e não um alvo só. O texto deles diz qual:
+- **Diamante de tamanho N:** todos os quadrados a até N de distância do centro.
+- **Linha N:** N quadrados em linha reta, começando em um quadrado adjacente a você.
+
+Este é um diamante de tamanho 1. O ponto marca o centro:
+
+![[IMG_1043.jpeg|184]]
+
+**Você escolhe onde fica o centro, dentro do seu alcance.** Por exemplo, este jogador vai conjurar uma magia de alcance 2, com um diamante de tamanho 1. O centro pode ficar em qualquer quadrado azul:
+
+![[IMG_1044.jpeg|362]]
+
+O resto da área pode passar do alcance. Aqui, o centro está a 2 quadrados, e a área atinge o inimigo:
+
+![[IMG_1047.jpeg|371]]
+
+- **Você** nunca é atingido pela sua própria magia, mas os seus aliados são.
+- **O centro** fica em um quadrado vazio ou em outro personagem. Ele só fica em você quando a magia diz que a área é ao seu redor.
+- **Obstáculos:** um obstáculo baixo ou um defeito no chão não impede o centro de ficar ali. Uma parede ou um buraco, normalmente sim. O mestre decide.
+- **Um teste só:** role uma vez e compare com a ESQ ou a RES de cada um que estiver na área. Role o dano uma vez e aplique a todos os que foram acertados, descontando a DEF de cada um se o dano for físico.
 
