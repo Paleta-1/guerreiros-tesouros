@@ -165,19 +165,19 @@ O combate é dividido em *rodadas*, e cada rodada tem dois *turnos*:
 1. Turno dos aliados: todos os personagens dos jogadores agem, na ordem que eles decidiram. Cada um faz a vez completa antes que o próximo comece. NPCs aliados agem neste turno, o mestre que os contro-la e decide onde que eles entram na ordem de agir.
 2. Turno dos inimigos: todos os inimigos agem, na ordem que o mestre quiser, seguindo as regras de *Controlando Inimigos*, abaixo.
 Quando os dois turnos terminam, começa uma nova rodada.
-Por padrão, o primeiro turno é dos *aliados*, a não que sejam surpreendidos (uma emboscada, por exemplo. Se o mestre quiser dar a chance dos jogadores perceberem e poderem começar, ele pode permitir que seja rolado um teste assistido de VON, pelo grupo todo, com ND de sua escolha. Se os *aliados* não perceberem, o primeiro turno é dos *inimigos*. Quem não pode ser surpreendido, como personagens da raça *bestial* (explicação mais detalhada das raças na Parte 3: O personagem, Capítulo 9), faz a vez dele antes desse primeiro turno dos *inimigos*.
+Por padrão, o primeiro turno é dos *aliados*, a não que sejam surpreendidos (uma emboscada, por exemplo. Se o mestre quiser dar a chance dos jogadores perceberem e começarem com o primeiro turno, ele pode permitir que seja rolado um teste assistido de VON, pelo grupo todo, com ND de sua escolha. Se os *aliados* não perceberem, o primeiro turno é dos *inimigos*. Quem não pode ser surpreendido, como personagens da raça *bestial* (explicação mais detalhada das raças na Parte 3: O personagem, Capítulo 9), faz a vez dele antes desse primeiro turno dos *inimigos*.
 **Ações:**
-Após decidirem a ordem de agir, em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: *ação de movimento* e *ação padrão*, porém, com certos poderes também é possível fazer *ação livre* e *ação de reação*. Os jogadores conversarem entre si não conta como ação, podem bolar estratégias.
+Após decidirem a ordem de agir, em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: *ação de movimento* e *ação padrão*, porém, com certos poderes e nas condições certas também é possível fazer *ações livre* e *ações de reação*. Os jogadores conversarem entre si não conta como ação, podem bolar estratégias.
 Um personagem não pode usar sua *ação de movimento* depois de sua *ação padrão*, *ações livres* não tem restrições de ordem e *ações de reação* são feitas no turno dos *inimigos*.
 O personagem não é obrigado a usar todas as suas ações, e pode pular alguma se preferir.
-**Ação de movimento:** Serve para se movimentar no tabuleiro, ou para se livrar de condições como *caído* e *agarrado* (explicação mais detalhada sobre condições na Parte 2, capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca. Nesses casos, você a gasta a *ação* nisso ao invés de se movimentar.
+**Ação de movimento:** Serve para se movimentar no tabuleiro, ou para se livrar de condições como *caído* e *agarrado* (explicação mais detalhada sobre condições na Parte 2, capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca. Nesses casos, você gasta a *ação* nisso ao invés de se movimentar.
 **Movimentando-se no Tabuleiro:**
 Um subatributo de toda criatura é o MOV (explicação mais detalhada dos subatributos na Parte 3: O personagem, Capítulo 8). Ela define quantos quadrados do tabuleiro que é possível se mover com uma *ação de movimento*. Sem nenhum obstáculo, a área válida que um personagem pode se movimentar é um *diamante* com tamanho igual ao seu MOV.
 Entretanto se houverem obstáculos, o personagem precisa contorná-los, o que gasta mais MOV, diminuindo sua distância máxima de movimentação. A imagem a seguir mostra um *aliado* de MOV 4 com uma parede em sua direita, cada está numerado com a distância até o *aliado*, e consequentemente, quanto de MOV seria necesário para esse aliado alcançá-los:
 
 ![[Pasted image 20260914181150.png|409]]
 
-Outros *aliados* não contam como obstáculo, é possível passar por seus quadrados normalmente, já *inimigos* contam como obstáculo e precisam ser contornados. O quadrado em que o personagem para precisa estar vazio.
+Outros *aliados* não contam como obstáculo, é possível passar por seus quadrados normalmente, já *inimigos* contam como obstáculo e precisam ser contornados. O quadrado em que o personagem terminar seu movimento precisa estar vazio.
 
 **Ação padrão:** A ação principal da *vez* de um personagem. Há uma extensa gama de opções que uma *ação padrão* pode fazer, a lista está abaixo:
 
@@ -204,7 +204,12 @@ Qualquer outra coisa que você queira fazer também custa a ação padrão, se o
 - Coletar:** pegar algo do cenário e guardar no seu inventário.
 Explicação detalhada sobre equipamentos na Parte 3: O personagem, Capítulo 12.
 
-#### Ações de luta
+*Ações de luta* são ações de combate corpo a corpo e requerem uma mão livre. Todas nessecitam de um *teste de ataque desarmado* (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente, que ocupe um único quadrado. Elas são:
+- **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
+	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
+	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
+- **Derrubar:** o alvo fica *Caído*. Não funciona contra quem está voando.
+- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (veja *Empurrões e quedas* em [[Tabuleiro]]).
 Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
 - **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
 	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
