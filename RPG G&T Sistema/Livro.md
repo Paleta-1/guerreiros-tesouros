@@ -157,7 +157,6 @@ Abaixo há um exemplo de grade com o ponto de referência no quadrado \[4, D] (i
 Esse formato é chamado de *diamante*. Representado na imagem na está um "diamante de tamanho 3". Para chegar nessa forma, basta pensar: "A partir do ponto de referêcia, se eu me movimentar apenas um quadrado por vez, sem diagonais, quantos movimentos eu preciso para chegar em outro quadrado". Seguindo essa lógica, o tamanho do diamente é o mesmo que a quantidade máxima de movimentos e dessa forma, um quadrado na diagonal é como se fosse 2 de distância.
 Em termos matemáticos, esse valor é a *distância de Manhattan*, calculada somando as diferenças absolutas entre as coordenadas dos quadrados, Ex.: distância entre o quadrado \[4, D] (D = 4), e o quadrado \[6, E] (E =  5) -> |4 - 6| + |4 - 5| = 2 + 1 = 3, assim como indicado na imagem.
 É importante compreender o *diamante* pois, no combate é com ele que se calcula a distância de movimento, alcance de ataques e a maioria das áreas de efeito.
-
 **Início e fim do combate:**
 - Início: Após declarar o início da cena de combate, o mestre posiciona os inimigos no tabuleiro e define a área onde os jogadores podem começar. Os jogadores então decidem onde vão posicionar seus personagens.
 - Fim: O combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende.
@@ -168,11 +167,19 @@ O combate é dividido em *rodadas*, e cada rodada tem dois *turnos*:
 Quando os dois turnos terminam, começa uma nova rodada.
 Por padrão, o primeiro turno é dos *aliados*, a não que sejam surpreendidos (uma emboscada, por exemplo. Se o mestre quiser dar a chance dos jogadores perceberem e poderem começar, ele pode permitir que seja rolado um teste assistido de VON, pelo grupo todo, com ND de sua escolha. Se os *aliados* não perceberem, o primeiro turno é dos *inimigos*. Quem não pode ser surpreendido, como personagens da raça *bestial* (explicação mais detalhada das raças na Parte 3: O personagem, Capítulo 9), faz a vez dele antes desse primeiro turno dos *inimigos*.
 **Ações:**
-Após decidirem a ordem de agir, em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: *ação de movimento* e *ação padrão*, porém, com certos poderes também é possível fazer *ação livre* e *ação de reação*. Conversar entre os jogadores não conta como ação
+Após decidirem a ordem de agir, em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: *ação de movimento* e *ação padrão*, porém, com certos poderes também é possível fazer *ação livre* e *ação de reação*. Os jogadores conversarem entre si não conta como ação, podem bolar estratégias.
 Um personagem não pode usar sua *ação de movimento* depois de sua *ação padrão*, *ações livres* não tem restrições de ordem e *ações de reação* são feitas no turno dos *inimigos*.
 O personagem não é obrigado a usar todas as suas ações, e pode pular alguma se preferir.
 **Ação de movimento:** Serve para se movimentar no tabuleiro, ou para se livrar de condições como *caído* e *agarrado* (explicação mais detalhada sobre condições na Parte 2, capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca. Nesses casos, você a gasta a *ação* nisso ao invés de se movimentar.
-**Ação padrão:** A ação principal da *vez* de um personagem. Há uma extensa gamas de opções que uma *ação padrão* pode fazer, a lista está abaixo:
+**Movimentando-se no Tabuleiro:**
+Um subatributo de toda criatura é o MOV (explicação mais detalhada dos subatributos na Parte 3: O personagem, Capítulo 8). Ela define quantos quadrados do tabuleiro que é possível se mover com uma *ação de movimento*. Sem nenhum obstáculo, a área válida que um personagem pode se movimentar é um *diamante* com tamanho igual ao seu MOV.
+Entretanto se houverem obstáculos, o personagem precisa contorná-los, o que gasta mais MOV, diminuindo sua distância máxima de movimentação. A imagem a seguir mostra um *aliado* de MOV 4 com uma parede em sua direita, cada está numerado com a distância até o *aliado*, e consequentemente, quanto de MOV seria necesário para esse aliado alcançá-los:
+
+![[Pasted image 20260914181150.png|409]]
+
+Outros *aliados* não contam como obstáculo, é possível passar por seus quadrados normalmente, já *inimigos* contam como obstáculo e precisam ser contornados. O quadrado em que o personagem para precisa estar vazio.
+
+**Ação padrão:** A ação principal da *vez* de um personagem. Há uma extensa gama de opções que uma *ação padrão* pode fazer, a lista está abaixo:
 
 | Ação | O que você faz |
 | ---- | -------------- |
@@ -186,15 +193,28 @@ O personagem não é obrigado a usar todas as suas ações, e pode pular alguma 
 | **Convencer** | Um teste de AST para negociar no meio da luta: uma rendição, uma trégua ou outra condição que mude a batalha. |
 
 Qualquer outra coisa que você queira fazer também custa a ação padrão, se o mestre não disser o contrário.
+É possível trocar sua *ação padrão* por uma segunda *ação de movimento*.
 
-**Mexer com um item** é uma destas seis coisas:
-- **Trocar:** trocar um objeto que você está empunhando, ou uma armadura ou um acessório por outro que está em seu inventário.
-- **Usar um equipamento:** pegar uma ferramenta no seu inventário, como uma corda ou um kit de escalada, e já usá-la. Se ela servir para passar por um obstáculo, você passa por ele nessa mesma ação.
-- **Consumir:** usar um consumível do seu cinto, como uma poção ou um pergaminho.
-- **Entregar:** passar um item para um aliado adjacente que aceite.
-- **Forçar:** fazer alguém adjacente consumir um item que possa ser dado na boca, como uma poção, um remédio ou um elixir. Um aliado aceita sem teste. Contra um inimigo, faça um teste de DES ou de VIG, à sua escolha, contra a ESQ dele.
-- **Coletar:** pegar algo do cenário e guardar no seu inventário.
+*Mexer com um item* é uma destas seis coisas:
+- Trocar: trocar um objeto que você está empunhando, ou uma armadura ou um acessório por outro que está em seu inventário.
+- Usar um equipamento: pegar uma ferramenta no seu inventário, como uma corda ou um kit de escalada, e já usá-la. Se ela servir para passar por um obstáculo, você passa por ele nessa mesma ação.
+- Consumir: usar um consumível do seu cinto, como uma poção ou um pergaminho.
+- Entregar: passar um item para um aliado adjacente que aceite.
+- Forçar: fazer alguém adjacente consumir um item, como uma poção, um remédio ou um elixir. Um aliado aceita sem teste. Contra um inimigo, faça um teste de DES ou de VIG, à sua escolha, contra a ESQ dele.
+- Coletar:** pegar algo do cenário e guardar no seu inventário.
 Explicação detalhada sobre equipamentos na Parte 3: O personagem, Capítulo 12.
+
+#### Ações de luta
+Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
+- **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
+	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
+	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
+- **Derrubar:** o alvo fica *Caído*. Não funciona contra quem está voando.
+- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (veja *Empurrões e quedas* em [[Tabuleiro]]).
+
+
+**Ação Livre:** 
+Sem nenhum poder, magia ou item, não há nada que possa ser feito como uma ação livre, porém, por meio desses, coisas simples como consumir um item
 
 | Ação | Quantas | Para que serve |
 | ---- | ------- | -------------- |
@@ -241,13 +261,6 @@ O golpe é um **crítico** se o d12 natural mostrar um valor igual ou maior que 
 - **12 natural:** sempre acerta, mesmo que o total não alcance a ESQ ou a RES.
 - **10 ou 11:** com uma CRI menor, só é crítico se o ataque acertar.
 
-#### Ações de luta
-Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
-- **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
-	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
-	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
-- **Derrubar:** o alvo fica *Caído*. Não funciona contra quem está voando.
-- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (veja *Empurrões e quedas* em [[Tabuleiro]]).
 
 Como um inimigo só pode atacar o aliado mais próximo, um inimigo agarrado só pode atacar quem está adjacente a ele. Os inimigos também podem usar ações de luta. O [[Lutador]] tem poderes que melhoram todas elas.
 
