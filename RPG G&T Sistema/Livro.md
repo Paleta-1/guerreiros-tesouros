@@ -117,17 +117,17 @@ Alguns termos são recorrentes na explicação do combate e, nesse contexto, sem
 Além dos 4 *atributos*, toda criatura tem *subatributos*, os números usados no combate. Eles são baseados nos *atributos*, no nível, na raça, na classe e nos itens (explicação de como calcular os *subatributos* no Capítulo 8).
 Eles são:
 
-| Subatributo                | De onde vem                       | Para que serve                                                                     |
-| -------------------------- | --------------------------------- | ---------------------------------------------------------------------------------- |
-| **PV** (pontos de vida)    | VIG, raça, classe e nível         | Quanto dano você aguenta.                                                          |
-| **PE** (pontos de energia) | VON, classe e nível               | O que você gasta para usar poderes e magias.                                       |
-| **MOV** (movimento)        | DES e raça                        | Quantos quadrados você anda com uma *ação de movimento*.                           |
-| **ESQ** (esquiva)          | DES e itens                       | O número que um ataque físico precisa alcançar para acertar você.                  |
-| **RES** (resistência)      | VON e itens                       | O número que uma magia precisa alcançar para acertar você.                         |
-| **DEF** (defesa)           | armadura, capacete e escudo       | Quanto dano físico você desconta de cada golpe que recebe. Não vale contra magias. |
-| **PRE** (precisão)         | AST e arma                        | O bônus no teste de ataque e no teste de magia.                                    |
-| **DAN** (dano)             | arma ou magia, e *atributo-chave* | O que você rola para saber o dano, quando acerta.                                  |
-| **CRI** (taxa de crítico)  | arma e itens                      | O menor valor do *d12 natural* que faz um crítico.                                 |
+| Subatributo                | De onde vem                                  | Para que serve                                                                     |
+| -------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **PV** (pontos de vida)    | VIG, raça, classe e nível                    | Quanto dano você aguenta.                                                          |
+| **PE** (pontos de energia) | VON, classe e nível                          | O que você gasta para usar poderes e magias.                                       |
+| **MOV** (movimento)        | DES e raça                                   | Quantos quadrados você anda com uma *ação de movimento*.                           |
+| **ESQ** (esquiva)          | DES e itens                                  | O número que um ataque físico precisa alcançar para acertar você.                  |
+| **RES** (resistência)      | VON e itens                                  | O número que uma magia precisa alcançar para acertar você.                         |
+| **DEF** (defesa)           | armadura, capacete e escudo (só ao bloquear) | Quanto dano físico você desconta de cada golpe que recebe. Não vale contra magias. |
+| **PRE** (precisão)         | AST e arma                                   | O bônus no teste de ataque e no teste de magia.                                    |
+| **DAN** (dano)             | arma ou magia, e *atributo-chave*            | O que você rola para saber o dano, quando acerta.                                  |
+| **CRI** (taxa de crítico)  | arma e itens                                 | O menor valor do *d12 natural* que faz um crítico.                                 |
 
 PRE, DAN e CRI mudam de acordo com a arma ou a magia que você usa. O *atributo-chave* é o atributo da arma (DES ou VIG) e vale para o teste de ataque e para o DAN. Nas magias, o teste usa VON, e o DAN usa AST.
 
@@ -279,16 +279,16 @@ Magias em área podem ser conjuradas mesmo através de paredes. As de alvo únic
 Quem está escondido atrás de uma parede não é visto. A ação *Investigar* pode descobrir se há alguém lá.
 
 **Atacando:**
-Para atacar, o alvo precisa estar no seu alcance e na sua linha de visão (explicação mais detalhada sobre linha de visão no Capítulo 6).
+Para atacar, o alvo precisa estar no seu alcance e na sua linha de visão (explicada na seção anterior).
 Em G&T, quem ataca é sempre quem rola os dados. O alvo nunca rola para se defender: ele usa os valores fixos dele (explicação mais detalhada sobre subatributos no Capítulo 8).
 O procedimento de um ataque é:
-1. Role o *teste de ataque*: 1d12 + atributo-chave + PRE. Para ataques físicos, o atributo-chave varia de arma para arma. Para magias, é sempre VON.
-2. Verifique se acertou: se o resultado do *teste de ataque* for maior ou igual à ESQ (para ataques físicos) ou à RES (para magias) do alvo, o ataque acertou: siga para o próximo passo. Se for menor, o ataque errou, e o alvo não toma nenhum dano.
+1. Role o teste: para ataques físicos, o *teste de ataque* é 1d12 + dado do *atributo-chave* da arma + PRE. Para magias, o *teste de magia* é 1d12 + dado de VON + PRE.
+2. Verifique se acertou: se o resultado do teste for maior ou igual à ESQ (para ataques físicos) ou à RES (para magias) do alvo, o ataque acertou: siga para o próximo passo. Se for menor, o ataque errou e não tem nenhum efeito no alvo.
 3. Role o dano: role os dados do DAN da arma ou da magia e some os bônus fixos. Se for um ataque físico, subtraia do total a DEF do alvo. Assim você terá o dano final.
 4. Desconte o dano: o alvo subtrai o dano final dos seus PV.
 
 Alvos imóveis (dormindo, amarrados, objetos) são acertados sem teste e sem chance de crítico.
-Para ataques com *áreas de efeito*, faça um único *teste de ataque* e compare com a ESQ ou a RES de cada alvo. Os dados de dano também são rolados apenas uma vez para todos os alvos acertados e, em ataques físicos, cada alvo subtrai sua própria DEF. (Explicação mais detalhada sobre *áreas de efeito* no Capítulo 6.)
+Para ataques com *áreas de efeito*, faça um único teste e compare com a ESQ ou a RES de cada alvo. Os dados de dano também são rolados apenas uma vez para todos os alvos acertados e, em ataques físicos, cada alvo subtrai sua própria DEF. (Explicação mais detalhada sobre *áreas de efeito* no Capítulo 6.)
 Fraqueza e resistência: algumas ameaças sofrem o dobro (fraqueza) ou a metade (resistência) de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
 
 **Crítico:**
