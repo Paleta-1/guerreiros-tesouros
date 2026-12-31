@@ -177,11 +177,11 @@ Abaixo há um exemplo de grade com o ponto de referência no quadrado \[4, D] (i
 Esse formato é chamado de *diamante*. Na imagem, está representado um "diamante de tamanho 3". Para chegar a essa forma, basta pensar: "A partir do ponto de referência, se eu me movimentar apenas um quadrado por vez, sem diagonais, de quantos movimentos eu preciso para chegar a outro quadrado?". Seguindo essa lógica, o tamanho do diamante é o mesmo que a quantidade máxima de movimentos e, dessa forma, um quadrado na diagonal está a 2 de distância.
 Em termos matemáticos, esse valor é a *distância de Manhattan*, calculada somando as diferenças absolutas entre as coordenadas dos quadrados. Ex.: a distância entre o quadrado \[4, D] (D = 4) e o quadrado \[6, E] (E = 5) é |4 − 6| + |4 − 5| = 2 + 1 = 3, assim como indicado na imagem.
 É importante compreender o *diamante*, pois, no combate, é com ele que se calculam a distância de movimento, o alcance dos ataques e a maioria das áreas de efeito.
-**Alcance:**  
-O _alcance_ é a distância máxima em que um ataque, um poder ou uma magia pode atingir um alvo. Ele também forma um _diamante_: com alcance 2, um personagem atinge quem está a até 2 quadrados dele. Armas corpo a corpo têm alcance 1, ou seja, só atingem alvos _adjacentes_, a menos que a arma diga outra coisa. (Explicação mais detalhada sobre o alcance das _áreas de efeito_ no Capítulo 6.)
+**Alcance:**
+O *alcance* é a distância máxima em que um ataque, um poder ou uma magia pode atingir um alvo. Ele também forma um *diamante*: com alcance 2, um personagem atinge quem está a até 2 quadrados dele. Armas corpo a corpo têm alcance 1, ou seja, só atingem alvos *adjacentes*, a menos que a arma diga outra coisa. (Explicação mais detalhada sobre o alcance das *áreas de efeito* no Capítulo 6.)
 **Início e fim do combate:**
 - Início: após declarar o início da cena de combate, o mestre posiciona os inimigos no tabuleiro e define a área onde os jogadores podem começar. Os jogadores então decidem onde vão posicionar seus personagens.
-- Fim: o combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende.
+- Fim: o combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende. (Explicação mais detalhada sobre o que acontece com 0 PV no Capítulo 7.)
 
 **Rodada e turnos:**
 O combate é dividido em *rodadas*, e cada rodada tem dois *turnos*:
@@ -215,6 +215,7 @@ Outros *aliados* não contam como obstáculo: é possível passar por seus quadr
 | **Ação de luta** | Agarrar, derrubar ou empurrar (veja *Ações de luta*, abaixo). |
 | **Defender** | Até o início do seu próximo turno, você recebe +5 de DEF, +2 de ESQ e +2 de RES. |
 | **Mexer com um item** | Trocar, usar, consumir, entregar, forçar ou coletar um item (veja abaixo). |
+| **Primeiros socorros** | Um teste de AST, ND 10, para remover uma penalidade de PV, como um veneno, de você ou de alguém adjacente (explicação mais detalhada no Capítulo 7). |
 | **Investigar** | Um teste de AST para descobrir algo do cenário ou de um inimigo, como o valor de um atributo. O mestre define o ND, e quanto melhor o resultado, mais detalhes ele dá. Contra inimigos, veja *Investigando uma ameaça* em [[Ameaças]]. |
 | **Convencer** | Um teste de AST para negociar no meio da luta: uma rendição, uma trégua ou outra condição que mude a batalha. |
 
@@ -231,7 +232,7 @@ Qualquer outra coisa que você queira fazer também custa a ação padrão, se o
 
 (Explicação mais detalhada sobre equipamentos na Parte 3: O personagem, Capítulo 12.)
 
-*Ações de luta* são ações de combate corpo a corpo. Todas necessitam de um *teste de ataque desarmado* (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Elas são:
+*Ações de luta* são ações de combate corpo a corpo. Todas necessitam de um *teste de ataque desarmado* (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, uma *ação de luta* não causa dano, só aplica o seu efeito. Em um crítico, ela também causa o dano do ataque desarmado. Elas são:
 - *Agarrar:* ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
 	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
 	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
@@ -286,13 +287,14 @@ Em G&T, quem ataca é sempre quem rola os dados. O alvo nunca rola para se defen
 O procedimento de um ataque é:
 1. Role o teste: para ataques físicos, o *teste de ataque* é 1d12 + dado do *atributo-chave* da arma + PRE. Para magias, o *teste de magia* é 1d12 + dado de VON + PRE.
 2. Verifique se acertou: se o resultado do teste for maior ou igual à ESQ (para ataques físicos) ou à RES (para magias) do alvo, o ataque acertou: siga para o próximo passo. Se for menor, o ataque errou e não tem nenhum efeito no alvo.
-3. Role o dano: role os dados do DAN da arma ou da magia e some os bônus fixos. Se for um ataque físico, subtraia do total a DEF do alvo. Assim você terá o dano final.
+3. Role o dano: role os dados do DAN da arma ou da magia e some os bônus fixos. Se for um ataque físico, subtraia do total a DEF do alvo. Assim você terá o dano final, que é sempre de pelo menos 1.
 4. Desconte o dano: o alvo subtrai o dano final dos seus PV.
-Ex.: um personagem com 1d8 de VIG, PRE −1 e DAN 1d12 + 3 ataca um goblin de ESQ 9 e DEF 1. Ele tira 7 no _d12 natural_ e 4 no dado de VIG: 7 + 4 − 1 = 10, e o ataque acerta. No dano, ele tira 8 no 1d12: 8 + 3 = 11. O goblin desconta 1 de DEF e perde 10 PV.
+
+Ex.: um personagem com 1d8 de VIG, PRE −1 e DAN 1d12 + 3 ataca um goblin de ESQ 9 e DEF 1. Ele tira 7 no *d12 natural* e 4 no dado de VIG: 7 + 4 − 1 = 10, e o ataque acerta. No dano, ele tira 8 no 1d12: 8 + 3 = 11. O goblin desconta 1 de DEF e perde 10 PV.
 Alvos imóveis (dormindo, amarrados, objetos) são acertados sem teste e sem chance de crítico.
 Para ataques com *áreas de efeito*, faça um único teste e compare com a ESQ ou a RES de cada alvo. Os dados de dano também são rolados apenas uma vez para todos os alvos acertados e, em ataques físicos, cada alvo subtrai sua própria DEF. (Explicação mais detalhada sobre *áreas de efeito* no Capítulo 6.)
 Fraqueza e resistência: algumas ameaças sofrem o dobro (fraqueza) ou a metade (resistência) de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
-Quando um _inimigo_ se movimenta e sai do alcance corpo a corpo de um personagem, esse personagem pode usar sua _ação de reação_ para fazer um ataque corpo a corpo contra ele. O personagem para no último quadrado antes de sair, recebe o ataque e depois pode continuar seu movimento. Entrar e sair do alcance no mesmo movimento também provoca o ataque. Só entrar no alcance não provoca, nem ser empurrado, puxado ou teleportado.
+*Ataque de oportunidade:* quando um *inimigo* se movimenta e sai do alcance corpo a corpo de um personagem, esse personagem pode usar sua *ação de reação* para fazer um ataque corpo a corpo contra ele. O *inimigo* para no último quadrado antes de sair, recebe o ataque e depois pode continuar seu movimento. Entrar e sair do alcance no mesmo movimento também provoca o ataque. Só entrar no alcance não provoca, nem ser empurrado, puxado ou teleportado.
 
 **Crítico:**
 O golpe é um *crítico* se o resultado do *d12 natural* for igual ou maior que a taxa de crítico (CRI). A taxa padrão é 12 e nunca fica abaixo de 10. Em um crítico, os dados do DAN são dobrados. Apenas a quantidade de dados dobra: 1d8 + 6 vira 2d8 + 6. Se o *d12 natural* for 12, o ataque sempre acerta, mesmo que o total não alcance a ESQ ou a RES. Num crítico de 10 ou 11, com uma CRI menor, o ataque ainda precisa alcançar a ESQ ou a RES para acertar.
