@@ -324,17 +324,18 @@ A regra vale para os dois lados: os *inimigos* também não podem tirar a ação
 
 ### Capítulo 6. ~ Combate avançado
 
-**Direção e flanqueamento**
-A direção importa para quem ataca o personagem. Durante sua vez, você pode se virar à vontade. No fim da sua vez, você fica olhando para o lado do último quadrado que atacou ou afetou:
+**Direção:**
+A direção importa para quem ataca o personagem. Durante sua vez, o personagem pode se virar à vontade. Durante seu movimento, o personagem olha para direção que moveu. No fim de sua vez, o personagem olha para a direção do último quadrado que atacou ou afetou:
+A imagem abaixo tem um *aliado* e os quadrados envolta estão numerados baseado em qual direção ele vai olhar se afetá-los:
 
 ![[IMG_1056.jpeg|378]]
 
-- **1:** para cima · **2:** para a direita · **3:** para baixo · **4:** para a esquerda.
-- **Ponto (diagonal perfeita):** escolha um dos dois lados. Se você atacou o quadrado (2, f), pode terminar olhando para cima ou para a direita.
-- **Se não atacou nem afetou ninguém,** você escolhe para que lado olhar.
+- 1: para cima · 2: para a direita · 3: para baixo · 4: para a esquerda.
+- Ponto (diagonal perfeita): o personagem escolhe um dos dois lados. Ex: o *aliado* atacou o quadrado \[2, F], ele escolhe se termina olhando para cima ou para a direita.
+- Se não atacou nem afetou nenhum quadrado ele escolhe para que lado olhar.
 
-#### Costas
-Quem ataca pelas **costas** do alvo recebe **+2 no teste de ataque**: é o bônus de **flanqueamento**. As costas são o cone que se abre atrás dele:
+**Flanqueame
+Quem ataca pelas *costas* do alvo recebe +2 no teste de ataque: é o bônus de *flanqueamento*. As costas são o cone que se abre atrás dele:
 
 ![[Pasted image 20260915211551.png|375]]
 
@@ -342,8 +343,8 @@ Uma criatura grande tem um cone para cada quadrado de trás:
 
 ![[Pasted image 20260915212332.png|435]]
 
-#### Lateral
-A **lateral** é tudo o que não está à frente do alvo. Só o [[Ladino]] recebe o bônus de flanqueamento na lateral:
+**Lateral:**
+A *lateral* é tudo o que não está à frente do alvo. Só personagens da classe ladino (explicação mais detalhada das classes no capítulo 10.recebe o bônus de flanqueamento na lateral:
 
 ![[Pasted image 20260915211351.png|385]]
 
