@@ -19,7 +19,7 @@ Dardos de força que **acertam automaticamente**, sem teste (e por isso sem crí
 
 #### Onda de Choque
 *Ação padrão · Pessoal · Instantânea · contra RES*
-Uma explosão atinge as criaturas em um diamante de tamanho 1 ao seu redor.
+Uma explosão atinge as criaturas em um quadrado 3x3 ao seu redor.
 - **I (1 PE):** 1d4 de dano.
 - **II (3 PE):** 1d8 de dano.
 - **III (5 PE):** 2d6 + 1 de dano, e os alvos atingidos são empurrados 1 quadrado para longe de você.
@@ -67,7 +67,7 @@ O raio atinge um alvo e depois salta para outros, cada um a até 3 quadrados do 
 
 #### Muralha de Fogo
 *Ação padrão · Médio · Concentração, até 3 rodadas · contra RES*
-Cria uma linha de fogo de até 5 quadrados. Uma criatura que entra nela ou começa o turno nela sofre dano (um teste por criatura, na primeira vez em cada turno).
+Cria uma linha de fogo de até 5 quadrados, na horizontal ou na vertical. Uma criatura que entra nela ou começa o turno nela sofre dano (um teste por criatura, na primeira vez em cada turno).
 - **I (5 PE):** 2d6 + 1 de dano.
 - **II (8 PE):** 2d8 + 3 de dano.
 

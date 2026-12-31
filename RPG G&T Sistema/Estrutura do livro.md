@@ -70,6 +70,7 @@ Uma luta guiada, em que cada rodada ensina uma ou duas regras. Use uma das lutas
 ### 6. Combate avançado
 *O que deixa a luta mais tática.*
 - [ ] **Direção e flanqueamento.** De [[Tabuleiro#Direção e flanqueamento]].
+- [ ] **Alcance:** alcance mínimo, linha reta e criaturas grandes. De [[Armas#Propriedades]].
 - [ ] **Áreas de efeito.** De [[Tabuleiro#Áreas de efeito]].
 - [ ] **Terrenos e voo.** De [[Tabuleiro#Terrenos]] e [[Tabuleiro#Voar]].
 - [ ] **Empurrões e quedas.** De [[Tabuleiro#Empurrões e quedas]].

@@ -46,7 +46,7 @@ Tudo se mede em quadrados, andando de 1 em 1 e **sem diagonais**.
 
 ![[IMG_1039.jpeg|360]]
 
-Os números são a distância até o ponto (4, d), ou seja, linha 4 e coluna D. Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e a maioria das áreas.
+Os números são a distância até o ponto (4, d), ou seja, linha 4 e coluna D. Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e muitas das áreas.
 
 Os quadrados a 1 de distância são os **adjacentes**, um diamante de tamanho 1:
 
@@ -91,7 +91,7 @@ Raramente um obstáculo ocupa o quadrado inteiro, então considere que o persona
 Alguns ataques e magias atingem uma área, e não um alvo só. O texto deles diz qual:
 - **Diamante de tamanho N:** todos os quadrados a até N de distância do centro.
 - **Quadrado NxN:** um bloco de N quadrados de largura por N de comprimento.
-- **Linha N:** N quadrados em linha reta, começando em um quadrado adjacente a você.
+- **Linha N:** N quadrados em linha reta, na horizontal ou na vertical.
 
 Este é um diamante de tamanho 1. O ponto marca o centro:
 
@@ -109,9 +109,13 @@ Em uma área 4x4 é parecido: o centro é um dos quatro quadrados do meio, à su
 
 ![[IMG_1053.jpeg|140]]![[IMG_1054.jpeg|140]]![[IMG_1055.jpeg|140]]![[IMG_1052.jpeg|140]]
 
-Já a linha não tem centro. Ela sai de você para um dos quatro lados, sem diagonais. Esta é uma linha de 6 quadrados, que atinge os dois inimigos do caminho, mas não o que está fora dela:
+A linha pode aparecer de dois jeitos. Se o texto não disser o alcance, ou disser *Pessoal*, ela sai de você, começando em um quadrado adjacente. É o caso do *Relâmpago*, uma linha de 6 quadrados:
 
 ![[area_linha_6.png|362]]
+
+Se o texto disser o alcance, você escolhe onde fica o centro, como nas outras áreas, e se a linha fica na horizontal ou na vertical. É o caso da *Muralha de Fogo*, uma linha de 5 quadrados que pode pegar vários inimigos lado a lado:
+
+![[area_linha_5.png|362]]
 
 **Você escolhe onde fica o centro, dentro do seu alcance.** Por exemplo, este jogador vai conjurar uma magia de alcance 2, com um diamante de tamanho 1. O centro pode ficar em qualquer quadrado azul:
 
@@ -154,7 +158,7 @@ Quem voa:
 Algumas criaturas voam sempre. Um personagem só voa com a magia *Voo* ou enquanto monta uma criatura que voa. Na ficha, marque a bolinha **voador**, ao lado do MOV, e escreva a duração.
 
 ## Empurrões e quedas
-Alguns ataques, poderes e magias empurram o alvo de 1 a 3 quadrados, em linha reta. Se o texto não disser a direção, é para longe de quem empurrou. Ser empurrado não provoca ataques de oportunidade.
+Alguns ataques, poderes e magias empurram o alvo de 1 a 3 quadrados, em linha reta. Se o texto não disser a direção, é para longe de quem empurrou. Se o alvo estiver em uma diagonal perfeita, quem empurrou escolhe um dos dois lados. Ser empurrado não provoca ataques de oportunidade.
 - **Colisão:** se houver um obstáculo ou outra criatura no caminho, o alvo para antes e sofre 1d6 de dano para cada quadrado que ainda faltava andar. A criatura em que ele bateu sofre o mesmo dano.
 - **Queda:** quem cai sofre 1d6 de dano para cada quadrado de altura e fica *Caído*.
 - **Abismo:** quem é empurrado para um abismo consegue se segurar na borda. Ele para no último quadrado firme, fica *Caído* e sofre 2d6 de dano. Se for empurrado para o abismo outra vez enquanto ainda estiver *Caído*, cai de vez e está fora da luta.

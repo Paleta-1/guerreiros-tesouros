@@ -41,7 +41,7 @@ Encerra magias ativas em uma criatura, objeto ou quadrado. Todo [[Mago]] já con
 ## 2º círculo
 #### Cúpula de Refração
 *Ação padrão · Pessoal · Concentração*
-Uma cúpula translúcida cobre um quadrado 3x3 centrado em você. Você e os aliados dentro dela recebem:
+Uma cúpula translúcida cobre um quadrado 3x3 ao seu redor. Você e os aliados dentro dela recebem:
 - **I (3 PE):** +1 de RES.
 - **II (5 PE):** +2 de RES.
 - **III (8 PE):** +2 de RES e +2 de ESQ contra ataques à distância.
@@ -74,7 +74,7 @@ Você e os aliados em um diamante centrado em você recuperam PV.
 ## 4º círculo
 #### Muralha de Força
 *Ação padrão · Médio · Concentração, até 3 rodadas · 8 PE*
-Cria uma parede invisível em uma linha de até 5 quadrados. Nada a atravessa: ela bloqueia movimento, ataques, magias de área e linha de visão. Teleporte ainda funciona.
+Cria uma parede invisível em uma linha de até 5 quadrados, na horizontal ou na vertical. Nada a atravessa: ela bloqueia movimento, ataques, magias de área e linha de visão. Teleporte ainda funciona.
 
 #### Ressurgir
 *Ação padrão · Toque · Instantânea · 8 PE*

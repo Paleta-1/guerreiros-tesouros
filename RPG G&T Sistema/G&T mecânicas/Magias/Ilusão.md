@@ -51,8 +51,8 @@ Cópias de você surgem no seu quadrado. Quando um ataque ou magia de alvo únic
 #### Padrão Hipnótico
 *Ação padrão · Médio · Concentração · contra RES*
 Luzes giratórias hipnotizam as criaturas na área. Uma criatura hipnotizada não age nem se desloca, e o efeito nela termina se ela sofrer dano.
-- **I (5 PE):** diamante de tamanho 2; até o fim do próximo turno dos alvos.
-- **II (8 PE):** diamante de tamanho 3; até 2 rodadas.
+- **I (5 PE):** quadrado 4x4; até o fim do próximo turno dos alvos.
+- **II (8 PE):** quadrado 5x5; até 2 rodadas.
 
 #### Terreno Ilusório
 *Ritual de 1 minuto · Longo · 1 hora*

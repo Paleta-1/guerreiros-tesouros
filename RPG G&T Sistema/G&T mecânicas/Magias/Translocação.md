@@ -13,9 +13,9 @@ Você se dissolve em névoa e reaparece em um quadrado vazio, sem provocar ataqu
 #### Névoa
 *Ação padrão · Médio · Concentração*
 Cria uma nuvem densa que bloqueia a linha de visão de quem está dentro dela ou olha através dela.
-- **I (1 PE):** diamante de tamanho 1.
-- **II (3 PE):** diamante de tamanho 2.
-- **III (5 PE):** diamante de tamanho 3, e você enxerga através da sua própria névoa.
+- **I (1 PE):** quadrado 3x3.
+- **II (3 PE):** quadrado 4x4.
+- **III (5 PE):** quadrado 5x5, e você enxerga através da sua própria névoa.
 
 #### Repulsão
 *Ação padrão · Curto · Instantânea · contra RES*
@@ -56,7 +56,7 @@ Abre dois portais interligados em quadrados vazios. Quem entra em um sai pelo ou
 *Ação padrão · Médio · Instantânea · contra RES*
 O espaço se comprime sobre o alvo, que perde uma fração dos PV atuais (mínimo 1). Não causa crítico e não soma a AST.
 - **I (5 PE):** o alvo perde 1/4 dos PV atuais.
-- **II (8 PE):** todas as criaturas em um diamante de tamanho 1 perdem 1/4 dos PV atuais.
+- **II (8 PE):** todas as criaturas em um quadrado 3x3 perdem 1/4 dos PV atuais.
 
 #### Retorno
 *Ação padrão · Longo · Instantânea*
