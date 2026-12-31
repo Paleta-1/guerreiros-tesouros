@@ -170,7 +170,8 @@ Por padrão, o primeiro turno é dos *aliados*, a não que sejam surpreendidos (
 Após decidirem a ordem de agir, em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: *ação de movimento* e *ação padrão*, porém, com certos poderes e nas condições certas também é possível fazer *ações livre* e *ações de reação*. Os jogadores conversarem entre si não conta como ação, podem bolar estratégias.
 Um personagem não pode usar sua *ação de movimento* depois de sua *ação padrão*, *ações livres* não tem restrições de ordem e *ações de reação* são feitas no turno dos *inimigos*.
 O personagem não é obrigado a usar todas as suas ações, e pode pular alguma se preferir.
-**Ação de movimento:** Serve para se movimentar no tabuleiro, ou para se livrar de condições como *caído* e *agarrado* (explicação mais detalhada sobre condições na Parte 2, capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca. Nesses casos, você gasta a *ação* nisso ao invés de se movimentar.
+**Ação de movimento:**
+Serve para se movimentar no tabuleiro, ou para se livrar de condições como *caído* e *agarrado* (explicação mais detalhada sobre condições na Parte 2, capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca. Nesses casos, você gasta a *ação* nisso ao invés de se movimentar.
 **Movimentando-se no Tabuleiro:**
 Um subatributo de toda criatura é o MOV (explicação mais detalhada dos subatributos na Parte 3: O personagem, Capítulo 8). Ela define quantos quadrados do tabuleiro que é possível se mover com uma *ação de movimento*. Sem nenhum obstáculo, a área válida que um personagem pode se movimentar é um *diamante* com tamanho igual ao seu MOV.
 Entretanto se houverem obstáculos, o personagem precisa contorná-los, o que gasta mais MOV, diminuindo sua distância máxima de movimentação. A imagem a seguir mostra um *aliado* de MOV 4 com uma parede em sua direita, cada está numerado com a distância até o *aliado*, e consequentemente, quanto de MOV seria necesário para esse aliado alcançá-los:
@@ -179,7 +180,8 @@ Entretanto se houverem obstáculos, o personagem precisa contorná-los, o que ga
 
 Outros *aliados* não contam como obstáculo, é possível passar por seus quadrados normalmente, já *inimigos* contam como obstáculo e precisam ser contornados. O quadrado em que o personagem terminar seu movimento precisa estar vazio.
 
-**Ação padrão:** A ação principal da *vez* de um personagem. Há uma extensa gama de opções que uma *ação padrão* pode fazer, a lista está abaixo:
+**Ação padrão:**
+A ação principal da *vez* de um personagem. Há uma extensa gama de opções que uma *ação padrão* pode fazer, a lista está abaixo:
 
 | Ação | O que você faz |
 | ---- | -------------- |
@@ -204,22 +206,21 @@ Qualquer outra coisa que você queira fazer também custa a ação padrão, se o
 - Coletar:** pegar algo do cenário e guardar no seu inventário.
 Explicação detalhada sobre equipamentos na Parte 3: O personagem, Capítulo 12.
 
-*Ações de luta* são ações de combate corpo a corpo e requerem uma mão livre. Todas nessecitam de um *teste de ataque desarmado* (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente, que ocupe um único quadrado. Elas são:
-- **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
+*Ações de luta* são ações de combate corpo a corpo. Todas nessecitam de um *teste de ataque desarmado* (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente, que ocupe um único quadrado. Elas são:
+- *Agarrar:* ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
 	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
 	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
-- **Derrubar:** o alvo fica *Caído*. Não funciona contra quem está voando.
-- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (veja *Empurrões e quedas* em [[Tabuleiro]]).
-Qualquer personagem pode agarrar, derrubar ou empurrar. Com a ação padrão, faça um **teste de ataque desarmado** (1d12 + dado de VIG + PRE) contra a ESQ de um inimigo adjacente que ocupe um único quadrado. Se acertar, o ataque não causa dano e aplica um dos efeitos abaixo. Num crítico, ele também causa o dano do ataque desarmado.
-- **Agarrar:** ocupa uma mão livre. O alvo fica *Imobilizado* enquanto você o segurar, e você não pode se deslocar.
-	- *Para se soltar:* no turno dele, o alvo gasta a ação de movimento (ou a padrão) e faz um teste de VIG ou DES, ND 10.
-	- *Também termina* se você o soltar (não gasta ação), se vocês deixarem de estar adjacentes ou se você ficar *Atordoado* ou *Desmaiado*.
-- **Derrubar:** o alvo fica *Caído*. Não funciona contra quem está voando.
-- **Empurrar:** o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (veja *Empurrões e quedas* em [[Tabuleiro]]).
+- *Derrubar:* o alvo fica *Caído*. Não funciona contra quem está voando.
+- *Empurrar:* o alvo vai 1 quadrado para longe de você. Se bater em alguma coisa, sofre dano (explicação mais detalhada sobre empurrões e quedas no Capítulo 6).
 
+**Ação Livre:**
+Sem nenhum poder, magia ou item, não há nada que possa ser feito como uma *ação livre*, porém, por meio desses, coisas simples como mexer com um item ou investigar gastam essa ação, assim permitindo que o personagem possa agir três vezes em sua *vez*.
 
-**Ação Livre:** 
-Sem nenhum poder, magia ou item, não há nada que possa ser feito como uma ação livre, porém, por meio desses, coisas simples como consumir um item
+**Ação de Reação:**
+Acontece no turno dos *inimigos*, alguma condição específica para o personagem reagir deve acontecer para ele poder usar sua *ação de reação*. Diferentes *ações de reação* tem condições diferentes.
+A *ação de reação* que todo personagem pode fazer por padrão é o *ataque de oportunidade*, explicado na seção "Atacando"
+
+**Resumo das Ações:**
 
 | Ação | Quantas | Para que serve |
 | ---- | ------- | -------------- |
@@ -228,43 +229,33 @@ Sem nenhum poder, magia ou item, não há nada que possa ser feito como uma aç�
 | **Livre** | 1 por turno | Só com um poder, magia ou item que diga "ação livre". |
 | **Reação** | 1 por rodada | Ataque de oportunidade, ou outra reação que um poder, magia ou item permita. |
 
+**Atacando:**
+Para atacar, o alvo precisa estar no seu alcance e na sua linha de visão (explicação mais detalhada sobre linha de visão no Capítulo 6).
+Em G&T, quem ataca é sempre quem rola os dados. O alvo nunca rola para se defender: ele usa os valores fixos dele (explicação mais detalhada sobre subatributos no Capítulo 8). 
+O procedimento de um ataque é:
 
-
-
-
-
-#### Ataque de oportunidade
-*Reação que todo personagem tem.* Quando um inimigo **sai do seu alcance corpo a corpo** durante a ação de movimento dele, você pode fazer um ataque corpo a corpo contra ele, no último quadrado em que ele ainda está ao seu alcance.
-- Vale mesmo que ele só esteja passando: entrar e sair do seu alcance no mesmo movimento provoca o ataque.
-- Só entrar no seu alcance não provoca.
-- Ser empurrado, puxado ou teleportado também não provoca.
-- Invocações e familiares só fazem ataques de oportunidade se uma habilidade permitir.
-
-## Atacando
-Para atacar, o alvo precisa estar no seu alcance e na sua linha de visão (veja [[Tabuleiro]]).
-
-Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se defender: ele usa os valores fixos dele (veja [[Status]]). Isso deixa os turnos rápidos.
-
-| | Ataque físico | Magia contra RES |
-| - | ------------- | ---------------- |
-| **1. Role o teste** | 1d12 + dado do atributo-chave da arma + PRE | 1d12 + dado de VON + PRE |
-| **2. Compare com** | ESQ do alvo | RES do alvo |
-| **3. Se alcançar, role o dano** | DAN da arma | DAN da magia |
-| **4. Desconte** | a DEF do alvo (mínimo de 1 de dano) | nada: magias ignoram a DEF |
-
-- **O d12 é o "d12 natural".** Ele decide se o golpe é um crítico.
-- **Se não alcançar,** o ataque ou a magia não tem nenhum efeito naquele alvo.
-- **Escudo:** o alvo pode usar a reação *Bloquear* depois do acerto e antes da rolagem de dano (veja [[Escudos]]).
-- **Alvos imóveis** (dormindo, amarrados, objetos) são acertados sem teste, e sem chance de crítico.
-- **Áreas:** faça um teste só e compare com cada alvo (veja *Áreas de efeito* em [[Tabuleiro]]).
-- **Fraqueza e resistência:** algumas ameaças sofrem o dobro ou a metade de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
-- **0 PV:** se os PV do alvo chegarem a 0 ou menos, veja [[Pontos de Vida]].
+|                                 | Ataque físico                               | Magia                      |
+| ------------------------------- | ------------------------------------------- | -------------------------- |
+| **1. Role o teste**             | 1d12 + dado do atributo-chave da arma + PRE | 1d12 + dado de VON + PRE   |
+| **2. Compare com**              | ESQ do alvo                                 | RES do alvo                |
+| **3. Se alcançar, role o dano** | DAN da arma                                 | DAN da magia               |
+| **4. Desconte do dano**         | a DEF do alvo (mínimo de 1 de dano)         | nada: magias ignoram a DEF |
+**5. Quem sofreu o ataque subtrai o dano em seus PV**
+- Alvos imóveis (dormindo, amarrados, objetos) são acertados sem teste, e sem chance de crítico.
+- Áreas de feito: faça um único teste e compare com cada alvo (veja *Áreas de efeito* em [[Tabuleiro]]).
+- Fraqueza e resistência: algumas ameaças sofrem o dobro ou a metade de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
 
 #### Crítico
 O golpe é um **crítico** se o d12 natural mostrar um valor igual ou maior que a taxa de crítico (CRI). A taxa padrão é 12, e nunca fica abaixo de 10.
 - **Efeito:** dobre a quantidade de dados de dano. Só os dados dobram: 1d8 + 6 vira 2d8 + 6.
 - **12 natural:** sempre acerta, mesmo que o total não alcance a ESQ ou a RES.
 - **10 ou 11:** com uma CRI menor, só é crítico se o ataque acertar.
+
+um inimigo sai do seu alcance corpo a corpo durante a ação de movimento dele, você pode fazer um ataque corpo a corpo contra ele (necessário teste de ataque). Ele para no último quadrado em que ainda está em seu alcance, recebe o ataque e então continua sua movimentação.
+- Vale mesmo que ele só esteja passando: entrar e sair do seu alcance no mesmo movimento provoca o ataque.
+- Só entrar no seu alcance não provoca.
+- Ser empurrado, puxado ou teleportado também não provoca.
+- Invocações e familiares só fazem ataques de oportunidade se uma habilidade permitir.
 
 
 Como um inimigo só pode atacar o aliado mais próximo, um inimigo agarrado só pode atacar quem está adjacente a ele. Os inimigos também podem usar ações de luta. O [[Lutador]] tem poderes que melhoram todas elas.
