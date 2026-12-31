@@ -177,6 +177,8 @@ Abaixo há um exemplo de grade com o ponto de referência no quadrado \[4, D] (i
 Esse formato é chamado de *diamante*. Na imagem, está representado um "diamante de tamanho 3". Para chegar a essa forma, basta pensar: "A partir do ponto de referência, se eu me movimentar apenas um quadrado por vez, sem diagonais, de quantos movimentos eu preciso para chegar a outro quadrado?". Seguindo essa lógica, o tamanho do diamante é o mesmo que a quantidade máxima de movimentos e, dessa forma, um quadrado na diagonal está a 2 de distância.
 Em termos matemáticos, esse valor é a *distância de Manhattan*, calculada somando as diferenças absolutas entre as coordenadas dos quadrados. Ex.: a distância entre o quadrado \[4, D] (D = 4) e o quadrado \[6, E] (E = 5) é |4 − 6| + |4 − 5| = 2 + 1 = 3, assim como indicado na imagem.
 É importante compreender o *diamante*, pois, no combate, é com ele que se calculam a distância de movimento, o alcance dos ataques e a maioria das áreas de efeito.
+**Alcance:**  
+O _alcance_ é a distância máxima em que um ataque, um poder ou uma magia pode atingir um alvo. Ele também forma um _diamante_: com alcance 2, um personagem atinge quem está a até 2 quadrados dele. Armas corpo a corpo têm alcance 1, ou seja, só atingem alvos _adjacentes_, a menos que a arma diga outra coisa. (Explicação mais detalhada sobre o alcance das _áreas de efeito_ no Capítulo 6.)
 **Início e fim do combate:**
 - Início: após declarar o início da cena de combate, o mestre posiciona os inimigos no tabuleiro e define a área onde os jogadores podem começar. Os jogadores então decidem onde vão posicionar seus personagens.
 - Fim: o combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende.
@@ -286,16 +288,17 @@ O procedimento de um ataque é:
 2. Verifique se acertou: se o resultado do teste for maior ou igual à ESQ (para ataques físicos) ou à RES (para magias) do alvo, o ataque acertou: siga para o próximo passo. Se for menor, o ataque errou e não tem nenhum efeito no alvo.
 3. Role o dano: role os dados do DAN da arma ou da magia e some os bônus fixos. Se for um ataque físico, subtraia do total a DEF do alvo. Assim você terá o dano final.
 4. Desconte o dano: o alvo subtrai o dano final dos seus PV.
-
+Ex.: um personagem com 1d8 de VIG, PRE −1 e DAN 1d12 + 3 ataca um goblin de ESQ 9 e DEF 1. Ele tira 7 no _d12 natural_ e 4 no dado de VIG: 7 + 4 − 1 = 10, e o ataque acerta. No dano, ele tira 8 no 1d12: 8 + 3 = 11. O goblin desconta 1 de DEF e perde 10 PV.
 Alvos imóveis (dormindo, amarrados, objetos) são acertados sem teste e sem chance de crítico.
 Para ataques com *áreas de efeito*, faça um único teste e compare com a ESQ ou a RES de cada alvo. Os dados de dano também são rolados apenas uma vez para todos os alvos acertados e, em ataques físicos, cada alvo subtrai sua própria DEF. (Explicação mais detalhada sobre *áreas de efeito* no Capítulo 6.)
 Fraqueza e resistência: algumas ameaças sofrem o dobro (fraqueza) ou a metade (resistência) de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
+Quando um _inimigo_ se movimenta e sai do alcance corpo a corpo de um personagem, esse personagem pode usar sua _ação de reação_ para fazer um ataque corpo a corpo contra ele. O personagem para no último quadrado antes de sair, recebe o ataque e depois pode continuar seu movimento. Entrar e sair do alcance no mesmo movimento também provoca o ataque. Só entrar no alcance não provoca, nem ser empurrado, puxado ou teleportado.
 
 **Crítico:**
 O golpe é um *crítico* se o resultado do *d12 natural* for igual ou maior que a taxa de crítico (CRI). A taxa padrão é 12 e nunca fica abaixo de 10. Em um crítico, os dados do DAN são dobrados. Apenas a quantidade de dados dobra: 1d8 + 6 vira 2d8 + 6. Se o *d12 natural* for 12, o ataque sempre acerta, mesmo que o total não alcance a ESQ ou a RES. Num crítico de 10 ou 11, com uma CRI menor, o ataque ainda precisa alcançar a ESQ ou a RES para acertar.
 
 **Controlando inimigos:**
-O mestre controla os inimigos e os NPCs *aliados*. Os *inimigos* seguem as mesmas regras dos jogadores, com uma diferença: um *inimigo* deve obrigatoriamente atacar o *aliado* mais próximo dele no final de sua *ação de movimento*.
+O mestre controla os inimigos e os NPCs *aliados*. Os *inimigos* seguem as mesmas regras dos jogadores, com uma diferença: um *inimigo* só pode atacar o *aliado* mais próximo dele no final de sua *ação de movimento*.
 Se dois *aliados* estiverem à mesma distância, o mestre pode escolher qual atacar.
 Quem não pode ser atacado não conta: personagens *Desmaiados*, *Invisíveis* que não estejam adjacentes ao inimigo e, para um inimigo *Amedrontado*, quem o amedrontou.
 Ataques em área podem atingir outros *aliados* além do mais próximo.
