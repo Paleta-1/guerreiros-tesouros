@@ -49,8 +49,6 @@ Quando os dois turnos terminam, começa uma nova rodada.
 | **Livre** | 1 por turno | Só com um poder, magia ou item que diga "ação livre". |
 | **Reação** | 1 por rodada | Ataque de oportunidade, ou outra reação que um poder, magia ou item permita. |
 
-**Reações são para o turno do outro lado.** Se a condição de uma reação acontecer no turno do seu próprio lado, ela gasta a sua ação livre no lugar da reação. Por exemplo, a magia *Presságio* gasta a ação livre quando você ajuda no teste de um aliado, e a reação quando você atrapalha um inimigo no turno dele.
-
 **A ordem importa:** depois da ação padrão, você não pode mais fazer a ação de movimento, mesmo que tenha sobrado MOV. A exceção é o [[Jóquei]] montado, que pode mover o resto do MOV depois de uma ação padrão que não cause dano (veja [[Montarias]]).
 
 #### Ação de movimento
