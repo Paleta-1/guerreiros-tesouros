@@ -48,6 +48,23 @@
             }
           },
           {
+            "id": "f2bd51247713a18c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Tabuleiro"
+            }
+          },
+          {
             "id": "58ee040a1fad2ea1",
             "type": "leaf",
             "state": {
@@ -115,7 +132,8 @@
               "title": "Capacidades"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -295,11 +313,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "567673d74bcbd37c",
+  "active": "50783a62d04a9e40",
   "lastOpenFiles": [
-    "RPG G&T Sistema/Livro.md",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/Estrutura do livro.md",
+    "RPG G&T Sistema/Livro.md",
     "Pasted image 20261230004104.png",
     "Pasted image 20261230000317.png",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
