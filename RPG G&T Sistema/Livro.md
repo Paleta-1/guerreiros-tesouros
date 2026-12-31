@@ -113,6 +113,8 @@ Alguns termos são recorrentes na explicação do combate e, nesse contexto, sem
 | **Alvo**       | Quem recebe um ataque, uma magia ou um efeito.                                                                                       |
 | **Adjacente**  | A 1 quadrado de distância, sem contar as diagonais.                                                                                  |
 
+Quando uma regra é usada por um *inimigo*, os lados se invertem: os *aliados* do texto são os outros *inimigos*.
+
 **Subatributos:**
 Além dos 4 *atributos*, toda criatura tem *subatributos*, os números usados no combate. Eles são baseados nos *atributos*, no nível, na raça, na classe e nos itens (explicação de como calcular os *subatributos* no Capítulo 8).
 Eles são:
@@ -192,7 +194,7 @@ Quando os dois turnos terminam, começa uma nova rodada.
 Por padrão, o primeiro turno é dos *aliados*, a não ser que sejam surpreendidos (uma emboscada, por exemplo). Se o mestre quiser dar a chance de os jogadores perceberem e começarem com o primeiro turno, ele pode permitir que seja rolado um *teste assistido* de VON pelo grupo todo, com ND de sua escolha. Se os *aliados* não perceberem, o primeiro turno é dos *inimigos*. Quem não pode ser surpreendido, como personagens da raça *bestial* (explicação mais detalhada das raças na Parte 3: O personagem, Capítulo 9), faz a vez dele antes desse primeiro turno dos *inimigos*.
 **Ações:**
 Após os jogadores decidirem a ordem de agir em seu turno, cada personagem terá sua *vez*. Na *vez* de um personagem, por padrão, ele tem direito a duas ações: uma *ação de movimento* e uma *ação padrão*. Porém, com certos poderes e nas condições certas, também é possível fazer *ações livres* e *ações de reação*. Conversar não conta como ação: os jogadores podem bolar estratégias entre si.
-Um personagem não pode usar sua *ação de movimento* depois de sua *ação padrão*. *Ações livres* não têm restrições de ordem, e *ações de reação* são feitas no turno dos *inimigos*.
+Um personagem não pode usar sua *ação de movimento* depois de sua *ação padrão*. *Ações livres* não têm restrições de ordem, e *ações de reação* quase sempre são feitas no turno dos *inimigos*.
 O personagem não é obrigado a usar todas as suas ações, e pode pular alguma se preferir.
 **Ação de movimento:**
 Serve para se movimentar no tabuleiro ou para se livrar de situações como estar *Caído* ou agarrado (explicação mais detalhada sobre condições no Capítulo 7). Poderes, magias e itens dão outros usos a ela, como mirar ou montar uma engenhoca. Nesses casos, você gasta a *ação* nisso em vez de se movimentar.
@@ -243,7 +245,7 @@ Qualquer outra coisa que você queira fazer também custa a ação padrão, se o
 Sem um poder, uma magia ou um item que permita, não há nada que possa ser feito como uma *ação livre*. Por meio deles, porém, coisas simples, como mexer com um item ou investigar, passam a gastar essa ação, o que permite que o personagem aja três vezes em sua *vez*.
 
 **Ação de reação:**
-Acontece no turno dos *inimigos*. Alguma condição específica deve acontecer para o personagem poder usar sua *ação de reação*, e diferentes *ações de reação* têm condições diferentes.
+Quase sempre acontece no turno dos *inimigos*. Alguma condição específica deve acontecer para o personagem poder usar sua *ação de reação*, e diferentes *ações de reação* têm condições diferentes.
 A *ação de reação* que todo personagem pode fazer por padrão é o *ataque de oportunidade*, explicado na seção "Atacando".
 
 **Resumo das ações:**
@@ -307,9 +309,9 @@ Ataques em área podem atingir outros *aliados* além do mais próximo.
 O propósito dessa regra é fazer o posicionamento importar. Com ela, dá para proteger um personagem mais frágil deixando-o recuado. Mas, se houver uma brecha, o inimigo ainda pode andar até ele, e cabe aos jogadores fechar o caminho ou punir a passagem com ataques de oportunidade. Um monstro sem inteligência vai simplesmente atacar quem estiver na frente. Já um inimigo inteligente usa o movimento para escolher o alvo. A regra é uma vantagem para os jogadores, que não têm essa limitação, e os inimigos são balanceados contando com isso.
 
 **A luta continua:**
-Sempre precisa haver no tabuleiro pelo menos 1 *inimigo* e 1 *aliado* capazes de atacar e pelo menos 1 *aliado* e 1 *inimigo* que possam ser atacados. Nenhum poder, magia ou item passa por cima desta regra.
-- O último *inimigo* ou *aliado* capaz de atacar não pode perder seu ataque. Um efeito que faria isso, como deixá-lo *Atordoado*, hipnotizado ou dominado (explicação mais detalhada sobre condições no Capítulo 7), não funciona e não gasta PE. O dano do ataque ou da magia acontece normalmente.
-- O último *aliado* ou *inimigo* que pode ser atacado continua sendo um alvo, mesmo que esteja *Invisível* ou que seus oponentes estejam *Amedrontados* por ele.
+Sempre precisa haver no tabuleiro pelo menos 1 *inimigo* capaz de atacar e pelo menos 1 *aliado* que possa ser atacado. Nenhum poder, magia ou item passa por cima desta regra.
+- O último *inimigo* capaz de atacar não pode perder seu ataque. Um efeito que faria isso, como deixá-lo *Atordoado*, hipnotizado ou dominado (explicação mais detalhada sobre condições no Capítulo 7), não funciona nele e não gasta PE. O dano do ataque ou da magia acontece normalmente.
+- O último *aliado* que pode ser atacado continua sendo um alvo, mesmo que esteja *Invisível* ou que os *inimigos* estejam *Amedrontados* por ele.
 - Capaz de atacar é quem ainda pode usar a ação padrão em um ataque. Estar longe, *Imobilizado* ou *Silenciado* não muda isso.
 - Se o último capaz de atacar for derrotado, um dos que não podiam atacar se recupera na hora. O mestre escolhe qual.
 
@@ -317,4 +319,6 @@ Exemplos:
 - Um chefe sozinho não fica *Atordoado*. Com 2 lacaios ao lado dele, pode ficar, desde que um dos lacaios ainda possa atacar.
 - O grupo enfrenta 3 orcs, e 2 deles estão *Atordoados*. O terceiro não pode ser atordoado agora.
 - O Mago deixou todos os inimigos *Amedrontados*, e depois os companheiros dele desmaiaram. Os inimigos podem atacar o Mago.
+
+A regra vale para os dois lados: os *inimigos* também não podem tirar a ação do último personagem dos jogadores que ainda pode agir.
 
