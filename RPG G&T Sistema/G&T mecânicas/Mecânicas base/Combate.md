@@ -102,7 +102,7 @@ Em G&T, **quem ataca é sempre quem rola os dados**. O alvo nunca rola para se d
 - **Se não alcançar,** o ataque ou a magia não tem nenhum efeito naquele alvo.
 - **Escudo:** o alvo pode usar a reação *Bloquear* depois do acerto e antes da rolagem de dano (veja [[Escudos]]).
 - **Alvos imóveis** (dormindo, amarrados, objetos) são acertados sem teste, e sem chance de crítico.
-- **Áreas:** faça um teste só e compare com cada alvo (veja *Áreas de efeito* em [[Tabuleiro]]).
+- **Áreas:** faça um teste só e compare com cada alvo. O dano também é rolado uma vez só, e cada alvo acertado desconta a própria DEF, se ele for físico (veja *Áreas de efeito* em [[Tabuleiro]]).
 - **Fraqueza e resistência:** algumas ameaças sofrem o dobro ou a metade de um tipo de dano, como fogo. Faça essa conta depois de descontar a DEF (veja [[Ameaças]]).
 - **0 PV:** se os PV do alvo chegarem a 0 ou menos, veja [[Pontos de Vida]].
 
