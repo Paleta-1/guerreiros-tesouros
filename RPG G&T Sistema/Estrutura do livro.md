@@ -52,21 +52,26 @@ Uma luta guiada, em que cada rodada ensina uma ou duas regras. Use uma das lutas
 - [ ] **Teste ou capacidade?** De [[Capacidades#Teste ou capacidade?]].
 
 ### 5. Combate
+*O que é preciso para jogar uma luta simples.*
 - [ ] **Termos de combate.** De [[Combate#Termos de combate]].
+- [ ] **Subatributos:** para que serve cada um. As contas ficam no capítulo 8. De [[Status]].
+- [ ] **O tabuleiro:** como desenhar, o que fica dentro e fora e quem aparece nele. De [[Tabuleiro#Montando o tabuleiro]].
+- [ ] **Distância.** De [[Tabuleiro#Distância]].
+- [ ] **Início e fim do combate.** **(novo)**
 - [ ] **Rodada, turnos e surpresa.** De [[Combate#Rodada e turnos]].
 - [ ] **As ações.** De [[Combate#Ações]].
-- [ ] **Um ataque passo a passo,** com o dano e o crítico. De [[Combate#Atacando]].
+- [ ] **Ação de movimento.** De [[Combate#Ação de movimento]] e [[Tabuleiro#Andando]].
+- [ ] **Ação padrão,** com *Mexer com um item* e as ações de luta. De [[Combate#Ação padrão]] e [[Combate#Ações de luta]].
+- [ ] **Um ataque passo a passo,** com a linha de visão, o dano e o crítico. De [[Tabuleiro#Linha de visão]], [[Combate#Atacando]] e [[Combate#Crítico]].
 - [ ] **Ataque de oportunidade.** De [[Combate#Ataque de oportunidade]].
-- [ ] **Agarrar, derrubar e empurrar.** De [[Combate#Ações de luta]].
-- [ ] **Controlando os inimigos** e *A luta continua*. De [[Combate#Controlando Inimigos]].
+- [ ] **Controlando os inimigos.** De [[Combate#Controlando Inimigos]].
 - [ ] **Exemplo:** uma rodada inteira desenhada no tabuleiro. **(novo)**
 
-### 6. O tabuleiro
-- [ ] **Montar o tabuleiro e contar distâncias.** De [[Tabuleiro#Montando o tabuleiro]] e [[Tabuleiro#Distância]].
-- [ ] **Linha de visão.** De [[Tabuleiro#Linha de visão]].
+### 6. Combate avançado
+*O que deixa a luta mais tática.*
 - [ ] **Direção e flanqueamento.** De [[Tabuleiro#Direção e flanqueamento]].
 - [ ] **Áreas de efeito.** De [[Tabuleiro#Áreas de efeito]].
-- [ ] **Terrenos e voo.** De [[Tabuleiro#Terrenos]].
+- [ ] **Terrenos e voo.** De [[Tabuleiro#Terrenos]] e [[Tabuleiro#Voar]].
 - [ ] **Empurrões e quedas.** De [[Tabuleiro#Empurrões e quedas]].
 - [ ] **Dividindo um quadrado.** De [[Tabuleiro#Dividindo um quadrado]].
 
@@ -74,6 +79,7 @@ Uma luta guiada, em que cada rodada ensina uma ou duas regras. Use uma das lutas
 - [ ] **Bônus e penalidades.** De [[Condições#Bônus e penalidades]].
 - [ ] **As 7 condições.** De [[Condições#Condições com nome]].
 - [ ] **Quanto tempo um efeito dura.** De [[Condições#Duração e remoção]].
+- [ ] **A luta continua:** o limite para as condições que tiram a ação de alguém. De [[Combate#A luta continua]].
 - [ ] **0 PV:** *Desmaiado*, *Morrendo* e como ajudar. De [[Pontos de Vida#0 PV]].
 - [ ] **PV temporários.** De [[Pontos de Vida#PV temporários]].
 - [ ] **Descanso.** De [[Status#Descanso]].
