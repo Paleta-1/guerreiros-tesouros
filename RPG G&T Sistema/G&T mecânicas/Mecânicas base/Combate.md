@@ -28,7 +28,7 @@ Estas palavras têm sempre o mesmo sentido nas regras:
 | **Alvo** | Quem recebe um ataque, uma magia ou um efeito. |
 | **Adjacente** | A 1 quadrado de distância, sem contar as diagonais. |
 
-Quando é um inimigo que usa um poder ou uma magia, os lados se invertem: os "aliados" do texto são os outros inimigos.
+Quando uma regra é usada por um inimigo, os lados se invertem: os "aliados" do texto são os outros inimigos.
 
 ## Rodada e turnos
 O combate é dividido em **rodadas**, e cada rodada tem dois **turnos**, como em Fire Emblem:
