@@ -78,10 +78,10 @@ Brilha como prata, tem medo da própria sombra e vale uma fortuna. Ele não é u
 
 | PV | PE | MOV | ESQ | RES | DEF |
 | -- | -- | --- | --- | --- | --- |
-| 4 | 0 | 8 | 11 | 11 | 0 |
+| 4 | 0 | 4 | 11 | 11 | 0 |
 
 - **Ataque:** nenhum. Ele só foge.
 - **Passiva, *Corpo de Metal*:** todo ataque ou magia que o acerta causa só 1 de dano. Um crítico o derrota na hora.
 - **Espólio:** o corpo dele, um metal raro que vale o mesmo que 4 ameaças comuns do nível do grupo.
 - **Onde vive:** em todo lugar, mas prefere o subterrâneo e as ruínas.
-- **Como age:** corre para a saída mais próxima e não provoca ataques de oportunidade. Se chegar lá, some.
+- **Como age:** gasta as duas ações para correr até a saída mais próxima, 8 quadrados por turno, e não provoca ataques de oportunidade. Se chegar lá, some.

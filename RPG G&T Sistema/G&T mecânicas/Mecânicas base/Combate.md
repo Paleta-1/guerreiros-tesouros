@@ -54,7 +54,7 @@ Quando os dois turnos terminam, começa uma nova rodada.
 #### Ação de movimento
 Serve para se deslocar (veja *Distância* em [[Tabuleiro]]). Poderes, magias e itens dão outros usos a ela, como mirar, montar uma engenhoca ou se levantar quando você está *Caído*. Nesse caso, você a gasta nisso no lugar de se deslocar.
 
-Tudo o que custa a ação de movimento, menos se deslocar, também pode ser feito com a ação padrão.
+Tudo o que custa a ação de movimento também pode ser feito com a ação padrão. Assim, se você abrir mão da ação padrão, pode se deslocar duas vezes no mesmo turno.
 
 #### Ação padrão
 | Ação | O que você faz |
