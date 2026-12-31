@@ -115,8 +115,7 @@
               "title": "Capacidades"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -296,10 +295,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "50783a62d04a9e40",
+  "active": "567673d74bcbd37c",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/Livro.md",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/Estrutura do livro.md",
     "Pasted image 20261230004104.png",
     "Pasted image 20261230000317.png",
