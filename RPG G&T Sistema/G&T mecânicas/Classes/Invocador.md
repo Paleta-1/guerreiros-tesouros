@@ -68,7 +68,7 @@ Vale para todas as suas invocações e familiares.
 
 #### Conversão
 - **Básico:** ação padrão, 3 PE. Faça um teste de magia contra a RES de uma invocação ou familiar inimigo a até 6 quadrados. Se passar, ela se torna sua até o fim da cena: ocupa seus espaços e precisa dos seus comandos. Só é possível converter se você tiver espaço livre. Os PE são gastos mesmo se o teste falhar.
-- **Intermediário:** *Transmutar*: como reação, quando um inimigo for derrotado a até 6 quadrados de você, uma invocação que você conhece surge no quadrado dele. Você paga o custo normal dela em PE, mas não gasta a sua ação padrão.
+- **Intermediário:** *Transmutar*: como ação livre, quando um inimigo for derrotado no seu turno a até 6 quadrados de você, uma invocação que você conhece surge no quadrado dele. Você paga o custo normal dela em PE, mas não gasta a sua ação padrão.
 - **Perito:** 8 PE. Você também pode converter criaturas sustentadas por magia (mortos-vivos, constructos, elementais), que ficam com você até o fim da cena, seguindo as mesmas regras.
 
 ## Poderes inatos
