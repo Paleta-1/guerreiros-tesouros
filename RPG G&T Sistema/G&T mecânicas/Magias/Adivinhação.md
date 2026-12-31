@@ -33,7 +33,7 @@ Você lê a abertura na guarda do oponente.
 *Reação, quando uma criatura a até 6 quadrados fizer um teste · Médio · Instantânea*
 - **I (3 PE):** um aliado rerrola o d12 natural e fica com o maior resultado.
 - **II (5 PE):** ou um inimigo rerrola o d12 natural e fica com o menor resultado.
-- **III (8 PE):** alcance longo, e pode ser usado duas vezes na mesma rodada.
+- **III (8 PE):** alcance longo, e pode ser usado duas vezes no mesmo turno.
 
 #### Detectar Pensamentos
 *Ação padrão · Curto · Concentração · contra RES*
