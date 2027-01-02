@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPG G&T Sistema/Livro.md",
+                "file": "RPG G&T Sistema/Livro/Capítulo 05 - Combate.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Livro"
+              "title": "Capítulo 05 - Combate"
             }
           }
         ]
@@ -191,8 +191,7 @@
               "title": "Marcadores"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -315,51 +314,52 @@
   },
   "active": "50783a62d04a9e40",
   "lastOpenFiles": [
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/Livro.md",
+    "RPG G&T Sistema/Livro/Capítulo 04 - Testes.md",
+    "RPG G&T Sistema/Livro/Capítulo 18 - A primeira aventura.md",
+    "RPG G&T Sistema/Livro/Capítulo 17 - Criando ameaças.md",
+    "RPG G&T Sistema/Livro/Capítulo 16 - Bestiário.md",
+    "RPG G&T Sistema/Livro/Capítulo 15 - Montando lutas.md",
+    "RPG G&T Sistema/Livro/Capítulo 14 - O papel do mestre.md",
+    "RPG G&T Sistema/Livro/Capítulo 13 - Magias.md",
+    "RPG G&T Sistema/Livro/Capítulo 12 - Equipamento.md",
+    "RPG G&T Sistema/Livro/Capítulo 11 - Capacidades.md",
+    "RPG G&T Sistema/Livro/Capítulo 10 - Classes.md",
+    "RPG G&T Sistema/Livro/Capítulo 09 - Raças.md",
+    "RPG G&T Sistema/Livro/Capítulo 08 - Criando um personagem.md",
+    "RPG G&T Sistema/Livro/Capítulo 07 - Condições, vida e descanso.md",
+    "RPG G&T Sistema/Livro/Capítulo 06 - Combate avançado.md",
+    "RPG G&T Sistema/Livro/Capítulo 05 - Combate.md",
+    "RPG G&T Sistema/Livro/Capítulo 03 - Exemplo de uma luta.md",
+    "RPG G&T Sistema/Livro/Capítulo 02 - Como funciona o G&T.md",
+    "RPG G&T Sistema/Livro/Capítulo 01 - O que é RPG.md",
+    "RPG G&T Sistema/Livro/Apêndice C - A ficha.md",
+    "RPG G&T Sistema/Livro/Apêndice B - Glossário.md",
+    "RPG G&T Sistema/Livro/Apêndice A - Referência rápida.md",
+    "RPG G&T Sistema/Livro",
+    "Anexos/Tabuleiro/visao_na_ponta.png",
+    "Anexos/Tabuleiro/visao_livre.png",
+    "Anexos/Tabuleiro/visao_de_raspao.png",
+    "Anexos/Tabuleiro/visao_buraco.png",
+    "Anexos/Tabuleiro/visao_bloqueada.png",
+    "Anexos/Tabuleiro/tabuleiro_personagens.png",
+    "Anexos/Tabuleiro/tabuleiro_dentro_e_fora.png",
+    "Anexos/Tabuleiro/movimento_com_parede.png",
+    "Anexos/Tabuleiro/lateral_criatura_grande.png",
+    "Anexos/Tabuleiro/lateral.png",
+    "Anexos/Tabuleiro",
+    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Tabuleiro.md",
     "RPG G&T Sistema/Estrutura do livro.md",
-    "Pasted image 20261230004104.png",
-    "Pasted image 20261230000317.png",
     "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Combate.md",
     "RPG G&T Sistema/G&T mecânicas/Raças/Bestiais.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Capacidades.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Testes.md",
-    "conflict-files-obsidian-git.md",
-    "RPG G&T Sistema/G&T mecânicas/Raças/Astral.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Atributos.md",
-    "RPG G&T Sistema/G&T mecânicas/Mecânicas base/Armaduras.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Armas.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Machado de guerra.md",
-    "RPG G&T Sistema/G&T mecânicas/Armas/Adaga.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Criando Ameaças.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Ameaças.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Ambientes.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Yeti.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Zumbi.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Tubarão.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Submerso.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Troll.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Slime.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Mamute.md",
-    "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário/Lobo.md",
-    "Anexos/513VKblvdTL.jpg",
-    "Anexos/Pasted image 20260914181023.png",
     "Sem título 1.base",
     "Sem título.base",
     "Sem título.canvas",
-    "Anexos/Pasted image 20260915212541.png",
-    "Anexos/Pasted image 20260915212617.png",
-    "Anexos/Pasted image 20260915212332.png",
-    "Anexos/Pasted image 20260915211351.png",
-    "Anexos/Pasted image 20260915002045.png",
-    "Anexos/Pasted image 20260914231651.png",
     "RPG G&T Sistema/G&T mecânicas/Ameaças/Bestiário",
     "RPG G&T Sistema/G&T mecânicas/Magias",
     "RPG G&T Sistema/G&T mecânicas/Ameaças",
     "RPG G&T Sistema/G&T mecânicas/Classes/Poderes",
     "Anexos",
-    "Sem título 2.base",
-    "G&T cópia/Anexos",
-    "G&T cópia/Classes/Arcanista.html"
+    "Sem título 2.base"
   ]
 }
