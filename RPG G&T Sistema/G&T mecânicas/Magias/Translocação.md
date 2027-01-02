@@ -22,7 +22,7 @@ Cria uma nuvem densa que bloqueia a linha de visão de quem está dentro dela ou
 Uma onda de força empurra o alvo na direção que você escolher. Se ele bater em alguma coisa, veja *Colisão* em [[Tabuleiro]].
 - **I (1 PE):** empurra o alvo 1 quadrado.
 - **II (3 PE):** até 2 quadrados.
-- **III (5 PE):** até 3 quadrados, e afeta todas as criaturas em um diamante de tamanho 1.
+- **III (5 PE):** até 3 quadrados, e afeta todas as criaturas em uma linha de 5 quadrados, na horizontal ou na vertical.
 
 ## 2º círculo
 #### Correntes Dimensionais

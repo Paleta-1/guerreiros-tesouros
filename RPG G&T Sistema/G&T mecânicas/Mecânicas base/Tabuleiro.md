@@ -27,7 +27,7 @@ Os desenhos desta página foram feitos em uma planilha, com estas cores:
 #### Dentro e fora
 Só valem os quadrados de dentro do tabuleiro. Como quase sempre sobram quadrados, pinte ou risque os que ficam de fora. Para paredes, marque um X.
 
-![[IMG_1036.jpeg|412]]
+![[tabuleiro_dentro_e_fora.png|360]]
 
 O mestre avisa antes da batalha o que acontece com quem tenta sair: em uma arena fechada é impossível, e em um campo aberto pode contar como fugir. Dá até para misturar os dois, como em um corredor.
 
@@ -37,54 +37,63 @@ O mestre avisa antes da batalha o que acontece com quem tenta sair: em uma arena
 - **Direção:** todo personagem olha para um dos quatro lados, e uma seta mostra qual (veja *Direção e flanqueamento*).
 - **Quem é quem:** seja criativo! Uma letra, um número ou uma forma em cada quadrado já resolve. Para uma criatura grande, repita o símbolo em cada quadrado ou faça uma seta grande.
 
-![[IMG_1038.jpeg|380]]
+![[tabuleiro_personagens.png|360]]
 
 Se quiser regras diferentes, como olhar na diagonal ou ter olhos nas costas, veja os [[Expansões|suplementos]]. Para um jogo mais simples e fluido, siga as regras base.
 
 ## Distância
 Tudo se mede em quadrados, andando de 1 em 1 e **sem diagonais**.
 
-![[IMG_1039.jpeg|360]]
+![[distancia.png|360]]
 
 Os números são a distância até o ponto (4, d), ou seja, linha 4 e coluna D. Repare no desenho que eles formam: um **diamante**. Um "diamante de tamanho 3" são todos os quadrados a até 3 de distância do centro. É assim que medimos o seu MOV, o alcance dos ataques e muitas das áreas.
 
 Os quadrados a 1 de distância são os **adjacentes**, um diamante de tamanho 1:
 
-![[IMG_1040.jpeg|360]]
+![[distancia_adjacentes.png|360]]
 
 Para quem gosta de matemática, essa é a distância de Manhattan: some as diferenças entre as coordenadas. De (4, d) até (7, e), são 3 + 1 = 4.
 
 #### Andando
 O MOV é quantos quadrados você anda em um deslocamento. Se algo estiver no caminho, você precisa contornar, e o diamante fica torto. Com MOV 4, este jogador não alcança (4, g) nem (5, g):
 
-![[Pasted image 20260914181150.png|409]]
+![[movimento_com_parede.png|360]]
 
 - **Aliados** não atrapalham: você passa pelo quadrado deles.
 - **Inimigos** precisam ser contornados.
 - **Para parar,** o quadrado precisa estar vazio.
 
+#### Criaturas grandes
+Para medir a distância até uma criatura que ocupa mais de um quadrado, conte até o quadrado dela que estiver mais perto. Aqui, o inimigo está a 3 quadrados:
+
+![[distancia_criatura_grande.png|360]]
+
+O alcance dela conta a partir de qualquer um dos quadrados que ela ocupa. Com alcance 1, este inimigo atinge todos os quadrados azuis:
+
+![[alcance_criatura_grande.png|360]]
+
 #### Linha de visão
 Um buraco ou um problema no chão impede você de andar, mas não de atacar:
 
-![[Pasted image 20260914221538.png|406]]
+![[visao_buraco.png|360]]
 
 Já uma parede, ou outro obstáculo que tape a visão, bloqueia o ataque. Para saber se ela atrapalha, trace uma linha do centro do seu quadrado até o centro do quadrado do alvo, no olho ou com uma régua. Aqui, a linha não toca o obstáculo, e o ataque é possível:
 
-![[Pasted image 20260915001851.png|364]]
+![[visao_livre.png|360]]
 
 Aqui, ela acerta o obstáculo, e o ataque não é possível:
 
-![[Pasted image 20260915002045.png|370]]
+![[visao_bloqueada.png|360]]
 
 Se a linha pegar só de raspão, ou só encostar em uma ponta, **o ataque é permitido normalmente**, sem penalidade e sem rolar nada. Vale para os dois lados:
 
-![[Pasted image 20260914231651.png|406]]
+![[visao_de_raspao.png|360]]
 
-![[Pasted image 20260915010059.png|327]]
+![[visao_na_ponta.png|360]]
 
 Raramente um obstáculo ocupa o quadrado inteiro, então considere que o personagem se inclinou um pouco. Na dúvida, o mestre decide, de preferência a favor de quem ataca.
 
-- **Magias em área** podem ser conjuradas mesmo através de paredes. As de alvo único precisam da linha de visão.
+- **Magias em área** podem ser conjuradas mesmo através de paredes, menos uma linha que sai de você (veja *Áreas de efeito*). As de alvo único precisam da linha de visão.
 - **Quem está escondido atrás de uma parede** não é visto. A ação *Investigar* pode descobrir se há alguém lá.
 
 ## Áreas de efeito
@@ -95,38 +104,43 @@ Alguns ataques e magias atingem uma área, e não um alvo só. O texto deles diz
 
 Este é um diamante de tamanho 1. O ponto marca o centro:
 
-![[IMG_1043.jpeg|184]]
+![[area_diamante_1.png|150]]
 
 Este é um quadrado 3x3. O centro dele também é o quadrado do meio:
 
-![[area_quadrado_3x3.png|184]]
+![[area_quadrado_3x3.png|150]]
 
 Uma área 2x2 não tem um quadrado bem no meio. Por isso, você escolhe qual dos quatro é o centro:
 
-![[IMG_1048.jpeg|140]]![[IMG_1049.jpeg|140]]![[IMG_1050.jpeg|140]]![[IMG_1051.jpeg|140]]
+![[area_quadrado_2x2.png|560]]
 
 Em uma área 4x4 é parecido: o centro é um dos quatro quadrados do meio, à sua escolha:
 
-![[IMG_1053.jpeg|140]]![[IMG_1054.jpeg|140]]![[IMG_1055.jpeg|140]]![[IMG_1052.jpeg|140]]
+![[area_quadrado_4x4.png|560]]
 
 A linha pode aparecer de dois jeitos. Se o texto não disser o alcance, ou disser *Pessoal*, ela sai de você, começando em um quadrado adjacente. É o caso do *Relâmpago*, uma linha de 6 quadrados:
 
-![[area_linha_6.png|362]]
+![[area_linha_do_personagem.png|360]]
+
+Uma parede interrompe essa linha, e quem está atrás dela não é atingido:
+
+![[area_linha_e_parede.png|360]]
 
 Se o texto disser o alcance, você escolhe onde fica o centro, como nas outras áreas, e se a linha fica na horizontal ou na vertical. É o caso da *Muralha de Fogo*, uma linha de 5 quadrados que pode pegar vários inimigos lado a lado:
 
-![[area_linha_5.png|362]]
+![[area_linha_com_centro.png|360]]
 
 **Você escolhe onde fica o centro, dentro do seu alcance.** Por exemplo, este jogador vai conjurar uma magia de alcance 2, com um diamante de tamanho 1. O centro pode ficar em qualquer quadrado azul:
 
-![[IMG_1044.jpeg|362]]
+![[area_centro_no_alcance.png|360]]
 
 O resto da área pode passar do alcance. Aqui, o centro está a 2 quadrados, e a área atinge o inimigo:
 
-![[IMG_1047.jpeg|371]]
+![[area_alem_do_alcance.png|360]]
 
 - **Você** nunca é atingido pela sua própria magia, mas os seus aliados são.
 - **O centro** fica em um quadrado vazio ou em outro personagem. Ele só fica em você quando a magia diz que a área é ao seu redor.
+- **Criaturas grandes:** uma área atinge cada criatura uma vez só, mesmo que pegue vários quadrados dela.
 - **Obstáculos:** um obstáculo baixo ou um defeito no chão não impede o centro de ficar ali. Uma parede ou um buraco, normalmente sim. O mestre decide.
 - **Um teste só:** role uma vez e compare com a ESQ ou a RES de cada um que estiver na área. Role o dano uma vez e aplique a todos os que foram acertados, descontando a DEF de cada um se o dano for físico.
 
@@ -171,7 +185,7 @@ Exemplo: o Defensor empurra um orc 3 quadrados, mas há uma parede depois do pri
 #### Para que lado você olha
 A direção importa para quem ataca **você**. Durante a sua vez, você pode se virar à vontade. No fim da sua vez, você fica olhando para o lado do último quadrado que atacou ou afetou:
 
-![[IMG_1056.jpeg|378]]
+![[direcao.png|360]]
 
 - **1:** para cima · **2:** para a direita · **3:** para baixo · **4:** para a esquerda.
 - **Ponto (diagonal perfeita):** escolha um dos dois lados. Se você atacou o quadrado (2, f), pode terminar olhando para cima ou para a direita.
@@ -180,20 +194,20 @@ A direção importa para quem ataca **você**. Durante a sua vez, você pode se 
 #### Costas
 Quem ataca pelas **costas** do alvo recebe **+2 no teste de ataque**: é o bônus de **flanqueamento**. As costas são o cone que se abre atrás dele:
 
-![[Pasted image 20260915211551.png|375]]
+![[costas.png|360]]
 
 Uma criatura grande tem um cone para cada quadrado de trás:
 
-![[Pasted image 20260915212332.png|435]]
+![[costas_criatura_grande.png|400]]
 
 #### Lateral
 A **lateral** é tudo o que não está à frente do alvo. Só o [[Ladino]] recebe o bônus de flanqueamento na lateral:
 
-![[Pasted image 20260915211351.png|385]]
+![[lateral.png|360]]
 
 Em uma criatura grande, ela começa na fileira da frente:
 
-![[Pasted image 20260915212541.png|440]]
+![[lateral_criatura_grande.png|400]]
 
 ## Dividindo um quadrado
 O Tabuleiro é Sagrado, mas às vezes duas criaturas acabam no mesmo quadrado: um [[Lutador]] arremessou alguém em cima de outro, um *Enxame* do [[Invocador]] entrou no quadrado de um inimigo, ou dois personagens decidiram se aconchegar no meio da batalha. Enquanto dividirem o quadrado:
