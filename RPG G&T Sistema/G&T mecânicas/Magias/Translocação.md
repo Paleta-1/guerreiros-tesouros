@@ -13,16 +13,16 @@ Você se dissolve em névoa e reaparece em um quadrado vazio, sem provocar ataqu
 #### Névoa
 *Ação padrão · Médio · Concentração*
 Cria uma nuvem densa que bloqueia a linha de visão de quem está dentro dela ou olha através dela.
-- **I (1 PE):** diamante de tamanho 1.
-- **II (3 PE):** diamante de tamanho 2.
-- **III (5 PE):** diamante de tamanho 3, e você enxerga através da sua própria névoa.
+- **I (1 PE):** quadrado 3x3.
+- **II (3 PE):** quadrado 4x4.
+- **III (5 PE):** quadrado 5x5, e você enxerga através da sua própria névoa.
 
 #### Repulsão
 *Ação padrão · Curto · Instantânea · contra RES*
 Uma onda de força empurra o alvo na direção que você escolher. Se ele bater em alguma coisa, veja *Colisão* em [[Tabuleiro]].
 - **I (1 PE):** empurra o alvo 1 quadrado.
 - **II (3 PE):** até 2 quadrados.
-- **III (5 PE):** até 3 quadrados, e afeta todas as criaturas em um diamante de tamanho 1.
+- **III (5 PE):** até 3 quadrados, e afeta todas as criaturas em uma linha de 5 quadrados, na horizontal ou na vertical.
 
 ## 2º círculo
 #### Correntes Dimensionais
@@ -35,9 +35,9 @@ Grilhões etéreos prendem o alvo.
 #### Terreno Distorcido
 *Ação padrão · Médio · Concentração*
 O espaço se dobra em uma área: ela vira terreno difícil, e criaturas que começam o turno dentro dela sofrem dano.
-- **I (3 PE):** diamante de tamanho 1; 1d8 de dano.
-- **II (5 PE):** diamante de tamanho 2; 2d6 + 1 de dano.
-- **III (8 PE):** diamante de tamanho 2; 2d8 + 3 de dano.
+- **I (3 PE):** quadrado 2x2; 1d8 de dano.
+- **II (5 PE):** quadrado 3x3; 2d6 + 1 de dano.
+- **III (8 PE):** quadrado 4x4; 2d8 + 3 de dano.
 
 #### Troca Espacial
 *Ação livre · Médio · Instantânea*
@@ -56,7 +56,7 @@ Abre dois portais interligados em quadrados vazios. Quem entra em um sai pelo ou
 *Ação padrão · Médio · Instantânea · contra RES*
 O espaço se comprime sobre o alvo, que perde uma fração dos PV atuais (mínimo 1). Não causa crítico e não soma a AST.
 - **I (5 PE):** o alvo perde 1/4 dos PV atuais.
-- **II (8 PE):** todas as criaturas em um diamante de tamanho 1 perdem 1/4 dos PV atuais.
+- **II (8 PE):** todas as criaturas em um quadrado 3x3 perdem 1/4 dos PV atuais.
 
 #### Retorno
 *Ação padrão · Longo · Instantânea*

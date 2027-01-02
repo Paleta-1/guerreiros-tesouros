@@ -55,7 +55,7 @@ Exemplo de Amálgama: você conjura *Bola de Fogo* e junta *Repulsão I*. Todos 
 
 #### Moldar Magia
 - **Básico:** as suas magias em área não atingem aliados.
-- **Intermediário:** *Ampliar*: gastando 3 PE, você aumenta a área de uma magia. O diamante cresce 1 de tamanho, e a linha cresce 2 quadrados.
+- **Intermediário:** *Ampliar*: gastando 3 PE, você aumenta a área de uma magia. O diamante cresce 1 de tamanho, o quadrado passa para o tamanho seguinte (um 2x2 vira um 3x3), e a linha cresce 2 quadrados.
 - **Perito:** *Eco*: gastando 5 PE, uma magia em área instantânea se repete sozinha no mesmo lugar, no início do seu próximo turno, com um novo teste de magia. Quem saiu de lá escapa.
 
 #### Conjuração Veloz

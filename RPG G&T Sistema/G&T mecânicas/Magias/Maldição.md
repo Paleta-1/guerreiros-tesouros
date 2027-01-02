@@ -27,7 +27,7 @@ As criaturas em um diamante ao seu redor ficam *Amedrontadas* por você (veja [[
 *Ação padrão · Médio · Instantânea · contra RES*
 - **I (1 PE):** o alvo fica *Silenciado* por 1 rodada.
 - **II (3 PE):** *Silenciado* por 2 rodadas.
-- **III (5 PE):** todas as criaturas em um diamante de tamanho 1 ficam *Silenciadas* por 2 rodadas.
+- **III (5 PE):** todas as criaturas em um quadrado 3x3 ficam *Silenciadas* por 2 rodadas.
 
 ## 2º círculo
 #### Enfraquecimento

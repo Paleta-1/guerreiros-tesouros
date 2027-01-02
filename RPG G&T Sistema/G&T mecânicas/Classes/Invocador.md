@@ -7,6 +7,8 @@ O Invocador é uma classe conjuradora focada em controlar criaturas: invocaçõe
 
 **Papel:** invocações. O Invocador vence pelo número de corpos em campo e pelo controle do tabuleiro, não pelo dano próprio.
 
+**Proficiências:** armas Simples e Focos (veja [[Armas]]). Não usa armaduras, só roupas (veja [[Armaduras]]).
+
 **Escola de magia:** [[Maldição]] (veja [[Magias]]).
 **Afinidade:** magias de Maldição custam 1 PE a menos (mínimo 1), e o Invocador pode conjurá-las *a partir de uma invocação ou familiar*: o alcance e a linha de visão são contados a partir da criatura.
 
