@@ -27,11 +27,11 @@ O livro inteiro já tem uma base escrita, com um arquivo por capítulo na pasta 
 ## Capítulo por capítulo
 Marque quando terminar de revisar.
 
-- [ ] **1. O que é RPG?** · de: roteiro · novo: tudo: o texto é seu
-- [ ] **2. Como funciona o G&T** · de: roteiro · novo: tudo: o texto é seu
-- [ ] **3. Exemplo de uma luta** · de: roteiro · novo: tudo: o texto é seu
-- [ ] **4. Testes** · de: escrito por você · novo: —
-- [ ] **5. Combate** · de: escrito por você · novo: três ajustes pequenos: *Distância*, *Alcance* e *Linha de visão*
+- [ ] **1. O que é RPG?** · roteiro em tópicos, para você escrever
+- [ ] **2. Como funciona o G&T** · roteiro em tópicos, para você escrever
+- [ ] **3. Exemplo de uma luta** · roteiro em tópicos, para você escrever
+- [ ] **4. Testes** · escrito por você
+- [ ] **5. Combate** · escrito por você · novo: cinco ajustes pequenos, em *Tabuleiro*, *Distância*, *Alcance*, *Linha de visão* e *Controlando inimigos*
 - [ ] **6. Combate avançado** · de: *Direção* e *Flanqueamento* são seus (só correções de português). O resto veio de [[Tabuleiro]] · novo: a seção *Alcance*
 - [ ] **7. Condições, vida e descanso** · de: [[Condições]], [[Pontos de Vida]] e [[Status]] · novo: a introdução
 - [ ] **8. Criando um personagem** · de: [[Atributos]], [[Status]] e [[Níveis]] · novo: a introdução, os 8 passos e parte do exemplo da Dalva
@@ -44,9 +44,9 @@ Marque quando terminar de revisar.
 - [ ] **15. Montando lutas** · de: [[Ameaças]] e [[Ambientes]] · novo: uma frase da introdução
 - [ ] **16. Bestiário** · de: [[Ameaças]] e a pasta *Bestiário* · novo: a introdução
 - [ ] **17. Criando ameaças** · de: [[Criando Ameaças]] · novo: nada
-- [ ] **18. A primeira aventura** · de: roteiro · novo: tudo: ainda não há nenhum texto
+- [ ] **18. A primeira aventura** · roteiro em tópicos, ainda sem nenhum texto
 - [ ] **Apêndice A. Referência rápida** · de: tabelas dos capítulos 4 a 13 · novo: só a seleção
-- [ ] **Apêndice B. Glossário** · de: — · novo: tudo
+- [ ] **Apêndice B. Glossário** · todo novo
 - [ ] **Apêndice C. A ficha** · de: [[Condições]] · novo: duas frases. Falta colocar a ficha
 
 ## O que ainda falta

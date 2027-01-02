@@ -205,7 +205,7 @@ Escolha um. O outro passa a contar como um poder inato, que pode ser adquirido d
 - **Provocador** ou **Guarda-costas:** o poder inicial que você não escolheu.
 - **Escudeiro:** uma vez por turno, trocar de escudo é uma ação livre.
 - **Pés Firmes:** você não pode ser empurrado nem ficar *Caído* contra a sua vontade.
-- **Segunda Pele** (o antigo Paladino): você também ignora as penalidades de ESQ e de testes de DES das armaduras pesadas.
+- **Segunda Pele**: você também ignora as penalidades de ESQ e de testes de DES das armaduras pesadas.
 
 #### Guarda
 **PV por nível:** 3 · **PE por nível:** 2
@@ -946,7 +946,7 @@ Enquanto *Dissipar Magia* encerra magias que já estão ativas, o duelo impede q
 
 ##### Poderes inatos
 - **Sangue Mágico**, **Mau-Olhado** ou **Preparação:** os poderes iniciais que você não escolheu.
-- **Reserva de Energia** (o antigo *Cultivo de mana*): +1 PE por nível.
+- **Reserva de Energia**: +1 PE por nível.
 
 #### Magiduelista
 **PV por nível:** 3 · **PE por nível:** 3

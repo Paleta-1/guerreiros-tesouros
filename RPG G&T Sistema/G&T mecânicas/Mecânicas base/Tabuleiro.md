@@ -12,7 +12,7 @@ Com um lápis e um papel você já faz um, e não precisa de cores: dá para se 
 - **Tabuleiro próprio de RPG:** o mais caro, porém o melhor. Você desenha nele como no quadro branco, as linhas não somem, e alguns têm a imagem de um campo ou de um piso. É o que mais recomendamos, mas não é preciso gastar um tostão se não quiser.
 - **Planilha digital:** a mais fácil em uma sessão on-line, no computador. Permite mudanças rápidas, com símbolos e cores.
 
-Os desenhos desta página foram feitos em uma planilha, com estas cores:
+Os desenhos desta página imitam uma planilha, com estas cores:
 
 | Cor | Significado |
 | --- | ----------- |

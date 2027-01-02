@@ -46,7 +46,7 @@ Para desenhar um tabuleiro na prática, é possível usar:
 - Tabuleiro próprio de RPG: o mais caro, porém o melhor. Você desenha nele como no quadro branco, as linhas não somem, e alguns têm a imagem de um campo ou de um piso. É o que mais recomendamos, mas não é preciso gastar um tostão se não quiser.
 - Planilha digital: a mais fácil em uma sessão on-line, no computador. Permite mudanças rápidas, com símbolos e cores.
 
-Os desenhos usados para ilustrar o tabuleiro neste livro foram feitos em uma planilha.
+Os desenhos usados para ilustrar o tabuleiro neste livro ==imitam uma planilha==.
 Legenda das cores:
 
 | Cor | Significado |
@@ -83,9 +83,9 @@ Abaixo há um exemplo de grade com o ponto de referência no quadrado \[4, D] (i
 
 Esse formato é chamado de *diamante*. Na imagem, está representado um "diamante de tamanho 3". Para chegar a essa forma, basta pensar: "A partir do ponto de referência, se eu me movimentar apenas um quadrado por vez, sem diagonais, de quantos movimentos eu preciso para chegar a outro quadrado?". Seguindo essa lógica, o tamanho do diamante é o mesmo que a quantidade máxima de movimentos e, dessa forma, um quadrado na diagonal está a 2 de distância.
 Em termos matemáticos, esse valor é a *distância de Manhattan*, calculada somando as diferenças absolutas entre as coordenadas dos quadrados. Ex.: a distância entre o quadrado \[4, D] (D = 4) e o quadrado \[6, E] (E = 5) é |4 − 6| + |4 − 5| = 2 + 1 = 3, assim como indicado na imagem.
-É importante compreender o *diamante*, pois, no combate, é com ele que se calculam a distância de movimento, o alcance dos ataques e muitas das áreas de efeito.
+É importante compreender o *diamante*, pois, no combate, é com ele que se calculam a distância de movimento, o alcance dos ataques e ==muitas das áreas de efeito==.
 **Alcance:**
-O *alcance* é a distância máxima em que um ataque, um poder ou uma magia pode atingir um alvo. Ele também forma um *diamante*: com alcance 2, um personagem atinge quem está a até 2 quadrados dele. Armas corpo a corpo têm alcance 1, ou seja, só atingem alvos *adjacentes*, a menos que a arma diga outra coisa. (Explicação mais detalhada sobre *alcance* e *áreas de efeito* no Capítulo 6.)
+O *alcance* é a distância máxima em que um ataque, um poder ou uma magia pode atingir um alvo. Ele também forma um *diamante*: com alcance 2, um personagem atinge quem está a até 2 quadrados dele. Armas corpo a corpo têm alcance 1, ou seja, só atingem alvos *adjacentes*, a menos que a arma diga outra coisa. (Explicação mais detalhada sobre ==*alcance* e *áreas de efeito*== no Capítulo 6.)
 **Início e fim do combate:**
 - Início: após declarar o início da cena de combate, o mestre posiciona os inimigos no tabuleiro e define a área onde os jogadores podem começar. Os jogadores então decidem onde vão posicionar seus personagens.
 - Fim: o combate acaba quando todos os *aliados* ou todos os *inimigos* são derrotados (ficam desmaiados ou morrem), ou quando algum dos lados foge ou se rende. (Explicação mais detalhada sobre o que acontece com 0 PV no Capítulo 7.)
@@ -185,7 +185,7 @@ Se a linha pegar só de raspão, ou só encostar em uma ponta, a *linha de visã
 ![[visao_na_ponta.png|360]]
 
 Raramente um obstáculo ocupa o quadrado inteiro, então considere que o personagem se inclinou um pouco. Na dúvida, o mestre decide, de preferência a favor de quem está olhando.
-Magias em área podem ser conjuradas mesmo através de paredes, menos uma linha que sai do personagem (explicação mais detalhada no Capítulo 6). As de alvo único precisam da linha de visão.
+Magias em área podem ser conjuradas mesmo através de paredes, ==menos uma linha que sai do personagem (explicação mais detalhada no Capítulo 6)==. As de alvo único precisam da linha de visão.
 Quem está escondido atrás de uma parede não é visto. A ação *Investigar* pode descobrir se há alguém lá.
 
 **Atacando:**
@@ -210,6 +210,7 @@ O golpe é um *crítico* se o resultado do *d12 natural* for igual ou maior que 
 O mestre controla os inimigos e os NPCs *aliados*. Os *inimigos* seguem as mesmas regras dos jogadores, com uma diferença: um *inimigo* só pode atacar o *aliado* mais próximo dele no final de sua *ação de movimento*.
 Se dois *aliados* estiverem à mesma distância, o mestre pode escolher qual atacar.
 Quem não pode ser atacado não conta: personagens *Desmaiados*, *Invisíveis* que não estejam adjacentes ao inimigo e, para um inimigo *Amedrontado*, quem o amedrontou.
+==Um inimigo *Provocado* é a exceção: ele só pode atacar quem o provocou, mesmo que outro *aliado* esteja mais perto (explicação mais detalhada no Capítulo 7).==
 Ataques em área podem atingir outros *aliados* além do mais próximo.
 O propósito dessa regra é fazer o posicionamento importar. Com ela, dá para proteger um personagem mais frágil deixando-o recuado. Mas, se houver uma brecha, o inimigo ainda pode andar até ele, e cabe aos jogadores fechar o caminho ou punir a passagem com ataques de oportunidade. Um monstro sem inteligência vai simplesmente atacar quem estiver na frente. Já um inimigo inteligente usa o movimento para escolher o alvo. A regra é uma vantagem para os jogadores, que não têm essa limitação, e os inimigos são balanceados contando com isso.
 
