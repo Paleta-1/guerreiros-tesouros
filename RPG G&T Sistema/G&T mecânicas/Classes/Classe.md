@@ -6,7 +6,7 @@ A *classe* é aquilo que define primariamente a forma com que seu personagem se 
 
 Cada *classe* é focada em uma proficiência específica (veja lista abaixo), e são divididas em 3 grupos. Estes grupos são apenas para dar uma noção mais clara do estilo de jogo de cada classe, eles são:
 - Marcial: classes focadas em combate com golpes que causam dano físico.
-- Conjudadora: classes focadas em uso de magias e habilidades mágicas.
+- Conjuradora: classes focadas em uso de magias e habilidades mágicas.
 - Tática: classes que utilizam de elementos como posicionamento, terreno e gerenciamento de recursos para conseguir vantagens na batalha.
 O grupo da classe define apenas a ideia geral, algumas classes não-conjuradores possuem habilidades de conjuração, apesar de limitadas, por exemplo.
 
